@@ -2,7 +2,596 @@
 <!-- Original: I. Complex numbers -->
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Complex numbers</title>
-    <p>
-        Not yet transcribed (printed pages 3-10).
-    </p>
+    <!-- page 3 (PDF 15) -->
+
+    <!-- Original: § 1·1 -->
+    <section xml:id="ch1-section-rational-numbers">
+        <title>Rational Numbers</title>
+
+        <p>
+            The idea of a set of numbers is derived in the first instance from the
+            consideration of the set of <em>positive</em><!-- Original: footnote * --><fn>Strictly speaking, a more appropriate epithet would be, not <em>positive</em>, but <em>signless</em>.</fn> <em>integral numbers,</em> or <em>positive integers</em>;
+            that is to say, the numbers <m>1, 2, 3, 4, \ldots</m>. Positive integers have many
+            properties, which will be found in treatises on the Theory of Integral
+            Numbers; but at a very early stage in the development of mathematics
+            it was found that the operations of Subtraction and Division could only be
+            performed among them subject to inconvenient restrictions; and consequently,
+            in elementary Arithmetic, classes of numbers are constructed such that the
+            operations of subtraction and division can always be performed among them.
+        </p>
+
+        <p>
+            To obtain a class of numbers among which the operation of subtraction
+            can be performed without restraint we construct the class of <em>integers,</em> which
+            consists of the class of positive<!-- Original: footnote † --><fn>In the strict sense.</fn> integers <m>(+1, +2, +3, \ldots)</m> and of the class
+            of negative integers <m>(-1, -2, -3, \ldots)</m> and the number <m>0</m>.
+        </p>
+
+        <p>
+            To obtain a class of numbers among which the operations both of subtraction
+            and of division can be performed freely<!-- Original: footnote ‡ --><fn>With the exception of division by the rational number <m>0</m>.</fn>, we construct the class of
+            <em>rational numbers.</em> Symbols which denote members of this class are <m>\frac{1}{2}</m>, <m>3</m>,
+            <m>0</m>, <m>-\frac{15}{7}</m>.
+        </p>
+
+        <p>
+            We have thus introduced three classes of numbers, (i) the <em>signless integers,</em>
+            (ii) the <em>integers,</em> (iii) the <em>rational numbers.</em>
+        </p>
+
+        <p>
+            It is not part of the scheme of this work to discuss the construction of
+            the class of integers or the logical foundations of the theory of rational
+            numbers<!-- Original: footnote § --><fn>Such a discussion, defining a rational number as an ordered number-pair of integers in a
+            similar manner to that in which a complex number is defined in <xref ref="ch1-section-complex-numbers" text="custom">§ 1·3</xref> as an ordered number-pair
+            of real numbers, will be found in Hobson's <pubtitle>Functions of a Real Variable</pubtitle>, §§ 1<ndash/>12.</fn>.
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            The extension of the idea of number, which has just been described, was not effected
+            without some opposition from the more conservative mathematicians. In the latter half
+            <!-- page 4 (PDF 16) -->
+            of the 18th century, Maseres (1731<ndash/>1824) and Frend (1757<ndash/>1841) published works
+            on Algebra, Trigonometry, etc., in which the use of negative numbers was disallowed,
+            although Descartes had used them unrestrictedly more than a hundred years before.
+        </p>
+
+        <p>
+            A rational number <m>x</m> may be represented to the eye in the following
+            manner:
+        </p>
+
+        <p>
+            If, on a straight line, we take an origin <m>O</m> and a fixed segment <m>OP_1</m>
+            (<m>P_1</m> being on the right of <m>O</m>), we can measure from <m>O</m> a length <m>OP_x</m> such that
+            the ratio <m>OP_x/OP_1</m> is equal to <m>x</m>; the point <m>P_x</m> is taken on the right or left of
+            <m>O</m> according as the number <m>x</m> is positive or negative. We may regard either
+            the <em>point</em> <m>P_x</m> or the <em>displacement</em> <m>OP_x</m> (which will be written <m>\overline{OP_x}</m>) as representing
+            the number <m>x</m>.
+        </p>
+
+        <p>
+            All the rational numbers can thus be represented by points on the line,
+            but the converse is not true. For if we measure off on the line a length <m>OQ</m>
+            equal to the diagonal of a square of which <m>OP_1</m> is one side, it can be proved
+            that <m>Q</m> does not correspond to any rational number.
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            Points on the line which do not represent rational numbers may be said to represent
+            irrational numbers; thus the point <m>Q</m> is said to represent the irrational number
+            <m>\sqrt{2} = 1{\cdot}414213\ldots</m>. But while such an explanation of the existence of irrational numbers
+            satisfied the mathematicians of the eighteenth century and may still be sufficient for
+            those whose interest lies in the applications of mathematics rather than in the logical
+            upbuilding of the theory, yet from the logical standpoint it is improper to introduce
+            geometrical intuitions to supply deficiencies in arithmetical arguments; and it was
+            shewn by Dedekind in 1858 that the theory of irrational numbers can be established on
+            a purely arithmetical basis without any appeal to geometry.
+        </p>
+    </section>
+
+    <!-- Original: § 1·2 -->
+    <section xml:id="ch1-section-dedekind">
+        <title>Dedekind's theory of irrational numbers</title>
+
+        <p>
+            <!-- The footnote mark is printed on "Dedekind's" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            The geometrical property<!-- Original: footnote * (on the heading) --><fn>The theory, though elaborated in 1858, was not published before the appearance of Dedekind's
+            tract, <pubtitle>Stetigkeit und irrationale Zahlen</pubtitle>, Brunswick, 1872. Other theories are due to
+            Weierstrass (see von Dantscher, <pubtitle>Die Weierstrass'sche Theorie der irrationalen Zahlen</pubtitle>) and Cantor
+            (see <pubtitle>Math. Ann.</pubtitle> Bd. v.).</fn> of points on a line which suggested the starting
+            point of the arithmetical theory of irrationals was that, if all points of a line
+            are separated into two classes such that every point of the first class is on
+            the right of every point of the second class, there exists one and only one
+            point at which the line is thus severed.
+        </p>
+
+        <p>
+            Following up this idea, Dedekind considered rules by which a separation
+            or <em>section</em> of <em>all</em> rational numbers into two classes can be made, these classes
+            (which will be called the <m>L</m>-class and the <m>R</m>-class, or the left class and the
+            right class) being such that they possess the following properties:
+        </p>
+
+        <p>
+            (i) At least one member of each class exists.
+        </p>
+
+        <p>
+            (ii) Every member of the <m>L</m>-class is less than every member of the
+            <m>R</m>-class.
+        </p>
+
+        <p>
+            It is obvious that such a section is made by any rational number <m>x</m>; and
+            <m>x</m> is either the greatest number of the <m>L</m>-class or the least number of the
+            <!-- page 5 (PDF 17) -->
+            <m>R</m>-class. But sections can be made in which no rational number <m>x</m> plays this
+            part. Thus, since there is no rational number<!-- Original: footnote * --><fn>For if <m>p/q</m> be such a number, this fraction being in its lowest terms, it may be seen that
+            <m>(2q-p)/(p-q)</m> is another such number, and <m>0 \lt p-q \lt q</m>, so that <m>p/q</m> is not in its lowest terms.
+            The contradiction implies that such a rational number does not exist.</fn> whose square is <m>2</m>, it is easy
+            to see that we may form a section in which the <m>R</m>-class consists of the positive
+            rational numbers whose squares exceed <m>2</m>, and the <m>L</m>-class consists of all
+            other rational numbers.
+        </p>
+
+        <p>
+            Then this section is such that the <m>R</m>-class has no least member and the
+            <m>L</m>-class has no greatest member; for, if <m>x</m> be any positive rational fraction,
+            and <m>y = \dfrac{x(x^2+6)}{3x^2+2}</m>, then <m>y - x = \dfrac{2x(2-x^2)}{3x^2+2}</m> and <m>y^2 - 2 = \dfrac{(x^2-2)^3}{(3x^2+2)^2}</m>, so <m>x^2</m>, <m>y^2</m>
+            and <m>2</m> are in order of magnitude; and therefore given any member <m>x</m> of the
+            <m>L</m>-class, we can always find a greater member of the <m>L</m>-class, or given any
+            member <m>x'</m> of the <m>R</m>-class, we can always find a smaller member of the
+            <m>R</m>-class, such numbers being, for instance, <m>y</m> and <m>y'</m>, where <m>y'</m> is the same
+            function of <m>x'</m> as <m>y</m> of <m>x</m>.
+        </p>
+
+        <p>
+            If a section is made in which the <m>R</m>-class has a least member <m>A_2</m>, or if the
+            <m>L</m>-class has a greatest member <m>A_1</m>, the section determines a <em>rational-real</em>
+            number, which it is convenient to denote by the <em>same</em><!-- Original: footnote † --><fn>This causes no confusion in practice.</fn> symbol <m>A_2</m> or <m>A_1</m>.
+        </p>
+
+        <p>
+            If a section is made, such that the <m>R</m>-class has no least member and the
+            <m>L</m>-class has no greatest member, <em>the section determines an irrational-real
+            number</em><!-- Original: footnote ‡ --><fn>B. A. W. Russell defines the class of real numbers as <em>actually being</em> the class of all <m>L</m>-classes;
+            the class of real numbers whose <m>L</m>-classes have a greatest member corresponds to the class of
+            rational numbers, and though the rational-real number <m>x</m> which corresponds to a rational number
+            <m>x</m> is conceptually distinct from it, no confusion arises from denoting both by the same symbol.</fn>.
+        </p>
+
+        <p>
+            If <m>x</m>, <m>y</m> are real numbers (defined by sections) we say that <m>x</m> is greater
+            than <m>y</m> if the <m>L</m>-class defining <m>x</m> contains at least two<!-- Original: footnote § --><fn>If the classes had only one member in common, that member might be the greatest
+            member of the <m>L</m>-class of <m>x</m> and the least member of the <m>R</m>-class of <m>y</m>.</fn> members of the <m>R</m>-class
+            defining <m>y</m>.
+        </p>
+
+        <p>
+            Let <m>\alpha</m>, <m>\beta</m>, <m>\ldots</m> be real numbers and let <m>A_1</m>, <m>B_1</m>, <m>\ldots</m> be any members of the
+            corresponding <m>L</m>-classes while <m>A_2</m>, <m>B_2</m>, <m>\ldots</m> are any members of the corresponding
+            <m>R</m>-classes. The classes of which <m>A_1</m>, <m>A_2</m>, <m>\ldots</m> are respectively members will be
+            denoted by the symbols <m>(A_1)</m>, <m>(A_2)</m>, <m>\ldots</m>.
+        </p>
+
+        <p>
+            Then the <em>sum</em> (written <m>\alpha + \beta</m>) of two real numbers <m>\alpha</m> and <m>\beta</m> is defined as
+            the real number (rational or irrational) which is determined by the <m>L</m>-class
+            <m>(A_1 + B_1)</m> and the <m>R</m>-class <m>(A_2 + B_2)</m>.
+        </p>
+
+        <!-- Small type in the original, from here to "commutative laws." -->
+        <p>
+            It is, of course, necessary to prove that these classes determine a section of the rational
+            numbers. It is evident that <m>A_1+B_1 \lt A_2+B_2</m> and that at least one member of each of the
+            classes <m>(A_1+B_1)</m>, <m>(A_2+B_2)</m> exists. It remains to prove that there is, at most, <em>one</em> rational
+            <!-- page 6 (PDF 18) -->
+            number which is greater than every <m>A_1+B_1</m> and less than every <m>A_2+B_2</m>; suppose, if possible,
+            that there are two, <m>x</m> and <m>y</m> <m>(y \gt x)</m>. Let <m>a_1</m> be a member of <m>(A_1)</m> and let <m>a_2</m> be a member
+            of <m>(A_2)</m>; and let <m>N</m> be the integer next greater than <m>(a_2-a_1)/\{\frac{1}{2}(y-x)\}</m>. Take the last of
+            the numbers <m>a_1 + \dfrac{m}{N}(a_2-a_1)</m>, (where <m>m = 0, 1, \ldots N</m>), which belongs to <m>(A_1)</m> and the first of
+            them which belongs to <m>(A_2)</m>; let these two numbers be <m>c_1</m>, <m>c_2</m>. Then
+            <md>
+                <mrow>c_2 - c_1 = \frac{1}{N}(a_2 - a_1) \lt \tfrac{1}{2}(y - x)</mrow>
+            </md>.
+        </p>
+
+        <p>
+            Choose <m>d_1</m>, <m>d_2</m> in a similar manner from the classes defining <m>\beta</m>; then
+            <md>
+                <mrow>c_2 + d_2 - c_1 - d_1 \lt y - x</mrow>
+            </md>.
+        </p>
+
+        <p>
+            But <m>c_2+d_2 \geqslant y</m>, <m>c_1+d_1 \leqslant x</m>, and therefore <m>c_2+d_2-c_1-d_1 \geqslant y-x</m>; we have therefore
+            arrived at a contradiction by supposing that two rational numbers <m>x</m>, <m>y</m> exist belonging
+            neither to <m>(A+B)</m> nor to <m>(a+b)</m>.
+            <!-- As printed: "(A + B)" and "(a + b)", where the argument means the classes (A_1+B_1) and (A_2+B_2). -->
+        </p>
+
+        <p>
+            If every rational number belongs either to the class <m>(A_1+B_1)</m> or to the class <m>(A_2+B_2)</m>,
+            then the classes <m>(A_1+B_1)</m>, <m>(A_2+B_2)</m> define an irrational number. If one rational number <m>x</m>
+            exists belonging to neither class, then the <m>L</m>-class formed by <m>x</m> and <m>(A_1+B_1)</m> and the
+            <m>R</m>-class <m>(A_2+B_2)</m> define the rational-real number <m>x</m>. In either case, the number defined
+            is called the sum <m>a+\beta</m>.
+            <!-- As printed: the first letter of "a + β" here, of "a − β" and of "a, β" below has the closed bowl and upright stem of Latin a (zoomed at 1200 dpi, PDF 18), not the alpha of "α + β" on PDF 17. -->
+        </p>
+
+        <p>
+            The difference <m>a-\beta</m> of two real numbers is defined by the <m>L</m>-class <m>(A_1-B_2)</m> and the
+            <m>R</m>-class <m>(A_2-B_1)</m>.
+        </p>
+
+        <p>
+            The product of two positive real numbers <m>a</m>, <m>\beta</m> is defined by the <m>R</m>-class <m>(A_2B_2)</m>
+            and the <m>L</m>-class of all other rational numbers.
+        </p>
+
+        <p>
+            The reader will see without difficulty how to define the product of negative real numbers
+            and the quotient of two real numbers; and further, it may be shewn that real
+            numbers may be combined in accordance with the associative, distributive and commutative
+            laws.
+        </p>
+
+        <p>
+            The aggregate of rational-real and irrational-real numbers is called the
+            aggregate of real numbers; for brevity, rational-real numbers and irrational-real
+            numbers are called rational and irrational numbers respectively.
+        </p>
+    </section>
+
+    <!-- Original: § 1·3 -->
+    <section xml:id="ch1-section-complex-numbers">
+        <title>Complex numbers</title>
+
+        <p>
+            We have seen that a real number may be visualised as a displacement
+            along a definite straight line. If, however, <m>P</m> and <m>Q</m> are any two points in a
+            plane, the displacement <m>\overline{PQ}</m> needs two real numbers for its specification; for
+            instance, the differences of the coordinates of <m>P</m> and <m>Q</m> referred to fixed
+            rectangular axes. If the coordinates of <m>P</m> be <m>(\xi, \eta)</m> and those of <m>Q</m> <m>(\xi + x, \eta + y)</m>,
+            the displacement <m>\overline{PQ}</m> may be described by the symbol <m>[x, y]</m>. We are thus
+            led to consider the association of real numbers in ordered<!-- Original: footnote * --><fn>The order of the two terms distinguishes the ordered number-pair <m>[x, y]</m> from the ordered
+            number-pair <m>[y, x]</m>.</fn> pairs. The natural
+            definition of the sum of two displacements <m>[x, y]</m>, <m>[x', y']</m> is the displacement
+            which is the result of the successive applications of the two displacements;
+            it is therefore convenient to define the sum of two number-pairs by the
+            equation
+            <md>
+                <mrow>[x, y] + [x', y'] = [x + x', y + y']</mrow>
+            </md>.
+        </p>
+
+        <!-- page 7 (PDF 19) -->
+        <p>
+            The product of a number-pair and a real number <m>x'</m> is then naturally
+            defined by the equation
+            <md>
+                <mrow>x' \times [x, y] = [x'x, x'y]</mrow>
+            </md>.
+        </p>
+
+        <p>
+            We are at liberty to define the <em>product</em> of two number-pairs in any
+            convenient manner; but the only definition, which does not give rise to
+            results that are merely trivial, is that symbolised by the equation
+            <md>
+                <mrow>[x, y] \times [x', y'] = [xx' - yy', xy' + x'y]</mrow>
+            </md>.
+        </p>
+
+        <p>
+            It is then evident that
+            <md>
+                <mrow>[x, 0] \times [x', y'] = [xx', xy'] = x \times [x', y']</mrow>
+            </md>
+            and
+            <md>
+                <mrow>[0, y] \times [x', y'] = [-yy', x'y] = y \times [-y', x']</mrow>
+            </md>.
+        </p>
+
+        <p>
+            The geometrical interpretation of these results is that the effect of
+            multiplying by the displacement <m>[x, 0]</m> is the same as that of multiplying by
+            the real number <m>x</m>; but the effect of multiplying a displacement by <m>[0, y]</m>
+            is to multiply it by a real number <m>y</m> and turn it through a right angle.
+        </p>
+
+        <p>
+            It is convenient to denote the number-pair <m>[x, y]</m> by the compound
+            symbol <m>x + iy</m>; and a number-pair is now conveniently called (after Gauss)
+            a <em>complex number</em>; in the fundamental operations of Arithmetic, the complex
+            number <m>x + i0</m> may be replaced by the real number <m>x</m> and, defining <m>i</m> to mean
+            <m>0 + i1</m>, we have <m>i^2 = [0, 1] \times [0, 1] = [-1, 0]</m>; and so <m>i^2</m> may be replaced by <m>-1</m>.
+        </p>
+
+        <p>
+            The reader will easily convince himself that the definitions of addition
+            and multiplication of number-pairs have been so framed that we may perform
+            the ordinary operations of algebra with complex numbers in exactly the same
+            way as with real numbers, treating the symbol <m>i</m> as a number and replacing
+            the product <m>ii</m> by <m>-1</m> wherever it occurs.
+        </p>
+
+        <p>
+            Thus he will verify that, if <m>a</m>, <m>b</m>, <m>c</m> are complex numbers, we have
+            <md>
+                <mrow>a + b \amp= b + a,</mrow>
+                <mrow>ab \amp= ba,</mrow>
+                <mrow>(a + b) + c \amp= a + (b + c),</mrow>
+                <mrow>ab\,.\,c \amp= a\,.\,bc,</mrow>
+                <mrow>a(b + c) \amp= ab + ac,</mrow>
+            </md>
+            and if <m>ab</m> is zero, then either <m>a</m> or <m>b</m> is zero.
+        </p>
+
+        <p>
+            It is found that algebraical operations, direct or inverse, when applied to
+            complex numbers, do not suggest numbers of any fresh type; the complex
+            number will therefore for our purposes be taken as the most general type
+            of number.
+        </p>
+
+        <!-- Small type in the original, from here to "commutative law of multiplication." -->
+        <p>
+            The introduction of the complex number has led to many important developments in
+            mathematics. Functions which, when real variables only are considered, appear as
+            essentially distinct, are seen to be connected when complex variables are introduced:
+            <!-- page 8 (PDF 20) -->
+            thus the circular functions are found to be expressible in terms of exponential functions
+            of a complex argument, by the equations
+            <md>
+                <mrow>\cos x = \frac{1}{2}(e^{ix} + e^{-ix}), \quad \sin x = \frac{1}{2i}(e^{ix} - e^{-ix})</mrow>
+            </md>.
+        </p>
+
+        <p>
+            Again, many of the most important theorems of modern analysis are not true if the
+            numbers concerned are restricted to be real; thus, the theorem that every algebraic
+            equation of degree <m>n</m> has <m>n</m> roots is true in general only when regarded as a theorem
+            concerning complex numbers.
+        </p>
+
+        <p>
+            Hamilton's quaternions furnish an example of a still further extension of the idea
+            of number. A quaternion
+            <md>
+                <mrow>w + xi + yj + zk</mrow>
+            </md>
+            is formed from four real numbers <m>w</m>, <m>x</m>, <m>y</m>, <m>z</m>, and four number-units <m>1</m>, <m>i</m>, <m>j</m>, <m>k</m>, in the same
+            way that the ordinary complex number <m>x + iy</m> might be regarded as being formed from
+            two real numbers <m>x</m>, <m>y</m>, and two number-units <m>1</m>, <m>i</m>. Quaternions however do not obey
+            the commutative law of multiplication.
+        </p>
+    </section>
+
+    <!-- Original: § 1·4 -->
+    <section xml:id="ch1-section-modulus">
+        <title>The modulus of a complex number</title>
+
+        <p>
+            Let <m>x + iy</m> be a complex number, <m>x</m> and <m>y</m> being real numbers. Then
+            the positive square root of <m>x^2 + y^2</m> is called the <em>modulus</em> of <m>(x + iy)</m>, and is
+            written
+            <md>
+                <mrow>| x + iy |</mrow>
+            </md>.
+        </p>
+
+        <p>
+            Let us consider the complex number which is the sum of two given
+            complex numbers, <m>x + iy</m> and <m>u + iv</m>. We have
+            <md>
+                <mrow>(x + iy) + (u + iv) = (x + u) + i(y + v)</mrow>
+            </md>.
+        </p>
+
+        <p>
+            The modulus of the sum of the two numbers is therefore
+            <md>
+                <mrow>\{(x + u)^2 + (y + v)^2\}^{\frac{1}{2}},</mrow>
+            </md>
+            or
+            <md>
+                <mrow>\{(x^2 + y^2) + (u^2 + v^2) + 2(xu + yv)\}^{\frac{1}{2}}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            But
+            <md>
+                <mrow>\{| x + iy | + | u + iv |\}^2 \amp= \{(x^2 + y^2)^{\frac{1}{2}} + (u^2 + v^2)^{\frac{1}{2}}\}^2</mrow>
+                <mrow>\amp= (x^2 + y^2) + (u^2 + v^2) + 2(x^2 + y^2)^{\frac{1}{2}}(u^2 + v^2)^{\frac{1}{2}}</mrow>
+                <mrow>\amp= (x^2 + y^2) + (u^2 + v^2) + 2\{(xu + yv)^2 + (xv - yu)^2\}^{\frac{1}{2}},</mrow>
+            </md>
+            and this latter expression is greater than (or at least equal to)
+            <md>
+                <mrow>(x^2 + y^2) + (u^2 + v^2) + 2(xu + yv)</mrow>
+            </md>.
+        </p>
+
+        <p>
+            We have therefore
+            <md>
+                <mrow>| x + iy | + | u + iv | \geqslant | (x + iy) + (u + iv) |,</mrow>
+            </md>
+            i.e. <em>the modulus of the sum of two complex numbers cannot be greater than the
+            sum of their moduli</em>; and it follows by induction that the modulus of the sum
+            of any number of complex numbers cannot be greater than the sum of their
+            moduli.
+        </p>
+
+        <!-- page 9 (PDF 21) -->
+        <p>
+            Let us consider next the complex number which is the product of two
+            given complex numbers, <m>x + iy</m> and <m>u + iv</m>; we have
+            <md>
+                <mrow>(x + iy)(u + iv) = (xu - yv) + i(xv + yu),</mrow>
+            </md>
+            and therefore
+            <md>
+                <mrow>| (x + iy)(u + iv) | \amp= \{(xu - yv)^2 + (xv + yu)^2\}^{\frac{1}{2}}</mrow>
+                <mrow>\amp= \{(x^2 + y^2)(u^2 + v^2)\}^{\frac{1}{2}}</mrow>
+                <mrow>\amp= | x + iy | \, | u + iv |</mrow>
+            </md>.
+            <em>The modulus of the product of two complex numbers</em> (and hence, by induction,
+            of any number of complex numbers) <em>is therefore equal to the product
+            of their moduli.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 1·5 -->
+    <section xml:id="ch1-section-argand-diagram">
+        <title>The Argand diagram</title>
+
+        <p>
+            We have seen that complex numbers may be represented in a geometrical
+            diagram by taking rectangular axes <m>Ox</m>, <m>Oy</m> in a plane. Then a point <m>P</m>
+            whose coordinates referred to these axes are <m>x</m>, <m>y</m> may be regarded as
+            representing the complex number <m>x + iy</m>. In this way, to every point of
+            the plane there corresponds some one complex number; and, conversely, to
+            every possible complex number there corresponds one, and only one, point
+            of the plane.
+        </p>
+
+        <p>
+            The complex number <m>x + iy</m> may be denoted by a single letter<!-- Original: footnote * --><fn>It is convenient to call <m>x</m> and <m>y</m> the <em>real</em> and <em>imaginary</em> parts of <m>z</m> respectively. We frequently
+            write <m>x = R(z)</m>, <m>y = I(z)</m>.</fn> <m>z</m>. The
+            point <m>P</m> is then called the <em>representative point</em> of the number <m>z</m>; we shall
+            also speak of the number <m>z</m> as being the <em>affix</em> of the point <m>P</m>.
+        </p>
+
+        <p>
+            If we denote <m>(x^2 + y^2)^{\frac{1}{2}}</m> by <m>r</m> and choose <m>\theta</m> so that <m>r \cos \theta = x</m>, <m>r \sin \theta = y</m>,
+            then <m>r</m> and <m>\theta</m> are clearly the radius vector and vectorial angle of the point <m>P</m>,
+            referred to the origin <m>O</m> and axis <m>Ox</m>.
+        </p>
+
+        <p>
+            The representation of complex numbers thus afforded is often called the
+            <em>Argand diagram</em><!-- Original: footnote † --><fn>J. R. Argand published it in 1806; it had however previously been used by Gauss, and
+            by Caspar Wessel, who discussed it in a memoir presented to the Danish Academy in 1797 and
+            published by that Society in 1798<ndash/>9.</fn>.
+        </p>
+
+        <p>
+            By the definition already given, it is evident that <m>r</m> is the modulus of <m>z</m>.
+            The angle <m>\theta</m> is called the <em>argument</em>, or <em>amplitude</em>, of <m>z</m>.
+        </p>
+
+        <p>
+            We write
+            <md>
+                <mrow>\theta = \arg z</mrow>
+            </md>.
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            From geometrical considerations, it appears that (although the modulus of a complex
+            number is unique) the argument is not unique<!-- Original: footnote ‡ --><fn>See the <em><xref ref="appendix" text="custom">Appendix</xref></em>.</fn>; if <m>\theta</m> be a value of the argument, the
+            other values of the argument are comprised in the expression <m>2n\pi + \theta</m> where <m>n</m> is any
+            integer, not zero. The <em>principal</em> value of <m>\arg z</m> is that which satisfies the inequality
+            <m>-\pi \lt \arg z \leqq \pi</m>.
+        </p>
+
+        <!-- page 10 (PDF 22) -->
+        <p>
+            If <m>P_1</m> and <m>P_2</m> are the representative points corresponding to values <m>z_1</m>
+            and <m>z_2</m> respectively of <m>z</m>, then the point which represents the value <m>z_1 + z_2</m> is
+            clearly the terminus of a line drawn from <m>P_1</m>, equal and parallel to that
+            which joins the origin to <m>P_2</m>.
+        </p>
+
+        <p>
+            To find the point which represents the complex number <m>z_1 z_2</m>, where <m>z_1</m> and
+            <m>z_2</m> are two given complex numbers, we notice that if
+            <md>
+                <mrow>z_1 \amp= r_1(\cos \theta_1 + i \sin \theta_1),</mrow>
+                <mrow>z_2 \amp= r_2(\cos \theta_2 + i \sin \theta_2)</mrow>
+            </md>
+            then, by multiplication,
+            <md>
+                <mrow>z_1 z_2 = r_1 r_2 \{\cos(\theta_1 + \theta_2) + i \sin(\theta_1 + \theta_2)\}</mrow>
+            </md>.
+        </p>
+
+        <p>
+            The point which represents the number <m>z_1 z_2</m> has therefore a radius vector
+            measured by the product of the radii vectores of <m>P_1</m> and <m>P_2</m>, and a vectorial
+            angle equal to the sum of the vectorial angles of <m>P_1</m> and <m>P_2</m>.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered "References.", page 10 (PDF 22) -->
+    <references xml:id="ch1-references">
+        <title>References</title>
+        <!-- The subject headings of the list (printed in italics, not as entries) are kept as raw biblio elements, since a references division holds only biblio elements. -->
+        <biblio type="raw" xml:id="ch1-biblio-heading-foundations"><em>The logical foundations of the theory of number.</em></biblio>
+        <biblio type="raw" xml:id="ch1-biblio-principia">A. N. Whitehead and B. A. W. Russell, <pubtitle>Principia Mathematica</pubtitle>.</biblio>
+        <biblio type="raw" xml:id="ch1-biblio-heading-irrational"><em>On irrational numbers.</em></biblio>
+        <biblio type="raw" xml:id="ch1-biblio-dedekind">R. Dedekind, <pubtitle>Stetigkeit und irrationale Zahlen</pubtitle>. (Brunswick, 1872.)</biblio>
+        <biblio type="raw" xml:id="ch1-biblio-dantscher">V. von Dantscher, <pubtitle>Vorlesungen ueber die Weierstrass'sche Theorie der irrationalen Zahlen</pubtitle>.</biblio>
+        <biblio type="raw" xml:id="ch1-biblio-hobson">E. W. Hobson, <pubtitle>Functions of a Real Variable</pubtitle>, Ch. I.</biblio>
+        <biblio type="raw" xml:id="ch1-biblio-bromwich">T. J. I'A. Bromwich, <pubtitle>Theory of Infinite Series</pubtitle>, Appendix I.</biblio>
+        <biblio type="raw" xml:id="ch1-biblio-heading-complex"><em>On complex numbers.</em></biblio>
+        <biblio type="raw" xml:id="ch1-biblio-hankel">H. Hankel, <pubtitle>Theorie der complexen Zahlen-systeme</pubtitle>. (Leipzig, 1867.)</biblio>
+        <biblio type="raw" xml:id="ch1-biblio-stolz">O. Stolz, <pubtitle>Vorlesungen über allgemeine Arithmetik</pubtitle>, II. (Leipzig, 1886.)</biblio>
+        <biblio type="raw" xml:id="ch1-biblio-hardy">G. H. Hardy, <pubtitle>A course of Pure Mathematics</pubtitle>, Ch. III.</biblio>
+    </references>
+
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 10 (PDF 22) -->
+    <exercises xml:id="ch1-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch1-example-1">
+            <statement>
+                <p>
+                    Shew that the representative points of the complex numbers <m>1 + 4i</m>, <m>2 + 7i</m>, <m>3 + 10i</m>,
+                    are collinear.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch1-example-2">
+            <statement>
+                <p>
+                    Shew that a parabola can be drawn to pass through the representative points of
+                    the complex numbers
+                    <md>
+                        <mrow>2 + i, \quad 4 + 4i, \quad 6 + 9i, \quad 8 + 16i, \quad 10 + 25i</mrow>
+                    </md>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch1-example-3">
+            <statement>
+                <p>
+                    Determine the <m>n</m>th roots of unity by aid of the Argand diagram; and shew that the
+                    number of primitive roots (roots the powers of each of which give all the roots) is the
+                    number of integers (including unity) less than <m>n</m> and prime to it.
+                </p>
+                <p>
+                    Prove that if <m>\theta_1</m>, <m>\theta_2</m>, <m>\theta_3</m>, <m>\ldots</m> be the arguments of the primitive roots, <m>\sum \cos p\theta = 0</m> when
+                    <m>p</m> is a positive integer less than <m>\dfrac{n}{abc \ldots k}</m>, where <m>a</m>, <m>b</m>, <m>c</m>, <m>\ldots k</m> are the different constituent
+                    primes of <m>n</m>; and that, when <m>p = \dfrac{n}{abc \ldots k}</m>, <m>\sum \cos p\theta = \dfrac{(-)^{\mu} n}{abc \ldots k}</m>, where <m>\mu</m> is the number of
+                    the constituent primes.
+                </p>
+                <p>
+                    (Math. Trip. 1895.)
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
