@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: E. T. Whittaker, G. N. Watson, A Course of Modern Analysis, Cambridge, Cambridge University Press, 1915. -->
+<!-- Catalog record: books/whittaker-watson-modern-analysis-1915.yml.  Scan: internet-archive courseofmodernan00whituoft. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-whittaker-watson-modern-analysis-1915">
+        <title>A Course of Modern Analysis</title>
+
+        <frontmatter>
+            <bibinfo>
+                <author><personname>E. T. Whittaker</personname></author>
+                <author><personname>G. N. Watson</personname></author>
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <!-- Original: Preface, printed pages [v]-[vi] -->
+            <xi:include href="entries/preface.ptx"/>
+            <!-- contents: Contents, made by PreTeXt -->
+            <!-- Original: Additions and corrections, printed pages [viii] -->
+            <xi:include href="entries/additions-and-corrections.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. The processes of analysis -->
+        <part xml:id="part-1">
+            <title>The processes of analysis</title>
+            <!-- Original: I. Complex numbers, printed pages 3-10 -->
+            <xi:include href="entries/ch1.ptx"/>
+            <!-- Original: II. The Theory of Convergence, printed pages 11-12 -->
+            <xi:include href="entries/ch2.ptx"/>
+            <!-- Original: III. Continuous functions and uniform convergence, printed pages 41-60 -->
+            <xi:include href="entries/ch3.ptx"/>
+            <!-- Original: IV. The theory of Riemann integration, printed pages 61-81 -->
+            <xi:include href="entries/ch4.ptx"/>
+            <!-- Original: V. The fundamental properties of analytic functions; Taylor's, Laurent's and Liouville's theorems, printed pages 82-110 -->
+            <xi:include href="entries/ch5.ptx"/>
+            <!-- Original: VI. The theory of residues; application to the evaluation of definite integrals, printed pages 111-124 -->
+            <xi:include href="entries/ch6.ptx"/>
+            <!-- Original: VII. The expansion of functions in infinite series, printed pages 125-149 -->
+            <xi:include href="entries/ch7.ptx"/>
+            <!-- Original: VIII. Asymptotic expansions and summable series, printed pages 150-159 -->
+            <xi:include href="entries/ch8.ptx"/>
+            <!-- Original: IX. Fourier series, printed pages 160-187 -->
+            <xi:include href="entries/ch9.ptx"/>
+            <!-- Original: X. Linear differential equations, printed pages 188-204 -->
+            <xi:include href="entries/ch10.ptx"/>
+            <!-- Original: XI. Integral equations, printed pages 205-225 -->
+            <xi:include href="entries/ch11.ptx"/>
+        </part>
+        <!-- Original: II. The transcendental functions -->
+        <part xml:id="part-2">
+            <title>The transcendental functions</title>
+            <!-- Original: XII. The Gamma function, printed pages 229-258 -->
+            <xi:include href="entries/ch12.ptx"/>
+            <!-- Original: XIII. The Zeta function of Riemann, printed pages 259-274 -->
+            <xi:include href="entries/ch13.ptx"/>
+            <!-- Original: XIV. The hypergeometric function, printed pages 275-295 -->
+            <xi:include href="entries/ch14.ptx"/>
+            <!-- Original: XV. Legendre functions, printed pages 296-330 -->
+            <xi:include href="entries/ch15.ptx"/>
+            <!-- Original: XVI. The confluent hypergeometric function, printed pages 331-348 -->
+            <xi:include href="entries/ch16.ptx"/>
+            <!-- Original: XVII. Bessel functions, printed pages 349-378 -->
+            <xi:include href="entries/ch17.ptx"/>
+            <!-- Original: XVIII. The equations of mathematical physics, printed pages 379-396 -->
+            <xi:include href="entries/ch18.ptx"/>
+            <!-- Original: XIX. Mathieu functions, printed pages 397-421 -->
+            <xi:include href="entries/ch19.ptx"/>
+            <!-- Original: XX. Elliptic functions. General theorems and the Weierstrassian functions, printed pages 422-454 -->
+            <xi:include href="entries/ch20.ptx"/>
+            <!-- Original: XXI. The Theta functions, printed pages 455-483 -->
+            <xi:include href="entries/ch21.ptx"/>
+            <!-- Original: XXII. The Jacobian elliptic functions, printed pages 484-528 -->
+            <xi:include href="entries/ch22.ptx"/>
+        </part>
+
+        <backmatter>
+            <!-- Original: Appendix. The elementary transcendental functions, printed pages 529-540 -->
+            <xi:include href="entries/appendix.ptx"/>
+            <!-- Original: List of authors quoted, printed pages 541-544 -->
+            <xi:include href="entries/list-of-authors.ptx"/>
+            <!-- Original: General index, printed pages 545-560 -->
+            <xi:include href="entries/index.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
