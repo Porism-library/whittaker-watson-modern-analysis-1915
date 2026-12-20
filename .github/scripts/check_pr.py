@@ -149,8 +149,11 @@ def check(head, base=None, branch=None):
         except ET.ParseError as e:
             errors.append(f"{rel}: not well-formed XML: {e}")
             continue
-        if root.get(XML_ID) != eid:
-            errors.append(f'{rel}: the root element\'s xml:id is "{root.get(XML_ID)}"; it must be "{eid}"')
+        # PreTeXt reserves some ids (an xml:id "index" would clash with index.html): such an
+        # entry keeps its id and file name, but its root element's xml:id is "book-<id>".
+        want = {"index": "book-index"}.get(eid, eid)
+        if root.get(XML_ID) != want:
+            errors.append(f'{rel}: the root element\'s xml:id is "{root.get(XML_ID)}"; it must be "{want}"')
         bad = sorted({e.get(XML_ID) for e in root.iter()
                       if e is not root and e.get(XML_ID) and not e.get(XML_ID).startswith(eid + "-")})
         if bad:
