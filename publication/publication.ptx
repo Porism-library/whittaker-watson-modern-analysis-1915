@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Publication file.  The numbering mimics the original's levels where PreTeXt allows it. -->
+<publication>
+    <source>
+        <directories generated="../generated-assets"/>
+    </source>
+    <common>
+        <!-- Web pages: 1 = one page per chapter (or article), 2 = one page per section. Chosen per book. -->
+        <chunking level="2"/>
+    </common>
+    <numbering>
+        <divisions level="2"/>
+        <blocks level="1"/>
+        <equations level="1"/>
+        <figures level="1" distinct="yes"/>
+        <footnotes level="0"/>
+    </numbering>
+    <latex>
+        <page>
+            <!-- Count the running head inside the 9in text block, so it sits a full inch below the page edge. -->
+            <geometry>includehead, top=1in, bottom=1in</geometry>
+        </page>
+    </latex>
+</publication>
