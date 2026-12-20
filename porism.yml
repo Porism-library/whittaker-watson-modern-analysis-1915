@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: whittaker-watson-modern-analysis-1915
+scan: {provider: internet-archive, provider_id: "courseofmodernan00whituoft", sha256: ce1542691f215ee9715c2c62fc7bb251a7fa53c0bd420a6196c1ea04d69e9650}
