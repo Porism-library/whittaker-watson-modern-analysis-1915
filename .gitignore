@@ -1,0 +1,13 @@
+# builds
+output/
+generated-assets/
+.cache/
+# The scan and its renderings stay on the worker's machine.  (Figure crops in assets/ are committed.)
+/*.pdf
+transcription/*.pdf
+transcription/original.txt
+transcription/library.txt
+transcription/pages/
+transcription/zoom/
+transcription/crop-work/
+transcription/original-ocr.tsv
