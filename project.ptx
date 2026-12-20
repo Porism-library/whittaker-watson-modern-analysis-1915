@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Project manifest for the PreTeXt-CLI: "pretext build web" and "pretext build print".  Version 2   -->
+<!-- defaults: source/main.ptx, publication/publication.ptx, output in output/<target>.                -->
+<project ptx-version="2">
+    <targets>
+        <target name="web" format="html" xsl="porism-html.xsl">
+            <!-- A linked list of sections under each chapter heading: no, titled or all (see xsl/porism-html.xsl). -->
+            <stringparams porism.chapter-toc="no" porism.numbering="book"/>
+        </target>
+        <target name="print" format="pdf" xsl="porism-latex.xsl">
+            <!-- porism.numbering: "article" numbers each article of a journal volume as printed; "book" keeps PreTeXt's numbering (see the xsl files). -->
+            <stringparams porism.numbering="book"/>
+        </target>
+    </targets>
+</project>
