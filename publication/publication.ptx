@@ -5,14 +5,15 @@
         <directories generated="../generated-assets"/>
     </source>
     <common>
-        <!-- Web pages: 1 = one page per chapter (or article), 2 = one page per section. Chosen per book. -->
-        <chunking level="2"/>
+        <!-- Web pages: one page per chapter (or article), or one page per section, chosen per book. -->
+        <!-- PreTeXt counts parts as a level, so in a book with parts every level here is one higher. -->
+        <chunking level="3"/>
     </common>
     <numbering>
-        <divisions level="2"/>
-        <blocks level="1"/>
-        <equations level="1"/>
-        <figures level="1" distinct="yes"/>
+        <divisions level="3"/>
+        <blocks level="2"/>
+        <equations level="2"/>
+        <figures level="2" distinct="yes"/>
         <footnotes level="0"/>
     </numbering>
     <html>
