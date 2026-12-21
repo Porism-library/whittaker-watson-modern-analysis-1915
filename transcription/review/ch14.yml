@@ -1,0 +1,45 @@
+entry: ch14
+decisions:
+  - pdf_page: 289
+    where: "§ 14·3, end of the displayed particular solution before 'provided that'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The zoom shows a semicolon after the closing brace, not a comma; changed , to ;"
+  - pdf_page: 293
+    where: "§ 14·5, display estimating (-z)^s cosec sπ, line with δ"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The page prints 'δ | sin θ }]' with no closing bar. The supplied bar is removed and the line kept as printed, with a misprint comment."
+  - pdf_page: 298
+    where: "§ 14·6, display V = (t − a)^{α′+β+γ} (t − b)^{…} …, exponent of (t − b)"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    note: "No prime is printed after β, only a gap. The book's rule is to keep misprints as printed, so this now reads α + β + γ, with a comment that β′ is required (as in the V = … U line and the integrand)."
+  - pdf_page: 300
+    where: "§ 14·61, second expansion after 'Then', (z − c)^γ"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The zoom shows a comma after the closing brace; changed ; to ,"
+  - pdf_page: 301
+    where: "§ 14·7, 'On performing the differentiation'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The penultimate letter is an open c-like shape, most likely a broken o, and it does not change the sense. Kept 'differentiation' and added a comment saying what the page shows."
+  - pdf_page: 306
+    where: "Miscellaneous Example 23, denominator Γ(x + a) of the left-hand fraction"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The short mark is set low and is shorter than the page's minus signs. It matches the stray rule fragments under the fractions of Examples 24 and 25, so it is a stray mark, not a minus."
+  - pdf_page: 306
+    where: "Miscellaneous Example 25, 'integral and fractional parts'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "A faint broken stray mark with no closing bracket, and it does not affect the sense; the transcription is right without it."
+summary: "Four real departures from the page are corrected: two punctuation marks (PDF 289, 300), and on PDF 293 and 298 an absolute-value bar and a prime that had been supplied silently, now kept as printed with misprint comments. 'differentiaticn' (PDF 301) is read as a broken o with a comment. The two stray marks on PDF 306 are rejected."

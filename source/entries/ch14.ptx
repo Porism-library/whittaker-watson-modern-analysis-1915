@@ -2,7 +2,1571 @@
 <!-- Original: XIV. The hypergeometric function -->
 <chapter xml:id="ch14" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The hypergeometric function</title>
-    <p>
-        Not yet transcribed (printed pages 275-295).
-    </p>
+    <!-- page 275 (PDF 287) -->
+    <!-- The book's sections 14·1, 14·11, 14·2, ... are all sections here, numbered by PreTeXt in sequence; every reference to them is an xref carrying the printed label. -->
+
+    <!-- Original: § 14·1 -->
+    <section xml:id="ch14-section-hypergeometric-series">
+        <title>The hypergeometric series</title>
+
+        <p>
+            We have already (§ 2·38<!-- XREF: ch2, § 2·38 -->) considered the <em>hypergeometric series</em><!-- Original: footnote * --><fn>The name was given by Wallis in 1655.</fn>
+            <md>
+                <mrow>1 + \frac{a \,.\, b}{1 \,.\, c} z + \frac{a(a+1) b(b+1)}{1 \,.\, 2 \,.\, c(c+1)} z^2 + \frac{a(a+1)(a+2) b(b+1)(b+2)}{1 \,.\, 2 \,.\, 3 \,.\, c(c+1)(c+2)} z^3 + \ldots</mrow>
+            </md>
+            from the point of view of its convergence. It follows from § 2·38<!-- XREF: ch2, § 2·38 --> and § 5·3<!-- XREF: ch5, § 5·3 -->
+            that the series defines a function which is analytic when <m>|z| \lt 1</m>.
+        </p>
+
+        <p>
+            It will appear later (§ <xref ref="ch14-section-connexion" text="custom">14·53</xref>) that this function has a branch point at <m>z = 1</m>
+            and that if a cut<!-- Original: footnote † --><fn>The plane of the variable <m>z</m> is said to be <em>cut</em> along a curve when it is convenient to consider
+            only such variations in <m>z</m> which do not involve a passage across the curve in question; so that
+            the cut may be regarded as an impassable barrier.</fn> (i.e. an impassable barrier) is made from <m>+1</m> to <m>+\infty</m> along
+            the real axis, the function is analytic and one-valued throughout the cut
+            plane. The function will be denoted by <m>F(a, b; c; z)</m>.
+        </p>
+
+        <p>
+            Many important functions employed in Analysis can be expressed by
+            means of hypergeometric functions. Thus<!-- Original: footnote ‡ --><fn>It will be a good exercise for the reader to construct a rigorous proof of the third of these
+            results.</fn>
+            <md>
+                <mrow>(1 + z)^n \amp = F(-n, \beta; \beta; -z),</mrow>
+                <mrow>\log(1 + z) \amp = zF(1, 1; 2; -z),</mrow>
+                <mrow>e^z \amp = \lim_{\beta \to \infty} F(1, \beta; 1; z/\beta).</mrow>
+            </md>
+            <!-- A speck before e^z on the page is not a mark of the text. -->
+        </p>
+
+        <!-- Small type in the original (the example) -->
+        <!-- Original: Example (of § 14·1) -->
+        <example xml:id="ch14-example-hypergeometric-series">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\frac{d}{dz} F(a, b; c; z) = \frac{ab}{c} F(a+1, b+1; c+1; z).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 14·11 -->
+    <section xml:id="ch14-section-value-at-unity">
+        <title>The value of <m>F(a, b; c; 1)</m> when <m>R(c - a - b) \gt 0</m></title>
+
+        <p>
+            <!-- The footnote mark § is printed on the heading ("value§"). -->
+            The<!-- Original: footnote § (on the heading) --><fn>This analysis is due to Gauss. A method more easy to remember but more difficult
+            to justify is given in § <xref ref="ch14-section-riemann-contour-integral" text="custom">14·6</xref> <xref ref="ch14-example-riemann-contour-integral-2" text="custom">example 2</xref>.</fn> reader will easily verify, by considering the coefficients of <m>x^n</m> in the
+            <!-- page 276 (PDF 288) -->
+            various series, that if <m>0 \leqslant x \lt 1</m>, then
+            <md>
+                <mrow>c \{c - 1 - (2c - a - b - 1) x\} F(a, b; c; x) + (c - a)(c - b) xF(a, b; c + 1; x) \amp</mrow>
+                <mrow>\amp = c(c - 1)(1 - x) F(a, b; c - 1; x)</mrow>
+                <mrow>\amp = c(c - 1) \left\{1 + \sum_{n=1}^{\infty} (u_n - u_{n-1}) x^n\right\},</mrow>
+            </md>
+            where <m>u_n</m> is the coefficient of <m>x^n</m> in <m>F(a, b; c - 1; x)</m>.
+        </p>
+
+        <p>
+            Now make <m>x \to 1</m>. By § 3·71<!-- XREF: ch3, § 3·71 -->, the right-hand side tends to zero if
+            <m>1 + \sum_{n=1}^{\infty} (u_n - u_{n-1})</m> converges to zero, i.e. if <m>u_n \to 0</m>, which is the case when
+            <m>R(c - a - b) \gt 0</m>.
+        </p>
+
+        <p>
+            Also, by the theorems of § 2·38<!-- XREF: ch2, § 2·38 --> and § 3·71<!-- XREF: ch3, § 3·71 -->, the left-hand side tends to
+            <m>c(a + b - c) F(a, b; c; 1) + (c - a)(c - b) F(a, b; c + 1; 1)</m> under the same
+            condition.
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>F(a, b; c; 1) = \frac{(c - a)(c - b)}{c(c - a - b)} F(a, b; c + 1; 1).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Repeating this process, we see that
+            <md>
+                <mrow>F(a, b; c; 1) \amp = \left\{\prod_{n=0}^{m-1} \frac{(c - a + n)(c - b + n)}{(c + n)(c - a - b + n)}\right\} F(a, b; c + m; 1)</mrow>
+                <mrow>\amp = \left\{\lim_{m \to \infty} \prod_{n=0}^{m-1} \frac{(c - a + n)(c - b + n)}{(c + n)(c - a - b + n)}\right\} \lim_{m \to \infty} F(a, b; c + m; 1),</mrow>
+            </md>
+            if these two limits exist.
+        </p>
+
+        <p>
+            But (§ <xref ref="ch12-section-infinite-products" text="custom">12·13</xref>) the former limit is <m>\dfrac{\Gamma(c) \Gamma(c - a - b)}{\Gamma(c - a) \Gamma(c - b)}</m>, if <m>c</m> is not a negative
+            integer; and, if <m>u_n(a, b, c)</m> be the coefficient of <m>x^n</m> in <m>F(a, b; c; x)</m>, and
+            <m>m \gt |c|</m>, we have
+            <md>
+                <mrow>|F(a, b; c + m; 1) - 1| \amp \leqslant \sum_{n=1}^{\infty} |u_n(a, b, c + m)|</mrow>
+                <mrow>\amp \leqslant \sum_{n=1}^{\infty} u_n(|a|, |b|, m - |c|)</mrow>
+                <mrow>\amp \lt \frac{|ab|}{m - |c|} \sum_{n=0}^{\infty} u_n(|a| + 1, |b| + 1, m + 1 - |c|).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now the last series converges, when <m>m \gt |c| + |a| + |b| - 1</m>, and is a positive
+            decreasing function of <m>m</m>; therefore, since <m>\{m - |c|\}^{-1} \to 0</m>, we have
+            <md>
+                <mrow>\lim_{m \to \infty} F(a, b; c + m; 1) = 1;</mrow>
+            </md>
+            and therefore, finally,
+            <md>
+                <mrow>F(a, b; c; 1) = \frac{\Gamma(c) \Gamma(c - a - b)}{\Gamma(c - a) \Gamma(c - b)}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 277 (PDF 289) -->
+    <!-- Original: § 14·2 -->
+    <section xml:id="ch14-section-differential-equation">
+        <title>The differential equation satisfied by <m>F(a, b; c; z)</m></title>
+
+        <p>
+            The reader will verify without difficulty, by the methods of § <xref ref="ch10-section-regular-points" text="custom">10·3</xref>, that
+            the hypergeometric series is an integral valid near <m>z = 0</m> of the <em>hypergeometric
+            equation</em><!-- Original: footnote * --><fn>This equation was given by Gauss.</fn>
+            <md>
+                <mrow>z(1 - z) \frac{d^2u}{dz^2} + \{c - (a + b + 1) z\} \frac{du}{dz} - abu = 0;</mrow>
+            </md>
+            from § <xref ref="ch10-section-regular-points" text="custom">10·3</xref>, it is apparent that every point is an <sq>ordinary point</sq> of this
+            equation, with the exception of <m>0</m>, <m>1</m>, <m>\infty</m>, and that these are <sq>regular points.</sq>
+        </p>
+
+        <!-- Small type in the original (the example) -->
+        <!-- Original: Example (of § 14·2) -->
+        <!-- a / alpha settled on PDF 289 from a zoom of this example: "+a" (closed bowl, stem) against "-alpha" (open, crossed tails). -->
+        <example xml:id="ch14-example-differential-equation">
+            <p>
+                Shew that an integral of the equation
+                <md>
+                    <mrow>z \left(z \frac{d}{dz} + a\right) \left(z \frac{d}{dz} + b\right) u - \left(z \frac{d}{dz} - \alpha\right) \left(z \frac{d}{dz} - \beta\right) u = 0</mrow>
+                </md>
+                is
+                <md>
+                    <mrow>z^{\alpha} F(a + \alpha, b + \alpha; \alpha - \beta + 1; z).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 14·3 -->
+    <section xml:id="ch14-section-riemann-p-equation">
+        <title>Solutions of Riemann's <m>P</m>-equation by hypergeometric functions</title>
+
+        <p>
+            In § <xref ref="ch10-section-p-hypergeometric" text="custom">10·72</xref> it was observed that Riemann's differential equation<!-- Original: footnote † --><fn>The constants are subject to the condition <m>\alpha + \alpha' + \beta + \beta' + \gamma + \gamma' = 1</m>.</fn>
+            <md>
+                <mrow>\frac{d^2u}{dz^2} + \left\{\frac{1 - \alpha - \alpha'}{z - a} + \frac{1 - \beta - \beta'}{z - b} + \frac{1 - \gamma - \gamma'}{z - c}\right\} \frac{du}{dz} \amp</mrow>
+                <mrow>{} + \left\{\frac{\alpha\alpha' (a - b)(a - c)}{z - a} + \frac{\beta\beta' (b - c)(b - a)}{z - b} + \frac{\gamma\gamma' (c - a)(c - b)}{z - c}\right\} \amp</mrow>
+                <mrow>\amp \times \frac{u}{(z - a)(z - b)(z - c)} = 0,</mrow>
+            </md>
+            by a suitable change of variable, could be reduced to a hypergeometric
+            equation; and, carrying out the change, we see that a solution of Riemann's
+            equation is
+            <md>
+                <mrow>\left(\frac{z - a}{z - b}\right)^{\alpha} \left(\frac{z - c}{z - b}\right)^{\gamma} F\left\{\alpha + \beta + \gamma, \alpha + \beta' + \gamma; 1 + \alpha - \alpha'; \frac{(z - a)(c - b)}{(z - b)(c - a)}\right\};</mrow>
+            </md>
+            provided that <m>\alpha - \alpha'</m> is not a negative integer; for simplicity, we shall,
+            throughout this section, suppose that no one of the exponent differences
+            <m>\alpha - \alpha'</m>, <m>\beta - \beta'</m>, <m>\gamma - \gamma'</m> is zero or an integer, as (§ <xref ref="ch10-section-second-solution" text="custom">10·32</xref>) in this exceptional
+            case the general solution of the differential equation may involve logarithmic
+            terms; the formulae in the exceptional case will be found in a memoir<!-- Original: footnote ‡ --><fn><pubtitle>Acta Soc. Scient. Fennicae</pubtitle>, xix. (1893). See also Klein's Lectures, <pubtitle>Ueber die hypergeometrische Funktion</pubtitle>.</fn> by
+            Lindelöf, to which the reader is referred.
+        </p>
+
+        <p>
+            Now if <m>\alpha</m> be interchanged with <m>\alpha'</m>, or <m>\gamma</m> with <m>\gamma'</m>, in this expression, it must
+            still satisfy Riemann's equation, since the latter is unaffected by this change.
+            <!-- page 278 (PDF 290) -->
+            We thus obtain altogether four expressions, namely,
+            <md>
+                <mrow>u_1 \amp = \left(\frac{z - a}{z - b}\right)^{\alpha} \left(\frac{z - c}{z - b}\right)^{\gamma} F\left\{\alpha + \beta + \gamma,\ \alpha + \beta' + \gamma;\ 1 + \alpha - \alpha';\ \frac{(c - b)(z - a)}{(c - a)(z - b)}\right\},</mrow>
+                <mrow>u_2 \amp = \left(\frac{z - a}{z - b}\right)^{\alpha'} \left(\frac{z - c}{z - b}\right)^{\gamma} F\left\{\alpha' + \beta + \gamma,\ \alpha' + \beta' + \gamma;\ 1 + \alpha' - \alpha;\ \frac{(c - b)(z - a)}{(c - a)(z - b)}\right\},</mrow>
+                <mrow>u_3 \amp = \left(\frac{z - a}{z - b}\right)^{\alpha} \left(\frac{z - c}{z - b}\right)^{\gamma'} F\left\{\alpha + \beta + \gamma',\ \alpha + \beta' + \gamma';\ 1 + \alpha - \alpha';\ \frac{(c - b)(z - a)}{(c - a)(z - b)}\right\},</mrow>
+                <mrow>u_4 \amp = \left(\frac{z - a}{z - b}\right)^{\alpha'} \left(\frac{z - c}{z - b}\right)^{\gamma'} F\left\{\alpha' + \beta + \gamma',\ \alpha' + \beta' + \gamma';\ 1 + \alpha' - \alpha;\ \frac{(c - b)(z - a)}{(c - a)(z - b)}\right\},</mrow>
+            </md>
+            which are all solutions of the differential equation.
+        </p>
+
+        <p>
+            Moreover, the differential equation is unaltered if the triads <m>(\alpha, \alpha', a)</m>,
+            <m>(\beta, \beta', b)</m>, <m>(\gamma, \gamma', c)</m> are interchanged in any manner. If therefore we make
+            such changes in the above solutions, they will still be solutions of the
+            differential equation.
+        </p>
+
+        <p>
+            There are five such changes possible, for we may write
+            <md>
+                <mrow>\{b, c, a\},\ \{c, a, b\},\ \{a, c, b\},\ \{c, b, a\},\ \{b, a, c\}</mrow>
+            </md>
+            in turn in place of <m>\{a, b, c\}</m>, with corresponding changes of <m>\alpha</m>, <m>\alpha'</m>, <m>\beta</m>, <m>\beta'</m>, <m>\gamma</m>, <m>\gamma'</m>.
+        </p>
+
+        <p>
+            We thus obtain <m>4 \times 5 = 20</m> new expressions, which with the original four
+            make altogether twenty-four particular solutions of Riemann's equation, in
+            terms of hypergeometric series.
+        </p>
+
+        <p>
+            The twenty new solutions may be written down as follows:
+            <md>
+                <mrow>\left\{\begin{aligned}
+                u_5 \amp = \left(\frac{z - b}{z - c}\right)^{\beta} \left(\frac{z - a}{z - c}\right)^{\alpha} F\left\{\beta + \gamma + \alpha,\ \beta + \gamma' + \alpha;\ 1 + \beta - \beta';\ \frac{(a - c)(z - b)}{(a - b)(z - c)}\right\},\\
+                u_6 \amp = \left(\frac{z - b}{z - c}\right)^{\beta'} \left(\frac{z - a}{z - c}\right)^{\alpha} F\left\{\beta' + \gamma + \alpha,\ \beta' + \gamma' + \alpha;\ 1 + \beta' - \beta;\ \frac{(a - c)(z - b)}{(a - b)(z - c)}\right\},\\
+                u_7 \amp = \left(\frac{z - b}{z - c}\right)^{\beta} \left(\frac{z - a}{z - c}\right)^{\alpha'} F\left\{\beta + \gamma + \alpha',\ \beta + \gamma' + \alpha';\ 1 + \beta - \beta';\ \frac{(a - c)(z - b)}{(a - b)(z - c)}\right\},\\
+                u_8 \amp = \left(\frac{z - b}{z - c}\right)^{\beta'} \left(\frac{z - a}{z - c}\right)^{\alpha'} F\left\{\beta' + \gamma + \alpha',\ \beta' + \gamma' + \alpha';\ 1 + \beta' - \beta;\ \frac{(a - c)(z - b)}{(a - b)(z - c)}\right\},
+                \end{aligned}\right.</mrow>
+            </md>
+            <md>
+                <mrow>\left\{\begin{aligned}
+                u_9 \amp = \left(\frac{z - c}{z - a}\right)^{\gamma} \left(\frac{z - b}{z - a}\right)^{\beta} F\left\{\gamma + \alpha + \beta,\ \gamma + \alpha' + \beta;\ 1 + \gamma - \gamma';\ \frac{(b - a)(z - c)}{(b - c)(z - a)}\right\},\\
+                u_{10} \amp = \left(\frac{z - c}{z - a}\right)^{\gamma'} \left(\frac{z - b}{z - a}\right)^{\beta} F\left\{\gamma' + \alpha + \beta,\ \gamma' + \alpha' + \beta;\ 1 + \gamma' - \gamma;\ \frac{(b - a)(z - c)}{(b - c)(z - a)}\right\},\\
+                u_{11} \amp = \left(\frac{z - c}{z - a}\right)^{\gamma} \left(\frac{z - b}{z - a}\right)^{\beta'} F\left\{\gamma + \alpha + \beta',\ \gamma + \alpha' + \beta';\ 1 + \gamma - \gamma';\ \frac{(b - a)(z - c)}{(b - c)(z - a)}\right\},\\
+                u_{12} \amp = \left(\frac{z - c}{z - a}\right)^{\gamma'} \left(\frac{z - b}{z - a}\right)^{\beta'} F\left\{\gamma' + \alpha + \beta',\ \gamma' + \alpha' + \beta';\ 1 + \gamma' - \gamma;\ \frac{(b - a)(z - c)}{(b - c)(z - a)}\right\},
+                \end{aligned}\right.</mrow>
+            </md>
+            <!-- page 279 (PDF 291) -->
+            <md>
+                <mrow>\left\{\begin{aligned}
+                u_{13} \amp = \left(\frac{z - a}{z - c}\right)^{\alpha} \left(\frac{z - b}{z - c}\right)^{\beta} F\left\{\alpha + \gamma + \beta,\ \alpha + \gamma' + \beta;\ 1 + \alpha - \alpha';\ \frac{(b - c)(z - a)}{(b - a)(z - c)}\right\},\\
+                u_{14} \amp = \left(\frac{z - a}{z - c}\right)^{\alpha'} \left(\frac{z - b}{z - c}\right)^{\beta} F\left\{\alpha' + \gamma + \beta,\ \alpha' + \gamma' + \beta;\ 1 + \alpha' - \alpha;\ \frac{(b - c)(z - a)}{(b - a)(z - c)}\right\},\\
+                u_{15} \amp = \left(\frac{z - a}{z - c}\right)^{\alpha} \left(\frac{z - b}{z - c}\right)^{\beta'} F\left\{\alpha + \gamma + \beta',\ \alpha + \gamma' + \beta';\ 1 + \alpha - \alpha';\ \frac{(b - c)(z - a)}{(b - a)(z - c)}\right\},\\
+                u_{16} \amp = \left(\frac{z - a}{z - c}\right)^{\alpha'} \left(\frac{z - b}{z - c}\right)^{\beta'} F\left\{\alpha' + \gamma + \beta',\ \alpha' + \gamma' + \beta';\ 1 + \alpha' - \alpha;\ \frac{(b - c)(z - a)}{(b - a)(z - c)}\right\},
+                \end{aligned}\right.</mrow>
+            </md>
+            <md>
+                <mrow>\left\{\begin{aligned}
+                u_{17} \amp = \left(\frac{z - c}{z - b}\right)^{\gamma} \left(\frac{z - a}{z - b}\right)^{\alpha} F\left\{\gamma + \beta + \alpha,\ \gamma + \beta' + \alpha;\ 1 + \gamma - \gamma';\ \frac{(a - b)(z - c)}{(a - c)(z - b)}\right\},\\
+                u_{18} \amp = \left(\frac{z - c}{z - b}\right)^{\gamma'} \left(\frac{z - a}{z - b}\right)^{\alpha} F\left\{\gamma' + \beta + \alpha,\ \gamma' + \beta' + \alpha;\ 1 + \gamma' - \gamma;\ \frac{(a - b)(z - c)}{(a - c)(z - b)}\right\},\\
+                u_{19} \amp = \left(\frac{z - c}{z - b}\right)^{\gamma} \left(\frac{z - a}{z - b}\right)^{\alpha'} F\left\{\gamma + \beta + \alpha',\ \gamma + \beta' + \alpha';\ 1 + \gamma - \gamma';\ \frac{(a - b)(z - c)}{(a - c)(z - b)}\right\},\\
+                u_{20} \amp = \left(\frac{z - c}{z - b}\right)^{\gamma'} \left(\frac{z - a}{z - b}\right)^{\alpha'} F\left\{\gamma' + \beta + \alpha',\ \gamma' + \beta' + \alpha';\ 1 + \gamma' - \gamma;\ \frac{(a - b)(z - c)}{(a - c)(z - b)}\right\},
+                \end{aligned}\right.</mrow>
+            </md>
+            <md>
+                <mrow>\left\{\begin{aligned}
+                u_{21} \amp = \left(\frac{z - b}{z - a}\right)^{\beta} \left(\frac{z - c}{z - a}\right)^{\gamma} F\left\{\beta + \alpha + \gamma,\ \beta + \alpha' + \gamma;\ 1 + \beta - \beta';\ \frac{(c - a)(z - b)}{(c - b)(z - a)}\right\},\\
+                u_{22} \amp = \left(\frac{z - b}{z - a}\right)^{\beta'} \left(\frac{z - c}{z - a}\right)^{\gamma} F\left\{\beta' + \alpha + \gamma,\ \beta' + \alpha' + \gamma;\ 1 + \beta' - \beta;\ \frac{(c - a)(z - b)}{(c - b)(z - a)}\right\},\\
+                u_{23} \amp = \left(\frac{z - b}{z - a}\right)^{\beta} \left(\frac{z - c}{z - a}\right)^{\gamma'} F\left\{\beta + \alpha + \gamma',\ \beta + \alpha' + \gamma';\ 1 + \beta - \beta';\ \frac{(c - a)(z - b)}{(c - b)(z - a)}\right\},\\
+                u_{24} \amp = \left(\frac{z - b}{z - a}\right)^{\beta'} \left(\frac{z - c}{z - a}\right)^{\gamma'} F\left\{\beta' + \alpha + \gamma',\ \beta' + \alpha' + \gamma';\ 1 + \beta' - \beta;\ \frac{(c - a)(z - b)}{(c - b)(z - a)}\right\}.
+                \end{aligned}\right.</mrow>
+            </md>
+        </p>
+
+        <p>
+            By writing <m>0</m>, <m>1 - C</m>, <m>A</m>, <m>B</m>, <m>0</m>, <m>C - A - B</m>, <m>x</m> for <m>\alpha</m>, <m>\alpha'</m>, <m>\beta</m>, <m>\beta'</m>, <m>\gamma</m>, <m>\gamma'</m>,
+            <m>\dfrac{(z - a)(c - b)}{(z - b)(c - a)}</m> respectively, we obtain 24 solutions of the hypergeometric
+            equation satisfied by <m>F(A, B; C; x)</m>.
+        </p>
+
+        <p>
+            The existence of these 24 solutions was first shewn by Kummer<!-- Original: footnote * --><fn><pubtitle>Crelle's Journal</pubtitle>, xv. They are obtained in a different manner in Forsyth's <pubtitle>Treatise
+            on Differential Equations</pubtitle>, Chap. vi.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: § 14·4 -->
+    <section xml:id="ch14-section-relations">
+        <title>Relations between particular solutions of the hypergeometric equation</title>
+
+        <p>
+            It has just been shewn that 24 expressions involving hypergeometric
+            series are solutions of the hypergeometric equation; and, from the general
+            theory of linear differential equations of the second order, it follows that
+            if any three have a common domain of existence, there must be a linear
+            relation with constant coefficients connecting those three solutions.
+        </p>
+
+        <p>
+            <!-- page 280 (PDF 292) -->
+            If we simplify <m>u_1</m>, <m>u_2</m>, <m>u_3</m>, <m>u_4</m>; <m>u_{17}</m>, <m>u_{18}</m>; <m>u_{21}</m>, <m>u_{22}</m> in the manner indicated at
+            the end of § <xref ref="ch14-section-riemann-p-equation" text="custom">14·3</xref>, we obtain the following solutions of the hypergeometric
+            equation with elements <m>A</m>, <m>B</m>, <m>C</m>, <m>x</m>:
+            <md>
+                <mrow>y_1 \amp = F(A, B; C; x),</mrow>
+                <mrow>y_2 \amp = (-x)^{1-C} F(A - C + 1, B - C + 1; 2 - C; x),</mrow>
+                <mrow>y_3 \amp = (1 - x)^{C-A-B} F(C - B, C - A; C; x),</mrow>
+                <mrow>y_4 \amp = (-x)^{1-C} (1 - x)^{C-A-B} F(1 - B, 1 - A; 2 - C; x),</mrow>
+                <mrow>y_{17} \amp = F(A, B; A + B - C + 1; 1 - x),</mrow>
+                <mrow>y_{18} \amp = (1 - x)^{C-A-B} F(C - B, C - A; C - A - B + 1; 1 - x),</mrow>
+                <mrow>y_{21} \amp = (-x)^{-B} F(A, A - C + 1; A - B + 1; x^{-1}),</mrow>
+                <mrow>y_{22} \amp = (-x)^{-A} F(B, B - C + 1; B - A + 1; x^{-1}).</mrow>
+            </md>
+            If <m>|\arg(1 - x)| \lt \pi</m>, it is easy to see from § 2·53<!-- XREF: ch2, § 2·53 --> that, when <m>|x| \lt 1</m>, the
+            relations connecting <m>y_1</m>, <m>y_2</m>, <m>y_3</m>, <m>y_4</m> must be <m>y_1 = y_3</m>, <m>y_2 = y_4</m>, by considering the
+            form of the expansions near <m>x = 0</m> of the series involved.
+        </p>
+
+        <p>
+            In this manner we can group the functions <m>u_1, \ldots u_{24}</m> into six sets of four,
+            viz. <m>u_1</m>, <m>u_3</m>, <m>u_{13}</m>, <m>u_{15}</m>; <m>u_2</m>, <m>u_4</m>, <m>u_{14}</m>, <m>u_{16}</m>; <m>u_5</m>, <m>u_7</m>, <m>u_{21}</m>, <m>u_{23}</m>; <m>u_6</m>, <m>u_8</m>, <m>u_{22}</m>, <m>u_{24}</m>; <m>u_9</m>, <m>u_{11}</m>, <m>u_{17}</m>, <m>u_{19}</m>;
+            <!-- The mark after u_5 is printed as a colon-like point (a damaged comma or semicolon); a comma is kept. -->
+            <m>u_{10}</m>, <m>u_{12}</m>, <m>u_{18}</m>, <m>u_{20}</m>, such that members of the same set are constant multiples of
+            one another throughout a suitably chosen domain.
+        </p>
+
+        <p>
+            In particular, we observe that <m>u_1</m>, <m>u_3</m>, <m>u_{13}</m>, <m>u_{15}</m> are constant multiples of
+            a function which (by §§ 5·4, 2·53<!-- XREF: ch5, § 5·4; ch2, § 2·53 -->) can be expanded in the form
+            <md>
+                <mrow>(z - a)^{\alpha} \left\{1 + \sum_{n=1}^{\infty} e_n (z - a)^n\right\}</mrow>
+            </md>
+            when <m>|z - a|</m> is sufficiently small; when <m>\arg(z - a)</m> is so restricted that
+            <m>(z - a)^{\alpha}</m> is one-valued, this solution of Riemann's equation is usually written
+            <m>P^{(\alpha)}</m>. And <m>P^{(\alpha')}</m>; <m>P^{(\beta)}</m>, <m>P^{(\beta')}</m>; <m>P^{(\gamma)}</m>, <m>P^{(\gamma')}</m> are defined in a similar manner when
+            <m>|z - a|</m>, <m>|z - b|</m>, <m>|z - c|</m> respectively are sufficiently small.
+        </p>
+
+        <p>
+            To obtain the relations which connect three members of separate sets
+            of solutions is much more difficult. The relations have been obtained by
+            elaborate transformations of the double circuit integrals which will be obtained
+            later in § <xref ref="ch14-section-double-circuit" text="custom">14·61</xref>: but a more simple and singularly elegant method has recently
+            been discovered by Barnes; of his investigation we shall give a brief account.
+        </p>
+    </section>
+
+    <!-- Original: § 14·5 -->
+    <section xml:id="ch14-section-barnes-integrals">
+        <title>Barnes' contour integrals for the hypergeometric function</title>
+
+        <p>
+            <!-- The footnote mark * is printed on the heading ("function*"). -->
+            Consider<!-- Original: footnote * (on the heading) --><fn><pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. vi. pp. 141<ndash/>177. References to previous work on
+            similar topics by Barnes and Mellin are there given.</fn>
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_{-\infty i}^{\infty i} \frac{\Gamma(a + s) \Gamma(b + s) \Gamma(-s)}{\Gamma(c + s)} (-z)^s\, ds,</mrow>
+            </md>
+            where <m>|\arg(-z)| \lt \pi</m>, and the path of integration is curved (if necessary) to
+            ensure that the poles of <m>\Gamma(a + s) \Gamma(b + s)</m>, viz. <m>s = -a - n, -b - n\ (n = 0, 1, 2, \ldots)</m>,
+            <!-- page 281 (PDF 293) -->
+            lie on the left of the path and the poles of <m>\Gamma(-s)</m>, viz. <m>s = 0, 1, 2, \ldots</m>, lie on
+            the right of the path<!-- Original: footnote * --><fn>It is assumed that <m>a</m> and <m>b</m> are such that the contour can be drawn, i.e. that <m>a</m> and <m>b</m>
+            are not negative integers (in which case the hypergeometric series is merely a polynomial).</fn>.
+        </p>
+
+        <p>
+            From § <xref ref="ch13-section-asymptotic-expansion" text="custom">13·6</xref> it follows that the integrand is
+            <md>
+                <mrow>O \left[|s|^{a+b-c-1} \exp\{-\arg(-z) \,.\, I(s) - \pi |I(s)|\}\right]</mrow>
+            </md>
+            as <m>s \to \infty</m> on the contour, and hence it is easily seen (§ 5·32<!-- XREF: ch5, § 5·32 -->) that the integrand
+            is an analytic function of <m>z</m> throughout the domain defined by the
+            inequality <m>|\arg z| \leqslant \pi - \delta</m>, where <m>\delta</m> is any positive number.
+        </p>
+
+        <p>
+            Now, taking note of the relation <m>\Gamma(-s) \Gamma(1 + s) = -\pi \operatorname{cosec} s\pi</m>, consider
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_C \frac{\Gamma(a + s) \Gamma(b + s)}{\Gamma(c + s) \Gamma(1 + s)} \frac{\pi (-z)^s}{\sin s\pi}\, ds,</mrow>
+            </md>
+            where <m>C</m> is the semicircle of radius <m>N + \frac{1}{2}</m> on the right of the imaginary axis
+            with centre at the origin, and <m>N</m> is an integer.
+        </p>
+
+        <p>
+            Now, by § <xref ref="ch13-section-asymptotic-expansion" text="custom">13·6</xref>, we have
+            <md>
+                <mrow>\frac{\Gamma(a + s) \Gamma(b + s)}{\Gamma(c + s) \Gamma(1 + s)} \frac{\pi (-z)^s}{\sin s\pi} = O(N^{a+b-c-1}) \,.\, \frac{(-z)^s}{\sin s\pi}</mrow>
+            </md>
+            as <m>N \to \infty</m>, the constant implied in the symbol <m>O</m> being independent of <m>\arg s</m>
+            when <m>s</m> is on the semicircle; and, if <m>s = \left(N + \frac{1}{2}\right) e^{i\theta}</m> and <m>|z| \lt 1</m>, we have
+            <md>
+                <mrow>(-z)^s \operatorname{cosec} s\pi \amp = O \left[\exp\left\{\left(N + \frac{1}{2}\right) \cos\theta \log|z| - \left(N + \frac{1}{2}\right) \sin\theta \arg(-z)\right.\right.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \left.\left. - \left(N + \frac{1}{2}\right) \pi |\sin\theta|\right\}\right]</mrow>
+                <mrow>\amp = O \left[\exp\left\{\left(N + \frac{1}{2}\right) \cos\theta \log|z| - \left(N + \frac{1}{2}\right) \delta |\sin\theta\right\}\right]</mrow><!-- Misprint kept as printed: PDF 293 shows "delta | sin theta }]" with no closing bar after sin theta (the line above has |sin theta|). -->
+                <mrow>\amp = \begin{cases} O \left[\exp\left\{2^{-\frac{1}{2}} \left(N + \frac{1}{2}\right) \log|z|\right\}\right] \amp 0 \leqslant |\theta| \leqslant \frac{1}{4}\pi, \\ O \left[\exp\left\{-2^{-\frac{1}{2}} \delta \left(N + \frac{1}{2}\right)\right\}\right] \amp \frac{1}{4}\pi \leqslant |\theta| \leqslant \frac{1}{2}\pi. \end{cases}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence <em>if</em> <m>\log|z|</m> <em>is negative</em> (i.e. <m>|z| \lt 1</m>), the integrand tends to zero
+            sufficiently rapidly (for all values of <m>\theta</m> under consideration) to ensure that
+            <m>\int_C \to 0</m> as <m>N \to \infty</m>.
+        </p>
+
+        <p>
+            Now
+            <md>
+                <mrow>\int_{-\infty i}^{\infty i} - \left\{\int_{-\infty i}^{-(N+\frac{1}{2}) i} + \int_C + \int_{(N+\frac{1}{2}) i}^{\infty i}\right\},</mrow>
+            </md>
+            by Cauchy's theorem, is equal to minus <m>2\pi i</m> times the sum of the residues
+            of the integrand at the points <m>s = 0, 1, 2, \ldots N</m>. Make <m>N \to \infty</m>, and the last
+            <!-- page 282 (PDF 294) -->
+            three integrals tend to zero when <m>|\arg(-z)| \leqslant \pi - \delta</m>, and <m>|z| \lt 1</m>, and so, in
+            these circumstances,
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_{-\infty i}^{\infty i} \frac{\Gamma(a + s) \Gamma(b + s) \Gamma(-s)}{\Gamma(c + s)} (-z)^s\, ds = \lim_{N \to \infty} \sum_{n=0}^{N} \frac{\Gamma(a + n) \Gamma(b + n)}{\Gamma(c + n) \,.\, n!} z^n,</mrow>
+            </md>
+            the general term in this summation being the residue of the integrand
+            at <m>s = n</m>.
+        </p>
+
+        <!-- Original: unnumbered theorem, set in italics without a heading, page 282 (PDF 294) -->
+        <theorem xml:id="ch14-theorem-barnes-integral">
+            <statement>
+                <p>
+                    Thus an analytic function (namely the integral under consideration) exists
+                    throughout the domain defined by the inequality <m>|\arg z| \lt \pi</m>, and, when <m>|z| \lt 1</m>,
+                    this analytic function may be represented by the series
+                    <md>
+                        <mrow>\sum_{n=0}^{\infty} \frac{\Gamma(a + n) \Gamma(b + n)}{\Gamma(c + n) \,.\, n!} z^n.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The symbol <m>F(a, b; c; z)</m> will, in future, be used to denote this function
+            divided by <m>\Gamma(a) \Gamma(b) / \Gamma(c)</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 14·51 -->
+    <section xml:id="ch14-section-continuation">
+        <title>The continuation of the hypergeometric series</title>
+
+        <p>
+            To obtain a representation of the function <m>F(a, b; c; z)</m> in the form of
+            series convergent when <m>|z| \gt 1</m>, we shall employ the integral obtained in
+            § <xref ref="ch14-section-barnes-integrals" text="custom">14·5</xref>. If <m>D</m> be the semicircle of radius <m>\rho</m> on the left of the imaginary axis
+            with centre at the origin, it may be shewn<!-- Original: footnote * --><fn>In considering the asymptotic expansion of the integrand when <m>|s|</m> is large on the contour
+            or on <m>D</m>, it is simplest to transform <m>\Gamma(a + s)</m>, <m>\Gamma(b + s)</m>, <m>\Gamma(c + s)</m> by the relation of § <xref ref="ch12-section-circular-functions" text="custom">12·14</xref>.</fn> by the methods of § <xref ref="ch14-section-barnes-integrals" text="custom">14·5</xref> that
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_D \frac{\Gamma(a + s) \Gamma(b + s) \Gamma(-s)}{\Gamma(c + s)} (-z)^s\, ds \to 0</mrow>
+            </md>
+            as <m>\rho \to \infty</m>, provided that <m>|\arg(-z)| \lt \pi</m>, <m>|z| \gt 1</m> and <m>\rho \to \infty</m> in such a way
+            that the lower bound of the distance of <m>D</m> from poles of the integrand
+            is a <em>positive</em> number (not zero).
+        </p>
+
+        <p>
+            Hence it can be proved (as in the corresponding work of § <xref ref="ch14-section-barnes-integrals" text="custom">14·5</xref>) that,
+            when <m>|\arg(-z)| \lt \pi</m> and <m>|z| \gt 1</m>,
+            <md>
+                <mrow>\frac{1}{2\pi i} \int \frac{\Gamma(a + s) \Gamma(b + s) \Gamma(-s)}{\Gamma(c + s)} (-z)^s\, ds \amp</mrow>
+                <mrow>\amp = \sum_{n=0}^{\infty} \frac{\Gamma(a + n) \Gamma(1 - c + a + n)}{\Gamma(1 + n) \Gamma(1 - b + a + n)} \frac{\sin(c - a - n)\pi}{\cos n\pi \sin(b - a - n)\pi} (-z)^{-a-n}</mrow>
+                <mrow>\amp \qquad + \sum_{n=0}^{\infty} \frac{\Gamma(b + n) \Gamma(1 - c + b + n)}{\Gamma(1 + n) \Gamma(1 - a + b + n)} \frac{\sin(c - b - n)\pi}{\cos n\pi \sin(a - b - n)\pi} (-z)^{-b-n},</mrow>
+            </md>
+            the expressions in these summations being the residues of the integrand at
+            the points <m>s = -a - n</m>, <m>s = -b - n</m> respectively.
+        </p>
+
+        <p>
+            It then follows at once on simplifying these series that the analytic
+            <!-- page 283 (PDF 295) -->
+            continuation of the series, by which the hypergeometric function was
+            originally defined, is given by the equation
+            <md>
+                <mrow>\frac{\Gamma(a) \Gamma(b)}{\Gamma(c)} F(a, b; c; z) \amp = \frac{\Gamma(a) \Gamma(a - b)}{\Gamma(a - c)} (-z)^{-a} F(a, 1 - c + a; 1 - b + a; z^{-1})</mrow>
+                <mrow>\amp \qquad + \frac{\Gamma(b) \Gamma(b - a)}{\Gamma(b - c)} (-z)^{-b} F(b, 1 - c + b; 1 - a + b; z^{-1}),</mrow>
+            </md>
+            where <m>|\arg(-z)| \lt \pi</m>.
+        </p>
+
+        <p>
+            It is readily seen that each of the three terms in this equation is a solution
+            of the hypergeometric equation (see § <xref ref="ch14-section-relations" text="custom">14·4</xref>).
+        </p>
+
+        <!-- Small type in the original (this paragraph and the corollary) -->
+        <p>
+            This result has to be modified when <m>a - b</m> is an integer or zero, as some of the poles of
+            <m>\Gamma(a + s) \Gamma(b + s)</m> are double poles, and the right-hand side then may involve logarithmic
+            terms, in accordance with § <xref ref="ch14-section-riemann-p-equation" text="custom">14·3</xref>.
+        </p>
+
+        <!-- Original: Corollary (of § 14·51) -->
+        <corollary xml:id="ch14-corollary-continuation">
+            <statement>
+                <p>
+                    Putting <m>b = c</m>, we see that if <m>|\arg(-z)| \lt \pi</m>,
+                    <md>
+                        <mrow>\Gamma(a) (1 - z)^{-a} = \frac{1}{2\pi i} \int_{-\infty i}^{\infty i} \Gamma(a + s) \Gamma(-s) (-z)^s\, ds,</mrow>
+                    </md>
+                    where <m>(1 - z)^{-a} \to 1</m> as <m>z \to 0</m>, and so the value of <m>|\arg(1 - z)|</m> which is less than <m>\pi</m> always
+                    has to be taken in this equation, in virtue of the <em>cut</em> (see § <xref ref="ch14-section-hypergeometric-series" text="custom">14·1</xref>) from <m>0</m> to <m>+\infty</m> caused
+                    by the inequality <m>|\arg(-z)| \lt \pi</m>.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 14·52 -->
+    <!-- Small type in the original (the whole of § 14·52) -->
+    <section xml:id="ch14-section-barnes-lemma">
+        <title>Barnes' lemma</title>
+
+        <!-- Original: the lemma, set in italics under the heading "Barnes' lemma", page 283 (PDF 295) -->
+        <!-- alpha / a settled on PDF 295 from 1200-dpi zooms of R(alpha + beta + gamma + delta - 1) and of the footnote's "alpha, beta, gamma, delta", compared with "a + alpha" on PDF 289: every letter of this lemma is alpha. -->
+        <lemma xml:id="ch14-lemma-barnes">
+            <statement>
+                <p>
+                    If the path of integration is curved so that the poles of <m>\Gamma(\gamma - s) \Gamma(\delta - s)</m> lie on the right
+                    of the path and the poles of <m>\Gamma(\alpha + s) \Gamma(\beta + s)</m> lie on the left<!-- Original: footnote * --><fn>It is supposed that <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> are such that no pole of the first set coincides with any pole
+                    of the second set.</fn>, then
+                    <md>
+                        <mrow>-\frac{1}{2\pi i} \int_{-\infty i}^{\infty i} \Gamma(\alpha + s) \Gamma(\beta + s) \Gamma(\gamma - s) \Gamma(\delta - s)\, ds = \frac{\Gamma(\alpha + \gamma) \Gamma(\alpha + \delta) \Gamma(\beta + \gamma) \Gamma(\beta + \delta)}{\Gamma(\alpha + \beta + \gamma + \delta)}.</mrow>
+                    </md>
+                    <!-- The minus sign before the fraction 1/(2 pi i) is printed (a short dash, separate from the fraction bar, PDF 295). -->
+                </p>
+            </statement>
+        </lemma>
+
+        <p>
+            Write <m>I</m> for the expression on the left.
+        </p>
+
+        <p>
+            If <m>C</m> be defined to be the semicircle of radius <m>\rho</m> on the right of the imaginary axis with
+            centre at the origin, and if <m>\rho \to \infty</m> in such a way that the lower bound of the distance of
+            <m>C</m> from the poles of <m>\Gamma(\gamma - s) \Gamma(\delta - s)</m> is <em>positive</em> (not zero), it is readily seen that
+            <md>
+                <mrow>\Gamma(\alpha + s) \Gamma(\beta + s) \Gamma(\gamma - s) \Gamma(\delta - s) \amp = \frac{\Gamma(\alpha + s) \Gamma(\beta + s)}{\Gamma(1 - \gamma + s) \Gamma(1 - \delta + s)} \pi^2 \operatorname{cosec}(\gamma - s)\pi \operatorname{cosec}(\delta - s)\pi</mrow>
+                <mrow>\amp = O\left[s^{\alpha+\beta+\gamma+\delta-2} \exp\{-2\pi |I(s)|\}\right],</mrow>
+            </md>
+            as <m>|s| \to \infty</m> on the imaginary axis or on <m>C</m>.
+        </p>
+
+        <p>
+            Hence the original integral converges; and <m>\int_C \to 0</m> as <m>\rho \to \infty</m>, when <m>R(\alpha + \beta + \gamma + \delta - 1) \lt 0</m>.
+            Thus, as in § <xref ref="ch14-section-barnes-integrals" text="custom">14·5</xref>, the integral involved in <m>I</m> is <m>2\pi i</m> times the sum of the residues of the
+            integrand at the poles of <m>\Gamma(\gamma - s) \Gamma(\delta - s)</m>; evaluating these residues we get<!-- Original: footnote † --><fn>These two series converge (§ 2·38<!-- XREF: ch2, § 2·38 -->).</fn>
+            <md>
+                <mrow>I = \sum_{n=0}^{\infty} \frac{\Gamma(\alpha + \gamma + n) \Gamma(\beta + \gamma + n)}{\Gamma(n + 1) \Gamma(1 + \gamma - \delta + n)} \frac{\pi}{\sin(\delta - \gamma)\pi} + \sum_{n=0}^{\infty} \frac{\Gamma(\alpha + \delta + n) \Gamma(\beta + \delta + n)}{\Gamma(n + 1) \Gamma(1 + \delta - \gamma + n)} \frac{\pi}{\sin(\gamma - \delta)\pi}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- page 284 (PDF 296) -->
+            And so, using the result of § <xref ref="ch12-section-circular-functions" text="custom">12·14</xref> freely, by § <xref ref="ch14-section-value-at-unity" text="custom">14·11</xref>:
+            <md>
+                <mrow>I \amp = \frac{\pi}{\sin(\gamma - \delta)\pi} \left\{\frac{\Gamma(\alpha + \delta) \Gamma(\beta + \delta)}{\Gamma(1 - \gamma + \delta)} F(\alpha + \delta, \beta + \delta; 1 - \gamma + \delta; 1)\right.</mrow>
+                <mrow>\amp \qquad\qquad \left. - \frac{\Gamma(\alpha + \gamma) \Gamma(\beta + \gamma)}{\Gamma(1 - \delta + \gamma)} F(\alpha + \gamma; \beta + \gamma; 1 - \delta + \gamma; 1)\right\}</mrow>
+                <mrow>\amp = \frac{\pi \Gamma(1 - \alpha - \beta - \gamma - \delta)}{\sin(\gamma - \delta)\pi} \left\{\frac{\Gamma(\alpha + \delta) \Gamma(\beta + \delta)}{\Gamma(1 - \alpha - \gamma) \Gamma(1 - \beta - \gamma)} - \frac{\Gamma(\alpha + \gamma) \Gamma(\beta + \gamma)}{\Gamma(1 - \alpha - \delta) \Gamma(1 - \beta - \delta)}\right\}</mrow>
+                <mrow>\amp = \frac{\Gamma(\alpha + \gamma) \Gamma(\beta + \gamma) \Gamma(\alpha + \delta) \Gamma(\beta + \delta)}{\Gamma(\alpha + \beta + \gamma + \delta) \sin(\alpha + \beta + \gamma + \delta)\pi \sin(\gamma - \delta)\pi} \{\sin(\alpha + \gamma)\pi \sin(\beta + \gamma)\pi</mrow>
+                <mrow>\amp \qquad\qquad - \sin(\alpha + \delta)\pi \sin(\beta + \delta)\pi\}.</mrow>
+            </md>
+            <!-- As printed: "F(alpha + gamma; beta + gamma; 1 - delta + gamma; 1)", with a semicolon after the first element (a comma in the line above); checked on a zoom, PDF 296. -->
+        </p>
+
+        <p>
+            But
+            <md>
+                <mrow>2 \sin(\alpha + \gamma)\pi \sin(\beta + \gamma)\pi - 2 \sin(\alpha + \delta)\pi \sin(\beta + \delta)\pi \amp</mrow>
+                <mrow>\amp = \cos(\alpha - \beta)\pi - \cos(\alpha + \beta + 2\gamma)\pi - \cos(\alpha - \beta)\pi + \cos(\alpha + \beta + 2\delta)\pi</mrow>
+                <mrow>\amp = 2 \sin(\gamma - \delta)\pi \sin(\alpha + \beta + \gamma + \delta)\pi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>I = \frac{\Gamma(\alpha + \gamma) \Gamma(\beta + \gamma) \Gamma(\alpha + \delta) \Gamma(\beta + \delta)}{\Gamma(\alpha + \beta + \gamma + \delta)},</mrow>
+            </md>
+            which is the required result; it has, however, only been proved when
+            <md>
+                <mrow>R(\alpha + \beta + \gamma + \delta - 1) \lt 0;</mrow>
+            </md>
+            but by the theory of analytic continuation, it is true throughout the domain through
+            which both sides of the equation are analytic functions of, say, <m>\alpha</m>; and hence it is true for
+            all values of <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> for which none of the poles of <m>\Gamma(\alpha + s) \Gamma(\beta + s)</m>, <em>qua</em> function of <m>s</m>,
+            coincide with any of the poles of <m>\Gamma(\gamma - s) \Gamma(\delta - s)</m>.
+        </p>
+
+        <!-- Original: Corollary (of § 14·52) -->
+        <corollary xml:id="ch14-corollary-barnes-lemma">
+            <statement>
+                <p>
+                    Writing <m>s + k</m>, <m>\alpha - k</m>, <m>\beta - k</m>, <m>\gamma + k</m>, <m>\delta + k</m> in place of <m>s</m>, <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m>, we see that
+                    the result is still true when the limits of integration are <m>-k \pm \infty i</m>, where <m>k</m> is any real
+                    constant.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 14·53 -->
+    <!-- Small type in the original (the whole of § 14·53) -->
+    <!-- a / alpha on PDF 296: a zoom of Gamma(a + t) here (upright stem) against R(alpha + beta + ...) in § 14·52 on the same page: the letters of § 14·53 are Latin a, b, c. -->
+    <section xml:id="ch14-section-connexion">
+        <title>The connexion between hypergeometric functions of <m>z</m> and of <m>1 - z</m></title>
+
+        <p>
+            We have seen that if <m>|\arg(-z)| \lt \pi</m>,
+            <md>
+                <mrow>\frac{\Gamma(a) \Gamma(b)}{\Gamma(c)} F(a, b; c; z) \amp = \frac{1}{2\pi i} \int_{-\infty i}^{\infty i} \frac{\Gamma(a + s) \Gamma(b + s) \Gamma(-s)}{\Gamma(c + s)} (-z)^s\, ds</mrow>
+                <mrow>\amp = \frac{1}{2\pi i} \int_{-\infty i}^{\infty i} \left\{-\frac{1}{2\pi i} \int_{-k-\infty i}^{-k+\infty i} \Gamma(a + t) \Gamma(b + t) \Gamma(s - t) \Gamma(c - a - b - t)\, dt\right\}</mrow>
+                <mrow>\amp \qquad\qquad \times \frac{\Gamma(-s) (-z)^s}{\Gamma(c - a) \Gamma(c - b)}\, ds,</mrow>
+            </md>
+            by Barnes' lemma.
+        </p>
+
+        <p>
+            If <m>k</m> be so chosen that the lower bound of the distance between the <m>s</m> contour and the
+            <m>t</m> contour is positive (not zero), it may be shewn that the order of integration<!-- Original: footnote * --><fn>Methods similar to those of § 4·51<!-- XREF: ch4, § 4·51 --> may be used, or it may be proved without much difficulty
+            that conditions established by Bromwich, <pubtitle>Infinite Series</pubtitle>, § 177, are satisfied.</fn> may be
+            interchanged.
+        </p>
+
+        <p>
+            Carrying out the interchange, we see that if <m>\arg(1 - z)</m> be given its principal value,
+            <md>
+                <mrow>\amp \Gamma(c - a) \Gamma(c - b) \Gamma(a) \Gamma(b) F(a, b; c; z) / \Gamma(c)</mrow>
+                <mrow>\amp = -\frac{1}{2\pi i} \int_{-k-\infty i}^{-k+\infty i} \Gamma(a + t) \Gamma(b + t) \Gamma(c - a - b - t) \left\{\frac{1}{2\pi i} \int_{-\infty i}^{\infty i} \Gamma(s - t) \Gamma(-s) (-z)^s\, ds\right\} dt</mrow>
+                <mrow>\amp = -\frac{1}{2\pi i} \int_{-k-\infty i}^{-k+\infty i} \Gamma(a + t) \Gamma(b + t) \Gamma(c - a - b - t) \Gamma(-t) (1 - z)^t\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- page 285 (PDF 297) -->
+            Now, when <m>|\arg(1 - z)| \lt 2\pi</m> and <m>|1 - z| \lt 1</m>, this last integral may be evaluated by the
+            methods of Barnes' lemma (§ <xref ref="ch14-section-barnes-lemma" text="custom">14·52</xref>); and so we deduce that
+            <md>
+                <mrow>\amp \Gamma(c - a) \Gamma(c - b) \Gamma(a) \Gamma(b) F(a, b; c; z)</mrow>
+                <mrow>\amp \quad = \Gamma(c) \Gamma(a) \Gamma(b) \Gamma(c - a - b) F(a, b; a + b - c + 1; 1 - z)</mrow>
+                <mrow>\amp \quad + \Gamma(c) \Gamma(c - a) \Gamma(c - b) \Gamma(a + b - c) (1 - z)^{c-a-b} F(c - a, c - b; c - a - b + 1; 1 - z),</mrow>
+            </md>
+            a result which shews the nature of the singularity of <m>F(a, b; c; z)</m> at <m>z = 1</m>.
+        </p>
+
+        <p>
+            This result has to be modified if <m>c - a - b</m> is an integer or zero, as then
+            <md>
+                <mrow>\Gamma(a + t) \Gamma(b + t) \Gamma(c - a - b - t) \Gamma(-t)</mrow>
+            </md>
+            has double poles, and logarithmic terms may appear. With this exception, the result is
+            valid when <m>|\arg(-z)| \lt \pi</m>, <m>|\arg(1 - z)| \lt \pi</m>.
+        </p>
+
+        <p>
+            Taking <m>|z| \lt 1</m>, we may make <m>z</m> tend to a real value, and we see that the result still
+            holds for real values of <m>z</m> such that <m>0 \lt z \lt 1</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 14·6 -->
+    <section xml:id="ch14-section-riemann-contour-integral">
+        <title>Solution of Riemann's equation by a contour integral</title>
+
+        <p>
+            We next proceed to establish a result relating to the expression of the
+            hypergeometric function by means of contour integrals.
+        </p>
+
+        <p>
+            Let the dependent variable <m>u</m> in Riemann's equation (§ <xref ref="ch10-section-three-singularities" text="custom">10·7</xref>) be replaced
+            by a new dependent variable <m>I</m>, defined by the relation
+            <md>
+                <mrow>u = (z - a)^{\alpha} (z - b)^{\beta} (z - c)^{\gamma} I.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The differential equation satisfied by <m>I</m> is easily found to be
+            <md>
+                <mrow>\frac{d^2I}{dz^2} + \left\{\frac{1 + \alpha - \alpha'}{z - a} + \frac{1 + \beta - \beta'}{z - b} + \frac{1 + \gamma - \gamma'}{z - c}\right\} \frac{dI}{dz} \amp</mrow>
+                <mrow>{} + \frac{(\alpha + \beta + \gamma) \{(\alpha + \beta + \gamma + 1) z + \Sigma a (\alpha + \beta' + \gamma' - 1)\}}{(z - a)(z - b)(z - c)} I \amp = 0,</mrow>
+            </md>
+            which can be written in the form
+            <md>
+                <mrow>Q(z) \frac{d^2I}{dz^2} - \{(\lambda - 2) Q'(z) + R(z)\} \frac{dI}{dz} \amp</mrow>
+                <mrow>{} + \{\tfrac{1}{2} (\lambda - 2)(\lambda - 1) Q''(z) + (\lambda - 1) R'(z)\} I \amp = 0,</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\left\{\begin{aligned} \lambda \amp = 1 - \alpha - \beta - \gamma = \alpha' + \beta' + \gamma', \\ Q(z) \amp = (z - a)(z - b)(z - c), \\ R(z) \amp = \Sigma (\alpha' + \beta + \gamma)(z - b)(z - c). \end{aligned}\right.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original (this paragraph) -->
+        <p>
+            It must be observed that the function <m>I</m> is not analytic at <m>\infty</m>, and consequently the
+            above differential equation in <m>I</m> is not a case of the generalised hypergeometric equation.
+        </p>
+
+        <!-- Original: unnumbered statement, set in italics without a heading, page 285 (PDF 297) -->
+        <theorem xml:id="ch14-theorem-riemann-contour-integral">
+            <statement>
+                <p>
+                    We shall now shew that this differential equation can be satisfied by an
+                    integral of the form
+                    <md>
+                        <mrow>I = \int_C (t - a)^{\alpha' + \beta + \gamma - 1} (t - b)^{\alpha + \beta' + \gamma - 1} (t - c)^{\alpha + \beta + \gamma' - 1} (z - t)^{-\alpha - \beta - \gamma}\, dt,</mrow>
+                    </md>
+                    provided that <m>C</m>, the contour of integration, is suitably chosen.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            <!-- page 286 (PDF 298) -->
+            For on substituting this value of <m>I</m> in the differential equation, the
+            condition<!-- Original: footnote * --><fn>The differentiations under the sign of integration are legitimate (§ 4·2<!-- XREF: ch4, § 4·2 -->) if the path <m>C</m> does
+            not depend on <m>z</m> and does not pass through the points <m>a</m>, <m>b</m>, <m>c</m>, <m>z</m>; if <m>C</m> be an infinite contour or if
+            <m>C</m> passes through the points <m>a</m>, <m>b</m>, <m>c</m> or <m>z</m>, further conditions are necessary.</fn> that the equation should be satisfied becomes
+            <md>
+                <mrow>\int_C (t - a)^{\alpha' + \beta + \gamma - 1} (t - b)^{\alpha + \beta' + \gamma - 1} (t - c)^{\alpha + \beta + \gamma' - 1} (z - t)^{-\alpha - \beta - \gamma - 2} K\, dt = 0,</mrow>
+            </md>
+            where
+            <md>
+                <mrow>K \amp = (\lambda - 2) \left\{Q(z) + (t - z) Q'(z) + \tfrac{1}{2} (t - z)^2 Q''(z)\right\}</mrow>
+                <mrow>\amp \qquad\qquad + (t - z) \{R(z) + (t - z) R'(z)\}</mrow>
+                <mrow>\amp = (\lambda - 2) \{Q(t) - (t - z)^3\} + (t - z) \{R(t) - (t - z)^2 \Sigma (\alpha' + \beta + \gamma)\}</mrow>
+                <mrow>\amp = (\lambda - 2) Q(t) + (t - z) R(t)</mrow>
+                <mrow>\amp = -(1 + \alpha + \beta + \gamma)(t - a)(t - b)(t - c)</mrow>
+                <mrow>\amp \qquad\qquad + \Sigma (\alpha' + \beta + \gamma)(t - b)(t - c)(t - z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            It follows that the condition to be satisfied reduces to <m>\displaystyle\int_C \frac{dV}{dt}\, dt = 0</m>, where
+            <md>
+                <mrow>V = (t - a)^{\alpha' + \beta + \gamma} (t - b)^{\alpha + \beta + \gamma} (t - c)^{\alpha + \beta + \gamma'} (t - z)^{-(1 + \alpha + \beta + \gamma)}.</mrow>
+            </md>
+            <!-- Misprint kept as printed: in the exponent of (t - b) PDF 298 shows "alpha + beta  + gamma", with a gap after beta and no prime; the line "V = ... U" below and the integrand require alpha + beta' + gamma. -->
+        </p>
+
+        <p>
+            The integral <m>I</m> will therefore be a solution of the differential equation,
+            provided <m>C</m> is such that <m>V</m> resumes its initial value after <m>t</m> has described <m>C</m>.
+        </p>
+
+        <p>
+            Now
+            <md>
+                <mrow>V = (t - a)^{\alpha' + \beta + \gamma - 1} (t - b)^{\alpha + \beta' + \gamma - 1} (t - c)^{\alpha + \beta + \gamma' - 1} (z - t)^{-\alpha - \beta - \gamma} U,</mrow>
+            </md>
+            where
+            <md>
+                <mrow>U = (t - a)(t - b)(t - c)(z - t)^{-1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now <m>U</m> is a one-valued function of <m>t</m>; hence if <m>C</m> be a closed contour, it
+            must be such that the integrand in the integral <m>I</m> resumes its original value
+            after describing the contour.
+        </p>
+
+        <!-- The conclusion is set in italics from "any integral" to the end, after the roman words "Hence finally"; it is kept as a paragraph with em. -->
+        <p>
+            Hence finally <em>any integral of the type</em>
+            <md>
+                <mrow>(z - a)^{\alpha} (z - b)^{\beta} (z - c)^{\gamma} \int_C (t - a)^{\beta + \gamma + \alpha' - 1} (t - b)^{\gamma + \alpha + \beta' - 1} (t - c)^{\alpha + \beta + \gamma' - 1} (z - t)^{-\alpha - \beta - \gamma}\, dt,</mrow>
+            </md>
+            <!-- The beta at the head of the exponent of (t - a) is worn and looks like a 3 (zoomed at 1200 dpi, PDF 298). -->
+            <em>where <m>C</m> is either a closed contour in the <m>t</m>-plane such that the integrand
+            resumes its initial value after describing it, or else is a simple curve such that
+            the quantity <m>V</m> has the same value at its termini, is a solution of the differential
+            equation of the general hypergeometric function.</em>
+        </p>
+
+        <!-- Small type in the original (this paragraph and the examples) -->
+        <p>
+            The reader is referred to the memoirs of Pochhammer (<pubtitle>Math. Ann.</pubtitle> xxxv.) and Hobson
+            (<pubtitle>Phil. Trans.</pubtitle> 187 A) for an account of the methods by which integrals of this type
+            are transformed so as to give rise to the relations of §§ <xref ref="ch14-section-continuation" text="custom">14·51</xref>, <xref ref="ch14-section-connexion" text="custom">14·53</xref>.
+        </p>
+
+        <!-- Original: Example 1 (of § 14·6) -->
+        <!-- a / alpha on PDF 299: the base letters (z - a), (t - a) are Latin a with a stem; the exponents of (z - a)^alpha and of the scheme's integral are alpha. In t^(a-c), (t - z)^(-a), (1 - uz)^(-a) the small superscript does not settle the shape (the superscript alpha of (z - a)^alpha looks the same); a is written, as the scheme P{...} (a, b, c the exponents at infinity and 1) requires. -->
+        <example xml:id="ch14-example-riemann-contour-integral-1">
+            <p>
+                We can now deduce a real definite integral which, in certain circumstances,
+                represents the hypergeometric series.
+            </p>
+
+            <p>
+                <!-- page 287 (PDF 299) -->
+                The hypergeometric series <m>F(a, b; c; z)</m> is, as already shewn, a solution of the differential
+                equation defined by the scheme
+                <md>
+                    <mrow>P \begin{Bmatrix} 0 \amp \infty \amp 1 \amp \\ 0 \amp a \amp 0 \amp z \\ 1 - c \amp b \amp c - a - b \amp \end{Bmatrix}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                If in the integral
+                <md>
+                    <mrow>(z - a)^{\alpha} \left(1 - \frac{z}{b}\right)^{\beta} (z - c)^{\gamma} \int_C (t - a)^{\beta + \gamma + \alpha' - 1} \left(1 - \frac{t}{b}\right)^{\gamma + \alpha + \beta' - 1} (t - c)^{\alpha + \beta + \gamma' - 1} (t - z)^{-\alpha - \beta - \gamma}\, dt,</mrow>
+                </md>
+                which is a constant multiple of that just obtained, we make <m>b \to \infty</m> (without paying
+                attention to the validity of this process), we are led to consider
+                <md>
+                    <mrow>\int_C t^{a-c} (t - 1)^{c-b-1} (t - z)^{-a}\, dt.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Now the limiting form of <m>V</m> in question is
+                <md>
+                    <mrow>t^{1-c+a} (t - 1)^{c-b} (t - z)^{-1-a},</mrow>
+                </md>
+                and this tends to zero at <m>t = 1</m> and <m>t = \infty</m>, provided <m>R(c) \gt R(b) \gt 0</m>.
+            </p>
+
+            <p>
+                We accordingly consider <m>\displaystyle\int_1^{\infty} t^{a-c} (t - 1)^{c-b-1} (t - z)^{-a}\, dt</m>, where <m>z</m> is not<!-- Original: footnote * --><fn>This ensures that the point <m>t = 1/z</m> is not on the path of integration.</fn> positive and
+                greater than <m>1</m>.
+            </p>
+
+            <p>
+                In this integral, write <m>t = u^{-1}</m>; the integral becomes
+                <md>
+                    <mrow>\int_0^1 u^{b-1} (1 - u)^{c-b-1} (1 - uz)^{-a}\, du.</mrow>
+                </md>
+                <em>We are therefore led to expect that this integral may be a solution of the differential equation
+                for the hypergeometric series.</em>
+            </p>
+
+            <p>
+                The reader will easily see that if <m>R(c) \gt R(b) \gt 0</m>, and if <m>\arg u = \arg(1 - u) = 0</m>, while the
+                branch of <m>1 - uz</m> is specified by the fact that <m>(1 - uz)^{-a} \to 1</m> as <m>u \to 0</m>, the integral just
+                found is
+                <md>
+                    <mrow>\frac{\Gamma(b) \Gamma(c - b)}{\Gamma(c)} F(a, b; c; z).</mrow>
+                </md>
+                This can be proved by expanding<!-- Original: footnote † --><fn>The justification of this process by § 4·7<!-- XREF: ch4, § 4·7 --> is left to the reader.</fn> <m>(1 - uz)^{-a}</m> in ascending powers of <m>z</m> when <m>|z| \lt 1</m> and
+                using § <xref ref="ch12-section-beta-gamma" text="custom">12·41</xref>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 14·6) -->
+        <example xml:id="ch14-example-riemann-contour-integral-2">
+            <p>
+                Deduce the result of § <xref ref="ch14-section-value-at-unity" text="custom">14·11</xref> from the preceding example.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 14·61 -->
+    <!-- Small type in the original (the whole of § 14·61) -->
+    <section xml:id="ch14-section-double-circuit">
+        <title>Determination of an integral which represents <m>P^{(\alpha)}</m></title>
+
+        <p>
+            We shall now shew how an integral which represents the particular solution <m>P^{(\alpha)}</m>
+            (§ <xref ref="ch14-section-riemann-p-equation" text="custom">14·3</xref>) of the hypergeometric differential equation can be found.
+        </p>
+
+        <p>
+            We have seen (§ <xref ref="ch14-section-riemann-contour-integral" text="custom">14·6</xref>) that the integral
+            <md>
+                <mrow>I = (z - a)^{\alpha} (z - b)^{\beta} (z - c)^{\gamma} \int_C (t - a)^{\beta + \gamma + \alpha' - 1} (t - b)^{\gamma + \alpha + \beta' - 1} (t - c)^{\alpha + \beta + \gamma' - 1} (t - z)^{-\alpha - \beta - \gamma}\, dt</mrow>
+            </md>
+            satisfies the differential equation of the hypergeometric function, provided <m>C</m> is a closed
+            contour such that the integrand resumes its initial value after describing <m>C</m>. Now the
+            singularities of this integrand in the <m>t</m>-plane are the points <m>a</m>, <m>b</m>, <m>c</m>, <m>z</m>; and after describing
+            the double circuit contour (§ <xref ref="ch12-section-pochhammer" text="custom">12·43</xref>) symbolised by <m>(b+, c+, b-, c-)</m> the integrand returns
+            to its original value.
+        </p>
+
+        <p>
+            <!-- page 288 (PDF 300) -->
+            Now, if <m>z</m> lie in a circle whose centre is a circle not containing either of the points
+            <!-- As printed: "whose centre is a circle", the "a" in roman type (zoomed, PDF 300). -->
+            <m>b</m> and <m>c</m>, we can choose the path of integration so that <m>t</m> is outside this circle, and so
+            <m>|z - a| \lt |t - a|</m> for all points <m>t</m> on the path.
+        </p>
+
+        <p>
+            Now choose <m>\arg(z - a)</m> to be numerically less than <m>\pi</m> and <m>\arg(z - b)</m>, <m>\arg(z - c)</m> so that
+            they reduce to<!-- Original: footnote * --><fn>The values of <m>\arg(a - b)</m>, <m>\arg(a - c)</m> being fixed.</fn> <m>\arg(a - b)</m>, <m>\arg(a - c)</m> when <m>z \to a</m>; fix <m>\arg(t - a)</m>, <m>\arg(t - b)</m>, <m>\arg(t - c)</m> at
+            the point <m>N</m> at which the path of integration starts and ends; also choose <m>\arg(t - z)</m> to
+            reduce to <m>\arg(t - a)</m> when <m>z \to a</m>.
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>(z - b)^{\beta} \amp = (a - b)^{\beta} \left\{1 + \beta \left(\frac{z - a}{a - b}\right) + \ldots\right\},</mrow>
+                <mrow>(z - c)^{\gamma} \amp = (a - c)^{\gamma} \left\{1 + \gamma \left(\frac{z - a}{a - c}\right) + \ldots\right\},</mrow>
+            </md>
+            and since we can expand <m>(t - z)^{-\alpha - \beta - \gamma}</m> into an absolutely and uniformly convergent series
+            <md>
+                <mrow>(t - a)^{-\alpha - \beta - \gamma} \left\{1 - (\alpha + \beta + \gamma) \frac{a - z}{t - a} + \ldots\right\},</mrow>
+            </md>
+            we may expand the integral into a series which converges absolutely.
+        </p>
+
+        <p>
+            Multiplying up the absolutely convergent series, we get a series of integer powers of
+            <m>z - a</m> multiplied by <m>(z - a)^{\alpha}</m>. Consequently we must have
+            <md>
+                <mrow>I = (a - b)^{\beta} (a - c)^{\gamma} P^{(\alpha)} \int_N^{(b+, c+, b-, c-)} (t - a)^{\beta + \gamma + \alpha' - 1} (t - b)^{\gamma + \alpha + \beta' - 1} (t - c)^{\alpha + \beta + \gamma' - 1}\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We can define <m>P^{(\alpha')}</m>, <m>P^{(\beta)}</m>, <m>P^{(\beta')}</m>, <m>P^{(\gamma)}</m>, <m>P^{(\gamma')}</m> by double circuit integrals in a similar
+            manner.
+        </p>
+    </section>
+
+    <!-- Original: § 14·7 -->
+    <section xml:id="ch14-section-contiguous">
+        <title>Relations between contiguous hypergeometric functions</title>
+
+        <p>
+            Let <m>P(z)</m> be a solution of Riemann's equation with argument <m>z</m>, singularities
+            <m>a</m>, <m>b</m>, <m>c</m>, and exponents <m>\alpha</m>, <m>\alpha'</m>, <m>\beta</m>, <m>\beta'</m>, <m>\gamma</m>, <m>\gamma'</m>. Further let <m>P(z)</m> be a constant
+            multiple of one of the six functions <m>P^{(\alpha)}</m>, <m>P^{(\alpha')}</m>, <m>P^{(\beta)}</m>, <m>P^{(\beta')}</m>, <m>P^{(\gamma)}</m>, <m>P^{(\gamma')}</m>. Let
+            <m>P_{l+1, m-1}(z)</m> denote the function which is obtained by replacing two of the
+            exponents, <m>l</m> and <m>m</m>, in <m>P(z)</m> by <m>l + 1</m> and <m>m - 1</m> respectively. Such functions
+            <m>P_{l+1, m-1}(z)</m> are said to be <em>contiguous</em> to <m>P(z)</m>. There are clearly <m>6 \times 5 = 30</m> contiguous
+            functions, since <m>l</m> and <m>m</m> may be any two of the six exponents.
+        </p>
+
+        <p>
+            It was first shewn by Riemann<!-- Original: footnote † --><fn><pubtitle>Abhandlungen der Kön. Ges. der Wiss. zu Göttingen</pubtitle>, 1857; Gauss had previously obtained
+            15 relations between contiguous hypergeometric functions.</fn> that <em>the function <m>P(z)</m> and any two of
+            its contiguous functions are connected by a linear relation, the coefficients in
+            which are polynomials in <m>z</m>.</em>
+        </p>
+
+        <p>
+            There will clearly be <m>\frac{1}{2} \times 30 \times 29 = 435</m> of these relations. To shew how
+            to obtain them, we shall take <m>P(z)</m> in the form
+            <md>
+                <mrow>P(z) = (z - a)^{\alpha} (z - b)^{\beta} (z - c)^{\gamma} \int_C \amp (t - a)^{\beta + \gamma + \alpha' - 1} (t - b)^{\gamma + \alpha + \beta' - 1}</mrow>
+                <mrow>\amp \qquad (t - c)^{\alpha + \beta + \gamma' - 1} (z - t)^{-\alpha - \beta - \gamma}\, dt,</mrow>
+            </md>
+            where <m>C</m> is a double circuit contour of the type considered in § <xref ref="ch14-section-double-circuit" text="custom">14·61</xref>.
+        </p>
+
+        <p>
+            <!-- page 289 (PDF 301) -->
+            First, since the integral round <m>C</m> of the differential of any function which
+            resumes its initial value after describing <m>C</m> is zero, we have
+            <md>
+                <mrow>0 = \int_C \frac{d}{dt} \{(t - a)^{\alpha' + \beta + \gamma} (t - b)^{\alpha + \beta' + \gamma - 1} (t - c)^{\alpha + \beta + \gamma' - 1} (t - z)^{-\alpha - \beta - \gamma}\}\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            On performing the differentiation<!-- PDF 301 prints "differentiaticn": the penultimate letter is an open c-like shape, most likely a broken o; read as "differentiation". --> by differentiating each factor in turn,
+            we get
+            <md>
+                <mrow>(\alpha' + \beta + \gamma) P + (\alpha + \beta' + \gamma - 1) P_{\alpha'+1, \beta'-1} + (\alpha + \beta + \gamma' - 1) P_{\alpha'+1, \gamma'-1} \amp</mrow>
+                <mrow>\amp = \frac{(\alpha + \beta + \gamma)}{z - b} P_{\beta+1, \gamma'-1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Considerations of symmetry shew that the right-hand side of this
+            equation can be replaced by
+            <md>
+                <mrow>\frac{(a + \beta + \gamma)}{z - c} P_{\beta'-1, \gamma+1}.</mrow>
+            </md>
+            <!-- As printed: "(a + beta + gamma)" with a Latin a (upright stem, zoomed at 700 dpi, PDF 301), where the line above has alpha. -->
+        </p>
+
+        <p>
+            These, together with the analogous formulae obtained by cyclical interchange<!-- Original: footnote * --><fn>The interchange is to be made only in the integrands; the contour <m>C</m> is to remain
+            unaltered.</fn> of <m>(a, \alpha, \alpha')</m> with <m>(b, \beta, \beta')</m> and <m>(c, \gamma, \gamma')</m>, are six linear relations
+            connecting the hypergeometric function <m>P</m> with the twelve contiguous
+            functions
+            <md>
+                <mrow>\amp P_{\alpha+1, \beta'-1},\ P_{\beta+1, \gamma'-1},\ P_{\gamma+1, \alpha'-1},\ P_{\alpha+1, \gamma'-1},\ P_{\beta+1, \alpha'-1},\ P_{\gamma+1, \beta'-1},</mrow>
+                <mrow>\amp P_{\alpha'+1, \beta'-1},\ P_{\alpha'+1, \gamma'-1},\ P_{\beta'+1, \gamma'-1},\ P_{\beta'+1, \alpha'-1},\ P_{\gamma'+1, \alpha'-1},\ P_{\gamma'+1, \beta'-1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Next, writing <m>t - a = (t - b) + (b - a)</m>, and using<!-- Original: footnote † --><fn><m>P_{\alpha'-1}</m> is not a function of Riemann's type since the sum of its exponents at <m>a</m>, <m>b</m>, <m>c</m> is not
+            unity.</fn> <m>P_{\alpha'-1}</m> to denote the result
+            of writing <m>\alpha' - 1</m> for <m>\alpha'</m> in <m>P</m>, we have
+            <md>
+                <mrow>P = P_{\alpha'-1, \beta'+1} + (b - a) P_{\alpha'-1}.</mrow>
+            </md>
+            Similarly
+            <md>
+                <mrow>P = P_{\alpha'-1, \gamma'+1} + (c - a) P_{\alpha'-1}.</mrow>
+            </md>
+            Eliminating <m>P_{\alpha'-1}</m> from these equations, we have
+            <md>
+                <mrow>(c - b) P + (a - c) P_{\alpha'-1, \beta'+1} + (b - a) P_{\alpha'-1, \gamma'+1} = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This and the analogous formulae are three more linear relations connecting
+            <m>P</m> with the last six of the twelve contiguous functions written above.
+        </p>
+
+        <p>
+            Next, writing <m>(t - z) = (t - a) - (z - a)</m> we readily find the relation
+            <md>
+                <mrow>P = \frac{1}{z - b} P_{\beta+1, \gamma'-1} - (z - a)^{\alpha+1} (z - b)^{\beta} (z - c)^{\gamma} \amp</mrow>
+                <mrow>\amp \times \int_C (t - a)^{\beta + \gamma + \alpha' - 1} (z - a)^{\gamma + \alpha + \beta' - 1} (z - b)^{\alpha + \beta + \gamma' - 1} (t - z)^{-\alpha - \beta - \gamma - 1}\, dt,</mrow>
+            </md>
+            <!-- As printed: "(z - a)" and "(z - b)" in the second and third factors of the integrand (zoomed, PDF 301). -->
+            which gives the equations
+            <md>
+                <mrow>(z - a)^{-1} \{P - (z - b)^{-1} P_{\beta+1, \gamma'-1}\} \amp = (z - b)^{-1} \{P - (z - c)^{-1} P_{\gamma+1, \alpha'-1}\}</mrow>
+                <mrow>\amp = (z - c)^{-1} \{P - (z - a)^{-1} P_{\alpha+1, \beta'-1}\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- page 290 (PDF 302) -->
+            These are two more linear equations between <m>P</m> and the above twelve
+            contiguous functions.
+        </p>
+
+        <p>
+            We have therefore now altogether found eleven linear relations between
+            <m>P</m> and these twelve functions, the coefficients in these relations being rational
+            functions of <m>z</m>. Hence each of these functions can be expressed linearly in
+            terms of <m>P</m> and some selected one of them; that is, <em>between <m>P</m> and any two of
+            the above functions there exists a linear relation.</em> The coefficients in this
+            relation will be rational functions of <m>z</m>, and therefore will become polynomials
+            in <m>z</m> when the relation is multiplied throughout by the least common multiple
+            of their denominators.
+        </p>
+
+        <p>
+            The theorem is therefore proved, so far as the above twelve contiguous
+            functions are concerned. It can, without difficulty, be extended so as to be
+            established for the rest of the thirty contiguous functions.
+        </p>
+
+        <!-- Small type in the original (the corollary and the two paragraphs after it) -->
+        <!-- Original: Corollary (of § 14·7) -->
+        <!-- a / alpha on PDF 302: "alpha + p, alpha' + q" zoomed at 650 dpi; the letters have the rounded alpha shape of the small type, like the exponents alpha, alpha' named in the line above. -->
+        <corollary xml:id="ch14-corollary-contiguous">
+            <statement>
+                <p>
+                    If functions be derived from <m>P</m> by replacing the exponents <m>\alpha</m>, <m>\alpha'</m>, <m>\beta</m>, <m>\beta'</m>, <m>\gamma</m>, <m>\gamma'</m>
+                    by <m>\alpha + p</m>, <m>\alpha' + q</m>, <m>\beta + r</m>, <m>\beta' + s</m>, <m>\gamma + t</m>, <m>\gamma' + u</m>, where <m>p</m>, <m>q</m>, <m>r</m>, <m>s</m>, <m>t</m>, <m>u</m> are integers satisfying the
+                    relation
+                    <md>
+                        <mrow>p + q + r + s + t + u = 0,</mrow>
+                    </md>
+                    then between <m>P</m> and any two such functions there exists a linear relation, the coefficients
+                    in which are polynomials in <m>z</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            This result can be obtained by connecting <m>P</m> with the two functions by a chain of
+            intermediate contiguous functions, writing down the linear relations which connect them
+            with <m>P</m> and the two functions, and from these relations eliminating the intermediate
+            contiguous functions.
+        </p>
+
+        <p>
+            Many theorems which will be established subsequently, e.g. the recurrence-formulae
+            for the Legendre functions (§ 15·21<!-- XREF: ch15, § 15·21 -->), are really cases of the theorem of this article.
+            <!-- A speck before "this" on the page is not a mark of the text. -->
+        </p>
+    </section>
+
+    <!-- Original: unnumbered "References.", page 290 (PDF 302) -->
+    <!-- Small capitals in the authors' names are not kept. -->
+    <references xml:id="ch14-references">
+        <title>References</title>
+        <biblio type="raw" xml:id="ch14-biblio-gauss">C. F. Gauss, <pubtitle>Ges. Werke</pubtitle>, Bd. iii. pp. 123<ndash/>163, 207<ndash/>229.</biblio>
+        <biblio type="raw" xml:id="ch14-biblio-kummer">E. E. Kummer, <pubtitle>Crelle</pubtitle>, Bd. xv. pp. 39<ndash/>83.</biblio>
+        <biblio type="raw" xml:id="ch14-biblio-riemann">G. F. B. Riemann, <pubtitle>Ges. Math. Werke</pubtitle>, pp. 67<ndash/>84.</biblio>
+        <biblio type="raw" xml:id="ch14-biblio-papperitz">E. Papperitz, <pubtitle>Math. Ann.</pubtitle> Bd. xxv. pp. 212<ndash/>221.</biblio>
+        <biblio type="raw" xml:id="ch14-biblio-barnes">E. W. Barnes, <pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. vi. pp. 141<ndash/>177.</biblio>
+        <biblio type="raw" xml:id="ch14-biblio-mellin">H. J. Mellin, <pubtitle>Acta Soc. Fennicae</pubtitle>, Vol. xx. No. 12.</biblio>
+    </references>
+
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 290 (PDF 302) -->
+    <exercises xml:id="ch14-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch14-example-1">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>F(a, b + 1; c; z) - F(a, b; c; z) = \frac{az}{c} F(a + 1, b + 1; c + 1; z).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 2 -->
+        <!-- a / alpha on PDF 302: "if alpha is", "alpha + beta" and the second "F(alpha," zoomed at 1100 dpi have the rounded alpha shape; the first "F(alpha," is lighter and looks more like a Latin a, and is read as alpha with the rest (notes). -->
+        <exercise xml:id="ch14-example-2">
+            <statement>
+                <p>
+                    Shew that if <m>\alpha</m> is a negative integer while <m>\beta</m> and <m>\gamma</m> are not integers, then the ratio
+                    <m>F(\alpha, \beta; \alpha + \beta + 1 - \gamma; 1 - x) \div F(\alpha, \beta; \gamma; x)</m> is independent of <m>x</m>, and find its value.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 291 (PDF 303) -->
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch14-example-3">
+            <statement>
+                <p>
+                    If <m>P(z)</m> be a hypergeometric function, express its derivates <m>\dfrac{dP}{dz}</m> and <m>\dfrac{d^2P}{dz^2}</m> linearly in
+                    terms of <m>P</m> and contiguous functions, and hence find the linear relation between <m>P</m>, <m>\dfrac{dP}{dz}</m>,
+                    and <m>\dfrac{d^2P}{dz^2}</m>, i.e. verify that <m>P</m> satisfies the hypergeometric differential equation.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch14-example-4">
+            <statement>
+                <p>
+                    Shew that <m>F\{\frac{1}{4}, \frac{1}{4}; 1; 4z(1 - z)\}</m> satisfies the hypergeometric equation satisfied by
+                    <m>F(\frac{1}{2}, \frac{1}{2}; 1; z)</m>. Shew that in the left-hand half of the lemniscate <m>|z(1 - z)| = \frac{1}{4}</m>, these two
+                    functions are equal; and in the right-hand half of the lemniscate the former function is
+                    equal to <m>F(\frac{1}{2}, \frac{1}{2}; 1; 1 - z)</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 5 -->
+        <exercise xml:id="ch14-example-5">
+            <statement>
+                <p>
+                    If <m>F_{a+} = F(a + 1, b; c; x)</m>, <m>F_{a-} = F(a - 1, b; c; x)</m>, determine the 15 linear relations
+                    with polynomial coefficients which connect <m>F(a, b; c; x)</m> with pairs of the six functions
+                    <m>F_{a+}</m>, <m>F_{a-}</m>, <m>F_{b+}</m>, <m>F_{b-}</m>, <m>F_{c+}</m>, <m>F_{c-}</m>. (Gauss.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- a / alpha on PDF 303: "+ alpha beta y = 0" (Example 6) and "Gamma(alpha) Gamma(beta)" (Example 9) zoomed at 1000-1100 dpi have the rounded alpha shape of the small type, matching the alpha of the footnote on PDF 295; Examples 6-9 are read with alpha, beta, gamma. -->
+        <!-- Original: Example 6 -->
+        <exercise xml:id="ch14-example-6">
+            <statement>
+                <p>
+                    Shew that the hypergeometric equation
+                    <md>
+                        <mrow>x(x - 1) \frac{d^2y}{dx^2} - \{\gamma - (\alpha + \beta + 1) x\} \frac{dy}{dx} + \alpha\beta y = 0</mrow>
+                    </md>
+                    is satisfied by the two integrals (supposed convergent)
+                    <md>
+                        <mrow>\int_0^1 z^{\beta-1} (1 - z)^{\gamma-\beta-1} (1 - xz)^{-\alpha}\, dz</mrow>
+                    </md>
+                    and
+                    <md>
+                        <mrow>\int_0^1 z^{\beta-1} (1 - z)^{\alpha-\gamma} \{1 - (1 - x) z\}^{-\alpha}\, dz.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 7 -->
+        <exercise xml:id="ch14-example-7">
+            <statement>
+                <p>
+                    Shew that, for values of <m>x</m> between <m>0</m> and <m>1</m>, the solution of the equation
+                    <md>
+                        <mrow>x(1 - x) \frac{d^2y}{dx^2} + \frac{1}{2} (\alpha + \beta + 1)(1 - 2x) \frac{dy}{dx} - \alpha\beta y = 0</mrow>
+                    </md>
+                    is
+                    <md>
+                        <mrow>AF\{\tfrac{1}{2}\alpha, \tfrac{1}{2}\beta; \tfrac{1}{2}; (1 - 2x)^2\} + B(1 - 2x) F\{\tfrac{1}{2}(\alpha + 1), \tfrac{1}{2}(\beta + 1); \tfrac{3}{2}; (1 - 2x)^2\},</mrow>
+                    </md>
+                    where <m>A</m>, <m>B</m> are arbitrary constants and <m>F(\alpha, \beta; \gamma; x)</m> represents the hypergeometric series.
+                    (<pubtitle>Math. Trip.</pubtitle> 1896.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 8 -->
+        <exercise xml:id="ch14-example-8">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\lim_{x \to 1-0} \left[F(\alpha, \beta; \gamma; x) - \sum_{n=0}^{k} (-)^n \frac{\Gamma(\alpha + \beta - \gamma - n) \Gamma(\gamma - \alpha + n) \Gamma(\gamma - \beta + n) \Gamma(\gamma)}{n!\, \Gamma(\gamma - \alpha) \Gamma(\gamma - \beta) \Gamma(\alpha) \Gamma(\beta)} (1 - x)^{n+\gamma-\alpha-\beta}\right] \amp</mrow>
+                        <mrow>\amp = \frac{\Gamma(\gamma - \alpha - \beta) \Gamma(\gamma)}{\Gamma(\gamma - \alpha) \Gamma(\gamma - \beta)}</mrow>
+                    </md>
+                    where <m>k</m> is the integer such that <m>k \leqslant R(\alpha + \beta - \gamma) \lt k + 1</m>.
+                </p>
+
+                <p>
+                    (This specifies the manner in which the hypergeometric function becomes infinite when
+                    <m>x \to 1 - 0</m> provided <m>\alpha + \beta - \gamma</m> is not an integer.) (Hardy.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 9 -->
+        <exercise xml:id="ch14-example-9">
+            <statement>
+                <p>
+                    Shew that, when <m>R(\gamma - \alpha - \beta) \lt 0</m>, then
+                    <md>
+                        <mrow>S_n \div \frac{\Gamma(\gamma) n^{\alpha+\beta-\gamma}}{(\alpha + \beta - \gamma) \Gamma(\alpha) \Gamma(\beta)} \to 1</mrow>
+                    </md>
+                    as <m>n \to \infty</m>; where <m>S_n</m> denotes the sum of the first <m>n</m> terms of the series for <m>F(\alpha, \beta; \gamma; 1)</m>.
+                    (M. J. M. Hill, <pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. v.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 292 (PDF 304) -->
+        <!-- Original: Example 10 -->
+        <exercise xml:id="ch14-example-10">
+            <statement>
+                <p>
+                    Shew that if <m>y_1</m>, <m>y_2</m> be independent solutions of
+                    <md>
+                        <mrow>\frac{d^2y}{dx^2} + P \frac{dy}{dx} + Qy = 0,</mrow>
+                    </md>
+                    the general solution of
+                    <md>
+                        <mrow>\frac{d^3z}{dx^3} + 3P \frac{d^2z}{dx^2} + \left\{2P^2 + \frac{dP}{dx} + 4Q\right\} \frac{dz}{dx} + \left\{4PQ + 2 \frac{dQ}{dx}\right\} z = 0</mrow>
+                    </md>
+                    is <m>z = Ay_1^2 + By_1y_2 + Cy_2^2</m>, where <m>A</m>, <m>B</m>, <m>C</m> are constants.
+                    (Appell, <pubtitle>Comptes Rendus</pubtitle>, xci.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 11 -->
+        <exercise xml:id="ch14-example-11">
+            <statement>
+                <p>
+                    Deduce from <xref ref="ch14-example-10" text="custom">example 10</xref> that if <m>a + b + \frac{1}{2} = c</m>,
+                    <md>
+                        <mrow>\{F(a, b; c; x)\}^2 = \frac{\Gamma(c) \Gamma(2c - 1)}{\Gamma(2a) \Gamma(2b) \Gamma(a + b)} \sum_{n=0}^{\infty} \frac{\Gamma(2a + n) \Gamma(a + b + n) \Gamma(2b + n)}{n!\, \Gamma(c + n) \Gamma(2c - 1 + n)} x^n.</mrow>
+                    </md>
+                    (Clausen, <pubtitle>Crelle</pubtitle>, iii.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- a / alpha on PDF 304: "F{2 alpha, 2 beta; alpha + beta + 1/2; x}" (Example 12) zoomed at 812 dpi shows the bold rounded alpha; "F(a, 3a - 1; 2a; - omega^2)" (Example 14) zoomed at 975 dpi shows the lighter Latin a with a stem. Examples 12, 13, 16, 17 are read with alpha; Examples 11, 14 with a. -->
+        <!-- Original: Example 12 -->
+        <exercise xml:id="ch14-example-12">
+            <statement>
+                <p>
+                    Shew that if <m>|x| \lt 1</m> and <m>|x(1 - x)| \lt \frac{1}{4}</m>,
+                    <md>
+                        <mrow>F\{2\alpha, 2\beta; \alpha + \beta + \tfrac{1}{2}; x\} = F\{\alpha, \beta; \alpha + \beta + \tfrac{1}{2}; 4x(1 - x)\}.</mrow>
+                    </md>
+                    (Kummer.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 13 -->
+        <exercise xml:id="ch14-example-13">
+            <statement>
+                <p>
+                    Deduce from <xref ref="ch14-example-12" text="custom">example 12</xref> that
+                    <md>
+                        <mrow>F\{2\alpha, 2\beta; \alpha + \beta + \tfrac{1}{2}; \tfrac{1}{2}\} = \frac{\Gamma(\alpha + \beta + \frac{1}{2}) \Gamma(\frac{1}{2})}{\Gamma(\alpha + \frac{1}{2}) \Gamma(\beta + \frac{1}{2})}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 14 -->
+        <exercise xml:id="ch14-example-14">
+            <statement>
+                <p>
+                    Shew that, if <m>\omega = e^{\frac{2}{3}\pi i}</m> and <m>R(a) \lt 1</m>,
+                    <md>
+                        <mrow>F(a, 3a - 1; 2a; -\omega^2) \amp = 3^{\frac{3}{2}a - \frac{3}{2}} \exp\{\tfrac{1}{6}\pi i (3a - 1)\} \frac{\Gamma(2a) \Gamma(a - \frac{1}{3})}{\Gamma(3a - 1) \Gamma(\frac{2}{3})},</mrow>
+                        <mrow>F(a, 3a - 1; 2a; -\omega) \amp = 3^{\frac{3}{2}a - \frac{3}{2}} \exp\{\tfrac{1}{6}\pi i (1 - 3a)\} \frac{\Gamma(2a) \Gamma(a - \frac{1}{3})}{\Gamma(3a - 1) \Gamma(\frac{2}{3})}.</mrow>
+                    </md>
+                    (Watson.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 15 -->
+        <exercise xml:id="ch14-example-15">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>F(-\tfrac{1}{2}n, -\tfrac{1}{2}n + \tfrac{1}{2}; n + \tfrac{3}{2}; -\tfrac{1}{3}) = (\tfrac{8}{9})^n \frac{\Gamma(\frac{4}{3}) \Gamma(n + \frac{3}{2})}{\Gamma(\frac{3}{2}) \Gamma(n + \frac{4}{3})}.</mrow>
+                    </md>
+                    (Heymann, <pubtitle>Zeitschrift f. Math.</pubtitle> xliv.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 16 -->
+        <exercise xml:id="ch14-example-16">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>(1 - x)^{\alpha+\beta-\gamma} F(2\alpha, 2\beta; 2\gamma; x) = 1 + Bx + Cx^2 + Dx^3 + \ldots,</mrow>
+                    </md>
+                    shew that
+                    <md>
+                        <mrow>\amp F(\alpha, \beta; \gamma + \tfrac{1}{2}; x) F(\gamma - \alpha, \gamma - \beta; \gamma + \tfrac{1}{2}; x)</mrow>
+                        <mrow>\amp \qquad = 1 + \frac{\gamma}{\gamma + \frac{1}{2}} Bx + \frac{\gamma \,.\, \gamma + 1}{(\gamma + \frac{1}{2})(\gamma + \frac{3}{2})} Cx^2 + \frac{\gamma(\gamma + 1)(\gamma + 2)}{(\gamma + \frac{1}{2})(\gamma + \frac{3}{2})(\gamma + \frac{5}{2})} Dx^3 + \ldots.</mrow>
+                    </md>
+                    (Cayley, <pubtitle>Phil. Mag.</pubtitle> Ser. 4, Vol. xvi.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 17 -->
+        <exercise xml:id="ch14-example-17">
+            <statement>
+                <p>
+                    If the function <m>F(\alpha, \beta, \beta', \gamma; x, y)</m> be defined by the equation
+                    <md>
+                        <mrow>F(\alpha, \beta, \beta', \gamma; x, y) = \frac{\Gamma(\gamma)}{\Gamma(\alpha) \Gamma(\gamma - \alpha)} \int_0^1 u^{\alpha-1} (1 - u)^{\gamma-\alpha-1} (1 - ux)^{-\beta} (1 - uy) - \beta'\, du,</mrow>
+                    </md>
+                    <!-- As printed: "(1 - uy) - beta' du", the "- beta'" set on the line, not as an exponent (zoomed, PDF 304). -->
+                    then shew that between <m>F</m> and any three of its eight contiguous functions
+                    <md>
+                        <mrow>F(\alpha \pm 1),\quad F(\beta \pm 1),\quad F(\beta' \pm 1),\quad F(\gamma \pm 1),</mrow>
+                    </md>
+                    there exists a homogeneous linear equation, whose coefficients are polynomials in <m>x</m> and <m>y</m>.
+                    (Le Vavasseur.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 293 (PDF 305) -->
+        <!-- a / alpha on PDF 305: "Gamma(alpha) Gamma(beta)" (Example 18) and the integrand of Example 19 zoomed at 650-700 dpi show the bold rounded alpha of the small type. -->
+        <!-- Original: Example 18 -->
+        <exercise xml:id="ch14-example-18">
+            <statement>
+                <p>
+                    If <m>\gamma - \alpha - \beta \lt 0</m>, shew that, as <m>x \to 1 - 0</m>,
+                    <md>
+                        <mrow>F(\alpha, \beta; \gamma; x) \div \left\{\frac{\Gamma(\gamma) \Gamma(\alpha + \beta - \gamma)}{\Gamma(\alpha) \Gamma(\beta)} (1 - x)^{\gamma-\alpha-\beta}\right\} \to 1,</mrow>
+                    </md>
+                    and that if <m>\gamma - \alpha - \beta = 0</m>, the corresponding approximate formula is
+                    <md>
+                        <mrow>F(\alpha, \beta; \gamma; x) \div \left\{\frac{\Gamma(\alpha + \beta)}{\Gamma(\alpha) \Gamma(\beta)} \log \frac{1}{1 - x}\right\} \to 1.</mrow>
+                    </md>
+                    (<pubtitle>Math. Trip.</pubtitle> 1893.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 19 -->
+        <!-- The variable of integration is a Greek nu (a rounded v with a curl at the top right, zoomed at 650 dpi, PDF 305), not an italic v. -->
+        <exercise xml:id="ch14-example-19">
+            <statement>
+                <p>
+                    Shew that when <m>|x| \lt 1</m>,
+                    <md>
+                        <mrow>\int_c^{(x+, 0+, x-, 0-)} x^{1-\gamma} (\nu - x)^{\gamma-\alpha-1} \nu^{\alpha-1} (1 - \nu)^{-\beta}\, d\nu \amp</mrow>
+                        <mrow>\amp = -4e^{\pi\gamma i} \sin\alpha\pi \sin(\gamma - \alpha)\pi \,.\, \frac{\Gamma(\gamma - \alpha) \Gamma(\alpha)}{\Gamma(\gamma)} F(\alpha, \beta; \gamma; x),</mrow>
+                    </md>
+                    where <m>c</m> denotes a point on the straight line joining the points <m>0</m>, <m>x</m>, the initial arguments
+                    of <m>\nu - x</m> and of <m>\nu</m> are the same as that of <m>x</m>, and <m>\arg(1 - \nu) \to 0</m> as <m>\nu \to 0</m>.
+                    (Pochhammer.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 20 -->
+        <exercise xml:id="ch14-example-20">
+            <statement>
+                <p>
+                    If, when <m>|\arg(1 - x)| \lt 2\pi</m>,
+                    <md>
+                        <mrow>K(x) = \frac{1}{2\pi i} \int_{-\infty i}^{\infty i} \{\Gamma(-s) \Gamma(\tfrac{1}{2} + s)\}^2 (1 - x)^s\, ds,</mrow>
+                    </md>
+                    and, when <m>|\arg x| \lt 2\pi</m>,
+                    <md>
+                        <mrow>K'(x) = \frac{1}{2\pi i} \int_{-\infty i}^{\infty i} \{\Gamma(-s) \Gamma(\tfrac{1}{2} + s)\}^2 x^s\, ds,</mrow>
+                    </md>
+                    by changing the variable <m>s</m> in the integral or otherwise, obtain the following relations:
+                    <md>
+                        <mrow>K(x) \amp = K'(1 - x), \amp \amp \text{if } |\arg(1 - x)| \lt \pi.</mrow>
+                        <mrow>K(1 - x) \amp = K'(x), \amp \amp \text{if } |\arg x| \lt \pi.</mrow>
+                        <mrow>K(x) \amp = (1 - x)^{-\frac{1}{2}} K\left(\frac{x}{x - 1}\right), \amp \amp \text{if } |\arg(1 - x)| \lt \pi.</mrow>
+                        <mrow>K(1 - x) \amp = x^{-\frac{1}{2}} K\left(\frac{x - 1}{x}\right), \amp \amp \text{if } |\arg x| \lt \pi.</mrow>
+                        <mrow>K'(x) \amp = x^{-\frac{1}{2}} K'(1/x), \amp \amp \text{if } |\arg x| \lt \pi.</mrow>
+                        <mrow>K'(1 - x) \amp = (1 - x)^{-\frac{1}{2}} K'\left(\frac{1}{1 - x}\right), \amp \amp \text{if } |\arg(1 - x)| \lt \pi.</mrow>
+                    </md>
+                    (Barnes.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 21 -->
+        <exercise xml:id="ch14-example-21">
+            <statement>
+                <p>
+                    With the notation of the preceding example, obtain the following results:
+                    <md>
+                        <mrow>2K(x) \amp = \sum_{n=0}^{\infty} \left\{\frac{\Gamma(\frac{1}{2} + n)}{n!}\right\}^2 x^n,</mrow>
+                        <mrow>2\pi K'(x) \amp = -\sum_{n=0}^{\infty} \left\{\frac{\Gamma(\frac{1}{2} + n)}{n!}\right\}^2 x^n \left\{\log x - 4 \log 2 + 4 \left(\frac{1}{1} - \frac{1}{2} + \ldots - \frac{1}{2n}\right)\right\},</mrow>
+                    </md>
+                    when <m>|x| \lt 1</m>, <m>|\arg x| \lt \pi</m>; and
+                    <md>
+                        <mrow>K(x) = \mp i (-x)^{-\frac{1}{2}} K(1/x) + (-x)^{-\frac{1}{2}} K'(1/x),</mrow>
+                    </md>
+                    when <m>|\arg(-x)| \lt \pi</m>, the ambiguous sign being the same as the sign of <m>I(x)</m>.
+                    (Barnes.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 294 (PDF 306) -->
+        <!-- a / alpha on PDF 306: "where alpha_m = alpha(alpha + 1) ..." (Example 22) zoomed at 590 dpi shows the bold rounded alpha of the small type (Appell's series); in Examples 23-25 the page sets both letters, and each was read on zooms at 450-600 dpi: the light Latin a with a stem in "If a is negative", "a = - nu + alpha" (left side), Gamma(x) Gamma(a) / Gamma(x + a), "When a < 1", "When a > 1", "parts of a"; the bold rounded alpha in "a = - nu + alpha" (right side), "alpha is positive", R_n and G(x) of Example 23, "nu and alpha are", and the denominators x - alpha - n of Example 25. -->
+        <!-- Original: Example 22 -->
+        <exercise xml:id="ch14-example-22">
+            <statement>
+                <p>
+                    Hypergeometric series in two variables are defined by the equations
+                    <md>
+                        <mrow>F_1(\alpha; \beta, \beta'; \gamma; x, y) \amp = \sum_{m, n} \frac{\alpha_{m+n} \beta_m \beta'_n}{m!\, n!\, \gamma_{m+n}} x^m y^n,</mrow>
+                        <mrow>F_2(\alpha; \beta, \beta'; \gamma, \gamma'; x, y) \amp = \sum_{m, n} \frac{\alpha_{m+n} \beta_m \beta'_n}{m!\, n!\, \gamma_m \gamma'_n} x^m y^n,</mrow>
+                        <mrow>F_3(\alpha, \alpha', \beta, \beta'; \gamma; x, y) \amp = \sum_{m, n} \frac{\alpha_m \alpha'_n \beta_m \beta'_n}{m!\, n!\, \gamma_{m+n}} x^m y^n,</mrow>
+                        <mrow>F_4(\alpha, \beta; \gamma, \gamma'; x, y) \amp = \sum_{m, n} \frac{\alpha_{m+n} \beta_{m+n}}{m!\, n!\, \gamma_m \gamma'_n} x^m y^n,</mrow>
+                    </md>
+                    where <m>\alpha_m = \alpha(\alpha + 1) \ldots (\alpha + m - 1)</m>, and <m>\displaystyle\sum_{m, n}</m> means <m>\displaystyle\sum_{m=0}^{\infty} \sum_{n=0}^{\infty}</m>.
+                </p>
+
+                <p>
+                    Obtain the differential equations
+                    <md>
+                        <mrow>x(1 - x) \frac{\partial^2 F_1}{\partial x^2} + y(1 - x) \frac{\partial^2 F_1}{\partial x \partial y} + \{\gamma - (\alpha + \beta + 1) x\} \frac{\partial F_1}{\partial x} - \beta y \frac{\partial F_1}{\partial y} - \alpha\beta F_1 = 0,</mrow>
+                        <mrow>x(1 - x) \frac{\partial^2 F_2}{\partial x^2} - xy \frac{\partial^2 F_2}{\partial x \partial y} + \{\gamma - (\alpha + \beta + 1) x\} \frac{\partial F_2}{\partial x} - \beta y \frac{\partial F_2}{\partial y} - \alpha\beta F_2 = 0,</mrow>
+                        <mrow>x(1 - x) \frac{\partial^2 F_3}{\partial x^2} + y \frac{\partial^2 F_3}{\partial x \partial y} + \{\gamma - (\alpha + \beta + 1) x\} \frac{\partial F_3}{\partial x} - \alpha\beta F_3 = 0,</mrow>
+                        <mrow>x(1 - x) \frac{\partial^2 F_4}{\partial x^2} - 2xy \frac{\partial^2 F_4}{\partial x \partial y} - y^2 \frac{\partial^2 F_4}{\partial y^2} + \{\gamma - (\alpha + \beta + 1) x\} \frac{\partial F_4}{\partial x} - (\alpha + \beta + 1) y \frac{\partial F_4}{\partial y} - \alpha\beta F_4 = 0,</mrow>
+                    </md>
+                    and four similar equations, derived from these by interchanging <m>x</m> with <m>y</m> and <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> with
+                    <m>\alpha'</m>, <m>\beta'</m>, <m>\gamma'</m> when <m>\alpha'</m>, <m>\beta'</m>, <m>\gamma'</m> occur in the corresponding series.
+                    (Appell, <pubtitle>Comptes Rendus</pubtitle>, xc.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 23 -->
+        <exercise xml:id="ch14-example-23">
+            <statement>
+                <p>
+                    If <m>a</m> is negative, and if
+                    <md>
+                        <mrow>a = -\nu + \alpha,</mrow>
+                    </md>
+                    where <m>\nu</m> is an integer and <m>\alpha</m> is positive, shew that
+                    <md>
+                        <mrow>\frac{\Gamma(x) \Gamma(a)}{\Gamma(x + a)} = \sum_{n=1}^{\infty} \left\{\frac{R_n}{x + n} + G_n(x)\right\},</mrow>
+                    </md>
+                    <!-- A speck before the Gamma of the denominator is not a mark of the text. -->
+                    where
+                    <md>
+                        <mrow>R_n \amp = \frac{(-)^n (\alpha - 1)(\alpha - 2) \ldots (\alpha - n)}{n!} G(-n),</mrow>
+                        <mrow>G(x) \amp = \left(1 + \frac{x}{\alpha - 1}\right) \left(1 + \frac{x}{\alpha - 2}\right) \ldots\ldots \left(1 + \frac{x}{\alpha - \nu}\right),</mrow>
+                        <mrow>G_n(x) \amp = \frac{G(x) - G(-n)}{x + n}.</mrow>
+                    </md>
+                    (Hermite, <pubtitle>Crelle</pubtitle>, xcii.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 24 -->
+        <exercise xml:id="ch14-example-24">
+            <statement>
+                <p>
+                    When <m>a \lt 1</m>, shew that
+                    <md>
+                        <mrow>\frac{\Gamma(x) \Gamma(a - x)}{\Gamma(a)} = \sum_{n=1}^{\infty} \frac{R_n}{x + n} - \sum_{n=1}^{\infty} \frac{R_n}{x - a - n},</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>R_n = \frac{(-)^n a(a + 1) \ldots (a + n - 1)}{n!}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 25 -->
+        <exercise xml:id="ch14-example-25">
+            <statement>
+                <p>
+                    When <m>a \gt 1</m>, and <m>\nu</m> and <m>\alpha</m> are respectively the integral and fractional parts of
+                    <m>a</m>, shew that
+                    <md>
+                        <mrow>\frac{\Gamma(x) \Gamma(a - x)}{\Gamma(a)} = \sum_{n=1}^{\infty} \frac{G(x) \rho_n}{x + n} - \sum_{n=1}^{\infty} \frac{G(x) \rho_{\nu+n}}{x - \alpha - n} \amp</mrow>
+                        <mrow>\amp - G(x) \left[\frac{\rho_0}{x - \alpha} + \frac{\rho_1}{x - \alpha - 1} + \ldots + \frac{\rho_{\nu-1}}{x - \alpha - \nu + 1}\right],</mrow>
+                    </md>
+                    <!-- The minus sign in the first denominator of the bracket, "x - alpha", is printed broken, like two short dashes (PDF 306); one minus sign is written. -->
+                    <!-- page 295 (PDF 307) -->
+                    where
+                    <md>
+                        <mrow>G(x) = \left(1 - \frac{x}{\alpha}\right) \left(1 - \frac{x}{\alpha + 1}\right) \ldots \left(1 - \frac{x}{\alpha + \nu - 1}\right)</mrow>
+                    </md>
+                    and
+                    <md>
+                        <mrow>\rho_n = \frac{(-)^n \alpha(\alpha + 1) \ldots (\alpha + n - 1)}{n!}.</mrow>
+                    </md>
+                    (Hermite, <pubtitle>Crelle</pubtitle>, xcii.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 26 -->
+        <!-- The letter v of Example 26 is an italic Latin v, pointed at the bottom (zoomed at 487 dpi, PDF 307). -->
+        <exercise xml:id="ch14-example-26">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>f_n(x, y, v) = 1 - {}_nC_1 \frac{x(y + v + n - 1)}{y(x + v)} + {}_nC_2 \frac{x(x + 1)(y + v + n - 1)(y + v + n)}{y(y + 1)(x + v)(x + v + 1)} - \ldots,</mrow>
+                    </md>
+                    where <m>n</m> is a positive integer and <m>{}_nC_1</m>, <m>{}_nC_2</m>, <m>\ldots</m> are binomial coefficients, shew that
+                    <md>
+                        <mrow>f_n(x, y, v) = \frac{\Gamma(y) \Gamma(y - x + n) \Gamma(x + v) \Gamma(v + n)}{\Gamma(y - x) \Gamma(y + n) \Gamma(v) \Gamma(x + v + n)}.</mrow>
+                    </md>
+                    (Saalschütz, <pubtitle>Zeitschrift f. Math.</pubtitle> xxxv.)
+                </p>
+
+                <p>
+                    [See also Dougall, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> xxv., for a large number of similar
+                    results.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- a / alpha on PDF 307: "F(alpha, alpha - delta + 1, alpha - epsilon + 1; ...)" (Example 27) zoomed at 573 dpi and "R(alpha)", "alpha(alpha + 1)" (Example 28) zoomed at 375 dpi show the bold rounded alpha. -->
+        <!-- Original: Example 27 -->
+        <exercise xml:id="ch14-example-27">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>F(\alpha, \beta, \gamma; \delta, \epsilon; x) = 1 + \frac{\alpha\beta\gamma}{\delta\epsilon 1} x + \frac{\alpha(\alpha + 1) \beta(\beta + 1) \gamma(\gamma + 1)}{\delta(\delta + 1) \epsilon(\epsilon + 1) 1 \,.\, 2} x^2 + \ldots,</mrow>
+                    </md>
+                    shew that, when <m>R(\delta + \epsilon - \frac{3}{2}\alpha - 1) \gt 0</m>, then
+                    <md>
+                        <mrow>F(\alpha, \alpha - \delta + 1, \alpha - \epsilon + 1; \delta, \epsilon; 1) = 2^{-\alpha} \frac{\Gamma(\frac{1}{2}) \Gamma(\delta) \Gamma(\epsilon) \Gamma(\delta + \epsilon - \frac{3}{2}\alpha - 1)}{\Gamma(\delta - \frac{1}{2}\alpha) \Gamma(\epsilon - \frac{1}{2}\alpha) \Gamma(\frac{1}{2} + \frac{1}{2}\alpha) \Gamma(\delta + \epsilon - \alpha - 1)}.</mrow>
+                    </md>
+                    (A. C. Dixon, <pubtitle>Proc. London Math. Soc.</pubtitle> xxxv.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 28 -->
+        <exercise xml:id="ch14-example-28">
+            <statement>
+                <p>
+                    Shew that, if <m>R(\alpha) \lt \frac{2}{3}</m>, then
+                    <md>
+                        <mrow>1 + \sum_{n=1}^{\infty} \left\{\frac{\alpha(\alpha + 1) \ldots (\alpha + n - 1)}{n!}\right\}^3 = \cos(\tfrac{1}{2}\pi\alpha) \frac{\Gamma(1 - \frac{3}{2}\alpha)}{\{\Gamma(1 - \frac{1}{2}\alpha)\}^3}.</mrow>
+                    </md>
+                    (Morley, <pubtitle>Proc. London Math. Soc.</pubtitle> xxxiv.)
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
