@@ -1,7 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="additions-and-corrections" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page [viii] (PDF 12) -->
     <title>Additions and corrections</title>
+    <!-- Printed pages cited below are in the body, where printed page = PDF page − 12. -->
     <p>
-        Not yet transcribed (printed pages [viii]).
+        Page 13, footnote, Page 16, line 29, Page 27, footnote and Page 29, footnote,
+        <!-- XREF: page 13 (PDF 25), footnote, ch2; page 16 (PDF 28), line 29, ch2; page 27 (PDF 39), footnote, ch2; page 29 (PDF 41), footnote, ch2 -->
+        <em>for</em> <sq>Algébraique</sq> <em>read</em> <sq>Algébrique.</sq>
+    </p>
+    <p>
+        Page 15, line 2.<!-- XREF: page 15 (PDF 27), line 2, ch2 -->
+        It is not quite obvious that, if a sequence <m>(x_n)</m> has
+        <em>one limit-point</em> <m>l</m>, then <m>l</m> is <em>the limit</em> of the sequence.
+        To prove this, observe that, if, for some positive value of <m>\epsilon</m>,
+        no number <m>n_0</m> could be found such that <m>| x_n - l | \lt \epsilon</m>
+        <em>whenever</em> <m>n \gt n_0</m>, then, given any suffix <m>n_r</m>,
+        we can always find a <em>greater</em> suffix <m>n_{r+1}</m>,
+        such that <m>| x_n - l | \geqslant \epsilon</m> when <m>n = n_{r+1}</m>;
+        the sequence <m>x_{n_0}, x_{n_1}, \dots</m> then has a limit-point
+        (§ 2·21)<!-- XREF: § 2·21, in ch2 -->
+        other than <m>l</m>; and this is evidently inconsistent with <m>(x_n)</m>
+        having <m>l</m> as its only limit-point.
+    </p>
+    <p>
+        Page 36, line 7.<!-- XREF: page 36 (PDF 48), line 7, ch2 -->
+        The introduction into Analysis of Infinite Determinants is due to
+        E. Fürstenau,
+        <pubtitle>Darstellung der reellen Wurzeln algebraischer Gleichungen durch Determinanten der Coeffizienten</pubtitle>.
+        (Marburg, 1860.)
+    </p>
+    <p>
+        Page 87, line 30,<!-- XREF: page 87 (PDF 99), line 30, ch5 -->
+        <em>for</em> <sq>Raout</sq> <em>read</em> <sq>Ravut.</sq>
+    </p>
+    <p>
+        Page 147, example 13.<!-- XREF: page 147 (PDF 159), example 13, ch7 -->
+        Demonstrations of Wronski's expansion have been given by Cayley,
+        <pubtitle>Quarterly Journal</pubtitle>, XII. (1873), and Transon,
+        <pubtitle>Nouv. Ann. de Math.</pubtitle> XIII. (1874).
+    </p>
+    <p>
+        Page 186, example 15,<!-- XREF: page 186 (PDF 198), example 15, ch9 -->
+        <em>for</em> <m>\sum_{n=1}^{\infty} \frac{1}{6n - 3} \sin (6n - 3) x</m>
+        <em>read</em> <m>\sum_{n=1}^{\infty} \frac{1}{2n - 1} \sin (6n - 3) x</m>.
+    </p>
+    <p>
+        Page 186, example 16.<!-- XREF: page 186 (PDF 198), example 16, ch9 -->
+        The value of <m>f(x)</m> in the range
+        <!-- The numerator of the first fraction is worn on PDF 12 (only part of a curved stroke shows); read as 2. -->
+        <m>(\frac{2}{3}\pi, \pi)</m> should be <m>-\frac{1}{3}\pi</m>, not <m>\frac{1}{3}\pi</m>.
+    </p>
+    <p>
+        Page 320, line 2,<!-- XREF: page 320 (PDF 332), line 2, ch15 -->
+        <em>for</em> <m>\left(\frac{z+1}{z-1}\right)^{m}</m>
+        <em>read</em> <m>\left(\frac{z+1}{z-1}\right)^{\frac{1}{2}m}</m>.
+    </p>
+    <p>
+        Page 370, line 1,<!-- XREF: page 370 (PDF 382), line 1, ch17 -->
+        <em>for</em> <sq><em>for all values of</em> <m>x</m></sq>
+        <em>read</em> <sq><em>with limited total fluctuation.</em></sq>
+        If this condition is satisfied, <m>f'(x)</m> may be written as the difference
+        of two bounded increasing functions; the formula defining <m>F(x)</m> then shews
+        that <m>F(x)</m> is the difference of two such functions, and so <m>F(x)</m> has
+        limited total fluctuation, and it is permissible to apply Fourier's theorem.
+        See also Chapman, <pubtitle>Quarterly Journal</pubtitle>, XLIII.
     </p>
 </preface>

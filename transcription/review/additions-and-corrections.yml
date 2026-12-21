@@ -1,0 +1,63 @@
+entry: additions-and-corrections
+decisions:
+  - pdf_page: 12
+    where: "Opening correction: Page 13, footnote, Page 16, line 29, Page 27, footnote and Page 29, footnote"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: question
+    note: "The printed wording matches the scan. The skill wants every reference as an xref, but nothing in ch2.ptx has an xml:id except the chapter, and no book has a convention for anchoring a printed page and line. An xref with no target would break the build, so the XREF comment stays. To decide: whether to add page/line anchors (or footnote ids) to the cited chapters and turn these into <xref text=\"custom\">, or to keep page references as plain text book-wide. That is a rule for conventions.md."
+  - pdf_page: 12
+    where: "Page 15 correction, heading 'Page 15, line 2.'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: question
+    note: "Same as above: the target in ch2 (printed page 15, line 2) has no xml:id. The text matches the scan; the XREF comment stays until a person decides how page references are anchored."
+  - pdf_page: 12
+    where: "Page 15 correction, '(§ 2·21)'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: question
+    note: "This should be <xref text=\"custom\">§ 2·21</xref>, as ch1 does for § 1·3, but ch2.ptx has no xml:id for § 2·21 yet (only the chapter id). The text matches the scan. To decide: add the id to ch2's § 2·21 and then make this an xref. That is a change to ch2, outside this entry."
+  - pdf_page: 12
+    where: "Page 36 correction, 'Page 36, line 7.'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: question
+    note: "Same as the opening correction: the target in ch2 has no anchor, and there is no rule yet for page references. The text matches the scan."
+  - pdf_page: 12
+    where: "Page 87 correction, 'Page 87, line 30,'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: question
+    note: "Same as above: ch5.ptx has only its chapter id, so there is no target. The text matches the scan."
+  - pdf_page: 12
+    where: "Page 147 correction, 'Page 147, example 13.'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: question
+    note: "Same as above: ch7.ptx has only its chapter id, so the example has no target. The text matches the scan."
+  - pdf_page: 12
+    where: "Page 186 correction, 'Page 186, example 15,'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: question
+    note: "Same as above: ch9.ptx has only its chapter id, so the example has no target. The text matches the scan."
+  - pdf_page: 12
+    where: "Page 186 correction, 'Page 186, example 16.'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: question
+    note: "Same as above: ch9.ptx has only its chapter id, so the example has no target. The text matches the scan."
+  - pdf_page: 12
+    where: "Page 320 correction, 'Page 320, line 2,'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: question
+    note: "Same as above: ch15.ptx has only its chapter id, so there is no target. The text matches the scan."
+  - pdf_page: 12
+    where: "Page 370 correction, 'Page 370, line 1,'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: question
+    note: "Same as above: ch17.ptx has only its chapter id, so there is no target. The text matches the scan."
+summary: "Checked on the page image, the transcription matches the scan word for word and symbol for symbol, and I found no unreported errors. Every finding asks for xref markup on the page and section references. The target chapters do not yet have the xml:ids those xrefs would need, so the XREF comments stay. A person must decide how page references are anchored, and add the § 2·21 id in ch2. The file is unchanged."
