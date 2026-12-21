@@ -88,13 +88,13 @@
             <md>
                 <mrow>\int_{\infty}^{(0+)} \frac{(-z)^{s-1} e^{-az}}{1 - e^{-z}}\, dz,</mrow>
             </md>
-            the contour of integration being of Hankel's type (§ 12·22<!-- XREF: ch12, § 12·22 -->) and not containing
+            the contour of integration being of Hankel's type (§ <xref ref="ch12-section-hankel" text="custom">12·22</xref>) and not containing
             the points <m>\pm 2n\pi i\ (n = 1, 2, 3, \ldots)</m> which are poles of the integrand; it is
-            supposed (as in § 12·22<!-- XREF: ch12, § 12·22 -->) that <m>|\arg(-z)| \leqslant \pi</m>.
+            supposed (as in § <xref ref="ch12-section-hankel" text="custom">12·22</xref>) that <m>|\arg(-z)| \leqslant \pi</m>.
         </p>
 
         <p>
-            It is legitimate to modify the contour, precisely as in § 12·22<!-- XREF: ch12, § 12·22 -->, when<!-- Original: footnote † --><fn>If <m>\sigma \leqslant 1</m>, the integral taken along any straight line up to the origin does not converge.</fn>
+            It is legitimate to modify the contour, precisely as in § <xref ref="ch12-section-hankel" text="custom">12·22</xref>, when<!-- Original: footnote † --><fn>If <m>\sigma \leqslant 1</m>, the integral taken along any straight line up to the origin does not converge.</fn>
             <m>\sigma \geqslant 1 + \delta</m>; and we get
             <md>
                 <mrow>\int_{\infty}^{(0+)} \frac{(-z)^{s-1} e^{-az}}{1 - e^{-z}}\, dz = \left\{e^{\pi i(s-1)} - e^{-\pi i(s-1)}\right\} \int_0^{\infty} \frac{x^{s-1} e^{-ax}}{1 - e^{-x}}\, dx.</mrow>
@@ -284,7 +284,7 @@
             <md>
                 <mrow>\left|\frac{1}{2\pi i} \int_C \frac{(-z)^{s-1} e^{-az}}{1 - e^{-z}}\, dz\right| \amp \lt \frac{1}{2\pi} K \int_{-\pi}^{\pi} |\{(2N + 1)\pi\}^s e^{si\theta}|\, d\theta</mrow>
                 <mrow>\amp \lt K \{(2N + 1)\pi\}^{\sigma} e^{\pi |s|}</mrow>
-                <mrow>\amp \to 0 \text{ as } N \to \infty \text{ if } \sigma \lt 0.</mrow>
+                <mrow>\amp \to 0 \text{ as } N \to \infty \text{ if } \sigma \lt 0.</mrow><!-- The page shows a speck after "as" (OCR reads a comma); taken as a blemish. -->
             </md>
         </p>
 
@@ -303,7 +303,7 @@
 
         <p>
             If we write <m>a = 1</m> in the formula of Hurwitz given in § <xref ref="ch13-section-hurwitz-formula" text="custom">13·15</xref>, and employ
-            § 12·14<!-- XREF: ch12, § 12·14 -->, we get the remarkable result, due to Riemann, that
+            § <xref ref="ch12-section-circular-functions" text="custom">12·14</xref>, we get the remarkable result, due to Riemann, that
             <md>
                 <mrow>2^{1-s} \Gamma(s) \zeta(s) \cos\left(\frac{1}{2} s\pi\right) = \pi^s \zeta(1 - s).</mrow>
             </md>
@@ -457,7 +457,7 @@
         </p>
 
         <p>
-            Hence, by the example of § 12·32<!-- XREF: ch12, Example of § 12·32 -->, we have
+            Hence, by the <xref ref="ch12-example-binet-second" text="custom">example</xref> of § <xref ref="ch12-section-binet-second" text="custom">12·32</xref>, we have
             <md>
                 <mrow>\lim_{s \to 1} \left\{\zeta(s, a) - \frac{1}{s - 1}\right\} = -\frac{\Gamma'(a)}{\Gamma(a)}.</mrow>
             </md>
@@ -475,7 +475,7 @@
         </p>
 
         <p>
-            Hence, by § 12·32<!-- XREF: ch12, § 12·32 -->,
+            Hence, by § <xref ref="ch12-section-binet-second" text="custom">12·32</xref>,
             <md>
                 <mrow>\left\{\frac{d}{ds} \zeta(s, a)\right\}_{s=0} = \log \Gamma(a) - \frac{1}{2} \log(2\pi).</mrow>
             </md>
@@ -530,6 +530,9 @@
             <md>
                 <mrow>\left|\sum{}^{\prime} n^{-s}\right| \leqslant \sum{}^{\prime} n^{-1-\delta} \leqslant \sum_{n=p+1}^{\infty} n^{-1-\delta} \to 0 \text{ as } p \to \infty.</mrow>
             </md>
+        </p>
+
+        <p>
             <em>Therefore if <m>\sigma \geqslant 1 + \delta</m>, the product <m>\zeta(s) \prod\limits_p (1 - p^{-s})</m> converges to 1, where
             the number <m>p</m> assumes the prime values <m>2, 3, 5, \ldots</m> only.</em>
         </p>
@@ -792,7 +795,7 @@
         </p>
 
         <p>
-            Now when <m>\sigma \lt 1 - \delta</m>, we have, by § 12·33<!-- XREF: ch12, § 12·33 -->,
+            Now when <m>\sigma \lt 1 - \delta</m>, we have, by § <xref ref="ch12-section-stirling" text="custom">12·33</xref>,
             <md>
                 <mrow>\Gamma(1 - s) = O\{e^{(\frac{1}{2} - s) \log(1 - s) - (1 - s)}\}</mrow>
             </md>
@@ -872,7 +875,7 @@
         <title>The asymptotic expansion of <m>\log \Gamma(z + a)</m></title>
 
         <p>
-            From § 12·1 example 3<!-- XREF: ch12, Example 3 of § 12·1 -->, it follows that
+            From § <xref ref="ch12-section-weierstrassian-product" text="custom">12·1</xref> <xref ref="ch12-example-weierstrass-3" text="custom">example 3</xref>, it follows that
             <md>
                 <mrow>\left(1 + \frac{z}{a}\right) \prod_{n=1}^{\infty} \left\{\left(1 + \frac{z}{a + n}\right) e^{-z/n}\right\} = \frac{e^{-\gamma z} \Gamma(a)}{\Gamma(z + a)}.</mrow>
             </md>
@@ -903,7 +906,7 @@
 
         <p>
             Now consider <m>\dfrac{-1}{2\pi i} \displaystyle\int_C \dfrac{\pi z^s}{s \sin \pi s} \zeta(s, a)\, ds</m>, the contour of integration being
-            similar to that of § 12·22<!-- XREF: ch12, § 12·22 --> enclosing the points <m>s = 2, 3, 4, \ldots</m> but not the
+            similar to that of § <xref ref="ch12-section-hankel" text="custom">12·22</xref> enclosing the points <m>s = 2, 3, 4, \ldots</m> but not the
             points <m>1, 0, -1, -2, \ldots</m>; the residue of the integrand at <m>s = m\ (m \geqslant 2)</m> is
             <m>\dfrac{(-)^m}{m} z^m \zeta(m, a)</m>; and since, as <m>\sigma \to \infty</m> (where <m>s = \sigma + it</m>), <m>\zeta(s, a) = O(1)</m>, the
             integral converges if <m>|z| \lt 1</m>.
@@ -1028,7 +1031,7 @@
 
         <p>
             In the special case when <m>a = 1</m>, this reduces to the formula found
-            previously in § 12·33<!-- XREF: ch12, § 12·33 --> for a more restricted range of values of <m>\arg z</m>.
+            previously in § <xref ref="ch12-section-stirling" text="custom">12·33</xref> for a more restricted range of values of <m>\arg z</m>.
         </p>
 
         <p>
@@ -1100,7 +1103,7 @@
         <exercise xml:id="ch13-example-3">
             <statement>
                 <p>
-                    Discuss the asymptotic expansion of <m>\log G(z + a)</m>, (Chapter xii, example 48)<!-- XREF: ch12, Miscellaneous Example 48 --> by
+                    Discuss the asymptotic expansion of <m>\log G(z + a)</m>, (Chapter xii, <xref ref="ch12-example-48" text="custom">example 48</xref>) by
                     aid of the generalised Zeta-function. (Barnes.)
                 </p>
             </statement>
