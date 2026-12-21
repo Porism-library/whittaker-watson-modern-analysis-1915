@@ -2,7 +2,1368 @@
 <!-- Original: XVI. The confluent hypergeometric function -->
 <chapter xml:id="ch16" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The confluent hypergeometric function</title>
-    <p>
-        Not yet transcribed (printed pages 331-348).
-    </p>
+    <!-- page 331 (PDF 343) -->
+    <!-- The book's sections 16·1, 16·11, 16·12, ... are all sections here, numbered by PreTeXt in sequence; every reference to them is an xref carrying the printed label. -->
+
+    <!-- Original: § 16·1 -->
+    <section xml:id="ch16-section-confluence">
+        <title>The confluence of two singularities of Riemann's equation</title>
+
+        <p>
+            We have seen (§ 10·8<!-- XREF: ch10, § 10·8 -->) that the linear differential equation with two
+            regular singularities only can be integrated in terms of elementary functions;
+            while the solution of the linear differential equation with three regular
+            singularities is substantially the topic of Chapter <xref ref="ch14" text="custom">xiv</xref>. As the next type
+            in order of complexity, we shall consider a modified form of the differential
+            equation which is obtained from Riemann's equation by the confluence of
+            two of the singularities. This confluence gives an equation with an irregular
+            singularity (corresponding to the confluent singularities of Riemann's equation)
+            and a regular singularity corresponding to the third singularity of Riemann's
+            equation.
+        </p>
+
+        <p>
+            The confluent equation is obtained by making <m>c \to \infty</m> in the equation
+            defined by the scheme
+            <md>
+                <mrow>P \begin{Bmatrix} 0 \amp \infty \amp c \amp \\ \frac{1}{2} + m \amp -c \amp c - k \amp z \\ \frac{1}{2} - m \amp 0 \amp k \amp \end{Bmatrix}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The equation in question is readily found to be
+            <!-- Original: (A); the dotted leader before the label is not kept. -->
+            <md>
+                <mrow xml:id="ch16-eq-A">\frac{d^2 u}{dz^2} + \frac{du}{dz} + \left(\frac{k}{z} + \frac{\frac{1}{4} - m^2}{z^2}\right) u = 0. \tag{A}</mrow>
+            </md>
+        </p>
+
+        <p>
+            We modify this equation by writing <m>u = e^{-\frac{1}{2}z} W_{k, m}(z)</m> and obtain as the
+            equation<!-- Original: footnote * --><fn>This equation was given by Whittaker, <pubtitle>Bulletin American Math. Soc.</pubtitle> x.</fn> for <m>W_{k, m}(z)</m>
+            <!-- Original: (B); the dotted leader before the label is not kept. -->
+            <md>
+                <mrow xml:id="ch16-eq-B">\frac{d^2 W}{dz^2} + \left\{-\frac{1}{4} + \frac{k}{z} + \frac{\frac{1}{4} - m^2}{z^2}\right\} W = 0. \tag{B}</mrow>
+            </md>
+        </p>
+
+        <p>
+            The reader will verify that the singularities of this equation are at
+            <m>0</m> and <m>\infty</m>, the former being regular and the latter irregular; and when <m>2m</m>
+            <!-- page 332 (PDF 344) -->
+            is <em>not an integer</em>, two integrals of equation <xref ref="ch16-eq-B" text="custom">(B)</xref> which are regular near <m>0</m> and
+            valid for all finite values of <m>z</m> are given by the series
+            <md>
+                <mrow>M_{k, m}(z) = z^{\frac{1}{2} + m} e^{-\frac{1}{2}z} \left\{1 + \frac{\frac{1}{2} + m - k}{1\,!\,(2m + 1)} z + \frac{(\frac{1}{2} + m - k)(\frac{3}{2} + m - k)}{2\,!\,(2m + 1)(2m + 2)} z^2 + \ldots\right\},</mrow>
+                <mrow>M_{k, -m}(z) = z^{\frac{1}{2} - m} e^{-\frac{1}{2}z} \left\{1 + \frac{\frac{1}{2} - m - k}{1\,!\,(1 - 2m)} z + \frac{(\frac{1}{2} - m - k)(\frac{3}{2} - m - k)}{2\,!\,(1 - 2m)(2 - 2m)} z^2 + \ldots\right\}.</mrow>
+            </md>
+            These series obviously form a fundamental system of solutions.
+        </p>
+
+        <!-- Small type in the original -->
+        <!-- a / alpha on PDF 344: "- ay = 0, of which 1F1(a; rho; z)" zoomed at 600 dpi (p344b, p344c): both closed bowls with a stem, Latin a. -->
+        <p>
+            [Note. Series of the type in <m>\{\ \}</m> were first considered by Kummer<!-- Original: footnote * --><fn><pubtitle>Crelle</pubtitle>, xv. p. 139.</fn> and more recently
+            by Jacobsthal<!-- Original: footnote † --><fn><pubtitle>Math. Ann.</pubtitle> lvi. pp. 129<ndash/>154.</fn> and Barnes<!-- Original: footnote ‡ --><fn><pubtitle>Trans. Camb. Phil. Soc.</pubtitle> xx. pp. 253<ndash/>279.</fn>. In the notation of Kummer, modified by Barnes, they would
+            be written <m>{}_1F_1\{\frac{1}{2} \pm m - k;\ \pm 2m + 1;\ z\}</m>; the reason for discussing solutions of equation <xref ref="ch16-eq-B" text="custom">(B)</xref>
+            rather than those of the equation <m>z \dfrac{d^2 y}{dz^2} - (z - \rho) \dfrac{dy}{dz} - ay = 0</m>, of which <m>{}_1F_1(a;\ \rho;\ z)</m> is a
+            solution, is the greater appearance of symmetry in the formulae, together with a simplicity
+            in the equations giving various functions of Applied Mathematics (see § <xref ref="ch16-section-various-functions" text="custom">16·2</xref>) in terms of
+            solutions of equation <xref ref="ch16-eq-B" text="custom">(B)</xref>.]
+        </p>
+    </section>
+
+    <!-- Original: § 16·11 -->
+    <section xml:id="ch16-section-kummer-formulae">
+        <title>Kummer's formulae</title>
+
+        <p>
+            (I) We shall now shew that, if <m>2m</m> is not a negative integer, then
+            <md>
+                <mrow>z^{-\frac{1}{2} - m} M_{k, m}(z) = (-z)^{-\frac{1}{2} - m} M_{-k, m}(-z),</mrow>
+            </md>
+            that is to say,
+            <md>
+                <mrow>\amp e^{-z} \left\{1 + \frac{\frac{1}{2} + m - k}{1\,!\,(2m + 1)} z + \frac{(\frac{1}{2} + m - k)(\frac{3}{2} + m - k)}{2\,!\,(2m + 1)(2m + 2)} z^2 + \ldots\right\}</mrow>
+                <mrow>\amp \qquad = 1 - \frac{\frac{1}{2} + m + k}{1\,!\,(2m + 1)} z + \frac{(\frac{1}{2} + m + k)(\frac{3}{2} + m + k)}{2\,!\,(2m + 1)(2m + 2)} z^2 - \ldots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            For, replacing <m>e^{-z}</m> by its expansion in powers of <m>z</m>, the coefficient of <m>z^n</m> in
+            the product of absolutely convergent series on the left is
+            <md>
+                <mrow>\frac{(-)^n}{n\,!} F\left(\frac{1}{2} + m - k,\, -n;\ 2m + 1;\ 1\right) = \frac{(-)^n}{n\,!} \frac{\Gamma(2m + 1) \Gamma(m + \frac{1}{2} + k + n)}{\Gamma(m + \frac{1}{2} + k) \Gamma(2m + 1 + n)},</mrow>
+            </md>
+            by § 14·11<!-- XREF: ch14, § 14·11 -->, and this is the coefficient of <m>z^n</m> on the right<!-- Original: footnote § --><fn>The result is still true when <m>m + \frac{1}{2} + k</m> is a negative integer, by a slight modification of the
+            analysis of § 14·11<!-- XREF: ch14, § 14·11 -->.</fn>; we have thus
+            obtained the required result.
+        </p>
+
+        <p>
+            This will be called <em>Kummer's first formula</em>.
+        </p>
+
+        <p>
+            (II) The equation
+            <md>
+                <mrow>M_{0, m}(z) = z^{\frac{1}{2} + m} \left\{1 + \sum_{p=1}^{\infty} \frac{z^{2p}}{2^{4p} \,.\, p\,!\,(m + 1)(m + 2) \ldots (m + p)}\right\},</mrow>
+            </md>
+            valid when <m>2m</m> is not a negative integer, will be called <em>Kummer's second
+            formula</em>.
+        </p>
+
+        <!-- page 333 (PDF 345) -->
+        <!-- a / alpha on PDF 345: Kummer's relation "F(2a, 2beta; a + beta + 1/2; x)" zoomed at 900 dpi (p345d): closed bowls with an upright stem and foot, Latin a, beside a Greek beta. Relation signs (p345b, p345c): the slanted \leqslant. -->
+        <p>
+            To prove it we observe that the coefficient of <m>z^{n + m + \frac{1}{2}}</m> in the product
+            <md>
+                <mrow>z^{m + \frac{1}{2}} e^{-\frac{1}{2}z} {}_1F_1(m + \tfrac{1}{2};\ 2m + 1;\ z),</mrow>
+            </md>
+            of which the second and third factors possess absolutely convergent expansions, is (§ 3·73<!-- XREF: ch3, § 3·73 -->)
+            <!-- "(n - m + 1/2)" in the numerators is as printed (zoom p345e). -->
+            <md>
+                <mrow>\amp \frac{(\frac{1}{2} + m)(\frac{3}{2} + m) \ldots (n - m + \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} F(-n,\, -2m - n;\ -n + \tfrac{1}{2} - m;\ \tfrac{1}{2})</mrow>
+                <mrow>\amp \qquad = \frac{(\frac{1}{2} + m)(\frac{3}{2} + m) \ldots (n - m + \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} F(-\tfrac{1}{2}n,\, -m - \tfrac{1}{2}n;\ -n + \tfrac{1}{2} - m;\ 1),</mrow>
+            </md>
+            by Kummer's relation<!-- Original: footnote * --><fn>See Chapter <xref ref="ch14" text="custom">xiv</xref>, examples 12 and 13, p. 292<!-- XREF: page 292 (PDF 304), ch14 Miscellaneous Examples 12 and 13 -->.</fn>
+            <md>
+                <mrow>F(2a,\, 2\beta;\ a + \beta + \tfrac{1}{2};\ x) = F\{a,\, \beta;\ a + \beta + \tfrac{1}{2};\ 4x(1 - x)\},</mrow>
+            </md>
+            valid when <m>0 \leqslant x \leqslant \frac{1}{2}</m>; and so the coefficient of <m>z^{n + m + \frac{1}{2}}</m> (by § 14·11<!-- XREF: ch14, § 14·11 -->) is
+            <md>
+                <mrow>\amp \frac{(\frac{1}{2} + m)(\frac{3}{2} + m) \ldots (n - m + \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} \frac{\Gamma(-n + \frac{1}{2} - m) \Gamma(\frac{1}{2})}{\Gamma(\frac{1}{2} - m - \frac{1}{2}n) \Gamma(\frac{1}{2} - \frac{1}{2}n)}</mrow>
+                <mrow>\amp \qquad = \frac{\Gamma(\frac{1}{2} - m) \Gamma(\frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n) \Gamma(\frac{1}{2} - m - \frac{1}{2}n) \Gamma(\frac{1}{2} - \frac{1}{2}n)},</mrow>
+            </md>
+            and when <m>n</m> is odd this vanishes; for even values of <m>n</m> <m>(= 2p)</m> it is
+            <md>
+                <mrow>\amp \frac{\Gamma(\frac{1}{2} - m)(-\frac{1}{2})(-\frac{3}{2}) \ldots (\frac{1}{2} - p)}{2p\,!\,2^{2p} (m + \frac{1}{2})(m + \frac{3}{2}) \ldots (m + p - \frac{1}{2})(m + 1)(m + 2) \ldots (m + p) \Gamma(\frac{1}{2} - m - p)}</mrow>
+                <mrow>\amp \qquad = \frac{1 \,.\, 3 \ldots (2p - 1)}{2p\,!\,2^{3p} (m + 1)(m + 2) \ldots (m + p)} = \frac{1}{2^{4p} \,.\, p\,!\,(m + 1)(m + 2) \ldots (m + p)}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 16·12 -->
+    <section xml:id="ch16-section-definition-w">
+        <title>Definition of the function <m>W_{k, m}(z)</m></title>
+
+        <p>
+            <!-- The footnote mark † is printed on the heading ("Definition†"); the note is hung on the first word of the section. -->
+            The<!-- Original: footnote † (on the heading) --><fn xml:id="ch16-fn-whittaker-definition">The function <m>W_{k, m}(z)</m> was defined by means of an integral in this manner by Whittaker,
+            <foreign>loc. cit.</foreign>, p. 125.</fn> solutions <m>M_{k, \pm m}(z)</m> of equation <xref ref="ch16-eq-B" text="custom">(B)</xref> of § <xref ref="ch16-section-confluence" text="custom">16·1</xref> are not, however, the
+            most convenient to take as the standard solutions, on account of the
+            disappearance of one of them when <m>2m</m> is an integer.
+        </p>
+
+        <p>
+            The integral obtained by confluence from that of § 14·6<!-- XREF: ch14, § 14·6 -->, when multiplied
+            by a constant multiple of <m>e^{\frac{1}{2}z}</m>, is<!-- Original: footnote ‡ --><fn>A suitable contour has been chosen and the variable <m>t</m> of § 14·6<!-- XREF: ch14, § 14·6 --> replaced by <m>-t</m>.</fn>
+            <!-- The lower limit of the integral is worn on the page and looks like an italic x (zoom p345h); read as infinity, as in the same integral on PDF 346. -->
+            <md>
+                <mrow>\amp W_{k, m}(z)</mrow>
+                <mrow>\amp \quad = -\frac{1}{2\pi i} \Gamma\left(k + \frac{1}{2} - m\right) e^{-\frac{1}{2}z} z^k \int_{\infty}^{(0+)} (-t)^{-k - \frac{1}{2} + m} \left(1 + \frac{t}{z}\right)^{k - \frac{1}{2} + m} e^{-t} \, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            It is supposed that <m>\arg z</m> has its principal value and that the contour is so
+            chosen that the point <m>t = -z</m> is outside it. The integrand is rendered one-valued
+            by taking <m>|\arg(-t)| \leqslant \pi</m> and taking that value of <m>\arg(1 + t/z)</m> which
+            tends to zero as <m>t \to 0</m> by a path lying inside the contour.
+        </p>
+
+        <p>
+            Under these circumstances it follows from § 5·32<!-- XREF: ch5, § 5·32 --> that the integral is an
+            analytic function of <m>z</m>. To shew that it satisfies equation <xref ref="ch16-eq-B" text="custom">(B)</xref>, write
+            <md>
+                <mrow>v = \int_{\infty}^{(0+)} (-t)^{-k - \frac{1}{2} + m} (1 + t/z)^{k - \frac{1}{2} + m} e^{-t} \, dt;</mrow>
+            </md>
+            <!-- page 334 (PDF 346) -->
+            and we have without difficulty<!-- Original: footnote * --><fn>The differentiations under the sign of integration are legitimate by § 4·44<!-- XREF: ch4, § 4·44 --> corollary.</fn>
+            <md>
+                <mrow>\amp \frac{d^2 v}{dz^2} + \left(\frac{2k}{z} - 1\right) \frac{dv}{dz} + \frac{\frac{1}{4} - m^2 + k(k - 1)}{z^2} v</mrow>
+                <mrow>\amp \qquad = -\frac{(k - \frac{1}{2} + m)}{z^2} \int_{\infty}^{(0+)} \frac{d}{dt} \left\{t^{-k + \frac{1}{2} + m} \left(1 + \frac{t}{z}\right)^{k - \frac{3}{2} + m} e^{-t}\right\} dt</mrow>
+                <mrow>\amp \qquad = 0,</mrow>
+            </md>
+            since the expression in <m>\{\ \}</m> tends to zero as <m>t \to +\infty</m>; and this is the condition
+            that <m>e^{-\frac{1}{2}z} z^k v</m> should satisfy <xref ref="ch16-eq-B" text="custom">(B)</xref>.
+        </p>
+
+        <p>
+            Accordingly the function <m>W_{k, m}(z)</m> defined by the integral
+            <md>
+                <mrow>-\frac{1}{2\pi i} \Gamma\left(k + \frac{1}{2} - m\right) e^{-\frac{1}{2}z} z^k \int_{\infty}^{(0+)} (-t)^{-k - \frac{1}{2} + m} \left(1 + \frac{t}{z}\right)^{k - \frac{1}{2} + m} e^{-t} \, dt</mrow>
+            </md>
+            is a solution of the differential equation <xref ref="ch16-eq-B" text="custom">(B)</xref>.
+        </p>
+
+        <!-- Relation signs on PDF 346: "R(k - 1/2 - m) <= 0" zoomed at 600 dpi (p346a): the slanted \leqslant. -->
+        <p>
+            The formula for <m>W_{k, m}(z)</m> becomes nugatory when <m>k - \frac{1}{2} - m</m> is a negative
+            integer. To overcome this difficulty, we observe that <em>whenever</em>
+            <md>
+                <mrow>R\left(k - \frac{1}{2} - m\right) \leqslant 0</mrow>
+            </md>
+            <em>and <m>k - \frac{1}{2} - m</m> is not an integer</em>, we may transform the contour integral into
+            an infinite integral, after the manner of § 12·22<!-- XREF: ch12, § 12·22 -->; and so, when
+            <md>
+                <mrow>R\left(k - \frac{1}{2} - m\right) \leqslant 0,</mrow>
+            </md>
+            <md>
+                <mrow>W_{k, m}(z) = \frac{e^{-\frac{1}{2}z} z^k}{\Gamma(\frac{1}{2} - k + m)} \int_0^{\infty} t^{-k - \frac{1}{2} + m} \left(1 + \frac{t}{z}\right)^{k - \frac{1}{2} + m} e^{-t} \, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This formula suffices to define <m>W_{k, m}(z)</m> in the critical cases when
+            <m>m + \frac{1}{2} - k</m> is a positive integer, and so <m>W_{k, m}(z)</m> is defined for all values of
+            <m>k</m> and <m>m</m> and all values of <m>z</m> except negative real values<!-- Original: footnote † --><fn>When <m>z</m> is real and negative, <m>W_{k, m}(z)</m> may be defined to be either <m>W_{k, m}(z + 0i)</m> or
+            <m>W_{k, m}(z - 0i)</m>, whichever is more convenient.</fn>.
+        </p>
+
+        <!-- Small type in the original -->
+        <!-- a / alpha on PDF 346: "(a + b/z + c/z^2)" and "where a, b, c" zoomed at 900 dpi (p346d, p346e): closed bowl with stem, Latin a. -->
+        <!-- Original: unnumbered Example (of § 16·12) -->
+        <example xml:id="ch16-example-definition-w">
+            <p>
+                Solve the equation
+                <md>
+                    <mrow>\frac{d^2 u}{dz^2} + \left(a + \frac{b}{z} + \frac{c}{z^2}\right) u = 0</mrow>
+                </md>
+                in terms of functions of the type <m>W_{k, m}(z)</m>, where <m>a</m>, <m>b</m>, <m>c</m> are any constants.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 16·2 -->
+    <section xml:id="ch16-section-various-functions">
+        <title>Expression of various functions by functions of the type <m>W_{k, m}(z)</m></title>
+
+        <p>
+            It has been shewn<!-- Original: footnote ‡ --><fn>Whittaker, <pubtitle>Bulletin American Math. Soc.</pubtitle> x.; this paper contains a more complete account
+            than is given here.</fn> that various functions employed in Applied Mathematics
+            are expressible by means of the function <m>W_{k, m}(z)</m>; the following are a
+            few examples:
+        </p>
+
+        <!-- page 335 (PDF 347) -->
+        <p>
+            (I) <em>The Error function</em><!-- Original: footnote * --><fn>This name is also applied to the function
+            <!-- The formula is displayed in the original; PreTeXt allows no md in a fn, so it is set inline. "pi^(1/2)" as printed (zoom p347f). -->
+            <m>\displaystyle\operatorname{Erf}(x) = \int_0^x e^{-t^2} \, dt = \pi^{\frac{1}{2}} - \operatorname{Erfc}(x)</m>.</fn> which occurs in connexion with the theories of
+            Probability, Errors of Observation, Refraction and Conduction of Heat is
+            defined by the equation
+            <md>
+                <mrow>\operatorname{Erfc}(x) = \int_x^{\infty} e^{-t^2} \, dt,</mrow>
+            </md>
+            where <m>x</m> is real.
+        </p>
+
+        <p>
+            Writing <m>t = x^2(w^2 - 1)</m> and then <m>w = s/x</m> in the integral for <m>W_{-\frac{1}{4}, \frac{1}{4}}(x^2)</m>,
+            we get
+            <!-- The bracket (1 + t/x^2) in the first line is printed with no exponent, and a space stands before x^(1/2) (zoom p347d); both as printed. -->
+            <md>
+                <mrow>W_{-\frac{1}{4}, \frac{1}{4}}(x^2) \amp = x^{\frac{1}{2}} e^{-\frac{1}{2}x^2} \int_0^{\infty} \left(1 + \frac{t}{x^2}\right) e^{-t} \, dt</mrow>
+                <mrow>\amp = 2x^{\frac{3}{2}} e^{-\frac{1}{2}x^2} \int_1^{\infty} e^{x^2(1 - w^2)} \, dw</mrow>
+                <mrow>\amp = 2x^{\frac{1}{2}} e^{\frac{1}{2}x^2} \int_x^{\infty} e^{-s^2} \, ds,</mrow>
+            </md>
+            and so the error function is given by the formula
+            <md>
+                <mrow>\operatorname{Erfc}(x) = \frac{1}{2} x^{-\frac{1}{2}} e^{-\frac{1}{2}x^2} W_{-\frac{1}{4}, \frac{1}{4}}(x^2).</mrow>
+            </md>
+        </p>
+
+        <!-- a / alpha on PDF 347: the lower limit of "int_a^b e^(-t^2 - x^2/t^2) dt" zoomed at 900 dpi (p347c): closed bowl with stem, Latin a. -->
+        <p>
+            Other integrals which occur in connexion with the theory of conduction
+            of heat, e.g. <m>\displaystyle\int_a^b e^{-t^2 - x^2/t^2} \, dt</m>, can be expressed in terms of error functions, and
+            so in terms of <m>W_{k, m}</m> functions.
+        </p>
+
+        <!-- Small type in the original -->
+        <!-- Original: unnumbered Example (of § 16·2) -->
+        <example xml:id="ch16-example-error-function">
+            <p>
+                Shew that the formula for the error function is true for complex values of <m>x</m>.
+            </p>
+        </example>
+
+        <p>
+            (II) <em>The Incomplete Gamma function</em>, studied by Legendre and others<!-- Original: footnote † --><fn>Legendre, <pubtitle>Exercices</pubtitle>, i. p. 239; Hočevar, <pubtitle>Zeitschrift für Math.</pubtitle> xxi. p. 449; Schlömilch,
+            <pubtitle>Zeitschrift für Math.</pubtitle> xvi. p. 261; Prym, <pubtitle>Crelle</pubtitle>, lxxxii. p. 165.</fn>
+            is defined by the equation
+            <md>
+                <mrow>\gamma(n, x) = \int_0^x t^{n-1} e^{-t} \, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            By writing <m>t = s - x</m> in the integral for <m>W_{\frac{1}{2}(n - 1), \frac{1}{2}n}(x)</m>, the reader will
+            verify that
+            <md>
+                <mrow>\gamma(n, x) = \Gamma(n) - x^{\frac{1}{2}(n - 1)} e^{-\frac{1}{2}x} W_{\frac{1}{2}(n - 1), \frac{1}{2}n}(x).</mrow>
+            </md>
+        </p>
+
+        <!-- The sign in "|arg{-log z}| < pi" zoomed at 600 dpi (p347b): a plain <. -->
+        <p>
+            (III) <em>The Logarithmic-integral function</em>, which has been discussed by
+            Euler and others<!-- Original: footnote ‡ --><fn>Euler, <pubtitle>Inst. Calc. Int.</pubtitle> i.; Soldner, <pubtitle>Monatliche Correspondenz</pubtitle>, von Zach (1811), p. 182;
+            <pubtitle>Briefwechsel zwischen Gauss und Bessel</pubtitle> (1880), pp. 114<ndash/>120; Bessel, <pubtitle>Königsberger Archiv</pubtitle>, 1812;
+            Laguerre, <pubtitle>Bulletin de la Soc. Math. de France</pubtitle>, vii. (1879); Stieltjes, <pubtitle>Ann. de l'Éc. Norm. Sup.</pubtitle>
+            sér. 3, t. iii. The logarithmic-integral function is of considerable importance in the higher
+            parts of the Theory of Prime Numbers. See Landau, <pubtitle>Primzahlen</pubtitle>, p. 11.</fn>, is defined, when <m>|\arg\{-\log z\}| \lt \pi</m>, by the equation
+            <md>
+                <mrow>\operatorname{li}(z) = \int_0^z \frac{dt}{\log t}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 336 (PDF 348) -->
+        <p>
+            On writing <m>s - \log z = u</m> and then <m>u = -\log t</m> in the integral for
+            <md>
+                <mrow>W_{-\frac{1}{2}, 0}(-\log z),</mrow>
+            </md>
+            it may be verified that
+            <md>
+                <mrow>\operatorname{li}(z) = -(-\log z)^{-\frac{1}{2}} z^{\frac{1}{2}} W_{-\frac{1}{2}, 0}(-\log z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            It will appear later that Weber's Parabolic Cylinder functions (§ <xref ref="ch16-section-parabolic-cylinder" text="custom">16·5</xref>) and
+            Bessel's Circular Cylinder functions (Chapter <xref ref="ch17" text="custom">xvii</xref>) are particular cases of the
+            <m>W_{k, m}</m> function. Other functions of like nature are given in the <xref ref="ch16-examples" text="custom">Miscellaneous
+            Examples</xref> at the end of this chapter.
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            [Note. The error function has been tabulated by Encke, <pubtitle>Berliner ast. Jahrbuch</pubtitle>, 1834,
+            and Burgess, <pubtitle>Trans. Roy. Soc. Edin.</pubtitle> xxxix. The logarithmic-integral function has been
+            tabulated by Bessel and by Soldner. Jahnke und Emde, <pubtitle>Funktiontafeln</pubtitle> (Leipzig, 1909),
+            and Glaisher, <pubtitle>Factor Tables</pubtitle>, should also be consulted.]
+        </p>
+    </section>
+
+    <!-- Original: § 16·3 -->
+    <section xml:id="ch16-section-asymptotic-expansion">
+        <title>The asymptotic expansion of <m>W_{k, m}(z)</m>, when <m>|z|</m> is large</title>
+
+        <!-- The sign in "|arg z| < pi" zoomed at 600 dpi (p348d): a plain <. -->
+        <p>
+            From the contour integral by which <m>W_{k, m}(z)</m> was defined, it is possible
+            to obtain an asymptotic expansion for <m>W_{k, m}(z)</m> valid when <m>|\arg z| \lt \pi</m>.
+        </p>
+
+        <p>
+            For this purpose, we employ the result given in Chap. v, example 6<!-- XREF: ch5, Miscellaneous Examples, example 6 -->, that
+            <md>
+                <mrow>\left(1 + \frac{t}{z}\right)^{\lambda} = 1 + \frac{\lambda}{1} \frac{t}{z} + \ldots + \frac{\lambda(\lambda - 1) \ldots (\lambda - n + 1)}{n\,!} \frac{t^n}{z^n} + R_n(t, z),</mrow>
+            </md>
+            where
+            <md>
+                <mrow>R_n(t, z) = \frac{\lambda(\lambda - 1) \ldots (\lambda - n)}{n\,!} \left(1 + \frac{t}{z}\right)^{\lambda} \int_0^{t/z} u^n (1 + u)^{-\lambda - 1} \, du.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Substituting this in the formula of § <xref ref="ch16-section-definition-w" text="custom">16·12</xref>, and integrating term-by-term,
+            it follows from the result of § 12·22<!-- XREF: ch12, § 12·22 --> that
+            <md>
+                <mrow>W_{k, m}(z) = e^{-\frac{1}{2}z} z^k \amp \left\{1 + \frac{m^2 - (k - \frac{1}{2})^2}{1\,!\,z} + \frac{\{m^2 - (k - \frac{1}{2})^2\}\{m^2 - (k - \frac{3}{2})^2\}}{2\,!\,z^2} + \ldots\right.</mrow>
+                <mrow>\amp \quad + \frac{\{m^2 - (k - \frac{1}{2})^2\}\{m^2 - (k - \frac{3}{2})^2\} \ldots \{m^2 - (k - n + \frac{1}{2})^2\}}{n\,!\,z^n}</mrow>
+                <mrow>\amp \quad \left. + \frac{1}{\Gamma(-k + \frac{1}{2} + m)} \int_0^{\infty} t^{-k - \frac{1}{2} + m} R_n(t, z) e^{-t} \, dt\right\}</mrow>
+            </md>
+            provided that <m>n</m> be taken so large that <m>R\left(n - k - \frac{1}{2} + m\right) \gt 0</m>.
+        </p>
+
+        <!-- Relation signs on PDF 348 zoomed at 600 dpi (p348a, p348b, p348c): slanted \leqslant and \geqslant throughout. alpha here is the Greek letter (open bowl, crossed tails), beside Latin letters in the same lines. -->
+        <!-- The modulus bars in "|arg z| <= pi - alpha", "|z| > 1" and round (1 + t/z) are broken or faint on the page; on the second line of the inequalities no bars are visible round (1 + t/z) (zoom p348b). They are supplied, as the first line and the sense require. -->
+        <p>
+            Now if <m>|\arg z| \leqslant \pi - \alpha</m> and <m>|z| \gt 1</m>, then
+            <md>
+                <mrow>\left.\begin{array}{ll} 1 \leqslant |(1 + t/z)| \leqslant 1 + t \amp \qquad R(z) \geqslant 0 \\ |(1 + t/z)| \geqslant \sin\alpha \amp \qquad R(z) \leqslant 0 \end{array}\right\},</mrow>
+            </md>
+            and so<!-- Original: footnote * --><fn>It is supposed that <m>\lambda</m> is real; the inequality has to be slightly modified for complex values
+            of <m>\lambda</m>.</fn>
+            <md>
+                <mrow>|R_n(t, z)| \leqslant \left|\frac{\lambda(\lambda - 1) \ldots (\lambda - n)}{n\,!}\right| (1 + t)^{|\lambda|} (\operatorname{cosec} \alpha)^{|\lambda|} \int_0^{|(t/z)|} u^n (1 + u)^{|\lambda|} \, du.</mrow>
+            </md>
+        </p>
+
+        <!-- page 337 (PDF 349) -->
+        <!-- Relation signs on PDF 349 zoomed (p349a, p349b, p349c): plain < in the bound for |R_n| and in "|arg z| < 3/2 pi"; the slanted \leqslant in "|arg z| <= pi - alpha < pi". alpha is the Greek letter, as on PDF 348. -->
+        <p>
+            Therefore
+            <md>
+                <mrow>\amp |R_n(t, z)|</mrow>
+                <mrow>\amp \quad \lt \left|\frac{\lambda(\lambda - 1) \ldots (\lambda - n)}{n\,!}\right| (1 + t)^{|\lambda|} (\operatorname{cosec} \alpha)^{|\lambda|} |(t/z)|^{n+1} (1 + t)^{|\lambda|} (n + 1)^{-1},</mrow>
+            </md>
+            since
+            <md>
+                <mrow>1 + u \lt 1 + t.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore, when <m>|z| \gt 1</m>,
+            <md>
+                <mrow>\amp \left|\frac{1}{\Gamma(-k + \frac{1}{2} + m)} \int_0^{\infty} t^{-k - \frac{1}{2} + m} R_n(t, z) e^{-t} \, dt\right|</mrow>
+                <mrow>\amp \qquad = O\left\{\int_0^{\infty} t^{-k + \frac{1}{2} + m + n} (1 + t)^{2|\lambda|} |z|^{-n-1} e^{-t} \, dt\right\}</mrow>
+                <mrow>\amp \qquad = O(z^{-n-1}),</mrow>
+            </md>
+            since the integral converges. The constant implied in the symbol <m>O</m> is
+            independent of <m>\arg z</m>, but depends on <m>\alpha</m>, and tends to infinity as <m>\alpha \to 0</m>.
+        </p>
+
+        <p>
+            <em>That is to say, the asymptotic expansion of <m>W_{k, m}(z)</m> is given by the formula</em>
+            <md>
+                <mrow>W_{k, m}(z) \sim e^{-\frac{1}{2}z} z^k \left\{1 + \sum_{n=1}^{\infty} \frac{\{m^2 - (k - \frac{1}{2})^2\}\{m^2 - (k - \frac{3}{2})^2\} \ldots \{m^2 - (k - n + \frac{1}{2})^2\}}{n\,!\,z^n}\right\}</mrow>
+            </md>
+            <em>for large values of <m>|z|</m>, when <m>|\arg z| \leqslant \pi - \alpha \lt \pi</m>.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 16·31 -->
+    <section xml:id="ch16-section-second-solution-w">
+        <title>The second solution of the equation for <m>W_{k, m}(z)</m></title>
+
+        <p>
+            The differential equation <xref ref="ch16-eq-B" text="custom">(B)</xref> of § <xref ref="ch16-section-confluence" text="custom">16·1</xref> satisfied by <m>W_{k, m}(z)</m> is unaltered if
+            the signs of <m>z</m> and <m>k</m> are changed throughout.
+        </p>
+
+        <p>
+            Hence, if <m>|\arg(-z)| \lt \pi</m>, <m>W_{-k, m}(-z)</m> is a solution of the equation.
+        </p>
+
+        <p>
+            Since, when <m>|\arg z| \lt \pi</m>,
+            <md>
+                <mrow>W_{k, m}(z) = e^{-\frac{1}{2}z} z^k \{1 + O(z^{-1})\},</mrow>
+            </md>
+            whereas, when <m>|\arg(-z)| \lt \pi</m>,
+            <md>
+                <mrow>W_{-k, m}(-z) = e^{\frac{1}{2}z} (-z)^{-k} \{1 + O(z^{-1})\},</mrow>
+            </md>
+            the ratio <m>W_{k, m}(z) / W_{-k, m}(-z)</m> cannot be a constant, and so <m>W_{k, m}(z)</m> and
+            <m>W_{-k, m}(-z)</m> form a fundamental system of solutions of the differential
+            equation.
+        </p>
+    </section>
+
+    <!-- Original: § 16·4 -->
+    <section xml:id="ch16-section-barnes-integrals">
+        <title>Contour integrals of Barnes' type for <m>W_{k, m}(z)</m></title>
+
+        <p>
+            Consider now
+            <!-- Original: (C); the dotted leader before the label is not kept. -->
+            <md>
+                <mrow xml:id="ch16-eq-C">I = \frac{e^{-\frac{1}{2}z} z^k}{2\pi i} \int_{-\infty i}^{\infty i} \frac{\Gamma(s) \Gamma(-s - k - m + \frac{1}{2}) \Gamma(-s - k + m + \frac{1}{2})}{\Gamma(-k - m + \frac{1}{2}) \Gamma(-k + m + \frac{1}{2})} z^s \, ds, \tag{C}</mrow>
+            </md>
+            where <m>|\arg z| \lt \frac{3}{2} \pi</m>, and neither of the numbers <m>k \pm m + \frac{1}{2}</m> is a positive integer
+            <!-- page 338 (PDF 350) -->
+            or zero<!-- Original: footnote * --><fn>In these cases the series of § <xref ref="ch16-section-asymptotic-expansion" text="custom">16·3</xref> terminates and <m>W_{k, m}(z)</m> is a combination of elementary
+            functions.</fn>; the contour has loops if necessary so that the poles of <m>\Gamma(s)</m> and
+            those of <m>\Gamma\left(-s - k - m + \frac{1}{2}\right) \Gamma\left(-s - k + m + \frac{1}{2}\right)</m> are on opposite sides of it.
+        </p>
+
+        <!-- Relation signs on PDF 350 zoomed (p350a, p350b): the slanted \leqslant in "|arg z| <= 3/2 pi - alpha"; alpha Greek; xi has three stacked curls. -->
+        <p>
+            It is easily verified, by § 13·6<!-- XREF: ch13, § 13·6 -->, that, as <m>s \to \infty</m> on the contour,
+            <md>
+                <mrow>\Gamma(s) \Gamma\left(-s - k - m + \frac{1}{2}\right) \Gamma\left(-s - k + m + \frac{1}{2}\right) = O(e^{-\frac{3}{2}\pi |s|} |s|^{-2k - \frac{1}{2}}),</mrow>
+            </md>
+            and so the integral represents a function of <m>z</m> which is analytic at all points<!-- Original: footnote † --><fn>The integral is rendered one-valued when <m>R(z) \lt 0</m> by specifying <m>\arg z</m>.</fn>
+            in the domain <m>|\arg z| \leqslant \frac{3}{2} \pi - \alpha \lt \frac{3}{2} \pi</m>.
+        </p>
+
+        <p>
+            Now choose <m>N</m> so that the poles of <m>\Gamma\left(-s - k - m + \frac{1}{2}\right) \Gamma\left(-s - k + m + \frac{1}{2}\right)</m>
+            are on the right of the line <m>R(s) = -N - \frac{1}{2}</m>; and consider the integral taken
+            round the rectangle whose corners are <m>\pm \xi i</m>, <m>-N - \frac{1}{2} \pm \xi i</m>, where <m>\xi</m> is positive<!-- Original: footnote ‡ --><fn>The line joining <m>\pm \xi i</m> may have loops to avoid poles of the integrand as explained above.</fn>
+            and large.
+        </p>
+
+        <p>
+            The reader will verify that, when <m>|\arg z| \leqslant \frac{3}{2} \pi - \alpha</m>, the integrals
+            <md>
+                <mrow>\int_{-\xi i}^{-N - \frac{1}{2} - \xi i}, \qquad \int_{\xi i}^{-N - \frac{1}{2} + \xi i}</mrow>
+            </md>
+            tend to zero as <m>\xi \to \infty</m>; and so, by Cauchy's theorem,
+            <md>
+                <mrow>\amp \frac{e^{-\frac{1}{2}z} z^k}{2\pi i} \int_{-\infty i}^{\infty i} \frac{\Gamma(s) \Gamma(-s - k - m + \frac{1}{2}) \Gamma(-s - k + m + \frac{1}{2})}{\Gamma(-k - m + \frac{1}{2}) \Gamma(-k + m + \frac{1}{2})} z^s \, ds</mrow>
+                <mrow>\amp \quad = e^{-\frac{1}{2}z} z^k \left\{\sum_{n=0}^{N} R_n \right.</mrow>
+                <mrow>\amp \qquad \left. + \frac{1}{2\pi i} \int_{-N - \frac{1}{2} - \infty i}^{-N - \frac{1}{2} + \infty i} \frac{\Gamma(s) \Gamma(-s - k - m + \frac{1}{2}) \Gamma(-s - k + m + \frac{1}{2})}{\Gamma(-k - m + \frac{1}{2}) \Gamma(-k + m + \frac{1}{2})} z^s \, ds\right\},</mrow>
+            </md>
+            where <m>R_n</m> is the residue of the integrand at <m>s = -n</m>.
+        </p>
+
+        <p>
+            Write <m>s = -N - \frac{1}{2} + it</m>, and the modulus of the last integrand is
+            <md>
+                <mrow>|z|^{-N - \frac{1}{2}} O\{e^{-\alpha |t|} |t|^{N - 2k}\},</mrow>
+            </md>
+            where the constant implied in the symbol <m>O</m> is independent of <m>z</m>.
+        </p>
+
+        <!-- The integral after "Since" is printed with an upper limit only. -->
+        <p>
+            Since <m>\displaystyle\int^{\pm\infty} e^{-\alpha |t|} |t|^{N - 2k} \, dt</m> converges, we find that
+            <md>
+                <mrow>I = e^{-\frac{1}{2}z} z^k \left\{\sum_{n=0}^{N} R_n + O(|z|^{-N - \frac{1}{2}})\right\}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 339 (PDF 351) -->
+        <p>
+            But, on calculating the residue <m>R_n</m>, we get
+            <md>
+                <mrow>R_n \amp = \frac{\Gamma(n - k - m + \frac{1}{2}) \Gamma(n - k + m + \frac{1}{2})}{n\,!\,\Gamma(-k - m + \frac{1}{2}) \Gamma(-k + m + \frac{1}{2})} (-)^n z^{-n}</mrow>
+                <mrow>\amp = \frac{\{m^2 - (k - \frac{1}{2})^2\}\{m^2 - (k - \frac{3}{2})^2\} \ldots \{m^2 - (k - n + \frac{1}{2})^2\}}{n\,!\,z^n},</mrow>
+            </md>
+            and so <em><m>I</m> has the same asymptotic expansion as <m>W_{k, m}(z)</m></em>.
+        </p>
+
+        <p>
+            Further <m>I</m> satisfies the differential equation for <m>W_{k, m}(z)</m>; for, on
+            substituting <m>\displaystyle\int_{-\infty i}^{\infty i} \Gamma(s) \Gamma\left(-s - k - m + \frac{1}{2}\right) \Gamma\left(-s - k + m + \frac{1}{2}\right) z^s \, ds</m> for <m>v</m> in
+            the expression (given in § <xref ref="ch16-section-definition-w" text="custom">16·12</xref>)
+            <md>
+                <mrow>z^2 \frac{d^2 v}{dz^2} + 2kz \frac{dv}{dz} + \left(k - m - \frac{1}{2}\right) \left(k + m - \frac{1}{2}\right) v - z^2 \frac{dv}{dz},</mrow>
+            </md>
+            we get
+            <md>
+                <mrow>\amp \int_{-\infty i}^{\infty i} \Gamma(s) \Gamma\left(-s - k - m + \frac{3}{2}\right) \Gamma\left(-s - k + m + \frac{3}{2}\right) z^s \, ds</mrow>
+                <mrow>\amp \quad - \int_{-\infty i}^{\infty i} \Gamma(s + 1) \Gamma\left(-s - k - m + \frac{1}{2}\right) \Gamma\left(-s - k + m + \frac{1}{2}\right) z^{s+1} \, ds</mrow>
+                <mrow>\amp \qquad = \left(\int_{-\infty i}^{\infty i} - \int_{1 - \infty i}^{1 + \infty i}\right) \Gamma(s) \Gamma\left(-s - k - m + \frac{3}{2}\right) \Gamma\left(-s - k + m + \frac{3}{2}\right) z^s \, ds.</mrow>
+            </md>
+        </p>
+
+        <!-- Relation signs on PDF 351 (zoom p351a and the close-up): plain < in "|arg z| < pi"; the slanted \leqslant in "pi <= |arg z| < 3/2 pi". -->
+        <p>
+            Since there are no poles of the last integrand between the contours, and
+            since the integrand tends to zero as <m>|s| \to \infty</m>, <m>s</m> being between the contours,
+            the expression under consideration vanishes, by Cauchy's theorem; and so
+            <m>I</m> satisfies the equation for <m>W_{k, m}(z)</m>.
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>I = AW_{k, m}(z) + BW_{-k, m}(-z),</mrow>
+            </md>
+            where <m>A</m> and <m>B</m> are constants. Making <m>|z| \to \infty</m> when <m>R(z) \gt 0</m> we see, from
+            the asymptotic expansions obtained for <m>I</m> and <m>W_{\pm k, m}(\pm z)</m>, that
+            <md>
+                <mrow>A = 1, \quad B = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Accordingly, by the theory of analytic continuation, the equality
+            <md>
+                <mrow>I = W_{k, m}(z)</mrow>
+            </md>
+            persists for all values of <m>z</m> such that <m>|\arg z| \lt \pi</m>; and, for values<!-- Original: footnote * --><fn>It would have been possible, by modifying the path of integration in § <xref ref="ch16-section-asymptotic-expansion" text="custom">16·3</xref>, to have shewn
+            that that integral could be made to define an analytic function when <m>|\arg z| \lt \frac{3}{2}\pi</m>. But the
+            reader will see that it is unnecessary to do so, as Barnes' integral affords a simpler definition
+            of the function.</fn> of <m>\arg z</m>
+            such that <m>\pi \leqslant |\arg z| \lt \frac{3}{2} \pi</m>, <m>W_{k, m}(z)</m> may be <em>defined</em> to be the expression <m>I</m>.
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 16·4) -->
+        <example xml:id="ch16-example-barnes-integrals-1">
+            <p>
+                Shew that
+                <md>
+                    <mrow>W_{k, m}(z) = \frac{e^{-\frac{1}{2}z}}{2\pi i} \int_{-\infty i}^{\infty i} \frac{\Gamma(s - k) \Gamma(-s - m + \frac{1}{2}) \Gamma(-s + m + \frac{1}{2})}{\Gamma(-k - m + \frac{1}{2}) \Gamma(-k + m + \frac{1}{2})} z^s \, ds,</mrow>
+                </md>
+                taken along a suitable contour.
+            </p>
+        </example>
+
+        <!-- page 340 (PDF 352) -->
+        <!-- Original: Example 2 (of § 16·4) -->
+        <example xml:id="ch16-example-barnes-integrals-2">
+            <p>
+                Obtain Barnes' integral for <m>W_{k, m}(z)</m> by writing
+                <md>
+                    <mrow>\frac{1}{2\pi i} \int_{-\infty i}^{\infty i} \frac{\Gamma(s) \Gamma(-s - k - m + \frac{1}{2})}{\Gamma(-k - m + \frac{1}{2})} z^s t^{-s} \, ds</mrow>
+                </md>
+                for <m>(1 + t/z)^{k - \frac{1}{2} + m}</m> in the integral of § <xref ref="ch16-section-definition-w" text="custom">16·12</xref> and changing the order of integration.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 16·41 -->
+    <section xml:id="ch16-section-relations-w-m">
+        <title>Relations between <m>W_{k, m}(z)</m> and <m>M_{k, \pm m}(z)</m></title>
+
+        <p>
+            If we take the expression
+            <md>
+                <mrow>F(s) \equiv \Gamma(s) \Gamma\left(-s - k - m + \frac{1}{2}\right) \Gamma\left(-s - k + m + \frac{1}{2}\right)</mrow>
+            </md>
+            which occurs in Barnes' integral for <m>W_{k, m}(z)</m>, and write it in the form
+            <md>
+                <mrow>\frac{\pi^2 \Gamma(s)}{\Gamma(s + k + m + \frac{1}{2}) \Gamma(s + k - m + \frac{1}{2}) \cos(s + k + m)\pi \cos(s + k - m)\pi},</mrow>
+            </md>
+            <!-- Relation sign in "R(s) >= 0" zoomed (p352a): the slanted \geqslant. -->
+            we see, by § 13·6<!-- XREF: ch13, § 13·6 -->, that, when <m>R(s) \geqslant 0</m>, we have, as <m>|s| \to \infty</m>,
+            <md>
+                <mrow>F(s) = O\left[\exp\left\{\left(-s - \frac{1}{2} - 2k\right) \log s + s\right\}\right] \sec(s + k + m)\pi \sec(s + k - m)\pi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence, if <m>|\arg z| \lt \frac{3}{2} \pi</m>, <m>\displaystyle\int F(s) z^s \, ds</m>, taken round a semicircle on the
+            right of the imaginary axis, tends to zero as the radius of the semicircle
+            tends to infinity, provided the lower bound of the distance of the semicircle
+            from the poles of the integrand is positive (not zero).
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>W_{k, m}(z) = -\frac{e^{-\frac{1}{2}z} z^k \,.\, (\Sigma R')}{\Gamma(-k - m + \frac{1}{2}) \Gamma(-k + m + \frac{1}{2})},</mrow>
+            </md>
+            where <m>\Sigma R'</m> denotes the sum of the residues of <m>F(s)</m> at its poles on the
+            right of the contour (cf. § 14·5<!-- XREF: ch14, § 14·5 -->) which occurs in equation <xref ref="ch16-eq-C" text="custom">(C)</xref> of § <xref ref="ch16-section-barnes-integrals" text="custom">16·4</xref>.
+        </p>
+
+        <p>
+            Evaluating these residues we find without difficulty that, when
+            <md>
+                <mrow>|\arg z| \lt \frac{3}{2} \pi,</mrow>
+            </md>
+            and <m>2m</m> is not an integer<!-- Original: footnote * --><fn>When <m>2m</m> is an integer some of the poles are generally double poles, and their residues
+            involve logarithms of <m>z</m>. The result has not been proved when <m>k - \frac{1}{2} \pm m</m> is a positive integer or
+            zero, but may be obtained for such values of <m>k</m> and <m>m</m> by comparing the terminating series for
+            <m>W_{k, m}(z)</m> with the series for <m>M_{k, \pm m}(z)</m>.</fn>,
+            <md>
+                <mrow>W_{k, m}(z) = \frac{\Gamma(-2m)}{\Gamma(\frac{1}{2} - m - k)} M_{k, m}(z) + \frac{\Gamma(2m)}{\Gamma(\frac{1}{2} + m - k)} M_{k, -m}(z).</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Relation signs in the examples zoomed (p352b, p352c): plain < throughout. -->
+        <!-- Original: Example 1 (of § 16·41) -->
+        <example xml:id="ch16-example-relations-w-m-1">
+            <p>
+                Shew that, when <m>|\arg(-z)| \lt \frac{3}{2}\pi</m> and <m>2m</m> is not an integer,
+                <md>
+                    <mrow>W_{-k, m}(-z) = \frac{\Gamma(-2m)}{\Gamma(\frac{1}{2} - m + k)} M_{-k, m}(-z) + \frac{\Gamma(2m)}{\Gamma(\frac{1}{2} + m + k)} M_{-k, -m}(-z).</mrow>
+                </md>
+                (Barnes<!-- Original: footnote † --><fn>Barnes' results are given in the notation explained in § <xref ref="ch16-section-confluence" text="custom">16·1</xref>.</fn>.)
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 16·41) -->
+        <example xml:id="ch16-example-relations-w-m-2">
+            <p>
+                When <m>-\frac{1}{2}\pi \lt \arg z \lt \frac{3}{2}\pi</m> and <m>-\frac{3}{2}\pi \lt \arg(-z) \lt \frac{1}{2}\pi</m>, shew that
+                <md>
+                    <mrow>M_{k, m}(z) = \frac{\Gamma(2m + 1)}{\Gamma(\frac{1}{2} + m - k)} e^{k\pi i} W_{-k, m}(-z) + \frac{\Gamma(2m + 1)}{\Gamma(\frac{1}{2} + m + k)} e^{(\frac{1}{2} + m + k)\pi i} W_{k, m}(z).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- page 341 (PDF 353) -->
+        <!-- Original: Example 3 (of § 16·41) -->
+        <example xml:id="ch16-example-relations-w-m-3">
+            <p>
+                Obtain Kummer's first formula (§ <xref ref="ch16-section-kummer-formulae" text="custom">16·11</xref>) from the result
+                <md>
+                    <mrow>z^n e^{-z} = \frac{1}{2\pi i} \int_{-\infty i}^{\infty i} \Gamma(n - s) z^s \, ds.</mrow>
+                </md>
+                (Barnes.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 16·5 -->
+    <section xml:id="ch16-section-parabolic-cylinder">
+        <title>The parabolic cylinder functions. Weber's equation</title>
+
+        <p>
+            Consider the differential equation satisfied by <m>w = z^{-\frac{1}{2}} W_{k, -\frac{1}{4}}\left(\frac{1}{2} z^2\right)</m>;
+            it is
+            <md>
+                <mrow>\frac{d}{z\,dz} \left\{\frac{d(wz^{\frac{1}{2}})}{z\,dz}\right\} + \left\{-\frac{1}{4} + \frac{2k}{z^2} + \frac{\frac{3}{4}}{z^4}\right\} wz^{\frac{1}{2}} = 0;</mrow>
+            </md>
+            this reduces to
+            <md>
+                <mrow>\frac{d^2 w}{dz^2} + \left\{2k - \frac{1}{4} z^2\right\} w = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore the function
+            <md>
+                <mrow>D_n(z) = 2^{\frac{1}{2}n + \frac{1}{4}} z^{-\frac{1}{2}} W_{\frac{1}{2}n + \frac{1}{4}, -\frac{1}{4}}\left(\frac{1}{2} z^2\right)</mrow>
+            </md>
+            satisfies the differential equation
+            <md>
+                <mrow>\frac{d^2 D_n(z)}{dz^2} + \left(n + \frac{1}{2} - \frac{1}{4} z^2\right) D_n(z) = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Accordingly <m>D_n(z)</m> is one of the functions associated with the parabolic
+            cylinder in harmonic analysis<!-- Original: footnote * --><fn>Weber, <pubtitle>Math. Ann.</pubtitle> i.; Whittaker, <pubtitle>Proc. London Math. Soc.</pubtitle> xxxv.</fn>; the equation satisfied by it will be called
+            Weber's equation.
+        </p>
+
+        <!-- The sign in "|arg z| < 3/4 pi" zoomed at 600 dpi (p353b): a plain <. -->
+        <p>
+            From § <xref ref="ch16-section-relations-w-m" text="custom">16·41</xref>, it follows that
+            <md>
+                <mrow>D_n(z) = \frac{\Gamma(\frac{1}{2}) 2^{\frac{1}{2}n + \frac{1}{4}} z^{-\frac{1}{2}}}{\Gamma(\frac{1}{2} - \frac{1}{2}n)} M_{\frac{1}{2}n + \frac{1}{4}, -\frac{1}{4}}\left(\frac{1}{2} z^2\right) + \frac{\Gamma(-\frac{1}{2}) 2^{\frac{1}{2}n + \frac{1}{4}} z^{-\frac{1}{2}}}{\Gamma(-\frac{1}{2}n)} M_{\frac{1}{2}n + \frac{1}{4}, \frac{1}{4}}\left(\frac{1}{2} z^2\right)</mrow>
+            </md>
+            when <m>|\arg z| \lt \frac{3}{4} \pi</m>.
+        </p>
+
+        <p>
+            But
+            <!-- The second argument of the first 1F1 is printed "-1/2" (zoom p353a); as printed. -->
+            <md>
+                <mrow>z^{-\frac{1}{2}} M_{\frac{1}{2}n + \frac{1}{4}, -\frac{1}{4}}\left(\frac{1}{2} z^2\right) \amp = 2^{-\frac{1}{4}} e^{-\frac{1}{4}z^2} {}_1F_1\left\{-\frac{1}{2} n;\ -\frac{1}{2};\ \frac{1}{2} z^2\right\},</mrow>
+                <mrow>z^{-\frac{1}{2}} M_{\frac{1}{2}n + \frac{1}{4}, \frac{1}{4}}\left(\frac{1}{2} z^2\right) \amp = 2^{-\frac{3}{4}} z e^{-\frac{1}{4}z^2} {}_1F_1\left\{\frac{1}{2} - \frac{1}{2} n;\ \frac{3}{2};\ \frac{1}{2} z^2\right\},</mrow>
+            </md>
+            and these are <em>one-valued</em> analytic functions of <m>z</m> throughout the <m>z</m>-plane.
+            Accordingly <m>D_n(z)</m> is a one-valued function of <m>z</m> throughout the <m>z</m>-plane; and,
+            by § <xref ref="ch16-section-barnes-integrals" text="custom">16·4</xref>, its asymptotic expansion when <m>|\arg z| \lt \frac{3}{4} \pi</m> is
+            <md>
+                <mrow>e^{-\frac{1}{4}z^2} z^n \left\{1 - \frac{n(n - 1)}{2z^2} + \frac{n(n - 1)(n - 2)(n - 3)}{2 \,.\, 4z^4} - \ldots\right\}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 16·51 -->
+    <section xml:id="ch16-section-weber-second-solution">
+        <title>The second solution of Weber's equation</title>
+
+        <p>
+            Since Weber's equation is unaltered if we simultaneously replace <m>n</m>
+            and <m>z</m> by <m>-n - 1</m> and <m>\pm iz</m> respectively, it follows that <m>D_{-n-1}(iz)</m> and
+            <m>D_{-n-1}(-iz)</m> are solutions of Weber's equation, as is also <m>D_n(-z)</m>.
+        </p>
+
+        <!-- page 342 (PDF 354) -->
+        <!-- Relation signs on PDF 354 zoomed (p354b, p354c): plain < and > throughout. -->
+        <p>
+            It is obvious from the asymptotic expansions of <m>D_n(z)</m> and <m>D_{-n-1}(ze^{\frac{1}{2}\pi i})</m>,
+            valid in the range <m>-\frac{3}{4} \pi \lt \arg z \lt \frac{1}{4} \pi</m>, that the ratio of these two solutions is
+            not a constant.
+        </p>
+    </section>
+
+    <!-- Original: § 16·511 -->
+    <section xml:id="ch16-section-weber-relation">
+        <title>The relation between the functions <m>D_n(z)</m>, <m>D_{-n-1}(\pm iz)</m></title>
+
+        <!-- a / alpha on PDF 354: "a D_{-n-1}(iz)" and "a = (2 pi)^(-1/2)" zoomed at 600 dpi (p354a, p354d): closed bowl with stem, Latin a. -->
+        <p>
+            From the theory of linear differential equations, a relation of the form
+            <md>
+                <mrow>D_n(z) = a D_{-n-1}(iz) + b D_{-n-1}(-iz)</mrow>
+            </md>
+            must hold when the ratio of the functions on the right is not a constant.
+        </p>
+
+        <p>
+            To obtain this relation, we observe that if the functions involved be
+            expanded in ascending powers of <m>z</m>, the expansions are
+            <md>
+                <mrow>\frac{\Gamma(\frac{1}{2}) 2^{\frac{1}{2}n}}{\Gamma(\frac{1}{2} - \frac{1}{2}n)} + \frac{\Gamma(-\frac{1}{2}) 2^{\frac{1}{2}n - \frac{1}{2}}}{\Gamma(-\frac{1}{2}n)} z + \ldots</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\amp a \left\{\frac{\Gamma(\frac{1}{2}) 2^{-\frac{1}{2}n - \frac{1}{2}}}{\Gamma(1 + \frac{1}{2}n)} + \frac{\Gamma(-\frac{1}{2}) 2^{-\frac{1}{2}n - 1}}{\Gamma(\frac{1}{2} + \frac{1}{2}n)} iz + \ldots\right\}</mrow>
+                <mrow>\amp \quad + b \left\{\frac{\Gamma(\frac{1}{2}) 2^{-\frac{1}{2}n - \frac{1}{2}}}{\Gamma(1 + \frac{1}{2}n)} - \frac{\Gamma(-\frac{1}{2}) 2^{-\frac{1}{2}n - 1}}{\Gamma(\frac{1}{2} + \frac{1}{2}n)} iz + \ldots\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Comparing the first two terms we get
+            <md>
+                <mrow>a = (2\pi)^{-\frac{1}{2}} \Gamma(n + 1) e^{\frac{1}{2}n\pi i}, \quad b = (2\pi)^{-\frac{1}{2}} \Gamma(n + 1) e^{-\frac{1}{2}n\pi i},</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>D_n(z) = \frac{\Gamma(n + 1)}{\sqrt{(2\pi)}} \left[e^{\frac{1}{2}n\pi i} D_{-n-1}(iz) + e^{-\frac{1}{2}n\pi i} D_{-n-1}(-iz)\right].</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 16·52 -->
+    <section xml:id="ch16-section-weber-general-asymptotic">
+        <title>The general asymptotic expansion of <m>D_n(z)</m></title>
+
+        <p>
+            So far the asymptotic expansion of <m>D_n(z)</m> for large values of <m>z</m> has only
+            been given (§ <xref ref="ch16-section-parabolic-cylinder" text="custom">16·5</xref>) in the sector <m>|\arg z| \lt \frac{3}{4} \pi</m>. To obtain its form for values
+            of <m>\arg z</m> not comprised in this range we write <m>-iz</m> for <m>z</m> and <m>-n - 1</m> for <m>n</m> in
+            the formula of the preceding section, and get
+            <md>
+                <mrow>D_n(z) = e^{n\pi i} D_n(-z) + \frac{\sqrt{(2\pi)}}{\Gamma(-n)} e^{\frac{1}{2}(n + 1)\pi i} D_{-n-1}(-iz).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, if <m>\frac{5}{4} \pi \gt \arg z \gt \frac{1}{4} \pi</m>, we can assign to <m>-z</m> and <m>-iz</m> arguments between
+            <m>\pm \frac{3}{4} \pi</m>; and <m>\arg(-z) = \arg z - \pi</m>, <m>\arg(-iz) = \arg z - \frac{1}{2} \pi</m>; and then, applying
+            the asymptotic expansion of § <xref ref="ch16-section-parabolic-cylinder" text="custom">16·5</xref> to <m>D_n(-z)</m> and <m>D_{-n-1}(-iz)</m>, we see that,
+            if <m>\frac{5}{4} \pi \gt \arg z \gt \frac{1}{4} \pi</m>,
+            <md>
+                <mrow>D_n(z) \amp \sim e^{-\frac{1}{4}z^2} z^n \left\{1 - \frac{n(n - 1)}{2z^2} + \frac{n(n - 1)(n - 2)(n - 3)}{2 \,.\, 4z^4} - \ldots\right\}</mrow>
+                <mrow>\amp \quad - \frac{\sqrt{(2\pi)}}{\Gamma(-n)} e^{n\pi i} e^{\frac{1}{4}z^2} z^{-n-1} \left\{1 + \frac{(n + 1)(n + 2)}{2z^2}\right.</mrow>
+                <mrow>\amp \qquad \qquad \left. + \frac{(n + 1)(n + 2)(n + 3)(n + 4)}{2 \,.\, 4z^4} + \ldots\right\}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 343 (PDF 355) -->
+        <!-- Small type in the original -->
+        <p>
+            This formula is not inconsistent with that of § <xref ref="ch16-section-parabolic-cylinder" text="custom">16·5</xref> since in their common range of
+            validity, viz. <m>\frac{1}{4}\pi \lt \arg z \lt \frac{3}{4}\pi</m>, <m>e^{\frac{1}{2}z^2} z^{-2n-1}</m> is <m>o(z^{-m})</m> for all positive values of <m>m</m>.
+        </p>
+
+        <!-- Relation signs on PDF 355 zoomed (p355a, p355b): plain > in the range below; the slanted \leqslant in "-pi <= arg z <= pi". The range "-1/4 pi > arg z > 3/4 pi" is as printed (p355a). -->
+        <p>
+            To obtain a formula valid in the range <m>-\frac{1}{4} \pi \gt \arg z \gt \frac{3}{4} \pi</m>, we use the
+            formula
+            <md>
+                <mrow>D_n(z) = e^{-n\pi i} D_n(-z) + \frac{\sqrt{(2\pi)}}{\Gamma(-n)} e^{-\frac{1}{2}(n + 1)\pi i} D_{-n-1}(iz),</mrow>
+            </md>
+            and we get an asymptotic expansion which differs from that which has just
+            been obtained only in containing <m>e^{-n\pi i}</m> in place of <m>e^{n\pi i}</m>.
+        </p>
+
+        <p>
+            Since <m>D_n(z)</m> is one-valued and one or other of the expansions obtained
+            is valid for all values of <m>\arg z</m> in the range <m>-\pi \leqslant \arg z \leqslant \pi</m>, the complete
+            asymptotic expansion of <m>D_n(z)</m> has been obtained.
+        </p>
+    </section>
+
+    <!-- Original: § 16·6 -->
+    <!-- Small type in the original: the whole of § 16·6, heading included -->
+    <section xml:id="ch16-section-weber-contour-integral">
+        <title>A contour integral for <m>D_n(z)</m></title>
+
+        <!-- The sign in "|arg(-t)| <= pi" is the slanted \leqslant (close-up of PDF 355). -->
+        <p>
+            Consider <m>\displaystyle\int_{\infty}^{(0+)} e^{-zt - \frac{1}{2}t^2} (-t)^{-n-1} \, dt</m>, where <m>|\arg(-t)| \leqslant \pi</m>; it represents a one-valued
+            analytic function of <m>z</m> throughout the <m>z</m>-plane (§ 5·32<!-- XREF: ch5, § 5·32 -->) and further
+            <md>
+                <mrow>\left\{\frac{d^2}{dz^2} - z \frac{d}{dz} + n\right\} \int_{\infty}^{(0+)} e^{-zt - \frac{1}{2}t^2} (-t)^{-n-1} \, dt = \int_{\infty}^{(0+)} \frac{d}{dt} \{e^{-zt - \frac{1}{2}t^2} (-t)^{-n}\} \, dt = 0,</mrow>
+            </md>
+            the differentiations under the sign of integration being easily justified; accordingly the
+            integral satisfies the differential equation satisfied by <m>e^{-\frac{1}{4}z^2} D_n(z)</m>; and therefore
+            <md>
+                <mrow>e^{-\frac{1}{4}z^2} \int_{\infty}^{(0+)} e^{-zt - \frac{1}{2}t^2} (-t)^{-n-1} \, dt = aD_n(z) + bD_{-n-1}(iz),</mrow>
+            </md>
+            where <m>a</m> and <m>b</m> are constants.
+        </p>
+
+        <p>
+            Now, if the expression on the right be called <m>E_n(z)</m>, we have
+            <md>
+                <mrow>E_n(0) = \int_{\infty}^{(0+)} e^{-\frac{1}{2}t^2} (-t)^{-n-1} \, dt, \qquad E_n'(0) = \int_{\infty}^{(0+)} e^{-\frac{1}{2}t^2} (-t)^{-n} \, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            To evaluate these integrals, which are analytic functions of <m>n</m>, we suppose first that
+            <m>R(n) \lt 0</m>; then, deforming the paths of integration, we get
+            <!-- The exponent of e in the second line is printed as an n, unlike the u beside it (zoom p355g); as printed. -->
+            <md>
+                <mrow>E_n(0) \amp = -2i \sin(n + 1)\pi \int_0^{\infty} e^{-\frac{1}{2}t^2} t^{-n-1} \, dt</mrow>
+                <mrow>\amp = 2^{-\frac{1}{2}n} i \sin n\pi \int_0^{\infty} e^{-n} u^{-\frac{1}{2}n - 1} \, du</mrow>
+                <mrow>\amp = 2^{-\frac{1}{2}n} i \sin(n\pi) \Gamma(-\tfrac{1}{2}n).</mrow>
+            </md>
+            Similarly
+            <md>
+                <mrow>E_n'(0) = -2^{\frac{1}{2} - \frac{1}{2}n} i \sin(n\pi) \Gamma(\tfrac{1}{2} - \tfrac{1}{2}n).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Both sides of these equations being analytic functions of <m>n</m>, the equations are true for
+            all values of <m>n</m>; and therefore
+            <!-- UNREADABLE: PDF page 355, the sign of the exponent of the second 2 in the value of a: the page shows a blank space before 1/2 n (zoom p355h); the minus sign is supplied, as the result 2i Gamma(-n) sin n pi requires. -->
+            <md>
+                <mrow>b \amp = 0, \quad a = \frac{\Gamma(\frac{1}{2} - \frac{1}{2}n)}{\Gamma(\frac{1}{2}) 2^{\frac{1}{2}n}} 2^{-\frac{1}{2}n} i \sin(n\pi) \Gamma(-\tfrac{1}{2}n)</mrow>
+                <mrow>\amp = 2i \Gamma(-n) \sin n\pi.</mrow>
+            </md>
+        </p>
+
+        <!-- The lower limit of the last integral is worn on the page (zoom p355f); read as infinity, as in the integrals above. -->
+        <p>
+            <em>Therefore</em>
+            <md>
+                <mrow>D_n(z) = -\frac{\Gamma(n + 1)}{2\pi i} e^{-\frac{1}{4}z^2} \int_{\infty}^{(0+)} e^{-zt - \frac{1}{2}t^2} (-t)^{-n-1} \, dt.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 344 (PDF 356) -->
+    <!-- Original: § 16·61 -->
+    <section xml:id="ch16-section-weber-recurrence">
+        <title>Recurrence formulae for <m>D_n(z)</m></title>
+
+        <p>
+            From the equation
+            <md>
+                <mrow>0 \amp = \int_{\infty}^{(0+)} \frac{d}{dt} \left\{e^{-zt - \frac{1}{2}t^2} (-t)^{-n-1}\right\} dt</mrow>
+                <mrow>\amp = \int_{\infty}^{(0+)} \left\{-z(-t)^{-n-1} + (-t)^{-n} + (n + 1)(-t)^{-n-2}\right\} e^{-zt - \frac{1}{2}t^2} \, dt,</mrow>
+            </md>
+            after using § <xref ref="ch16-section-weber-contour-integral" text="custom">16·6</xref>, we see that
+            <md>
+                <mrow>D_{n+1}(z) - zD_n(z) + nD_{n-1}(z) = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Further, by differentiating the integral of § <xref ref="ch16-section-weber-contour-integral" text="custom">16·6</xref>, it follows that
+            <md>
+                <mrow>D_n'(z) + \frac{1}{2} zD_n(z) - nD_{n-1}(z) = 0.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original -->
+        <!-- Original: unnumbered Example (of § 16·61) -->
+        <example xml:id="ch16-example-weber-recurrence">
+            <p>
+                Obtain these results from the ascending power series of § <xref ref="ch16-section-parabolic-cylinder" text="custom">16·5</xref>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 16·7 -->
+    <section xml:id="ch16-section-weber-integer">
+        <title>Properties of <m>D_n(z)</m> when <m>n</m> is an integer</title>
+
+        <!-- The integrals in t and v below are printed with an upper limit only. -->
+        <p>
+            When <m>n</m> is an integer, we may write the integral of § <xref ref="ch16-section-weber-contour-integral" text="custom">16·6</xref> in the form
+            <md>
+                <mrow>D_n(z) = -\frac{n\,!\,e^{-\frac{1}{4}z^2}}{2\pi i} \int^{(0+)} \frac{e^{-zt - \frac{1}{2}t^2}}{(-t)^{n+1}} \, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If now we write <m>t = v - z</m>, we get
+            <md>
+                <mrow>D_n(z) \amp = (-)^n \frac{n\,!\,e^{-\frac{1}{4}z^2}}{2\pi i} \int^{(z+)} \frac{e^{-\frac{1}{2}v^2}}{(v - z)^{n+1}} \, dv</mrow>
+                <mrow>\amp = (-)^n e^{\frac{1}{4}z^2} \frac{d^n}{dz^n} (e^{-\frac{1}{2}z^2}),</mrow>
+            </md>
+            a result due to Hermite<!-- Original: footnote * --><fn><pubtitle>Comptes Rendus</pubtitle>, lviii. pp. 266<ndash/>273.</fn>.
+        </p>
+
+        <p>
+            Also, if <m>m</m> and <m>n</m> be unequal integers, we see from the differential
+            equations that
+            <md>
+                <mrow>D_n(z) D_m''(z) - D_m(z) D_n''(z) + (m - n) D_m(z) D_n(z) = 0,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>(m - n) \int_{-\infty}^{\infty} D_m(z) D_n(z) \, dz \amp = \Bigl[D_n(z) D_m'(z) - D_m(z) D_n'(z)\Bigr]_{-\infty}^{\infty}</mrow>
+                <mrow>\amp = 0,</mrow>
+            </md>
+            by the expansion of § <xref ref="ch16-section-parabolic-cylinder" text="custom">16·5</xref> in descending powers of <m>z</m> (which terminates
+            and is valid for all values of <m>\arg z</m> when <m>n</m> is a positive integer).
+        </p>
+
+        <p>
+            Therefore if <m>m</m> and <m>n</m> are unequal positive integers
+            <md>
+                <mrow>\int_{-\infty}^{\infty} D_m(z) D_n(z) \, dz = 0.</mrow>
+            </md>
+        </p>
+
+        <!-- page 345 (PDF 357) -->
+        <p>
+            On the other hand, when <m>m = n</m>, we have
+            <md>
+                <mrow>\amp (n + 1) \int_{-\infty}^{\infty} \{D_n(z)\}^2 \, dz</mrow>
+                <mrow>\amp \quad = \int_{-\infty}^{\infty} D_n(z) \left\{-D_{n+1}'(z) + \frac{1}{2} zD_{n+1}(z)\right\} dz</mrow>
+                <mrow>\amp \quad = \Bigl[-D_n(z) D_{n+1}(z)\Bigr]_{-\infty}^{\infty} + \int_{-\infty}^{\infty} \left\{\frac{1}{2} zD_n(z) D_{n+1}(z) + D_{n+1}(z) D_n'(z)\right\} dz</mrow>
+                <mrow>\amp \quad = \int_{-\infty}^{\infty} \{D_{n+1}(z)\}^2 \, dz,</mrow>
+            </md>
+            on using the recurrence formula, integrating by parts and then using the
+            recurrence formula again.
+        </p>
+
+        <p>
+            It follows by induction that
+            <md>
+                <mrow>\int_{-\infty}^{\infty} \{D_n(z)\}^2 \, dz \amp = n\,! \int_{-\infty}^{\infty} \{D_0(z)\}^2 \, dz</mrow>
+                <mrow>\amp = n\,! \int_{-\infty}^{\infty} e^{-\frac{1}{2}z^2} \, dz</mrow>
+                <mrow>\amp = (2\pi)^{\frac{1}{2}} n\,!,</mrow>
+            </md>
+            by § 12·14<!-- XREF: ch12, § 12·14 --> corollary 1 and § 12·2<!-- XREF: ch12, § 12·2 -->.
+        </p>
+
+        <!-- a / alpha on PDF 357: "a_0 D_0(z) + a_1 D_1(z) + ... + a_n D_n(z)" zoomed at 600 dpi (p357b): closed bowls with a stem, Latin a. -->
+        <p>
+            It follows at once that if, for a function <m>f(z)</m>, an expansion of the form
+            <md>
+                <mrow>f(z) = a_0 D_0(z) + a_1 D_1(z) + \ldots + a_n D_n(z) + \ldots</mrow>
+            </md>
+            exists, and if it is legitimate to integrate term-by-term between the limits
+            <m>-\infty</m> and <m>\infty</m>, then
+            <md>
+                <mrow>a_n = \frac{1}{(2\pi)^{\frac{1}{2}} n\,!} \int_{-\infty}^{\infty} D_n(t) f(t) \, dt.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: unnumbered "References.", page 345 (PDF 357) -->
+    <!-- Small capitals in the authors' names are not kept. -->
+    <references xml:id="ch16-references">
+        <title>References</title>
+        <biblio type="raw" xml:id="ch16-biblio-jacobsthal">W. Jacobsthal, <pubtitle>Math. Ann.</pubtitle> Bd. lvi. pp. 129<ndash/>154.</biblio>
+        <biblio type="raw" xml:id="ch16-biblio-barnes">E. W. Barnes, <pubtitle>Trans. Camb. Phil. Soc.</pubtitle> Vol. xx. pp. 253<ndash/>279.</biblio>
+        <biblio type="raw" xml:id="ch16-biblio-whittaker-bulletin">E. T. Whittaker, <pubtitle>Bulletin American Math. Soc.</pubtitle> Vol. x. pp. 125<ndash/>134.</biblio>
+        <biblio type="raw" xml:id="ch16-biblio-weber">H. Weber, <pubtitle>Math. Ann.</pubtitle> Bd. i. pp. 1<ndash/>36.</biblio>
+        <!-- The dash in the page range "127 143" is faint on the page; read as a dash. -->
+        <biblio type="raw" xml:id="ch16-biblio-adamoff">A. Adamoff, <pubtitle>Ann. de l'Institut Polytechnique de St Pétersbourg</pubtitle>, t. v. (1906), pp. 127<ndash/>143.</biblio>
+        <biblio type="raw" xml:id="ch16-biblio-whittaker-proc">E. T. Whittaker, <pubtitle>Proc. London Math. Soc.</pubtitle> Vol. xxxv. pp. 417<ndash/>427.</biblio>
+        <biblio type="raw" xml:id="ch16-biblio-watson">G. N. Watson, <pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. viii. pp. 393<ndash/>421.</biblio>
+        <biblio type="raw" xml:id="ch16-biblio-curzon">H. E. J. Curzon, <pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. xii. pp. 236<ndash/>259.</biblio>
+        <biblio type="raw" xml:id="ch16-biblio-milne">A. Milne, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> Vol. xxxii. pp. 2<ndash/>14, Vol. xxxiii. pp. 48<ndash/>64.</biblio>
+    </references>
+
+    <!-- page 346 (PDF 358) -->
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 346 (PDF 358) -->
+    <exercises xml:id="ch16-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch16-example-1">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>M_{k, m}(z) = \frac{\Gamma(2m + 1) z^{m + \frac{1}{2}} 2^{-2m}}{\Gamma(\frac{1}{2} + m + k) \Gamma(\frac{1}{2} + m - k)} \int_{-1}^{1} (1 + u)^{-\frac{1}{2} + m - k} (1 - u)^{-\frac{1}{2} + m + k} e^{\frac{1}{2}zu} \, du,</mrow>
+                    </md>
+                    provided that the constants are chosen so that the integral converges.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch16-example-2">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>M_{k, m}(z) = z^{\frac{1}{2} + m} e^{-\frac{1}{2}z} \lim_{\rho \to \infty} F(\tfrac{1}{2} + m - k,\, \tfrac{1}{2} + m - k + \rho;\ 2m + 1;\ z/\rho).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch16-example-3">
+            <statement>
+                <p>
+                    Obtain the recurrence formulae
+                    <md>
+                        <mrow>W_{k, m}(z) \amp = z^{\frac{1}{2}} W_{k - \frac{1}{2}, m - \frac{1}{2}}(z) + (\tfrac{1}{2} - k + m) W_{k - 1, m}(z),</mrow>
+                        <mrow>W_{k, m}(z) \amp = z^{\frac{1}{2}} W_{k - \frac{1}{2}, m + \frac{1}{2}}(z) + (\tfrac{1}{2} - k - m) W_{k - 1, m}(z),</mrow>
+                        <mrow>zW'_{k, m}(z) \amp = (k - \tfrac{1}{2}z) W_{k, m}(z) - (\tfrac{1}{2} - k + m) W_{k - 1, m}(z).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch16-example-4">
+            <statement>
+                <p>
+                    Prove that <m>W_{k, m}(z)</m> is the integral of an elementary function when either of
+                    the numbers <m>k - \frac{1}{2} \pm m</m> is a negative integer.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 5 -->
+        <!-- a / alpha on PDF 358: "(a_2 + b_2 x)" and "- a eta = 0" zoomed at 600 dpi (p358a, p358b): closed bowls with a stem, Latin a; xi and eta Greek. -->
+        <exercise xml:id="ch16-example-5">
+            <statement>
+                <p>
+                    Shew that by a suitable change of variables, the equation
+                    <md>
+                        <mrow>(a_2 + b_2 x) \frac{d^2 y}{dx^2} + (a_1 + b_1 x) \frac{dy}{dx} + (a_0 + b_0 x) y = 0</mrow>
+                    </md>
+                    can be brought to the form
+                    <md>
+                        <mrow>\xi \frac{d^2 \eta}{d\xi^2} + (c - \xi) \frac{d\eta}{d\xi} - a\eta = 0,</mrow>
+                    </md>
+                    and that this equation is derived from the equation for <m>F(a, b; c; x)</m> by writing <m>x = \xi/b</m> and
+                    making <m>b \to \infty</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 6 -->
+        <!-- The sign in "|arg z| < 1/2 pi" zoomed at 600 dpi (p358c): a plain <. -->
+        <exercise xml:id="ch16-example-6">
+            <statement>
+                <p>
+                    Shew that the cosine integral of Schlömilch and Besso (<pubtitle>Giornale di Matematiche</pubtitle>,
+                    vi.), defined by the equation
+                    <md>
+                        <mrow>\operatorname{Ci}(z) = \int_z^{\infty} \frac{\cos t}{t} \, dt</mrow>
+                    </md>
+                    when <m>|\arg z| \lt \frac{1}{2}\pi</m>, may be written in the form
+                    <md>
+                        <mrow>\operatorname{Ci}(z) = \tfrac{1}{2} z^{-\frac{1}{2}} e^{\frac{1}{2}iz + \frac{1}{4}\pi i} W_{-\frac{1}{2}, 0}(-iz) + \tfrac{1}{2} z^{-\frac{1}{2}} e^{-\frac{1}{2}iz - \frac{1}{4}\pi i} W_{-\frac{1}{2}, 0}(iz).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 7 -->
+        <exercise xml:id="ch16-example-7">
+            <statement>
+                <p>
+                    Express the functions
+                    <md>
+                        <mrow>\operatorname{Si}(z) = \int_0^z \frac{\sin t}{t} \, dt, \quad \operatorname{Ei}(z) = \int_z^{\infty} \frac{e^{-t}}{t} \, dt</mrow>
+                    </md>
+                    in terms of <m>W_{k, m}</m> functions.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 8* -->
+        <exercise xml:id="ch16-example-8">
+            <statement>
+                <p>
+                    <!-- The footnote mark * is printed after the number of the example ("8*."); the note is hung on the first word. -->
+                    Shew<!-- Original: footnote * (on the number of Example 8) --><fn xml:id="ch16-fn-bateman">The results of examples <xref ref="ch16-example-8" text="custom">8</xref>, <xref ref="ch16-example-9" text="custom">9</xref>, <xref ref="ch16-example-10" text="custom">10</xref> were communicated to us by Mr Bateman.</fn> that Sonine's polynomial (<pubtitle>Math. Ann.</pubtitle> xvi. p. 41)
+                    <md>
+                        <mrow>T_m^n(z) = \frac{z^n}{n\,!\,(m + n)\,!\,0\,!} - \frac{z^{n-1}}{(n - 1)\,!\,(m + n - 1)\,!\,1\,!} + \frac{z^{n-2}}{(n - 2)\,!\,(m + n - 2)\,!\,2\,!} - \ldots,</mrow>
+                    </md>
+                    where <m>n</m> is an integer, may be expressed in the form
+                    <md>
+                        <mrow>T_m^n(z) = \frac{1}{n\,!\,(m + n)\,!} z^{-\frac{1}{2}(m + 1)} e^{\frac{1}{2}z} W_{n + \frac{1}{2}m + \frac{1}{2}, \frac{1}{2}m}(z).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 347 (PDF 359) -->
+        <!-- Original: Example 9 -->
+        <exercise xml:id="ch16-example-9">
+            <statement>
+                <p>
+                    Shew that Abel's function <m>\phi_m(z)</m> defined (<pubtitle>Oeuvres</pubtitle>, 1881, p. 284) as the coefficient of
+                    <m>h^m</m> in the expansion of <m>(1 - h)^{-1} e^{-hz/(1 - h)}</m> is expressed by the equation
+                    <md>
+                        <mrow>\phi_m(z) = \frac{(-)^m}{m\,!} z^{-\frac{1}{2}} e^{\frac{1}{2}z} W_{m + \frac{1}{2}, 0}(z).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 10 -->
+        <exercise xml:id="ch16-example-10">
+            <statement>
+                <p>
+                    Shew that the Pearson-Cunningham function (<pubtitle>Proc. Royal Soc.</pubtitle> lxxxi. p. 310)
+                    <md>
+                        <mrow>\omega_{n, m}(z) = \frac{e^{-z} (-z)^{n - \frac{1}{2}m}}{\Gamma(n - \frac{1}{2}m + 1)} \amp \left\{1 - \frac{(n + \frac{1}{2}m)(n - \frac{1}{2}m)}{z}\right.</mrow>
+                        <mrow>\amp \quad \left. + \frac{(n + \frac{1}{2}m)(n + \frac{1}{2}m - 1)(n - \frac{1}{2}m)(n - \frac{1}{2}m - 1)}{2\,!\,z^2} - \ldots\right\}</mrow>
+                    </md>
+                    may be expressed by the equation
+                    <md>
+                        <mrow>\omega_{n, m}(z) = \frac{(-)^{n - \frac{1}{2}m}}{\Gamma(n - \frac{1}{2}m + 1)} z^{-\frac{1}{2}(m + 1)} e^{-\frac{1}{2}z} W_{n + \frac{1}{2}, \frac{1}{2}m}(z).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 11 -->
+        <!-- Relation signs in Example 11 zoomed (p359d): plain < in "|arg z| < 1/4 pi"; the slanted \leqslant in "|arg(1 + t)| <= pi". -->
+        <exercise xml:id="ch16-example-11">
+            <statement>
+                <p>
+                    Shew that, if <m>|\arg z| \lt \frac{1}{4}\pi</m>, and <m>|\arg(1 + t)| \leqslant \pi</m>,
+                    <md>
+                        <mrow>D_n(z) = \frac{\Gamma(\frac{1}{2}n + 1)}{2^{-\frac{1}{2}(n - 1)} \pi i} \int_{-\infty}^{(-1+)} e^{\frac{1}{2}z^2 t} (1 + t)^{-\frac{1}{2}n - 1} (1 - t)^{\frac{1}{2}(n - 1)} \, dt.</mrow>
+                    </md>
+                    (Whittaker.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 12 -->
+        <exercise xml:id="ch16-example-12">
+            <statement>
+                <p>
+                    Shew that, if <m>n</m> be not a positive integer and if <m>|\arg z| \lt \frac{3}{4}\pi</m>, then
+                    <md>
+                        <mrow>D_n(z) = \frac{1}{2\pi i} e^{-\frac{1}{4}z^2} \int_{-\infty i}^{\infty i} \frac{\Gamma(\frac{1}{2}t - \frac{1}{2}n) \Gamma(-t)}{\Gamma(-n)} (\sqrt{2})^{t - n - 2} z^t \, dt,</mrow>
+                    </md>
+                    and that this result holds for all values of <m>\arg z</m> if the integral be <m>\displaystyle\int_{\infty}^{(0-)}</m>, the contours
+                    enclosing the poles of <m>\Gamma(-t)</m> but not those of <m>\Gamma(\frac{1}{2}t - \frac{1}{2}n)</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 13 -->
+        <!-- a / alpha in Example 13 zoomed at 900 dpi (p359f, p359b, p359e): "arg a", "(1/4 - a)", "a^(1/2 (m+1))" and "1 - 1/2 a^(-1)" all have a closed bowl with a stem, Latin a (a heavier face in the first two). -->
+        <exercise xml:id="ch16-example-13">
+            <statement>
+                <p>
+                    Shew that, if <m>|\arg a| \lt \frac{1}{2}\pi</m>,
+                    <md>
+                        <mrow>\amp \int_{\infty}^{(0+)} e^{(\frac{1}{4} - a) z^2} z^m D_n(z) \, dz</mrow>
+                        <mrow>\amp \qquad = \frac{\pi^{\frac{3}{2}} 2^{\frac{1}{2}n - m} e^{\pi i (m - \frac{1}{2})}}{\Gamma(-m) \Gamma(\frac{1}{2}m - \frac{1}{2}n + 1) a^{\frac{1}{2}(m + 1)}} F(-\tfrac{1}{2}n,\, \tfrac{1}{2}m + \tfrac{1}{2};\ \tfrac{1}{2}m - \tfrac{1}{2}n + 1;\ 1 - \tfrac{1}{2}a^{-1}).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 14 -->
+        <exercise xml:id="ch16-example-14">
+            <statement>
+                <p>
+                    Deduce from the preceding example that
+                    <md>
+                        <mrow>\int_0^{\infty} e^{-\frac{3}{4}z^2} z^m D_{m+1}(z) \, dz = (\sqrt{2})^{-1-m} \Gamma(m + 1) \sin(\tfrac{1}{4} - \tfrac{1}{4}m)\pi</mrow>
+                    </md>
+                    if the integral converges. (Watson.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 15 -->
+        <!-- The limits of the integral defining E_n(x) are worn on the page; read as infinity and minus infinity. -->
+        <exercise xml:id="ch16-example-15">
+            <statement>
+                <p>
+                    Shew that, if <m>n</m> be a positive integer, and if
+                    <md>
+                        <mrow>E_n(x) = \int_{-\infty}^{\infty} e^{-\frac{1}{4}z^2} (z - x)^{-1} D_n(z) \, dz,</mrow>
+                    </md>
+                    then
+                    <md>
+                        <mrow>E_n(x) = \pm ie^{\mp n\pi i} \sqrt{(2\pi)} \Gamma(n + 1) e^{-\frac{1}{4}x^2} D_{-n-1}(\mp ix),</mrow>
+                    </md>
+                    the upper or lower signs being taken according as the imaginary part of <m>x</m> is positive
+                    or negative. (Watson.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 348 (PDF 360) -->
+        <!-- The stacked "cos / sin" of Examples 16-19 is set with \genfrac, as printed. -->
+        <!-- Original: Example 16 -->
+        <exercise xml:id="ch16-example-16">
+            <statement>
+                <p>
+                    Shew that, if <m>n</m> be a positive integer,
+                    <md>
+                        <mrow>D_n(x) = (-)^{\mu} 2^{n+2} (2\pi)^{-\frac{1}{2}} \int_0^{\infty} u^n e^{-2u^2} \genfrac{}{}{0pt}{}{\cos}{\sin} (2xu) \, du,</mrow>
+                    </md>
+                    where <m>\mu</m> is <m>\frac{1}{2}n</m> or <m>\frac{1}{2}(n - 1)</m>, whichever is an integer, and the cosine or sine is taken as <m>n</m> is
+                    even or odd. (Adamoff.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 17 -->
+        <exercise xml:id="ch16-example-17">
+            <statement>
+                <p>
+                    Shew that, if <m>n</m> be a positive integer,
+                    <md>
+                        <mrow>D_n(x) = (-)^{\mu} (\tfrac{1}{2}\pi)^{-\frac{1}{2}} (\sqrt{n})^{n+1} e^{\frac{1}{4}x^2} (J_1 + J_2 - J_3),</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>J_1 \amp = \int_{-\infty}^{\infty} e^{-n(v - 1)^2} \genfrac{}{}{0pt}{}{\cos}{\sin} (xv\sqrt{n}) \, dv,</mrow>
+                        <mrow>J_2 \amp = \int_0^{\infty} \sigma(v) \genfrac{}{}{0pt}{}{\cos}{\sin} (xv\sqrt{n}) \, dv,</mrow>
+                        <mrow>J_3 \amp = \int_{-\infty}^{0} e^{-n(v - 1)^2} \genfrac{}{}{0pt}{}{\cos}{\sin} (xv\sqrt{n}) \, dv,</mrow>
+                    </md>
+                    and
+                    <md>
+                        <mrow>\sigma(v) = e^{\frac{1}{2}n(1 - v^2)} v^n - e^{-n(v - 1)^2}.</mrow>
+                    </md>
+                    (Adamoff.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 18 -->
+        <!-- Relation signs in Examples 18-20 are plain < (close-ups of PDF 360). -->
+        <exercise xml:id="ch16-example-18">
+            <statement>
+                <p>
+                    With the notation of the preceding examples, shew that, when <m>x</m> is real,
+                    <md>
+                        <mrow>J_1 = \pi^{\frac{1}{2}} n^{-\frac{1}{2}} e^{-\frac{1}{4}x^2} \genfrac{}{}{0pt}{}{\cos}{\sin} (x\sqrt{n});</mrow>
+                    </md>
+                    while <m>J_3</m> satisfies both the inequalities
+                    <md>
+                        <mrow>|J_3| \lt 2e^{-n} \div \{|x| \sqrt{n}\}, \quad |J_3| \lt \left(\frac{\pi}{2n}\right)^{\frac{1}{2}} e^{-n}.</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    Shew also that as <m>v</m> increases from <m>0</m> to <m>1</m>, <m>\sigma(v)</m> decreases from <m>0</m> to a minimum at
+                    <m>v = 1 - h_1</m> and then increases to <m>0</m> at <m>v = 1</m>; and as <m>v</m> increases from <m>1</m> to <m>\infty</m>, <m>\sigma(v)</m> increases to
+                    a maximum at <m>1 + h_2</m> and then decreases, its limit being zero; where
+                    <md>
+                        <mrow>\frac{1}{2} \sqrt{\left(\frac{3}{2n}\right)} \lt h_1 \lt \sqrt{\left(\frac{3}{2n}\right)}, \quad \frac{1}{2} \sqrt{\left(\frac{3}{2n}\right)} \lt h_2 \lt \sqrt{\left(\frac{3}{2n}\right)},</mrow>
+                    </md>
+                    and <m>|\sigma(1 - h_1)| \lt An^{-\frac{1}{2}}</m>, <m>\sigma(1 + h_2) \lt An^{-\frac{1}{2}}</m>, where <m>A = {\cdot}0742\ldots</m>. (Adamoff.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 19 -->
+        <exercise xml:id="ch16-example-19">
+            <statement>
+                <p>
+                    By employing the second mean value theorem when necessary, shew that
+                    <md>
+                        <mrow>D_n(x) = (-)^{\mu} \sqrt{2} \,.\, (\sqrt{n})^n e^{-\frac{1}{2}n} \left[\genfrac{}{}{0pt}{}{\cos}{\sin} (x\sqrt{n}) + \frac{\omega_n(x)}{\sqrt{n}}\right],</mrow>
+                    </md>
+                    where <m>\omega_n(x)</m> satisfies both the inequalities
+                    <md>
+                        <mrow>|\omega_n(x)| \lt \frac{3{\cdot}35\ldots}{|x| \sqrt{\pi}} e^{\frac{1}{4}x^2}, \quad |\omega_n(0)| \lt \frac{1}{6} n^{-\frac{1}{2}},</mrow>
+                    </md>
+                    when <m>x</m> is real and <m>n</m> is an integer greater than <m>2</m>. (Adamoff.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 20 -->
+        <exercise xml:id="ch16-example-20">
+            <statement>
+                <p>
+                    Shew that, if <m>n</m> be positive but otherwise unrestricted, and if <m>m</m> be a <em>positive
+                    integer</em> (or zero), then the equation in <m>z</m>
+                    <md>
+                        <mrow>D_n(z) = 0</mrow>
+                    </md>
+                    has <m>m</m> positive roots when <m>2m - 1 \lt n \lt 2m + 1</m>. (Milne.)
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
