@@ -1,0 +1,51 @@
+entry: ch12
+decisions:
+  - pdf_page: 255
+    where: "§ 12·31, inline expression after 'if the upper bound of'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "At 300 dpi the closing modulus bar shows as a short stroke after the last 1/t, and there is no ink for the opening bar. It is a bar that failed to print, as elsewhere on these pages (PDF 257, 258). It does not change the sense, since the expression is positive for real t > 0. Kept |...| and added a comment saying what the page shows."
+  - pdf_page: 257
+    where: "§ 12·33, opening paragraph, 'for large values of |z|'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page shows 'z' with wide spaces where the bars should be. The bars failed to print. The transcription already reads |z| and has a comment saying this, so nothing to change."
+  - pdf_page: 258
+    where: "§ 12·33, condition after the last displayed series, '|arg z| ⩽ ½π − Δ'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The bars did not print, but the wide spaces round 'arg z' are there. Earlier on the same page '|arg z| ⩽ ½π − Δ' shows faint bars. The sense needs |arg z|, and the transcription already has a comment saying the bars are faint."
+  - pdf_page: 259
+    where: "§ 12·33, 'In Chapter xiii, it will be established …'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "ch13 is still a placeholder ('Not yet transcribed'). Replaced the xref with the printed words 'Chapter xiii' and an <!-- XREF: ch13 --> comment, like the other cross-chapter references in this entry."
+  - pdf_page: 265
+    where: "Miscellaneous Example 8, attribution"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "At 300 dpi the page reads '(Math. Trip 1897.)' with no point after Trip. Changed to match the page and added an 'As printed' comment."
+  - pdf_page: 266
+    where: "Miscellaneous Example 16, variable of integration in the first two lines of the display"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: question
+    note: "These letters are in a heavier type than the light italic a. Weight and roundness suggest the book's α (PDF 212), but at the scan's largest zoom they also seem to have a closed bowl and a right-hand stem, which by the conventions means Latin a. The (1+a) of line 2 looks lighter. The variable is a dummy, so the mathematics is the same either way. Left as Latin a, the transcriber's reading, which has a comment. A person must decide, ideally from a better copy or another printing, whether the heavier glyph is α (then \\alpha in e^{-α}, e^{-zα}, dα, and probably in (1+α) and dα/α)."
+  - pdf_page: 268
+    where: "Miscellaneous Example 29, 'when a is real …' and the display (cos 2a, cos² a)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "Same heavier glyph as in Example 16. At 300 dpi the shapes do not decide between a heavier a and α. Left as Latin a, which has a comment. A person must decide whether this is α in all three places (the text, the exponent cos 2a and cos² a)."
+  - pdf_page: 268
+    where: "Miscellaneous Example 30, condition 'a > 0, β > 0' and the exponents t^{a−1}"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: question
+    note: "Pairing with β suggests α, and the condition and exponents are in the heavier type. But at the largest zoom the glyph in 'a > 0' shows a closed bowl with a right-hand stem, not the open α with crossed tails of PDF 212. The arguments of ψ(½+½a) and Γ(½a) are clearly Latin a, and the identity needs one letter throughout. Left as Latin a, which has a comment. A person must decide whether the whole example is α (condition, exponents, and the ψ and Γ arguments), or whether it is a with mixed founts as transcribed."
+summary: "Three findings fixed: a comment for the opening modulus bar that did not print on PDF 255, printed text with an XREF comment for the placeholder Chapter xiii, and the missing point in 'Math. Trip 1897'. Two findings about bars that did not print are rejected because the transcription already comments on them. The a/α readings in Miscellaneous Examples 16, 29 and 30 are left as questions: the scan does not settle them."
