@@ -2,7 +2,1362 @@
 <!-- Original: X. Linear differential equations -->
 <chapter xml:id="ch10" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Linear differential equations</title>
-    <p>
-        Not yet transcribed (printed pages 188-204).
-    </p>
+    <!-- page 188 (PDF 200) -->
+    <!-- The book's sections 10·1, 10·2, 10·21, 10·3, ... are all sections here, numbered by PreTeXt in sequence (10·21 is 10.3, and so on); every reference to them is an xref carrying the printed label. -->
+
+    <!-- Original: § 10·1 -->
+    <section xml:id="ch10-section-ordinary-singular-points">
+        <title>Linear Differential Equations. Ordinary points and singular points</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "Linear Differential Equations" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            In some<!-- Original: footnote * (on the heading) --><fn>The analysis contained in this chapter is mainly theoretical; it consists, for the most part,
+            of existence theorems. It is assumed that the reader has some knowledge of practical methods
+            of solving differential equations; these methods are given in works exclusively devoted to the
+            subject, such as Forsyth, <pubtitle>A Treatise on Differential Equations</pubtitle> (1914).</fn> of the later chapters of this work, we shall be concerned with the
+            investigation of extensive and important classes of functions which satisfy
+            linear differential equations of the second order. Accordingly, it is desirable
+            that we should now establish some general results concerning solutions of
+            such differential equations.
+        </p>
+
+        <p>
+            The standard form of the linear differential equation of the second order
+            will be taken to be
+            <!-- Original: (A) -->
+            <md>
+                <mrow xml:id="ch10-eq-A">\frac{d^2u}{dz^2} + p(z) \frac{du}{dz} + q(z) u = 0 \tag{A}</mrow>
+            </md>,
+            and it will be assumed that there is a domain <m>S</m> in which both <m>p(z)</m>, <m>q(z)</m> are
+            analytic except at a finite number of poles.
+        </p>
+
+        <p>
+            Any point of <m>S</m> at which <m>p(z)</m>, <m>q(z)</m> are both analytic will be called an
+            <em>ordinary point</em> of the equation; other points of <m>S</m> will be called <em>singular
+            points</em>.
+        </p>
+    </section>
+
+    <!-- Original: § 10·2 -->
+    <section xml:id="ch10-section-solution-ordinary-point">
+        <title>Solution of a differential equation valid in the vicinity of an ordinary point</title>
+
+        <p>
+            <!-- The footnote mark † is printed on "Solution" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            Let <m>b</m> be<!-- Original: footnote † (on the heading) --><fn>This method is only applicable to equations of the second order. For a method applicable
+            to equations of any order, see Forsyth, <pubtitle>Differential Equations</pubtitle>, vol. iv. (1902), Chap. i.</fn> an ordinary point of the differential equation, and let <m>S_b</m> be the
+            domain formed by a circle of radius <m>r_b</m>, whose centre is <m>b</m>, and its interior, the
+            radius of the circle being such that every point of <m>S_b</m> is a point of <m>S</m>, and is
+            an ordinary point of the equation.
+        </p>
+
+        <p>
+            Let <m>z</m> be a variable point of <m>S_b</m>.
+        </p>
+
+        <p>
+            In the equation write <m>u = v \exp\left\{-\frac{1}{2}\int_b^z p(\zeta)\, d\zeta\right\}</m>, and it becomes
+            <!-- Original: (B) -->
+            <md>
+                <mrow xml:id="ch10-eq-B">\frac{d^2v}{dz^2} + J(z) v = 0 \tag{B}</mrow>
+            </md>,
+            where
+            <md>
+                <mrow>J(z) = q(z) - \frac{1}{2} \frac{dp(z)}{dz} - \frac{1}{4} \{p(z)\}^2</mrow>
+            </md>.
+        </p>
+
+        <!-- page 189 (PDF 201) -->
+        <p>
+            It is easily seen (§ 5·22<!-- XREF: ch5, § 5·22 -->) that an ordinary point of equation <xref ref="ch10-eq-A" text="custom">(A)</xref> is also
+            an ordinary point of equation <xref ref="ch10-eq-B" text="custom">(B)</xref>.
+        </p>
+
+        <p>
+            Now consider the sequence of functions <m>v_n(z)</m>, analytic in <m>S_b</m>, defined by
+            the equations
+            <md>
+                <mrow>v_0(z) \amp= a_0 + a_1 (z - b),</mrow>
+                <mrow>v_n(z) \amp= \int_b^z (\zeta - z) J(\zeta) v_{n-1}(\zeta)\, d\zeta, \qquad (n = 1, 2, 3, \ldots)</mrow>
+            </md>
+            where <m>a_0</m>, <m>a_1</m> are arbitrary constants.
+        </p>
+
+        <p>
+            Let <m>M</m>, <m>\mu</m> be the upper bounds of <m>| J(z) |</m> and <m>| v_0(z) |</m> in the domain <m>S_b</m>.
+            <em>Then at all points of this domain</em>
+            <md>
+                <mrow>| v_n(z) | \leqslant \mu M^n | z - b |^{2n}/(n!)</mrow>
+            </md>.
+        </p>
+
+        <p>
+            For this inequality is true when <m>n = 0</m>; if it is true when <m>n = 0, 1, \ldots m - 1</m>,
+            we have, by taking the path of integration to be a straight line,
+            <md>
+                <mrow>| v_m(z) | \amp= \left| \int_b^z (\zeta - z) J(\zeta) v_{m-1}(\zeta)\, d\zeta \right|</mrow>
+                <mrow>\amp\leqslant \frac{1}{(m-1)!} \int_b^z | \zeta - z | \,.\, | J(\zeta) | \mu M^{m-1} | \zeta - b |^{2m-2} \,.\, | d\zeta |</mrow>
+                <mrow>\amp\leqslant \frac{1}{(m-1)!} \mu M^m | z - b | \int_0^{| z - b |} t^{2m-2}\, dt</mrow>
+                <mrow>\amp\lt \frac{1}{m!} \mu M^m | z - b |^{2m}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore, by induction, the inequality holds for all values of <m>n</m>.
+        </p>
+
+        <p>
+            Also, since <m>| v_n(z) | \leqslant \dfrac{\mu M^n r_b^{2n}}{n!}</m> when <m>z</m> is in <m>S_b</m> and <m>\sum\limits_{n=0}^{\infty} \mu M^n r_b^{2n}/(n!)</m> converges, it follows (§ 3·34<!-- XREF: ch3, § 3·34 -->) that <m>v(z) = \sum\limits_{n=0}^{\infty} v_n(z)</m> is a series of analytic functions
+            uniformly convergent in <m>S_b</m>; while, from the definition of <m>v_n(z)</m>,
+            <md>
+                <mrow>\frac{d}{dz} v_n(z) \amp= -\int_b^z J(\zeta) v_{n-1}(\zeta)\, d\zeta, \qquad (n = 1, 2, 3, \ldots)</mrow>
+                <mrow>\frac{d^2}{dz^2} v_n(z) \amp= -J(z) v_{n-1}(z),</mrow>
+            </md>
+            it follows (§ 5·3<!-- XREF: ch5, § 5·3 -->) that
+            <md>
+                <mrow>\frac{d^2v(z)}{dz^2} \amp= \frac{d^2v_0(z)}{dz^2} + \sum_{n=1}^{\infty} \frac{d^2v_n(z)}{dz^2}</mrow>
+                <mrow>\amp= -J(z) v(z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>Therefore <m>v(z)</m> is a function of <m>z</m>, analytic in <m>S_b</m>, which satisfies the
+            differential equation</em>
+            <md>
+                <mrow>\frac{d^2v(z)}{dz^2} + J(z) v(z) = 0,</mrow>
+            </md>
+            <!-- page 190 (PDF 202) -->
+            <em>and, from the value obtained for <m>\dfrac{d}{dz} v_n(z)</m>, it is evident that</em>
+            <md>
+                <mrow>v(b) = a_0, \quad v'(b) = \left\{\frac{d}{dz} v(z)\right\}_{z=b} = a_1,</mrow>
+            </md>
+            <em>where <m>a_0</m>, <m>a_1</m> are arbitrary.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 10·21 -->
+    <section xml:id="ch10-section-uniqueness">
+        <title>Uniqueness of the solution</title>
+
+        <p>
+            If there were two analytic solutions of the equation for <m>v</m>, say <m>v_1(z)</m> and <m>v_2(z)</m>
+            such that <m>v_1(b) = v_2(b) = a_0</m>, <m>v_1'(b) = v_2'(b) = a_1</m>, then, writing <m>w(z) = v_1(z) - v_2(z)</m>,
+            we should have
+            <md>
+                <mrow>\frac{d^2w(z)}{dz^2} + J(z) w(z) = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Differentiating this equation <m>n - 2</m> times and putting <m>z = b</m>, we get
+            <md>
+                <mrow>w^{(n)}(b) + J(b) w^{(n-2)}(b) + {}_{n-2}C_1 J'(b) w^{(n-3)}(b) + \ldots + J^{(n-2)}(b) w(b) = 0.</mrow>
+            </md>
+            Putting <m>n = 2, 3, 4, \ldots</m> in succession, we see that all the differential coefficients
+            of <m>w(z)</m> vanish at <m>b</m>; and so, by Taylor's theorem, <m>w(z) = 0</m>; that is to say the
+            two solutions <m>v_1(z)</m>, <m>v_2(z)</m> are identical.
+        </p>
+
+        <p>
+            Writing
+            <md>
+                <mrow>u(z) = v(z) \exp\left\{-\frac{1}{2}\int_b^z p(\zeta)\, d\zeta\right\},</mrow>
+            </md>
+            we infer without difficulty that <m>u(z)</m> is the only analytic solution of <xref ref="ch10-eq-A" text="custom">(A)</xref> such
+            that <m>u(b) = A_0</m>, <m>u'(b) = A_1</m>, where
+            <md>
+                <mrow>A_0 = a_0, \quad A_1 = a_1 - \tfrac{1}{2} p(b) a_0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now that we know that a solution of <xref ref="ch10-eq-A" text="custom">(A)</xref> exists which is analytic in <m>S_b</m>
+            and such that <m>u(b)</m>, <m>u'(b)</m> have the arbitrary values <m>A_0</m>, <m>A_1</m>, the simplest
+            method of obtaining the solution in the form of a Taylor's series is to assume
+            <!-- As printed: a full stop, not a comma, before "substitute". -->
+            <m>u(z) = \sum\limits_{n=0}^{\infty} A_n (z - b)^n</m>. substitute this series in the differential equation and
+            equate coefficients of successive powers of <m>z - b</m> to zero (§ 3·73<!-- XREF: ch3, § 3·73 -->) to determine
+            in order the values of <m>A_2</m>, <m>A_3</m>, <m>\ldots</m> in terms of <m>A_0</m>, <m>A_1</m>.
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            [Note. In practice, in carrying out this process of substitution, the reader will find
+            it much more simple to have the equation <sq>cleared of fractions</sq> rather than in the
+            canonical form <xref ref="ch10-eq-A" text="custom">(A)</xref> of § <xref ref="ch10-section-ordinary-singular-points" text="custom">10·1</xref>. Thus the equations in examples <xref ref="ch10-example-ordinary-1" text="custom">1</xref> and <xref ref="ch10-example-ordinary-2" text="custom">2</xref> below should
+            be treated in the form in which they stand; the factors <m>1 - z^2</m>, <m>(z - 2)(z - 3)</m> should <em>not</em> be
+            divided out. The same remark applies to the examples of §§ <xref ref="ch10-section-regular-points" text="custom">10·3</xref>, <xref ref="ch10-section-second-solution" text="custom">10·32</xref>.]
+        </p>
+
+        <p>
+            From the general theory of analytic continuation (§ 5·5<!-- XREF: ch5, § 5·5 -->) it follows that
+            the solution obtained is analytic at all points of <m>S</m> except at singularities
+            of the differential equation. The solution however is <em>not</em>, in general,
+            <sq>analytic throughout <m>S</m></sq> (§ 5·2 cor. 2, footnote<!-- XREF: ch5, § 5·2, corollary 2, footnote -->), except at these points, as it
+            may not be one-valued; i.e. it may not return to the same value when <m>z</m>
+            describes a circuit surrounding one or more singularities of the equation.
+        </p>
+
+        <!-- page 191 (PDF 203) -->
+        <p>
+            [The property that the solution of a linear differential equation is analytic
+            except at singularities of the coefficients of the equation is common to linear
+            equations of all orders.]
+        </p>
+
+        <p>
+            When two particular solutions of an equation of the second order are not
+            constant multiples of each other, they are said to form a <em>fundamental system</em>.
+        </p>
+
+        <!-- Small type in the original (the examples, here and below) -->
+        <!-- Original: Example 1 (of § 10·21) -->
+        <example xml:id="ch10-example-ordinary-1">
+            <p>
+                Shew that the equation
+                <md>
+                    <mrow>(1 - z^2) u'' - 2zu' + \tfrac{3}{4} u = 0</mrow>
+                </md>
+                has the fundamental system of solutions
+                <md>
+                    <!-- As printed: the sign of the term in z^5 is +. -->
+                    <mrow>u_1 \amp= 1 - \tfrac{3}{8} z^2 - \tfrac{21}{128} z^4 + \ldots</mrow>
+                    <mrow>u_2 \amp= z - \tfrac{5}{24} z^3 + \tfrac{15}{128} z^5 - \ldots.</mrow>
+                </md>
+            </p>
+            <p>
+                Determine the general coefficient in each series, and shew that the radius of convergence
+                of each series is 1.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 10·21) -->
+        <example xml:id="ch10-example-ordinary-2">
+            <p>
+                Discuss the equation
+                <md>
+                    <mrow>(z - 2)(z - 3) u'' - (2z - 5) u' + 2u = 0</mrow>
+                </md>
+                in a manner similar to that of example <xref ref="ch10-example-ordinary-1" text="custom">1</xref>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 10·3 -->
+    <section xml:id="ch10-section-regular-points">
+        <title>Points which are regular for a differential equation</title>
+
+        <p>
+            Suppose that a point <m>c</m> of <m>S</m> is such that, although <m>p(z)</m> or <m>q(z)</m> or both
+            have poles at <m>c</m>, the poles are of such orders that <m>(z - c) p(z)</m>, <m>(z - c)^2 q(z)</m> are
+            analytic at <m>c</m>. Such a point is called a <em>regular point</em><!-- Original: footnote * --><fn>The name <sq>regular point</sq> is due to Thomé, <pubtitle>Crelle's Journal</pubtitle>, Bd. lxxv. (1872), p. 266.
+            Fuchs had previously used the phrase <sq>point of determinateness.</sq></fn> for the differential
+            equation. Any poles of <m>p(z)</m> or of <m>q(z)</m> which are not of this nature are called
+            <em>irregular points</em>. The reason for making the distinction will become apparent
+            in the course of this section.
+        </p>
+
+        <p>
+            If <m>c</m> be a regular point, the equation may be written<!-- Original: footnote † --><fn>Frobenius calls this the normal form of the equation.</fn>
+            <md>
+                <mrow>(z - c)^2 \frac{d^2u}{dz^2} + (z - c) \,.\, P(z - c) \frac{du}{dz} + Q(z - c) u = 0,</mrow>
+            </md>
+            where <m>P(z - c)</m>, <m>Q(z - c)</m> are analytic at <m>c</m>; hence, by Taylor's theorem,
+            <md>
+                <mrow>P(z - c) \amp= p_0 + p_1(z - c) + p_2(z - c)^2 + \ldots</mrow>
+                <mrow>Q(z - c) \amp= q_0 + q_1(z - c) + q_2(z - c)^2 + \ldots,</mrow>
+            </md>
+            where <m>p_0</m>, <m>p_1</m>, <m>\ldots</m>, <m>q_0</m>, <m>q_1</m>, <m>\ldots</m> are constants; and these series converge in the
+            domain <m>S_c</m> formed by a circle of radius <m>r</m> (centre <m>c</m>) and its interior, where <m>r</m> is
+            so small that <m>c</m> is the only singular point of the equation which is in <m>S_c</m>.
+        </p>
+
+        <p>
+            Let us assume as a <em>formal</em> solution of the equation
+            <md>
+                <mrow>u = (z - c)^{\alpha} \left[1 + \sum_{n=1}^{\infty} a_n (z - c)^n\right],</mrow>
+            </md>
+            where <m>\alpha</m>, <m>a_1</m>, <m>a_2</m>, <m>\ldots</m> are constants to be determined.
+        </p>
+
+        <!-- page 192 (PDF 204) -->
+        <p>
+            Substituting in the differential equation (assuming that the term-by-term
+            differentiations and multiplications of series are legitimate) we get
+            <md>
+                <mrow>(z - c)^{\alpha} \left[\alpha(\alpha - 1) + \sum_{n=1}^{\infty} a_n (\alpha + n)(\alpha + n - 1)(z - c)^n\right]</mrow>
+                <mrow>\qquad + (z - c)^{\alpha} P(z - c) \,.\, \left[\alpha + \sum_{n=1}^{\infty} a_n (\alpha + n)(z - c)^n\right]</mrow>
+                <mrow>\qquad\qquad + (z - c)^{\alpha} Q(z - c) \left[1 + \sum_{n=1}^{\infty} a_n (z - c)^n\right] = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Substituting the series for <m>P(z - c)</m>, <m>Q(z - c)</m>, multiplying out and equating
+            to zero the coefficients of successive powers of <m>z - c</m>, we obtain the following
+            sequence of equations:
+            <md>
+                <mrow>\alpha^2 + (p_0 - 1)\alpha + q_0 \amp= 0,</mrow>
+                <mrow>a_1 \{(\alpha + 1)^2 + (p_0 - 1)(\alpha + 1) + q_0\} + \alpha p_1 + q_1 \amp= 0,</mrow>
+                <mrow>a_2 \{(\alpha + 2)^2 + (p_0 - 1)(\alpha + 2) + q_0\} + a_1 \{(\alpha + 1) p_1 + q_1\} + \alpha p_2 + q_2 \amp= 0,</mrow>
+                <mrow>\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\amp</mrow>
+                <mrow>a_n \{(\alpha + n)^2 + (p_0 - 1)(\alpha + n) + q_0\} \amp</mrow>
+                <mrow>+ \sum_{m=1}^{n-1} a_{n-m} \{(\alpha + n - m) p_m + q_m\} + \alpha p_n + q_n \amp= 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The first of these equations, called the <em>indicial equation</em><!-- Original: footnote * --><fn>The name is due to Cayley, <pubtitle>Quarterly Journal</pubtitle>, vol. xxi. (1886), p. 326.</fn>, determines two
+            values (which may, however, be equal) for <m>\alpha</m>. The reader will easily convince
+            himself that if <m>c</m> were an <em>irregular</em> point, the indicial equation would have
+            been (at most) of the first degree; and he will now appreciate the distinction
+            made between regular and irregular singular points.
+        </p>
+
+        <p>
+            Let <m>\alpha = \rho_1</m>, <m>\alpha = \rho_2</m> be the roots<!-- Original: footnote † --><fn>The roots <m>\rho_1</m>, <m>\rho_2</m> of the indicial equation are called the <em>exponents</em> of the differential
+            equation at the point <m>c</m>.</fn> of the indicial equation
+            <md>
+                <mrow>F(\alpha) \equiv \alpha^2 + (p_0 - 1)\alpha + q_0 = 0;</mrow>
+            </md>
+            then the succeeding equations (when <m>\alpha</m> has been chosen) determine <m>a_1</m>, <m>a_2</m>, <m>\ldots</m>,
+            in order, uniquely, provided that <m>F(\alpha + n)</m> does not vanish when <m>n = 1, 2, 3, \ldots</m>;
+            that is to say, if <m>\alpha = \rho_1</m>, that <m>\rho_2</m> is not one of the numbers <m>\rho_1 + 1, \rho_1 + 2, \ldots</m>;
+            and, if <m>\alpha = \rho_2</m>, that <m>\rho_1</m> is not one of the numbers <m>\rho_2 + 1, \rho_2 + 2, \ldots</m>.
+        </p>
+
+        <p>
+            Hence, if the difference of the exponents is not zero or an integer, it is
+            always possible to obtain two distinct series which formally satisfy the
+            equation.
+        </p>
+
+        <!-- Original: unnumbered Example, page 192 (PDF 204) -->
+        <example xml:id="ch10-example-regular">
+            <p>
+                Shew that, if <m>m</m> is not zero or an integer, the equation
+                <md>
+                    <mrow>u'' + \left(\frac{\frac{1}{4} - m^2}{z^2} - \frac{1}{4}\right) u = 0</mrow>
+                </md>
+                is formally satisfied by two series whose leading terms are
+                <md>
+                    <mrow>z^{\frac{1}{2} + m} \left\{1 + \frac{z^2}{16(1 + m)} + \ldots\right\}, \quad z^{\frac{1}{2} - m} \left\{1 + \frac{z^2}{16(1 - m)} + \ldots\right\};</mrow>
+                </md>
+                determine the coefficient of the general term in each series, and shew that the series
+                converge for all values of <m>z</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- page 193 (PDF 205) -->
+    <!-- Original: § 10·31 -->
+    <section xml:id="ch10-section-convergence">
+        <title>Convergence of the expansion of § <xref ref="ch10-section-regular-points" text="custom">10·3</xref></title>
+
+        <p>
+            If the exponents <m>\rho_1</m>, <m>\rho_2</m> are not equal, let <m>\rho_1</m> be that one whose real part is
+            not inferior to the real part of the other, and let <m>\rho_1 - \rho_2 = s</m>; then
+            <md>
+                <mrow>F(\rho_1 + n) = n(s + n).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, by § 5·23<!-- XREF: ch5, § 5·23 -->, we can find a positive number <m>M</m> such that
+            <md>
+                <mrow>| p_n | \lt Mr^{-n}, \quad | q_n | \lt Mr^{-n}, \quad | \rho_1 p_n + q_n | \lt Mr^{-n},</mrow>
+            </md>
+            where <m>M</m> is independent of <m>n</m>; it is convenient to take <m>M \geqslant 1</m>.
+        </p>
+
+        <p>
+            Taking <m>\alpha = \rho_1</m>, we see that
+            <md>
+                <mrow>| a_1 | = \frac{| \rho_1 p_1 + q_1 |}{| F(\rho_1 + 1) |} \lt \frac{M}{r | s + 1 |} \lt \frac{M}{r},</mrow>
+            </md>
+            since <m>| s + 1 | \geqslant 1</m>.
+        </p>
+
+        <p>
+            If now we assume <m>| a_n | \lt M^n r^{-n}</m> when <m>n = 1, 2, \ldots m - 1</m>, we get
+            <md>
+                <mrow>| a_m | \amp= \left| \frac{\sum\limits_{t=1}^{m-1} a_{m-t} \{(\rho_1 + m - t) p_t + q_t\} + \rho_1 p_m + q_m}{F(\rho_1 + m)} \right|</mrow>
+                <mrow>\amp\leqslant \frac{\sum\limits_{t=1}^{m-1} | a_{m-t} | \,.\, | \rho_1 p_t + q_t | + | \rho_1 p_m + q_m | + \sum\limits_{t=1}^{m-1} (m - t) | a_{m-t} | \, | p_t |}{m | s + m |}</mrow>
+                <mrow>\amp\lt \frac{m M^m r^{-m} + \left\{\sum\limits_{t=1}^{m-1} (m - t)\right\} M^m r^{-m}}{m^2 | 1 + sm^{-1} |}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since <m>| 1 + sm^{-1} | \geqslant 1</m>, because <m>R(s)</m> is not negative, we get
+            <md>
+                <mrow>| a_m | \lt \frac{m + 1}{2m} M^m r^{-m} \lt M^m r^{-m},</mrow>
+            </md>
+            and so, by induction, <m>| a_n | \lt M^n r^{-n}</m> for all values of <m>n</m>.
+        </p>
+
+        <p>
+            If the values of the coefficients corresponding to the exponent <m>\rho_2</m> be
+            <m>a_1'</m>, <m>a_2'</m>, <m>\ldots</m> we should obtain, by a similar induction,
+            <md>
+                <!-- As printed: r^{-m}, not r^{-n}. -->
+                <mrow>| a_n' | \lt M^n \kappa^n r^{-m},</mrow>
+            </md>
+            <!-- The opening bar of the first modulus and the closing bar of the second are faint on the page; they are kept. -->
+            where <m>\kappa</m> is the upper bound of <m>| 1 - s |^{-1}</m>, <m>| 1 - \frac{1}{2} s |^{-1}</m>, <m>| 1 - \frac{1}{3} s |^{-1}</m>, <m>\ldots</m>; this
+            bound exists when <m>s</m> is not a positive integer.
+        </p>
+
+        <p>
+            We have thus obtained two formal series
+            <md>
+                <!-- As printed: the first sum has no upper limit. -->
+                <mrow>w_1(z) \amp= (z - c)^{\rho_1} \left[1 + \sum_{n=1} a_n (z - c)^n\right],</mrow>
+                <mrow>w_2(z) \amp= (z - c)^{\rho_2} \left[1 + \sum_{n=1}^{\infty} a_n' (z - c)^n\right].</mrow>
+            </md>
+        </p>
+
+        <p>
+            The first, however, is a uniformly convergent series of analytic functions
+            when <m>| z - c | \lt rM^{-1}</m>, as is also the second when <m>| z - c | \lt rM^{-1}\kappa^{-1}</m>, provided
+            <!-- page 194 (PDF 206) -->
+            in each case that <m>\arg(z - c)</m> is restricted in such a way that the series are
+            one-valued; consequently, the formal substitution of these series into the
+            left-hand side of the differential equation is justified, and each of the series is
+            a solution of the equation; provided always that <m>\rho_1 - \rho_2</m> is not a positive
+            integer or zero<!-- Original: footnote * --><fn>If <m>\rho_1 - \rho_2</m> is a positive integer, <m>\kappa</m> does not exist; if <m>\rho_1 = \rho_2</m>, the two solutions are the same.</fn>.
+        </p>
+
+        <p>
+            With this exception, we have therefore obtained a fundamental system of
+            solutions valid in the vicinity of a regular singular point. And by the theory
+            of analytic continuation, we see that if all the singularities in <m>S</m> of the equation
+            are regular points, each member of a pair of fundamental solutions is analytic
+            at all points of <m>S</m> except at the singularities of the equation, which are branch-points
+            of the solution.
+        </p>
+    </section>
+
+    <!-- Original: § 10·32 -->
+    <section xml:id="ch10-section-second-solution">
+        <title>Derivation of a second solution in the case when the difference of the exponents is an integer or zero</title>
+
+        <p>
+            In the case when <m>\rho_1 - \rho_2 = s</m> is a positive integer or zero, the solution
+            <m>w_2(z)</m> found in § <xref ref="ch10-section-convergence" text="custom">10·31</xref> may break down<!-- Original: footnote † --><fn>The coefficient <m>a_s'</m> may be indeterminate or it may be infinite; in the former case <m>w_2(z)</m>
+            will be a solution containing two arbitrary constants <m>a_0'</m> and <m>a_s'</m>; the series of which <m>a_s'</m> is a
+            factor will be a constant multiple of <m>w_1(z)</m>.</fn> or coincide with <m>w_1(z)</m>.
+        </p>
+
+        <p>
+            If we write <m>u = w_1(z) \zeta</m>, the equation to determine <m>\zeta</m> is
+            <md>
+                <mrow>(z - c)^2 \frac{d^2\zeta}{dz^2} + \left\{2(z - c)^2 \frac{w_1'(z)}{w_1(z)} + (z - c) P(z - c)\right\} \frac{d\zeta}{dz} = 0,</mrow>
+            </md>
+            of which the general solution is
+            <md>
+                <mrow>\zeta \amp= A + B \int^z \frac{1}{\{w_1(z)\}^2} \exp\left\{-\int^z \frac{P(z - c)}{z - c}\, dz\right\} \,.\, dz</mrow>
+                <mrow>\amp= A + B \int^z \frac{(z - c)^{-p_0}}{\{w_1(z)\}^2} \exp\left\{-p_1(z - c) - \frac{1}{2} p_2(z - c)^2 - \ldots\right\} dz</mrow>
+                <mrow>\amp= A + B \int^z (z - c)^{-p_0 - 2\rho_1} g(z)\, dz,</mrow>
+            </md>
+            where <m>A</m>, <m>B</m> are arbitrary constants and <m>g(z)</m> is analytic throughout the
+            interior of any circle whose centre is <m>c</m>, which does not contain any singularities
+            of <m>P(z - c)</m> or singularities or zeros of <m>(z - c)^{-\rho_1} w_1(z)</m>; also <m>g(c) = 1</m>.
+        </p>
+
+        <p>
+            Let
+            <md>
+                <mrow>g(z) = 1 + \sum_{n=1}^{\infty} g_n \,.\, (z - c)^n.</mrow>
+            </md>
+            Then, if <m>s \neq 0</m>,
+            <md>
+                <!-- As printed: no g_n in the sum of the first line. -->
+                <mrow>\zeta \amp= A + B \int^z \left\{1 + \sum_{n=1}^{\infty} (z - c)^n\right\} (z - c)^{-s-1}\, dz</mrow>
+                <mrow>\amp= A + B \left[-\frac{1}{s} (z - c)^{-s} - \sum_{n=1}^{s-1} \frac{g_n}{s - n} (z - c)^{n-s} + g_s \log(z - c)\right.</mrow>
+                <mrow>\amp\qquad\qquad \left. + \sum_{n=s+1}^{\infty} \frac{g_n}{n - s} (z - c)^{n-s}\right].</mrow>
+            </md>
+        </p>
+
+        <!-- page 195 (PDF 207) -->
+        <p>
+            Therefore the general solution of the differential equation, which is
+            analytic at all points of <m>C</m> (<m>c</m> excepted), is
+            <md>
+                <mrow>A w_1(z) + B [g_s w_1(z) \log(z - c) + \overline{w}(z)],</mrow>
+            </md>
+            where, by § 2·53<!-- XREF: ch2, § 2·53 -->,
+            <md>
+                <mrow>\overline{w}(z) = (z - c)^{\rho_2} \left\{-\frac{1}{s} + \sum_{n=1}^{\infty} h_n (z - c)^n\right\},</mrow>
+            </md>
+            the coefficients <m>h_n</m> being constants.
+        </p>
+
+        <p>
+            When <m>s = 0</m>, the corresponding form of the solution is
+            <md>
+                <mrow>A w_1(z) + B \left[w_1(z) \log(z - c) + (z - c)^{\rho_2} \sum_{n=1}^{\infty} h_n (z - c)^n\right].</mrow>
+            </md>
+        </p>
+
+        <p>
+            The statement made at the end of § <xref ref="ch10-section-convergence" text="custom">10·31</xref> is now seen to hold in the
+            exceptional case when <m>s</m> is zero or a positive integer.
+        </p>
+
+        <p>
+            In the special case when <m>g_s = 0</m>, the second solution does not involve
+            a logarithm.
+        </p>
+
+        <p>
+            The solutions obtained, which are valid in the vicinity of a regular point
+            of the equation, are called <em>regular integrals</em>.
+        </p>
+
+        <p>
+            Integrals of an equation valid near a regular point <m>c</m> may be obtained
+            practically by first obtaining <m>w_1(z)</m>, and then determining the coefficients in
+            a function <m>\overline{w}_1(z) = \sum\limits_{n=0}^{\infty} b_n (z - c)^{\rho_2 + n}</m>, by substituting <m>w_1(z) \log(z - c) + \overline{w}_1(z)</m> in
+            the left-hand side of the equation and equating to zero the coefficients of the
+            various powers of <m>z - c</m> in the resulting expression. An alternative method
+            due to Frobenius<!-- Original: footnote * --><fn><pubtitle>Crelle</pubtitle>, lxxvi. pp. 214<ndash/>224.</fn> is given by Forsyth, <pubtitle>Treatise on Differential Equations</pubtitle>,
+            pp. 243<ndash/>258.
+        </p>
+
+        <!-- Original: Example 1 (of § 10·32) -->
+        <example xml:id="ch10-example-integrals-1">
+            <p>
+                Shew that integrals of the equation
+                <md>
+                    <mrow>\frac{d^2u}{dz^2} + \frac{1}{z} \frac{du}{dz} - m^2 u = 0</mrow>
+                </md>
+                regular near <m>z = 0</m> are
+                <md>
+                    <mrow>w_1(z) = 1 + \sum_{n=1}^{\infty} \frac{m^{2n} z^{2n}}{2^{2n} \,.\, (n!)^2}</mrow>
+                </md>
+                and
+                <md>
+                    <mrow>w_1(z) \log z - \sum_{n=1}^{\infty} \frac{m^{2n} z^{2n}}{2^{2n} (n!)^2} \left(\frac{1}{1} + \frac{1}{2} + \ldots + \frac{1}{n}\right).</mrow>
+                </md>
+            </p>
+            <p>
+                Verify that these series converge for all values of <m>z</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 10·32) -->
+        <example xml:id="ch10-example-integrals-2">
+            <p>
+                Shew that integrals of the equation
+                <md>
+                    <mrow>z(z - 1) \frac{d^2u}{dz^2} + (2z - 1) \frac{du}{dz} + \frac{1}{4} u = 0</mrow>
+                </md>
+                regular near <m>z = 0</m> are
+                <md>
+                    <mrow>w_1(z) = 1 + \sum_{n=1}^{\infty} \left(\frac{1 \,.\, 3 \ldots 2n - 1}{2 \,.\, 4 \ldots 2n}\right)^2 z^n</mrow>
+                </md>
+                and
+                <md>
+                    <mrow>w_1(z) \log z + 4 \sum_{n=1}^{\infty} \left(\frac{1 \,.\, 3 \ldots 2n - 1}{2 \,.\, 4 \ldots 2n}\right)^2 \left(\frac{1}{1} - \frac{1}{2} + \frac{1}{3} - \ldots - \frac{1}{2n}\right) z^n.</mrow>
+                </md>
+            </p>
+            <p>
+                Verify that these series converge when <m>| z | \lt 1</m> and obtain integrals regular near <m>z = 1</m>.
+            </p>
+        </example>
+
+        <!-- page 196 (PDF 208) -->
+        <!-- Original: Example 3 (of § 10·32) -->
+        <example xml:id="ch10-example-integrals-3">
+            <p>
+                Shew that the hypergeometric equation
+                <md>
+                    <mrow>z(1 - z) \frac{d^2u}{dz^2} + \{c - (a + b + 1) z\} \frac{du}{dz} - abu = 0</mrow>
+                </md>
+                is satisfied by the hypergeometric series of § 2·38<!-- XREF: ch2, § 2·38 -->.
+            </p>
+            <p>
+                Obtain the complete solution of the equation when <m>c = 1</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 10·4 -->
+    <section xml:id="ch10-section-large-values">
+        <title>Solutions valid for large values of <m>| z |</m></title>
+
+        <p>
+            Let <m>z = 1/z_1</m>; then a solution of the differential equation is said to be
+            valid for <sq>large values of <m>| z |</m></sq> if it is valid for sufficiently small values of <m>| z_1 |</m>;
+            and it is said that <sq>the point at infinity is an ordinary (or regular or irregular)
+            point of the equation</sq> when the point <m>z_1 = 0</m> is an ordinary (or regular or
+            irregular) point of the equation when it has been transformed so that <m>z_1</m> is
+            the independent variable.
+        </p>
+
+        <p>
+            Since
+            <md>
+                <mrow>\frac{d^2u}{dz^2} + p(z) \frac{du}{dz} + q(z) u \equiv z_1^4 \frac{d^2u}{dz_1^2} + \left\{2z_1^3 - z_1^2 p\left(\frac{1}{z_1}\right)\right\} \frac{du}{dz_1} + q\left(\frac{1}{z_1}\right) u,</mrow>
+            </md>
+            we see that the conditions that the point <m>z = \infty</m> should be (i) an ordinary
+            point, (ii) a regular point, are (i) that <m>2z - z^2 p(z)</m>, <m>z^4 q(z)</m> should be analytic
+            at infinity (§ 5·62<!-- XREF: ch5, § 5·62 -->) and (ii) that <m>zp(z)</m>, <m>z^2 q(z)</m> should be analytic at infinity.
+        </p>
+
+        <!-- Original: Example 1 (of § 10·4) -->
+        <example xml:id="ch10-example-infinity-1">
+            <p>
+                Shew that every point (including infinity) is either an ordinary point or
+                a regular point for each of the equations
+                <md>
+                    <mrow>z(1 - z) \frac{d^2u}{dz^2} + \{c - (a + b + 1) z\} \frac{du}{dz} - abu = 0,</mrow>
+                    <mrow>(1 - z^2) \frac{d^2u}{dz^2} - 2z \frac{du}{dz} + n(n + 1) u = 0,</mrow>
+                </md>
+                where <m>a</m>, <m>b</m>, <m>c</m>, <m>n</m> are constants.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 10·4) -->
+        <example xml:id="ch10-example-infinity-2">
+            <p>
+                Shew that every point except infinity is either an ordinary point or a
+                regular point for the equation
+                <md>
+                    <mrow>z^2 \frac{d^2u}{dz^2} + z \frac{du}{dz} + (z^2 - n^2) u = 0</mrow>
+                </md>
+                where <m>n</m> is a constant.
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 10·4) -->
+        <example xml:id="ch10-example-infinity-3">
+            <p>
+                Shew that the equation
+                <md>
+                    <mrow>(1 - z^2) \frac{d^2u}{dz^2} - 2z \frac{du}{dz} + 6u = 0</mrow>
+                </md>
+                has the two solutions
+                <md>
+                    <mrow>z^2 - \frac{1}{3}, \quad \frac{1}{z^3} + \frac{3 \,.\, 4}{2 \,.\, 7} \frac{1}{z^5} + \frac{3 \,.\, 4 \,.\, 5 \,.\, 6}{2 \,.\, 4 \,.\, 7 \,.\, 9} \frac{1}{z^7} + \ldots,</mrow>
+                </md>
+                the latter converging when <m>| z | \gt 1</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 10·5 -->
+    <section xml:id="ch10-section-irregular-confluence">
+        <title>Irregular singularities and confluence</title>
+
+        <p>
+            Near a point which is not a regular point, an equation of the second order
+            cannot have two regular integrals, for the indicial equation is at most of
+            the first degree; there may be one regular integral or there may be none.
+            We shall see later (e.g. § 16·3<!-- XREF: ch16, § 16·3 -->) what is the nature of the solution near
+            <!-- page 197 (PDF 209) -->
+            such points in some simple cases. A general investigation of such solutions<!-- Original: footnote * --><fn>Some elementary investigations are given in Forsyth's <pubtitle>Differential Equations</pubtitle> (1914).
+            Complete investigations are given in his <pubtitle>Theory of Differential Equations</pubtitle>, Vol. iv.</fn>
+            is beyond the scope of this book.
+        </p>
+
+        <p>
+            It frequently happens that a differential equation may be derived from
+            another differential equation by making two or more singularities of the
+            latter tend to coincidence. Such a limiting process is called <em>confluence</em>;
+            and the former equation is called a <em>confluent form</em> of the latter. It will be
+            seen in § <xref ref="ch10-section-mathematical-physics" text="custom">10·6</xref> that the singularities of the former equation may be of a more
+            complicated nature than those of the latter.
+        </p>
+    </section>
+
+    <!-- Original: § 10·6 -->
+    <section xml:id="ch10-section-mathematical-physics">
+        <title>The differential equations of mathematical physics</title>
+
+        <p>
+            The most general differential equation of the second order which has
+            every point except <m>a_1</m>, <m>a_2</m>, <m>a_3</m>, <m>a_4</m> and <m>\infty</m> as an ordinary point, these five points
+            being regular points with exponents <m>\alpha_r</m>, <m>\beta_r</m> at <m>a_r</m> <m>(r = 1, 2, 3, 4)</m> and exponents
+            <m>\mu_1</m>, <m>\mu_2</m> at <m>\infty</m>, may be verified<!-- Original: footnote † --><fn>The coefficients of <m>\dfrac{du}{dz}</m> and <m>u</m> must be rational or they would have an essential singularity
+            at some point; the denominators of <m>p(z)</m>, <m>q(z)</m> must be <m>\prod\limits_{r=1}^{4} (z - a_r)</m>, <m>\prod\limits_{r=1}^{4} (z - a_r)^2</m> respectively;
+            putting <m>p(z)</m> and <m>q(z)</m> into partial fractions and remembering that <m>p(z) = O(z^{-1})</m>, <m>q(z) = O(z^{-2})</m>
+            as <m>| z | \to \infty</m>, the required result follows without difficulty.</fn> to be
+            <md>
+                <mrow>\frac{d^2u}{dz^2} + \left\{\sum_{r=1}^{4} \frac{1 - \alpha_r - \beta_r}{z - a_r}\right\} \frac{du}{dz} + \left\{\sum_{r=1}^{4} \frac{\alpha_r \beta_r}{(z - a_r)^2} + \frac{Az^2 + 2Bz + C}{\prod\limits_{r=1}^{4} (z - a_r)}\right\} u = 0,</mrow>
+            </md>
+            where <m>A</m> is such that<!-- Original: footnote ‡ --><fn>It will be observed that <m>\mu_1</m>, <m>\mu_2</m> are connected by the relation <m>\mu_1 + \mu_2 + \sum\limits_{r=1}^{4} (\alpha_r + \beta_r) = 3</m>.</fn> <m>\mu_1</m> and <m>\mu_2</m> are the roots of
+            <md>
+                <!-- The page shows a short faint bar above this plus sign, so that it can look like a minus-plus sign; read as +, which agrees with the relation in footnote ‡. -->
+                <mrow>\mu^2 + \mu \left\{\sum_{r=1}^{4} (\alpha_r + \beta_r) - 3\right\} + \sum_{r=1}^{4} \alpha_r \beta_r + A = 0,</mrow>
+            </md>
+            and <m>B</m>, <m>C</m> are constants.
+        </p>
+
+        <p>
+            The remarkable theorem has been proved by Klein<!-- Original: footnote § --><fn><pubtitle>Ueber lineare Differentialgleichungen der zweiter Ordnung</pubtitle>, p. 40; see also <pubtitle>Vorlesung
+            über Lamé'schen Funktionen</pubtitle>.</fn> and Bôcher<!-- Original: footnote ‖ --><fn><pubtitle>Ueber die Reihenentwickelungen der Potentialtheorie</pubtitle>, p. 193.</fn> that
+            all the linear differential equations which occur in certain branches of
+            Mathematical Physics are confluent forms of the special equation of this
+            type in which <em>the difference of the two exponents at each singularity is <m>\frac{1}{2}</m></em>:
+            a brief investigation of these forms will now be given.
+        </p>
+
+        <p>
+            If we put <m>\beta_r = \alpha_r + \frac{1}{2}</m>, <m>(r = 1, 2, 3, 4)</m> and write <m>\zeta</m> in place of <m>z</m>, the last
+            written equation becomes
+            <md>
+                <mrow>\frac{d^2u}{d\zeta^2} + \left\{\sum_{r=1}^{4} \frac{\frac{1}{2} - 2\alpha_r}{\zeta - a_r}\right\} \frac{du}{d\zeta} + \left\{\sum_{r=1}^{4} \frac{\alpha_r (\alpha_r + \frac{1}{2})}{(\zeta - a_r)^2} + \frac{A\zeta^2 + 2B\zeta + C}{\prod\limits_{r=1}^{4} (\zeta - a_r)}\right\} u = 0,</mrow>
+            </md>
+            <!-- page 198 (PDF 210) -->
+            where (on account of the condition <m>\mu_2 - \mu_1 = \frac{1}{2}</m>)
+            <md>
+                <mrow>A = \left(\sum_{r=1}^{4} \alpha_r\right)^2 - \sum_{r=1}^{4} \alpha_r^2 - \tfrac{3}{2} \sum_{r=1}^{4} \alpha_r + \tfrac{3}{16}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This differential equation is called the <em>generalised Lamé equation</em>.
+        </p>
+
+        <p>
+            It is evident, on writing <m>a_1 = a_2</m> throughout the equation, that the
+            confluence of the two singularities <m>a_1</m>, <m>a_2</m> yields a singularity at which the
+            exponents <m>\alpha</m>, <m>\beta</m> are given by the equations
+            <md>
+                <mrow>\alpha + \beta = 2(\alpha_1 + \alpha_2), \quad \alpha\beta = \alpha_1 (\alpha_1 + \tfrac{1}{2}) + \alpha_2 (\alpha_2 + \tfrac{1}{2}) + D,</mrow>
+            </md>
+            where
+            <md>
+                <mrow>D = (Aa_1^2 + 2Ba_1 + C)/\{(a_1 - a_3)(a_1 - a_4)\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore the exponent-difference at the confluent singularity <em>is not <m>\frac{1}{2}</m>,
+            but it may have any assigned value by suitable choice of <m>B</m> and <m>C</m></em>. In like
+            manner, by the confluence of three or more singularities, we can obtain
+            one irregular singularity.
+        </p>
+
+        <p>
+            By suitable confluences of the five singularities at our disposal, we can
+            obtain six types of equations, which may be classified according to (<m>a</m>) the
+            number of their singularities with exponent-difference <m>\frac{1}{2}</m>, (<m>b</m>) the number of
+            their other regular singularities, (<m>c</m>) the number of their irregular singularities,
+            by means of the following scheme, which is easily seen to be
+            exhaustive<!-- Original: footnote * --><fn>For instance the arrangement (<m>a</m>) 3, (<m>b</m>) 0, (<m>c</m>) 1 is inadmissible as it would necessitate <em>six</em>
+            initial singularities.</fn>:
+        </p>
+
+        <tabular top="minor" bottom="minor" left="minor" right="minor">
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center"/>
+            <col halign="center" right="minor"/>
+            <col halign="left"/>
+            <row bottom="minor">
+                <cell/>
+                <cell>(<m>a</m>)</cell>
+                <cell>(<m>b</m>)</cell>
+                <cell>(<m>c</m>)</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>(I)</cell>
+                <cell>3</cell>
+                <cell>1</cell>
+                <cell>0</cell>
+                <cell>Lamé</cell>
+            </row>
+            <row>
+                <cell>(II)</cell>
+                <cell>2</cell>
+                <cell>0</cell>
+                <cell>1</cell>
+                <cell>Mathieu</cell>
+            </row>
+            <row>
+                <cell>(III)</cell>
+                <cell>1</cell>
+                <cell>2</cell>
+                <cell>0</cell>
+                <cell>Legendre</cell>
+            </row>
+            <row>
+                <cell>(IV)</cell>
+                <cell>0</cell>
+                <cell>1</cell>
+                <cell>1</cell>
+                <cell>Bessel</cell>
+            </row>
+            <row>
+                <cell>(V)</cell>
+                <cell>1</cell>
+                <cell>0</cell>
+                <cell>1</cell>
+                <cell>Weber, Hermite</cell>
+            </row>
+            <row>
+                <cell>(VI)</cell>
+                <cell>0</cell>
+                <cell>0</cell>
+                <cell>1</cell>
+                <cell>Stokes</cell>
+            </row>
+        </tabular>
+
+        <p>
+            These equations are usually known by the names of the mathematicians
+            in the last column<!-- Original: footnote † (printed on "Stokes" in the last row of the scheme; PreTeXt allows no footnote in a table cell, so it hangs here) --><fn>The equation of this type was considered by Stokes in his researches on Diffraction
+            (<pubtitle>Collected Papers</pubtitle>, ii.); it is, however, easily transformed into a particular case of Bessel's
+            equation (example <xref ref="ch10-example-lame-6" text="custom">6</xref>, below).</fn>. Speaking generally, the later an equation comes in
+            this scheme, the more simple are the properties of its solution. The
+            solutions of (II)<mdash/>(VI) are discussed<!-- Original: footnote ‡ --><fn>For properties of equations of type (I), the reader is referred to the works of Klein and
+            Forsyth cited at the end of this chapter; also to Todhunter, <pubtitle>The Functions of Laplace, Lamé
+            and Bessel</pubtitle>.</fn> in Chapters <xref ref="ch15" text="custom">xv</xref><mdash/><xref ref="ch19" text="custom">xix</xref> of this work.
+            The derivation of the standard forms of the equations from the generalised
+            Lamé equation is indicated by the following examples:
+        </p>
+
+        <!-- page 199 (PDF 211) -->
+        <!-- A reader's pencil marks on this page (small figures under subscripts in example 3, and "ζ(ζ-1)" written under the first display of example 3) are not the book's and are not transcribed. -->
+        <!-- Original: Example 1 (of § 10·6) -->
+        <example xml:id="ch10-example-lame-1">
+            <p>
+                Obtain Lamé's equation
+                <md>
+                    <mrow>\frac{d^2u}{d\zeta^2} + \left\{\sum_{r=1}^{3} \frac{\frac{1}{2}}{(\zeta - a_r)}\right\} \frac{du}{d\zeta} - \frac{\{n(n + 1)\zeta + h\} u}{4 \prod\limits_{r=1}^{3} (\zeta - a_r)} = 0,</mrow>
+                </md>
+                (where <m>h</m> and <m>n</m> are constants) by taking
+                <md>
+                    <mrow>\alpha_1 = \alpha_2 = \alpha_3 = \alpha_4 = 0, \quad 8B = n(n + 1) a_4, \quad 4C = ha_4,</mrow>
+                </md>
+                and making <m>a_4 \to \infty</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 10·6) -->
+        <example xml:id="ch10-example-lame-2">
+            <p>
+                Obtain the equation
+                <md>
+                    <mrow>\frac{d^2u}{d\zeta^2} + \left(\frac{\frac{1}{2}}{\zeta} + \frac{\frac{1}{2}}{\zeta - 1}\right) \frac{du}{d\zeta} + \frac{(a - 16q + 32q\zeta) u}{4\zeta(\zeta - 1)} = 0,</mrow>
+                </md>
+                (where <m>a</m> and <m>q</m> are constants) by taking <m>a_1 = 0</m>, <m>a_2 = 1</m>, and making <m>a_3 = a_4 \to \infty</m>. Derive
+                Mathieu's equation (§ 19·1<!-- XREF: ch19, § 19·1 -->)
+                <md>
+                    <mrow>\frac{d^2u}{dz^2} + (a + 16q \cos 2z) u = 0</mrow>
+                </md>
+                by the substitution <m>\zeta = \cos^2 z</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 10·6) -->
+        <example xml:id="ch10-example-lame-3">
+            <p>
+                Obtain the equation
+                <md>
+                    <mrow>\frac{d^2u}{d\zeta^2} + \left\{\frac{\frac{1}{2}}{\zeta} + \frac{1}{\zeta - 1}\right\} \frac{du}{d\zeta} + \frac{1}{4} \left\{\frac{n(n + 1)}{\zeta} - \frac{m^2}{\zeta - 1}\right\} u = 0,</mrow>
+                </md>
+                by taking
+                <md>
+                    <mrow>a_1 = a_2 = 0, \quad a_3 = a_4 = 1, \quad \alpha_1 = \alpha_2 = \alpha_3 = 0, \quad \alpha_4 = \tfrac{1}{4}.</mrow>
+                </md>
+            </p>
+            <p>
+                Derive Legendre's equation (§§ 15·13, 15·5<!-- XREF: ch15, §§ 15·13, 15·5 -->)
+                <md>
+                    <mrow>(1 - z^2) \frac{d^2u}{dz^2} - 2z \frac{du}{dz} + \left\{n(n + 1) - \frac{m^2}{1 - z^2}\right\} u = 0</mrow>
+                </md>
+                by the substitution <m>\zeta = z^{-2}</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 10·6) -->
+        <example xml:id="ch10-example-lame-4">
+            <p>
+                By taking <m>a_1 = a_2 = 0</m>, <m>\alpha_1 = \alpha_2 = \alpha_3 = \alpha_4 = 0</m>, and making <m>a_3 = a_4 \to \infty</m>, obtain
+                the equation
+                <md>
+                    <mrow>\zeta^2 \frac{d^2u}{d\zeta^2} + \zeta \frac{du}{d\zeta} + \tfrac{1}{4} (\zeta - n^2) u = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Derive Bessel's equation (§ 17·11<!-- XREF: ch17, § 17·11 -->)
+                <md>
+                    <mrow>z^2 \frac{d^2u}{dz^2} + z \frac{du}{dz} + (z^2 - n^2) u = 0</mrow>
+                </md>
+                by the substitution <m>\zeta = z^2</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 5 (of § 10·6) -->
+        <example xml:id="ch10-example-lame-5">
+            <p>
+                By taking <m>a_1 = 0</m>, <m>\alpha_1 = \alpha_2 = \alpha_3 = \alpha_4 = 0</m>, and making <m>a_2 = a_3 = a_4 \to \infty</m>, obtain
+                the equation
+                <md>
+                    <mrow>\zeta \frac{d^2u}{d\zeta^2} + \frac{1}{2} \frac{du}{d\zeta} + \tfrac{1}{4} (n + \tfrac{1}{2} - \tfrac{1}{4}\zeta) u = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Derive Weber's equation (§ 16·5<!-- XREF: ch16, § 16·5 -->)
+                <md>
+                    <mrow>\frac{d^2u}{dz^2} + (n + \tfrac{1}{2} - \tfrac{1}{4} z^2) u = 0</mrow>
+                </md>
+                by the substitution <m>\zeta = z^2</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 6 (of § 10·6) -->
+        <example xml:id="ch10-example-lame-6">
+            <p>
+                By taking <m>\alpha_r = 0</m>, and making <m>a_r \to \infty</m> <m>(r = 1, 2, 3, 4)</m>, obtain the equation
+                <md>
+                    <mrow>\frac{d^2u}{d\zeta^2} + (B_1\zeta + C_1) u = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                By taking
+                <md>
+                    <mrow>u = (B_1\zeta + C_1)^{\frac{1}{2}} v, \quad B_1\zeta + C_1 = (\tfrac{9}{4} B_1)^{\frac{1}{3}} z^{\frac{2}{3}},</mrow>
+                </md>
+                shew that
+                <md>
+                    <mrow>z^2 \frac{d^2v}{dz^2} + z \frac{dv}{dz} + (z^2 - \tfrac{1}{9}) v = 0.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- page 200 (PDF 212) -->
+        <!-- Original: Example 7 (of § 10·6) -->
+        <example xml:id="ch10-example-lame-7">
+            <p>
+                Shew that the general form of the generalised Lamé equation is unaltered
+                (i) by any homographic change of independent variable such that <m>\infty</m> is a singular
+                point of the transformed equation, (ii) by any change of dependent variable of the type
+                <m>u = (z - a_r)^{\lambda} v</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 8 (of § 10·6) -->
+        <example xml:id="ch10-example-lame-8">
+            <p>
+                Deduce from example <xref ref="ch10-example-lame-7" text="custom">7</xref> that the various confluent forms of the
+                generalised Lamé equation may always be reduced to the forms given in examples <xref ref="ch10-example-lame-1" text="custom">1</xref><ndash/><xref ref="ch10-example-lame-6" text="custom">6</xref>.
+            </p>
+            <p>
+                [Note that a suitable homographic change of variable will transform any three distinct
+                points into the points <m>0</m>, <m>1</m>, <m>\infty</m>.]
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 10·7 -->
+    <section xml:id="ch10-section-three-singularities">
+        <title>Linear differential equations with three singularities</title>
+
+        <p>
+            Let
+            <md>
+                <mrow>\frac{d^2u}{dz^2} + p(z) \frac{du}{dz} + q(z) u = 0</mrow>
+            </md>
+            have three, and only three singularities<!-- Original: footnote * --><fn>The point at infinity is to be an ordinary point.</fn>, <m>a</m>, <m>b</m>, <m>c</m>; let these points be regular
+            points, the exponents thereat being <m>\alpha</m>, <m>\alpha'</m>; <m>\beta</m>, <m>\beta'</m>; <m>\gamma</m>, <m>\gamma'</m>.
+        </p>
+
+        <p>
+            Then <m>p(z)</m> is a rational function with simple poles at <m>a</m>, <m>b</m>, <m>c</m>, its residues at
+            these poles being <m>1 - \alpha - \alpha'</m>, <m>1 - \beta - \beta'</m>, <m>1 - \gamma - \gamma'</m>; and as <m>z \to \infty</m>, <m>p(z) - 2z^{-1}</m>
+            is <m>O(z^{-2})</m>. Therefore
+            <md>
+                <mrow>p(z) = \frac{1 - \alpha - \alpha'}{z - a} + \frac{1 - \beta - \beta'}{z - b} + \frac{1 - \gamma - \gamma'}{z - c}</mrow>
+            </md>
+            and<!-- Original: footnote † --><fn>This relation must be satisfied by the exponents.</fn>
+            <md>
+                <mrow>\alpha + \alpha' + \beta + \beta' + \gamma + \gamma' = 1.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In a similar manner
+            <md>
+                <mrow>q(z) = \left\{\frac{\alpha\alpha'(a - b)(a - c)}{z - a} + \frac{\beta\beta'(b - c)(b - a)}{z - b} + \frac{\gamma\gamma'(c - a)(c - b)}{z - c}\right\} \amp</mrow>
+                <mrow>\times \frac{1}{(z - a)(z - b)(z - c)} \amp,</mrow>
+            </md>
+            and hence the differential equation is
+            <md>
+                <mrow>\frac{d^2u}{dz^2} + \left\{\frac{1 - \alpha - \alpha'}{z - a} + \frac{1 - \beta - \beta'}{z - b} + \frac{1 - \gamma - \gamma'}{z - c}\right\} \frac{du}{dz} \amp</mrow>
+                <mrow>+ \left\{\frac{\alpha\alpha'(a - b)(a - c)}{z - a} + \frac{\beta\beta'(b - c)(b - a)}{z - b} + \frac{\gamma\gamma'(c - a)(c - b)}{z - c}\right\} \amp</mrow>
+                <mrow>\times \frac{u}{(z - a)(z - b)(z - c)} \amp= 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This equation was first given by Papperitz<!-- Original: footnote ‡ --><fn><pubtitle>Math. Ann.</pubtitle> xxv. (1885), p. 213.</fn>.
+        </p>
+
+        <p>
+            To express the fact that <m>u</m> satisfies an equation of this type (which will be
+            called Riemann's <m>P</m>-equation), Riemann<!-- Original: footnote § --><fn><pubtitle>Abhandlungen d. K. Gesell. d. Wiss. zu Göttingen</pubtitle>, vii. (1857). It will be seen from this
+            memoir that, although Riemann did not apparently construct the equation, he must have inferred
+            its existence from the hypergeometric equation.</fn> wrote
+            <md>
+                <mrow>u = P \begin{Bmatrix} a \amp b \amp c \amp \\ \alpha \amp \beta \amp \gamma \amp z \\ \alpha' \amp \beta' \amp \gamma' \amp \end{Bmatrix}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 201 (PDF 213) -->
+        <p>
+            The singular points of the equation are placed in the first row with the
+            corresponding exponents directly beneath them, and the independent variable
+            is placed in the fourth column.
+        </p>
+
+        <!-- Original: unnumbered Example, page 201 (PDF 213) -->
+        <example xml:id="ch10-example-hypergeometric-scheme">
+            <p>
+                Shew that the hypergeometric equation
+                <md>
+                    <mrow>z(1 - z) \frac{d^2u}{dz^2} + \{c - (a + b + 1) z\} \frac{du}{dz} - abu = 0</mrow>
+                </md>
+                is defined by the scheme
+                <md>
+                    <mrow>P \begin{Bmatrix} 0 \amp \infty \amp 1 \amp \\ 0 \amp a \amp 0 \amp z \\ 1 - c \amp b \amp c - a - b \amp \end{Bmatrix}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 10·71 -->
+    <section xml:id="ch10-section-transformations-p">
+        <title>Transformations of Riemann's <m>P</m>-equation</title>
+
+        <p>
+            The two transformations which are typified by the equations
+            <!-- Original: (I), printed at the left of the display -->
+            <md>
+                <mrow xml:id="ch10-eq-I">\left(\frac{z - a}{z - b}\right)^k \left(\frac{z - c}{z - b}\right)^l P \begin{Bmatrix} a \amp b \amp c \amp \\ \alpha \amp \beta \amp \gamma \amp z \\ \alpha' \amp \beta' \amp \gamma' \amp \end{Bmatrix} = P \begin{Bmatrix} a \amp b \amp c \amp \\ \alpha + k \amp \beta - k - l \amp \gamma + l \amp z \\ \alpha' + k \amp \beta' - k - l \amp \gamma' + l \amp \end{Bmatrix}, \tag{I}</mrow>
+            </md>
+            <!-- Original: (II), printed at the left of the display -->
+            <md>
+                <mrow xml:id="ch10-eq-II">P \begin{Bmatrix} a \amp b \amp c \amp \\ \alpha \amp \beta \amp \gamma \amp z \\ \alpha' \amp \beta' \amp \gamma' \amp \end{Bmatrix} = P \begin{Bmatrix} a_1 \amp b_1 \amp c_1 \amp \\ \alpha \amp \beta \amp \gamma \amp z_1 \\ \alpha' \amp \beta' \amp \gamma' \amp \end{Bmatrix} \tag{II}</mrow>
+            </md>
+            (where <m>z_1</m>, <m>a_1</m>, <m>b_1</m>, <m>c_1</m> are derived from <m>z</m>, <m>a</m>, <m>b</m>, <m>c</m> by the same homographic
+            transformation) are of great importance. They may be derived by direct
+            transformation of the differential equation of Papperitz and Riemann by
+            suitable changes in the dependent and independent variables respectively;
+            but the truth of the results of the transformations may be seen intuitively
+            when we consider that Riemann's <m>P</m>-equation is determined <em>uniquely</em> by a
+            knowledge of the three singularities and their exponents, and <xref ref="ch10-eq-I" text="custom">(I)</xref> that if
+            <md>
+                <mrow>u = P \begin{Bmatrix} a \amp b \amp c \amp \\ \alpha \amp \beta \amp \gamma \amp z \\ \alpha' \amp \beta' \amp \gamma' \amp \end{Bmatrix},</mrow>
+            </md>
+            then <m>u_1 = \left(\dfrac{z - a}{z - b}\right)^k \left(\dfrac{z - c}{z - b}\right)^l u</m> satisfies a differential equation of the second
+            order with the same three singular points and exponents <m>\alpha + k</m>, <m>\alpha' + k</m>;
+            <m>\beta - k - l</m>, <m>\beta' - k - l</m>; <m>\gamma + l</m>, <m>\gamma' + l</m>; and that the sum of the exponents is 1.
+        </p>
+
+        <p>
+            Also <xref ref="ch10-eq-II" text="custom">(II)</xref> if we write <m>z = \dfrac{Az_1 + B}{Cz_1 + D}</m>, the equation in <m>z_1</m> is a linear equation
+            of the second order with singularities at the points derived from <m>a</m>, <m>b</m>, <m>c</m> by this
+            homographic transformation, and exponents <m>\alpha</m>, <m>\alpha'</m>; <m>\beta</m>, <m>\beta'</m>; <m>\gamma</m>, <m>\gamma'</m> thereat.
+        </p>
+    </section>
+
+    <!-- page 202 (PDF 214) -->
+    <!-- Original: § 10·72 -->
+    <section xml:id="ch10-section-p-hypergeometric">
+        <title>The connexion of Riemann's <m>P</m>-equation with the hypergeometric equation</title>
+
+        <p>
+            By means of the results of § <xref ref="ch10-section-transformations-p" text="custom">10·71</xref> it follows that
+            <md>
+                <mrow>P \begin{Bmatrix} a \amp b \amp c \amp \\ \alpha \amp \beta \amp \gamma \amp z \\ \alpha' \amp \beta' \amp \gamma' \amp \end{Bmatrix} \amp= \left(\frac{z - a}{z - b}\right)^{\alpha} \left(\frac{z - c}{z - b}\right)^{\gamma} P \begin{Bmatrix} a \amp b \amp c \amp \\ 0 \amp \beta + \alpha + \gamma \amp 0 \amp z \\ \alpha' - \alpha \amp \beta' + \alpha + \gamma \amp \gamma' - \gamma \amp \end{Bmatrix}</mrow>
+                <mrow>\amp= \left(\frac{z - a}{z - b}\right)^{\alpha} \left(\frac{z - c}{z - b}\right)^{\gamma} P \begin{Bmatrix} 0 \amp \infty \amp 1 \amp \\ 0 \amp \beta + \alpha + \gamma \amp 0 \amp x \\ \alpha' - \alpha \amp \beta' + \alpha + \gamma \amp \gamma' - \gamma \amp \end{Bmatrix},</mrow>
+            </md>
+            where
+            <md>
+                <mrow>x = \frac{(z - a)(c - b)}{(z - b)(c - a)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence, by § <xref ref="ch10-example-hypergeometric-scheme" text="custom">10·7 example</xref>, the solution of Riemann's <m>P</m>-equation can
+            always be obtained in terms of the solution of the hypergeometric equation
+            whose elements <m>a</m>, <m>b</m>, <m>c</m>, <m>x</m> are <m>\alpha + \beta + \gamma</m>, <m>\alpha + \beta' + \gamma</m>, <m>1 + \alpha - \alpha'</m>, <m>\dfrac{(z - a)(c - b)}{(z - b)(c - a)}</m>
+            respectively.
+        </p>
+    </section>
+
+    <!-- Original: § 10·8 -->
+    <section xml:id="ch10-section-two-singularities">
+        <title>Linear differential equations with two singularities</title>
+
+        <p>
+            If, in § <xref ref="ch10-section-three-singularities" text="custom">10·7</xref>, we make the point <m>c</m> a regular point, we must have
+            <m>1 - \gamma - \gamma' = 0</m>, <m>\gamma\gamma' = 0</m> and <m>\dfrac{\alpha\alpha'(a - b)(a - c)}{z - a} + \dfrac{\beta\beta'(b - c)(b - a)}{z - b}</m> must be
+            divisible by <m>z - c</m>, in order that <m>p(z)</m> and <m>q(z)</m> may be analytic at <m>c</m>.
+        </p>
+
+        <p>
+            Hence <m>\alpha + \alpha' + \beta + \beta' = 0</m>, <m>\alpha\alpha' = \beta\beta'</m>, and the equation is
+            <md>
+                <mrow>\frac{d^2u}{dz^2} + \left\{\frac{1 - \alpha - \alpha'}{z - a} + \frac{1 + \alpha + \alpha'}{z - b}\right\} \frac{du}{dz} + \frac{\alpha\alpha'(a - b)^2 u}{(z - a)^2 (z - b)^2} = 0,</mrow>
+            </md>
+            of which the solution is
+            <md>
+                <mrow>u = A \left(\frac{z - a}{z - b}\right)^{\alpha} + B \left(\frac{z - a}{z - b}\right)^{\alpha'};</mrow>
+            </md>
+            that is to say, the solution involves elementary functions only.
+        </p>
+
+        <p>
+            When <m>\alpha = \alpha'</m>, the solution is
+            <md>
+                <mrow>u = A \left(\frac{z - a}{z - b}\right)^{\alpha} + B_1 \left(\frac{z - a}{z - b}\right)^{\alpha} \log\left(\frac{z - a}{z - b}\right).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: unnumbered "References.", page 202 (PDF 214) -->
+    <!-- Small capitals in the authors' names and in the roman numerals are set in ordinary case. -->
+    <references xml:id="ch10-references">
+        <title>References</title>
+
+        <biblio type="raw" xml:id="ch10-biblio-fuchs">L. Fuchs, <pubtitle>Crelle</pubtitle>, lxvi.</biblio>
+        <biblio type="raw" xml:id="ch10-biblio-thome">L. W. Thomé, <pubtitle>Crelle</pubtitle>, lxxv, lxxxvii.</biblio>
+        <biblio type="raw" xml:id="ch10-biblio-schlesinger">L. Schlesinger, <pubtitle>Handbuch der linearen Differentialgleichungen</pubtitle>.</biblio>
+        <biblio type="raw" xml:id="ch10-biblio-frobenius">G. Frobenius, <pubtitle>Crelle</pubtitle>, lxxvi.</biblio>
+        <biblio type="raw" xml:id="ch10-biblio-riemann">G. F. B. Riemann, <pubtitle>Ges. Math. Werke</pubtitle>, pp. 67<ndash/>87.</biblio>
+        <biblio type="raw" xml:id="ch10-biblio-klein">F. C. Klein, <pubtitle>Ueber lineare Differentialgleichungen der zweiter Ordnung</pubtitle>.</biblio>
+        <biblio type="raw" xml:id="ch10-biblio-forsyth">A. R. Forsyth, <pubtitle>Theory of Differential Equations</pubtitle>, Part iii. (Vol. iv.).</biblio>
+        <biblio type="raw" xml:id="ch10-biblio-craig">T. Craig, <pubtitle>Differential Equations</pubtitle>.</biblio>
+    </references>
+
+    <!-- page 203 (PDF 215) -->
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 203 (PDF 215) -->
+    <exercises xml:id="ch10-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch10-example-1">
+            <statement>
+                <p>
+                    Shew that two solutions of the equation
+                    <md>
+                        <mrow>\frac{d^2u}{dz^2} + zu = 0</mrow>
+                    </md>
+                    are <m>z - \frac{1}{12} z^4 + \ldots</m>, <m>1 - \frac{1}{6} z^3 + \ldots</m>, and investigate the region of convergence of these series.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch10-example-2">
+            <statement>
+                <p>
+                    Obtain integrals of the equation
+                    <md>
+                        <mrow>\frac{d^2u}{dz^2} + \frac{1}{4z^2} (1 - z^2) u = 0,</mrow>
+                    </md>
+                    regular near <m>z = 0</m>, in the form
+                    <md>
+                        <mrow>u_1 \amp= z^{\frac{1}{2}} \left\{1 + \frac{z^2}{16} + \frac{z^4}{1024} + \ldots\right\},</mrow>
+                        <!-- The numerator of the exponent of z in the second line is small and blurred; it reads as 3. -->
+                        <mrow>u_2 \amp= u_1 \log z - \frac{z^{\frac{3}{2}}}{16} + \ldots.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch10-example-3">
+            <statement>
+                <p>
+                    Shew that the equation
+                    <md>
+                        <mrow>\frac{d^2u}{dz^2} + \left(n + \frac{1}{2} - \frac{1}{4} z^2\right) u = 0</mrow>
+                    </md>
+                    has the solutions
+                    <md>
+                        <mrow>1 - \frac{2n + 1}{4} z^2 + \frac{4n^2 + 4n + 3}{96} z^4 - \ldots,</mrow>
+                        <mrow>z - \frac{2n + 1}{12} z^3 + \frac{4n^2 + 4n + 7}{80} z^5 - \ldots,</mrow>
+                    </md>
+                    and that these series converge for all values of <m>z</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch10-example-4">
+            <statement>
+                <p>
+                    Shew that the equation
+                    <md>
+                        <mrow>\frac{d^2u}{dz^2} + \left\{\sum_{r=1}^{n} \frac{1 - \alpha_r - \beta_r}{z - a_r}\right\} \frac{du}{dz} + \left\{\sum_{r=1}^{n} \frac{\alpha_r \beta_r}{(z - a_r)^2} + \sum_{r=1}^{n} \frac{D_r}{z - a_r}\right\} u = 0,</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>\sum_{r=1}^{n} (\alpha_r + \beta_r) = n - 2, \quad \sum_{r=1}^{n} D_r = 0, \quad \sum_{r=1}^{n} (a_r D_r + \alpha_r \beta_r) = 0, \quad \sum_{r=1}^{n} (a_r^2 D_r + 2a_r \alpha_r \beta_r) = 0,</mrow>
+                    </md>
+                    is the most general equation for which all points (including <m>\infty</m>), except <m>a_1</m>, <m>a_2</m>, <m>\ldots</m> <m>a_n</m>, are
+                    ordinary points, and the points <m>a_r</m> are regular points with exponents <m>\alpha_r</m>, <m>\beta_r</m> respectively.
+                </p>
+                <p>
+                    (Klein.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 5 -->
+        <exercise xml:id="ch10-example-5">
+            <statement>
+                <p>
+                    Shew that, if <m>\beta + \gamma + \beta' + \gamma' = \frac{1}{2}</m>, then
+                    <md>
+                        <mrow>P \begin{Bmatrix} 0 \amp \infty \amp 1 \amp \\ 0 \amp \beta \amp \gamma \amp z^2 \\ \frac{1}{2} \amp \beta' \amp \gamma' \amp \end{Bmatrix} = P \begin{Bmatrix} -1 \amp \infty \amp 1 \amp \\ \gamma \amp 2\beta \amp \gamma \amp z \\ \gamma' \amp 2\beta' \amp \gamma' \amp \end{Bmatrix}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Riemann.)
+                </p>
+                <p>
+                    [The differential equation in each case is
+                    <md>
+                        <mrow>\frac{d^2u}{dz^2} + \frac{2z(1 - \gamma - \gamma')}{z^2 - 1} \frac{du}{dz} + \left\{\beta\beta' + \frac{\gamma\gamma'}{z^2 - 1}\right\} \frac{4u}{z^2 - 1} = 0.]</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 6 -->
+        <exercise xml:id="ch10-example-6">
+            <statement>
+                <p>
+                    Shew that if <m>\gamma + \gamma' = \frac{1}{3}</m> and if <m>\omega</m>, <m>\omega^2</m> are the complex cube roots of unity, then
+                    <md>
+                        <mrow>P \begin{Bmatrix} 0 \amp \infty \amp 1 \amp \\ 0 \amp 0 \amp \gamma \amp z^3 \\ \frac{1}{3} \amp \frac{1}{3} \amp \gamma' \amp \end{Bmatrix} = P \begin{Bmatrix} 1 \amp \omega \amp \omega^2 \amp \\ \gamma \amp \gamma \amp \gamma \amp z \\ \gamma' \amp \gamma' \amp \gamma' \amp \end{Bmatrix}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Riemann.)
+                </p>
+                <p>
+                    [The differential equation in each case is
+                    <md>
+                        <mrow>\frac{d^2u}{dz^2} + \frac{2z^2}{z^3 - 1} \frac{du}{dz} + \frac{9\gamma\gamma' zu}{(z^3 - 1)^2} = 0.]</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 204 (PDF 216) -->
+        <!-- Original: Example 7 -->
+        <exercise xml:id="ch10-example-7">
+            <statement>
+                <p>
+                    Shew that the equation
+                    <md>
+                        <mrow>(1 - z^2) \frac{d^2u}{dz^2} - (2a + 1) z \frac{du}{dz} + n(n + 2a) u = 0</mrow>
+                    </md>
+                    is defined by the scheme
+                    <md>
+                        <mrow>P \begin{Bmatrix} 1 \amp \infty \amp -1 \amp \\ 0 \amp -n \amp 0 \amp z \\ \frac{1}{2} - a \amp n + 2a \amp \frac{1}{2} - a \amp \end{Bmatrix},</mrow>
+                    </md>
+                    and that the equation
+                    <md>
+                        <mrow>(1 + \zeta^2)^2 \frac{d^2u}{d\zeta^2} + n(n + 2) u = 0</mrow>
+                    </md>
+                    <!-- The letter in "taking ... = 1" is printed with the shape of alpha (a round bowl, no upright stem), unlike the italic a of the displays above; transcribed as printed. -->
+                    may be obtained from it by taking <m>\alpha = 1</m> and changing the independent variable.
+                </p>
+                <p>
+                    (Halm.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 8 -->
+        <exercise xml:id="ch10-example-8">
+            <statement>
+                <p>
+                    Discuss the solutions of the equation
+                    <md>
+                        <mrow>z \frac{d^2u}{dz^2} + (z + 1 + m) \frac{du}{dz} + \left(n + 1 + \frac{1}{2} m\right) u = 0</mrow>
+                    </md>
+                    valid near <m>z = 0</m> and those valid near <m>z = \infty</m>.
+                </p>
+                <p>
+                    (Cunningham.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 9 -->
+        <exercise xml:id="ch10-example-9">
+            <statement>
+                <p>
+                    Discuss the solutions of the equation
+                    <md>
+                        <mrow>\frac{d^2u}{dz^2} + \frac{2\mu}{z} \frac{du}{dz} - 2z \frac{du}{dz} + 2(\nu - \mu) u = 0</mrow>
+                    </md>
+                    valid near <m>z = 0</m> and those valid near <m>z = \infty</m>.
+                </p>
+                <p>
+                    Consider the following special cases:
+                    <md>
+                        <mrow>\text{(i)}\ \ \mu = -\tfrac{3}{2}, \qquad \text{(ii)}\ \ \mu = \tfrac{1}{2}, \qquad \text{(iii)}\ \ \mu + \nu = 3.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Curzon.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 10 -->
+        <exercise xml:id="ch10-example-10">
+            <statement>
+                <p>
+                    Prove that the equation
+                    <md>
+                        <mrow>z(1 - z) \frac{d^2u}{dz^2} + \frac{1}{2} (1 - 2z) \frac{du}{dz} + (az + b) u = 0</mrow>
+                    </md>
+                    has two particular integrals the product of which is a single-valued transcendental
+                    function. Under what circumstances are these two particular integrals coincident?
+                    If their product be <m>F(z)</m>, prove that the particular integrals are
+                    <md>
+                        <!-- The bars of both radicals are faint on the page; they cover F(z) and z(1 - z). -->
+                        <mrow>u_1, u_2 = \sqrt{F(z)} \,.\, \exp\left\{\pm C \int^z \frac{dz}{F(z) \sqrt{z(1 - z)}}\right\},</mrow>
+                    </md>
+                    where <m>C</m> is a determinate constant.
+                </p>
+                <p>
+                    (Lindemann; see § 19·5<!-- XREF: ch19, § 19·5 -->.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 11 -->
+        <exercise xml:id="ch10-example-11">
+            <statement>
+                <p>
+                    Prove that the general linear differential equation of the third order whose
+                    singularities are <m>0</m>, <m>1</m>, <m>\infty</m>, which has all its integrals regular near each singularity (the
+                    exponents at each singularity being <m>1</m>, <m>1</m>, <m>-1</m>) is
+                    <md>
+                        <mrow>\frac{d^3u}{dz^3} + \left\{\frac{2}{z} + \frac{2}{z - 1}\right\} \frac{d^2u}{dz^2} - \left\{\frac{1}{z^2} - \frac{3}{z(z - 1)} + \frac{1}{(z - 1)^2}\right\} \frac{du}{dz} \amp</mrow>
+                        <mrow>+ \left\{\frac{1}{z^3} - \frac{3 \cos^2 a}{z^2 (z - 1)} - \frac{3 \sin^2 a}{z(z - 1)^2} + \frac{1}{(z - 1)^3}\right\} u \amp= 0,</mrow>
+                    </md>
+                    <!-- The letter in "where ... may have" is printed with the shape of alpha (a round bowl, no upright stem), unlike the italic a of cos^2 a and sin^2 a in the display; transcribed as printed. -->
+                    where <m>\alpha</m> may have any constant value.
+                </p>
+                <p>
+                    (Math. Trip. 1912.)
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
