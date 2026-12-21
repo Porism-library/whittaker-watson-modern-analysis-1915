@@ -407,6 +407,7 @@
         <p>
             But
             <md>
+                <!-- The closing bar of | u + iv | shows in the scan only as a faint grey blur before the brace; it is kept, since the modulus needs it. -->
                 <mrow>\{| x + iy | + | u + iv |\}^2 \amp= \{(x^2 + y^2)^{\frac{1}{2}} + (u^2 + v^2)^{\frac{1}{2}}\}^2</mrow>
                 <mrow>\amp= (x^2 + y^2) + (u^2 + v^2) + 2(x^2 + y^2)^{\frac{1}{2}}(u^2 + v^2)^{\frac{1}{2}}</mrow>
                 <mrow>\amp= (x^2 + y^2) + (u^2 + v^2) + 2\{(xu + yv)^2 + (xv - yu)^2\}^{\frac{1}{2}},</mrow>
