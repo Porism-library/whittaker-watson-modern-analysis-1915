@@ -2,7 +2,2697 @@
 <!-- Original: XII. The Gamma function -->
 <chapter xml:id="ch12" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The Gamma function</title>
-    <p>
-        Not yet transcribed (printed pages 229-258).
-    </p>
+    <!-- page 229 (PDF 241) -->
+    <!-- The book's sections 12·1, 12·11, 12·12, ... are all sections here, numbered by PreTeXt in sequence; every reference to them is an xref carrying the printed label. -->
+
+    <!-- Original: § 12·1 -->
+    <section xml:id="ch12-section-weierstrassian-product">
+        <title>Definitions of the Gamma-function. The Weierstrassian product</title>
+
+        <p>
+            Historically, the Gamma-function<!-- Original: footnote * --><fn>The notation <m>\Gamma(z)</m> was introduced by Legendre in 1814.</fn> <m>\Gamma(z)</m> was first defined by Euler as the
+            infinite integral <m>\int_0^{\infty} t^{z-1} e^{-t}\, dt</m>; but in developing the theory of the function, it
+            is more convenient to define it by means of an infinite product.
+        </p>
+
+        <p>
+            Consider the product
+            <md>
+                <mrow>z e^{\gamma z} \prod_{n=1}^{\infty} \left\{\left(1 + \frac{z}{n}\right) e^{-\frac{z}{n}}\right\},</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\gamma = \lim_{m \to \infty} \left\{\frac{1}{1} + \frac{1}{2} + \ldots + \frac{1}{m} - \log m\right\} = 0{\cdot}5772157\ldots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            [The constant <m>\gamma</m> is known as Euler's or Mascheroni's constant; to prove that it
+            exists we observe that, if
+            <md>
+                <mrow>u_n = \int_0^1 \frac{t}{n(n+t)}\, dt = \frac{1}{n} - \log \frac{n+1}{n},</mrow>
+            </md>
+            <m>u_n</m> is positive and less than <m>\displaystyle\int_0^1 \frac{dt}{n^2} = \frac{1}{n^2}</m>; therefore <m>\sum\limits_{n=1}^{\infty} u_n</m> converges, and
+            <md>
+                <mrow>\lim_{m \to \infty} \left\{\frac{1}{1} + \frac{1}{2} + \ldots + \frac{1}{m} - \log m\right\} = \lim_{m \to \infty} \left\{\sum_{n=1}^{m} u_n + \log \frac{m+1}{m}\right\} = \sum_{n=1}^{\infty} u_n.</mrow>
+            </md>
+            The value of <m>\gamma</m> has been calculated by J. C. Adams to 260 places of decimals.]
+        </p>
+
+        <p>
+            The product under consideration represents an analytic function of <m>z</m>, for
+            all values of <m>z</m>; for if <m>N</m> be an integer such that <m>|z| \leqslant \frac{1}{2} N</m>, we have<!-- Original: footnote † --><fn>Taking the principal value of <m>\log(1 + z/n)</m>.</fn>, if <m>n \gt N</m>,
+            <md>
+                <mrow>\left|\log\left(1 + \frac{z}{n}\right) - \frac{z}{n}\right| \amp = \left|-\frac{1}{2} \frac{z^2}{n^2} + \frac{1}{3} \frac{z^3}{n^3} - \ldots\right|</mrow>
+                <mrow>\amp \leqslant \frac{|z|^2}{n^2} \left\{1 + \left|\frac{z}{n}\right| + \left|\frac{z^2}{n^2}\right| + \ldots\right\}</mrow>
+                <mrow>\amp \leqslant \frac{1}{4} \frac{N^2}{n^2} \left\{1 + \frac{1}{2} + \frac{1}{2^2} + \ldots\right\} \leqslant \frac{1}{2} \frac{N^2}{n^2}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 230 (PDF 242) -->
+        <p>
+            Since the series <m>\sum\limits_{n=N+1}^{\infty} \{N^2/(2n^2)\}</m> converges, it follows that, when <m>|z| \leqslant \frac{1}{2} N</m>,
+            <m>\sum\limits_{n=N+1}^{\infty} \left\{\log\left(1 + \dfrac{z}{n}\right) - \dfrac{z}{n}\right\}</m> is an absolutely and uniformly convergent series
+            of analytic functions, and so it is an analytic function (§ 5·3<!-- XREF: ch5, § 5·3 -->); consequently
+            its exponential <m>\prod\limits_{n=N+1}^{\infty} \left\{\left(1 + \dfrac{z}{n}\right) e^{-\frac{z}{n}}\right\}</m> is an analytic function, and
+            so <m>z e^{\gamma z} \prod\limits_{n=1}^{\infty} \left\{\left(1 + \dfrac{z}{n}\right) e^{-\frac{z}{n}}\right\}</m> is an analytic function when <m>|z| \leqslant \frac{1}{2} N</m>, where <m>N</m> is
+            any integer; that is to say, the product is analytic for all finite values of <m>z</m>.
+        </p>
+
+        <p>
+            The Gamma-function was defined by Weierstrass<!-- Original: footnote * --><fn><pubtitle>Crelle</pubtitle>, li. (1856). This formula for <m>\Gamma(z)</m> had been obtained from Euler's formula (§ <xref ref="ch12-section-euler-formula" text="custom">12·11</xref>)
+            in 1848 by F. W. Newman, <pubtitle>Cambridge and Dublin Journal</pubtitle>, iii.</fn> by the equation
+            <md>
+                <mrow>\frac{1}{\Gamma(z)} = z e^{\gamma z} \prod_{n=1}^{\infty} \left\{\left(1 + \frac{z}{n}\right) e^{-\frac{z}{n}}\right\};</mrow>
+            </md>
+            from this equation <em>it is apparent that <m>\Gamma(z)</m> is analytic except at the points
+            <m>z = 0, -1, -2, \ldots</m>, where it has simple poles.</em>
+        </p>
+
+        <!-- Small type in the original (this paragraph and the examples) -->
+        <p>
+            Proofs have been published by Hölder<!-- Original: footnote † --><fn><pubtitle>Math. Annalen</pubtitle>, Bd. xxviii. p. 1.</fn>, Moore<!-- Original: footnote ‡ --><fn><pubtitle>Math. Annalen</pubtitle>, Bd. xlviii. p. 49.</fn>, and Barnes<!-- Original: footnote § --><fn><pubtitle>Messenger of Mathematics</pubtitle>, Vol. xxix. p. 64.</fn> of a theorem known to
+            Weierstrass that the Gamma-function does not satisfy any differential equation with
+            rational coefficients.
+        </p>
+
+        <!-- Original: Example 1 (of § 12·1) -->
+        <example xml:id="ch12-example-weierstrass-1">
+            <p>
+                Prove that
+                <md>
+                    <mrow>\Gamma(1) = 1, \quad \Gamma'(1) = -\gamma,</mrow>
+                </md>
+                where <m>\gamma</m> is Euler's constant.
+            </p>
+            <p>
+                [Justify differentiating logarithmically the equation
+                <md>
+                    <mrow>\frac{1}{\Gamma(z)} = z e^{\gamma z} \prod_{1}^{\infty} \left\{\left(1 + \frac{z}{n}\right) e^{-\frac{z}{n}}\right\}</mrow>
+                </md>
+                by § 4·7<!-- XREF: ch4, § 4·7 -->, and put <m>z = 1</m> after the differentiations have been performed.]
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 12·1) -->
+        <example xml:id="ch12-example-weierstrass-2">
+            <p>
+                Shew that
+                <md>
+                    <mrow>1 + \frac{1}{2} + \frac{1}{3} + \ldots + \frac{1}{n} = \int_0^1 \frac{1 - (1-t)^n}{t}\, dt,</mrow>
+                </md>
+                and hence that Euler's constant <m>\gamma</m> is given by<!-- Original: footnote ‖ --><fn>The reader will see later (§ <xref ref="ch12-section-euler-integral" text="custom">12·2</xref> <xref ref="ch12-example-euler-integral-4" text="custom">example 4</xref>) that this limit may be written
+                <!-- The footnote prints this formula as a display; a footnote holds no display, so it is set inline. --><m>\displaystyle\int_0^1 (1 - e^{-t}) \frac{dt}{t} - \int_1^{\infty} \frac{e^{-t}\, dt}{t}</m>.</fn>
+                <md>
+                    <mrow>\lim_{n \to \infty} \left[\int_0^1 \left\{1 - \left(1 - \frac{t}{n}\right)^n\right\} \frac{dt}{t} - \int_1^n \left(1 - \frac{t}{n}\right)^n \frac{dt}{t}\right].</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 12·1) -->
+        <example xml:id="ch12-example-weierstrass-3">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\prod_{n=1}^{\infty} \left\{\left(1 - \frac{x}{z+n}\right) e^{\frac{x}{n}}\right\} = \frac{e^{\gamma x} \Gamma(z+1)}{\Gamma(z-x+1)}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+    <!-- page 231 (PDF 243) -->
+    <!-- Original: § 12·11 -->
+    <section xml:id="ch12-section-euler-formula">
+        <title>Euler's formula for the Gamma-function</title>
+
+        <p>
+            By the definition of an infinite product we have
+            <md>
+                <mrow>\frac{1}{\Gamma(z)} \amp = z \left[\lim_{m \to \infty} e^{\left(1 + \frac{1}{2} + \ldots + \frac{1}{m} - \log m\right) z}\right] \left[\lim_{m \to \infty} \prod_{n=1}^{m} \left\{\left(1 + \frac{z}{n}\right) e^{-\frac{z}{n}}\right\}\right]</mrow>
+                <mrow>\amp = z \lim_{m \to \infty} \left[e^{\left(1 + \frac{1}{2} + \ldots + \frac{1}{m} - \log m\right) z} \prod_{n=1}^{m} \left\{\left(1 + \frac{z}{n}\right) e^{-\frac{z}{n}}\right\}\right]</mrow>
+                <mrow>\amp = z \lim_{m \to \infty} \left[m^{-z} \prod_{n=1}^{m} \left(1 + \frac{z}{n}\right)\right]</mrow>
+                <mrow>\amp = z \lim_{m \to \infty} \left[\prod_{n=1}^{m-1} \left(1 + \frac{1}{n}\right)^{-z} \prod_{n=1}^{m} \left(1 + \frac{z}{n}\right)\right]</mrow>
+                <mrow>\amp = z \lim_{m \to \infty} \left[\prod_{n=1}^{m} \left\{\left(1 + \frac{z}{n}\right) \left(1 + \frac{1}{n}\right)^{-z}\right\} \left(1 + \frac{1}{m}\right)^{z}\right].</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>\Gamma(z) = \frac{1}{z} \prod_{n=1}^{\infty} \left\{\left(1 + \frac{1}{n}\right)^{z} \left(1 + \frac{z}{n}\right)^{-1}\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This formula is due to Euler<!-- Original: footnote * --><fn>It was given in 1729 in a letter to Goldbach, printed in Fuss' <pubtitle>Corresp. Math.</pubtitle> It was
+            deduced by Euler from his definition of <m>\Gamma(z)</m> as an infinite integral. See § <xref ref="ch12-section-euler-integral" text="custom">12·2</xref>.</fn>; it is valid except when <m>z = 0, -1, -2, \ldots</m>.
+        </p>
+
+        <!-- Small type in the original -->
+        <!-- Original: Example (of § 12·11) -->
+        <example xml:id="ch12-example-euler-formula">
+            <p>
+                Prove that
+                <md>
+                    <mrow>\Gamma(z) = \lim_{n \to \infty} \frac{1 \,.\, 2 \ldots (n-1)}{z(z+1) \ldots (z+n-1)} n^z.</mrow>
+                </md>
+                (Euler.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 12·12 -->
+    <section xml:id="ch12-section-difference-equation">
+        <title>The difference equation satisfied by the Gamma-function</title>
+
+        <p>
+            We shall now shew that the function <m>\Gamma(z)</m> satisfies the difference equation
+            <md>
+                <mrow>\Gamma(z+1) = z \Gamma(z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            For, by Euler's formula, if <m>z</m> is not a negative integer,
+            <md>
+                <mrow>\Gamma(z+1)/\Gamma(z) \amp = \frac{1}{z+1} \left[\lim_{m \to \infty} \prod_{n=1}^{m} \frac{\left(1 + \frac{1}{n}\right)^{z+1}}{1 + \frac{z+1}{n}}\right] \div \left[\frac{1}{z} \lim_{m \to \infty} \prod_{n=1}^{m} \frac{\left(1 + \frac{1}{n}\right)^{z}}{1 + \frac{z}{n}}\right]</mrow>
+                <mrow>\amp = \frac{z}{z+1} \lim_{m \to \infty} \prod_{n=1}^{m} \left\{\frac{\left(1 + \frac{1}{n}\right)(z+n)}{z+n+1}\right\}</mrow>
+                <mrow>\amp = z \lim_{m \to \infty} \frac{m+1}{z+m+1} = z.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This is one of the most important properties of the Gamma-function.
+        </p>
+
+        <p>
+            Since <m>\Gamma(1) = 1</m>, it follows that, if <m>z</m> is a positive integer, <m>\Gamma(z) = (z-1)!</m>.
+        </p>
+
+        <!-- page 232 (PDF 244) -->
+        <!-- Small type in the original -->
+        <!-- Original: Example (of § 12·12) -->
+        <example xml:id="ch12-example-difference-equation">
+            <p>
+                Prove that
+                <md>
+                    <mrow>\frac{1}{\Gamma(z+1)} + \frac{1}{\Gamma(z+2)} + \frac{1}{\Gamma(z+3)} + \ldots = \frac{e}{\Gamma(z)} \left\{\frac{1}{z} - \frac{1}{1!} \frac{1}{z+1} + \frac{1}{2!} \frac{1}{z+2} - \ldots\right\}.</mrow>
+                </md>
+            </p>
+            <p>
+                [Consider the expression
+                <md>
+                    <mrow>\frac{1}{z} + \frac{1}{z(z+1)} + \frac{1}{z(z+1)(z+2)} + \ldots + \frac{1}{z(z+1) \ldots (z+m)}.</mrow>
+                </md>
+                It can be expressed in partial fractions in the form <m>\sum\limits_{n=0}^{m} \dfrac{a_n}{z+n}</m>, where
+                <md>
+                    <mrow>a_n = \frac{(-)^n}{n!} \left\{1 + \frac{1}{1!} + \frac{1}{2!} + \ldots + \frac{1}{(m-n)!}\right\} = \frac{(-)^n}{n!} \left\{e - \sum_{r=m-n+1}^{\infty} \frac{1}{r!}\right\}.</mrow>
+                </md>
+                Noting that <m>\sum\limits_{r=m-n+1}^{\infty} \dfrac{1}{r!} \lt \dfrac{e}{(m-n+1)!}</m>, prove that <m>\sum\limits_{n=0}^{m} \dfrac{(-)^n}{n!} \dfrac{1}{z+n} \left\{\sum\limits_{r=m-n+1}^{\infty} \dfrac{1}{r!}\right\} \to 0</m> as
+                <m>m \to \infty</m> when <m>z</m> is not a negative integer.]
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 12·13 -->
+    <section xml:id="ch12-section-infinite-products">
+        <title>The evaluation of a general class of infinite products</title>
+
+        <p>
+            By means of the Gamma-function, it is possible to evaluate the general
+            class of infinite products of the form
+            <md>
+                <mrow>\prod_{n=1}^{\infty} u_n,</mrow>
+            </md>
+            where <m>u_n</m> is any rational function of the index <m>n</m>.
+        </p>
+
+        <p>
+            For, resolving <m>u_n</m> into its factors, we can write the product in the form
+            <md>
+                <mrow>\prod_{n=1}^{\infty} \left\{\frac{A(n - a_1)(n - a_2) \ldots (n - a_k)}{(n - b_1) \ldots (n - b_l)}\right\};</mrow>
+            </md>
+            and it is supposed that no factor in the denominator vanishes.
+        </p>
+
+        <p>
+            In order that this product may converge, the number of factors in the
+            numerator must clearly be the same as the number of factors in the
+            denominator, and also <m>A = 1</m>; for, otherwise, the general factor of the product
+            would not tend to the value unity as <m>n</m> tends to infinity.
+        </p>
+
+        <p>
+            We have therefore <m>k = l</m>, and, denoting the product by <m>P</m>, we may write
+            <md>
+                <mrow>P = \prod_{n=1}^{\infty} \left\{\frac{(n - a_1) \ldots (n - a_k)}{(n - b_1) \ldots (n - b_k)}\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The general term in this product can be written
+            <md>
+                <mrow>\amp \left(1 - \frac{a_1}{n}\right) \ldots \left(1 - \frac{a_k}{n}\right) \left(1 - \frac{b_1}{n}\right)^{-1} \ldots \left(1 - \frac{b_k}{n}\right)^{-1}</mrow>
+                <mrow>\amp \qquad = 1 - \frac{a_1 + a_2 + \ldots + a_k - b_1 - \ldots - b_k}{n} + A_n,</mrow>
+            </md>
+            where <m>A_n</m> is <m>O(n^{-2})</m> when <m>n</m> is large.
+        </p>
+
+        <p>
+            In order that the infinite product may be absolutely convergent, it is
+            therefore necessary further (§ 2·7<!-- XREF: ch2, § 2·7 -->) that
+            <md>
+                <mrow>a_1 + \ldots + a_k - b_1 - \ldots - b_k = 0.</mrow>
+            </md>
+            <!-- page 233 (PDF 245) -->
+            We can therefore introduce the factor
+            <md>
+                <mrow>\exp\{n^{-1}(a_1 + \ldots + a_k - b_1 - \ldots - b_k)\}</mrow>
+            </md>
+            into the general factor of the product, without altering its value; and thus
+            we have
+            <md>
+                <mrow>P = \prod_{n=1}^{\infty} \left\{\frac{\left(1 - \frac{a_1}{n}\right) e^{\frac{a_1}{n}} \left(1 - \frac{a_2}{n}\right) e^{\frac{a_2}{n}} \ldots \left(1 - \frac{a_k}{n}\right) e^{\frac{a_k}{n}}}{\left(1 - \frac{b_1}{n}\right) e^{\frac{b_1}{n}} \ldots \left(1 - \frac{b_k}{n}\right) e^{\frac{b_k}{n}}}\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But it is obvious from the Weierstrassian definition of the Gamma-function
+            that
+            <md>
+                <mrow>\prod_{n=1}^{\infty} \left\{\left(1 - \frac{z}{n}\right) e^{\frac{z}{n}}\right\} = \frac{1}{-z \Gamma(-z) e^{-\gamma z}},</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>P = \frac{b_1 \Gamma(-b_1) b_2 \Gamma(-b_2) \ldots b_k \Gamma(-b_k)}{a_1 \Gamma(-a_1) \ldots a_k \Gamma(-a_k)};</mrow>
+            </md>
+            a formula which expresses the general infinite product <m>P</m> in terms of the
+            Gamma-function.
+        </p>
+
+        <!-- Small type in the original -->
+        <!-- Original: Example 1 (of § 12·13) -->
+        <example xml:id="ch12-example-infinite-products-1">
+            <p>
+                Prove that
+                <md>
+                    <mrow>\prod_{s=1}^{\infty} \frac{s(a+b+s)}{(a+s)(b+s)} = \frac{\Gamma(a+1) \Gamma(b+1)}{\Gamma(a+b+1)}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 12·13) -->
+        <example xml:id="ch12-example-infinite-products-2">
+            <p>
+                Shew that, if <m>a = \cos(2\pi/n) + i \sin(2\pi/n)</m>, then
+                <md>
+                    <mrow>x \left(1 - \frac{x}{1^n}\right) \left(1 - \frac{x}{2^n}\right) \ldots = \{-\Gamma(-x^{\frac{1}{n}}) \Gamma(-a x^{\frac{1}{n}}) \ldots \Gamma(-a^{n-1} x^{\frac{1}{n}})\}^{-1}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 12·14 -->
+    <section xml:id="ch12-section-circular-functions">
+        <title>Connexion between the Gamma-function and the circular functions</title>
+
+        <p>
+            We now proceed to establish another most important property of the
+            Gamma-function, expressed by the equation
+            <md>
+                <mrow>\Gamma(z) \Gamma(1-z) = \frac{\pi}{\sin \pi z}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We have, by the definition of Weierstrass (§ <xref ref="ch12-section-weierstrassian-product" text="custom">12·1</xref>),
+            <md>
+                <mrow>\Gamma(z) \Gamma(-z) \amp = -\frac{1}{z^2} \prod_{n=1}^{\infty} \left\{\left(1 + \frac{z}{n}\right) e^{-\frac{z}{n}}\right\}^{-1} \prod_{n=1}^{\infty} \left\{\left(1 - \frac{z}{n}\right) e^{\frac{z}{n}}\right\}^{-1}</mrow>
+                <mrow>\amp = \frac{-\pi}{z \sin \pi z},</mrow>
+            </md>
+            by § 7·5 example 1<!-- XREF: ch7, § 7·5 example 1 -->. Since, by § <xref ref="ch12-section-difference-equation" text="custom">12·12</xref>,
+            <md>
+                <mrow>\Gamma(1-z) = -z \Gamma(-z)</mrow>
+            </md>
+            we have the result stated.
+        </p>
+
+        <!-- page 234 (PDF 246) -->
+        <!-- Original: Corollary 1 (of § 12·14) -->
+        <corollary xml:id="ch12-corollary-circular-1">
+            <statement>
+                <p>
+                    If we assign to <m>z</m> the value <m>\frac{1}{2}</m>, this formula gives <m>\{\Gamma(\frac{1}{2})\}^2 = \pi</m>; since, by
+                    the formula of Weierstrass, <m>\Gamma(\frac{1}{2})</m> is positive, we have
+                    <md>
+                        <mrow>\Gamma(\tfrac{1}{2}) = \pi^{\frac{1}{2}}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 2 (of § 12·14) -->
+        <corollary xml:id="ch12-corollary-circular-2">
+            <statement>
+                <p>
+                    If <m>\psi(z) = \Gamma'(z)/\Gamma(z)</m>, then <m>\psi(1-z) - \psi(z) = \pi \cot \pi z</m>.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 12·15 -->
+    <section xml:id="ch12-section-multiplication-theorem">
+        <title>The multiplication-theorem of Gauss and Legendre</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "Gauss" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            We shall next<!-- Original: footnote * (on "Gauss" in the heading) --><fn><pubtitle>Werke</pubtitle>, Bd. iii. p. 149. The case in which <m>n = 2</m> was given by Legendre.</fn> obtain the result
+            <md>
+                <mrow>\Gamma(z) \Gamma\left(z + \frac{1}{n}\right) \Gamma\left(z + \frac{2}{n}\right) \ldots \Gamma\left(z + \frac{n-1}{n}\right) = (2\pi)^{\frac{1}{2}(n-1)} n^{\frac{1}{2} - nz} \Gamma(nz).</mrow>
+            </md>
+        </p>
+
+        <p>
+            For let
+            <md>
+                <mrow>\phi(z) = \frac{n^{nz} \Gamma(z) \Gamma\left(z + \frac{1}{n}\right) \ldots \Gamma\left(z + \frac{n-1}{n}\right)}{n \Gamma(nz)}.</mrow>
+            </md>
+            Then we have, by Euler's formula (§ <xref ref="ch12-example-euler-formula" text="custom">12·11 example</xref>),
+            <md>
+                <mrow>\phi(z) \amp = \frac{n^{nz} \prod\limits_{r=0}^{n-1} \lim\limits_{m \to \infty} \dfrac{1 \,.\, 2 \ldots (m-1) \,.\, m^{z + r/n}}{\left(z + \frac{r}{n}\right) \left(z + \frac{r}{n} + 1\right) \ldots \left(z + \frac{r}{n} + m - 1\right)}}{n \lim\limits_{m \to \infty} \dfrac{1 \,.\, 2 \ldots (nm-1) \,.\, (nm)^{nz}}{nz(nz+1) \ldots (nz+nm-1)}}</mrow>
+                <mrow>\amp = n^{nz-1} \lim_{m \to \infty} \frac{\{(m-1)!\}^n m^{nz + \frac{1}{2}(n-1)} n^{mn}}{(nm-1)! (nm)^{nz}}</mrow>
+                <mrow>\amp = \lim_{m \to \infty} \frac{\{(m-1)!\}^n m^{\frac{1}{2}(n-1)} n^{mn-1}}{(nm-1)!}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            It is evident from this last equation that <m>\phi(z)</m> is independent of <m>z</m>.
+        </p>
+
+        <p>
+            Thus <m>\phi(z)</m> is equal to the value which it has when <m>z = \dfrac{1}{n}</m>; and so
+            <md>
+                <mrow>\phi(z) = \Gamma\left(\frac{1}{n}\right) \Gamma\left(\frac{2}{n}\right) \ldots \Gamma\left(\frac{n-1}{n}\right).</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow>\{\phi(z)\}^2 \amp = \prod_{r=1}^{n-1} \left\{\Gamma\left(\frac{r}{n}\right) \Gamma\left(1 - \frac{r}{n}\right)\right\}</mrow>
+                <mrow>\amp = \frac{\pi^{n-1}}{\sin \frac{\pi}{n} \sin \frac{2\pi}{n} \ldots \sin \frac{(n-1)\pi}{n}} = \frac{(2\pi)^{n-1}}{n}.</mrow>
+            </md>
+            Thus, since <m>\phi(n^{-1})</m> is positive,
+            <md>
+                <mrow>\phi(z) = (2\pi)^{\frac{1}{2}(n-1)} n^{-\frac{1}{2}},</mrow>
+            </md>
+            i.e.
+            <md>
+                <mrow>\Gamma(z) \Gamma\left(z + \frac{1}{n}\right) \ldots \Gamma\left(z + \frac{n-1}{n}\right) = n^{\frac{1}{2} - nz} (2\pi)^{\frac{1}{2}(n-1)} \Gamma(nz).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Corollary (of § 12·15) -->
+        <corollary xml:id="ch12-corollary-duplication">
+            <statement>
+                <p>
+                    Taking <m>n = 2</m>, we have
+                    <md>
+                        <mrow>2^{2z-1} \Gamma(z) \Gamma(z + \tfrac{1}{2}) = \pi^{\frac{1}{2}} \Gamma(2z).</mrow>
+                    </md>
+                    This is called the <em>duplication formula</em>.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- page 235 (PDF 247) -->
+        <!-- Small type in the original -->
+        <!-- Original: Example (of § 12·15) -->
+        <example xml:id="ch12-example-multiplication-theorem">
+            <p>
+                If
+                <md>
+                    <mrow>B(p, q) = \frac{\Gamma(p) \Gamma(q)}{\Gamma(p+q)},</mrow>
+                </md>
+                shew that
+                <md>
+                    <mrow>B(np, nq) = n^{-nq} \frac{B(p, q) B\left(p + \frac{1}{n}, q\right) \ldots B\left(p + \frac{n-1}{n}, q\right)}{B(q, q) B(2q, q) \ldots B\{(n-1) q, q\}}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 12·16 -->
+    <!-- Small type in the original (the whole of § 12·16) -->
+    <section xml:id="ch12-section-logarithmic-derivates">
+        <title>Expansions for the logarithmic derivates of the Gamma-function</title>
+
+        <p>
+            We have
+            <md>
+                <mrow>\{\Gamma(z+1)\}^{-1} = e^{\gamma z} \prod_{1}^{\infty} \left\{\left(1 + \frac{z}{n}\right) e^{-\frac{z}{n}}\right\}.</mrow>
+            </md>
+            Differentiating logarithmically (§ 4·7<!-- XREF: ch4, § 4·7 -->), this gives
+            <md>
+                <mrow>\frac{d \log \Gamma(z+1)}{dz} = -\gamma + \frac{z}{1(z+1)} + \frac{z}{2(z+2)} + \frac{z}{3(z+3)} + \ldots.</mrow>
+            </md>
+            <!-- As printed: "log z + Γ(z)", with no "log" before Γ(z); in the scanned copy a reader has written "log" above the line in ink. -->
+            Therefore, since <m>\log \Gamma(z+1) = \log z + \Gamma(z)</m>, we have
+            <md>
+                <mrow>\frac{d}{dz} \log \Gamma(z) = -\gamma - \frac{1}{z} + z \sum_{n=1}^{\infty} \frac{1}{n(z+n)}.</mrow>
+            </md>
+            Differentiating again,
+            <md>
+                <mrow>\frac{d^2}{dz^2} \log \Gamma(z+1) \amp = \frac{d}{dz} \left\{\frac{z}{1(z+1)} + \frac{z}{2(z+2)} + \ldots\right\}</mrow>
+                <mrow>\amp = \frac{1}{(z+1)^2} + \frac{1}{(z+2)^2} + \ldots.</mrow>
+            </md>
+            These expansions are occasionally used in applications of the theory.
+        </p>
+    </section>
+
+    <!-- Original: § 12·2 -->
+    <section xml:id="ch12-section-euler-integral">
+        <title>Euler's expression of <m>\Gamma(z)</m> as an infinite integral</title>
+
+        <p>
+            The infinite integral <m>\int_0^{\infty} e^{-t} t^{z-1}\, dt</m> represents an analytic function of <m>z</m> when<!-- Original: footnote * --><fn>If the real part of <m>z</m> is not positive the integral does not converge on account of the singularity
+            of the integrand at <m>t = 0</m>.</fn>
+            the real part of <m>z</m> is positive (§ 5·32<!-- XREF: ch5, § 5·32 -->); it is called the <em>Eulerian Integral of the
+            Second Kind</em><!-- Original: footnote † --><fn>The name was given by Legendre; see § <xref ref="ch12-section-eulerian-first-kind" text="custom">12·4</xref> for the Eulerian Integral of the First Kind.</fn>. It will now be shewn that, when <m>R(z) \gt 0</m>, the integral is
+            equal to <m>\Gamma(z)</m>. Denoting the real part of <m>z</m> by <m>x</m>, we have <m>x \gt 0</m>. Now, if<!-- Original: footnote ‡ --><fn>The many-valued function <m>t^{z-1}</m> is made precise by the equation <m>t^{z-1} = e^{(z-1) \log t}</m>, <m>\log t</m> being
+            purely real.</fn>
+            <md>
+                <mrow>\Pi(z, n) = \int_0^n \left(1 - \frac{t}{n}\right)^n t^{z-1}\, dt,</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\Pi(z, n) = n^z \int_0^1 (1 - \tau)^n \tau^{z-1}\, d\tau,</mrow>
+            </md>
+            if we write <m>t = n\tau</m>; it is easily shewn by repeated integrations by parts that,
+            when <m>x \gt 0</m> and <m>n</m> is a positive integer,
+            <md>
+                <mrow>\int_0^1 (1 - \tau)^n \tau^{z-1}\, d\tau \amp = \left[\frac{1}{z} \tau^z (1 - \tau)^n\right]_0^1 + \frac{n}{z} \int_0^1 (1 - \tau)^{n-1} \tau^z\, d\tau</mrow>
+                <mrow>\amp = \ldots\ldots\ldots\ldots</mrow>
+                <mrow>\amp = \frac{n(n-1) \ldots 1}{z(z+1) \ldots (z+n-1)} \int_0^1 \tau^{z+n-1}\, d\tau,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\Pi(z, n) = \frac{1 \,.\, 2 \ldots n}{z(z+1) \ldots (z+n)} n^z.</mrow>
+            </md>
+            Hence, by the example of § <xref ref="ch12-example-euler-formula" text="custom">12·11</xref>, <m>\Pi(z, n) \to \Gamma(z)</m> as <m>n \to \infty</m>.
+            <!-- page 236 (PDF 248) -->
+            Consequently
+            <md>
+                <mrow>\Gamma(z) = \lim_{n \to \infty} \int_0^n \left(1 - \frac{t}{n}\right)^n t^{z-1}\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            And so, if
+            <md>
+                <mrow>\Gamma_1(z) = \int_0^{\infty} e^{-t} t^{z-1}\, dt,</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\Gamma_1(z) - \Gamma(z) = \lim_{n \to \infty} \left[\int_0^n \left\{e^{-t} - \left(1 - \frac{t}{n}\right)^n\right\} t^{z-1}\, dt + \int_n^{\infty} e^{-t} t^{z-1}\, dt\right].</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now
+            <md>
+                <mrow>\lim_{n \to \infty} \int_n^{\infty} e^{-t} t^{z-1}\, dt = 0,</mrow>
+            </md>
+            since <m>\int_0^{\infty} e^{-t} t^{z-1}\, dt</m> converges.
+        </p>
+
+        <p>
+            To shew that zero is the limit of the first of the two integrals in the
+            formula for <m>\Gamma_1(z) - \Gamma(z)</m> we observe that
+            <md>
+                <mrow>0 \leqslant e^{-t} - \left(1 - \frac{t}{n}\right)^n \leqslant n^{-1} t^2 e^{-t}.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original (the bracketed proof of the inequalities) -->
+        <p>
+            [To establish these inequalities, we proceed as follows: when <m>0 \leqslant y \lt 1</m>,
+            <md>
+                <mrow>1 + y \leqslant e^y \leqslant (1 - y)^{-1},</mrow>
+            </md>
+            from the series for <m>e^y</m> and <m>(1 - y)^{-1}</m>. Writing <m>t/n</m> for <m>y</m>, we have
+            <md>
+                <mrow>\left(1 + \frac{t}{n}\right)^{-n} \geqslant e^{-t} \geqslant \left(1 - \frac{t}{n}\right)^n,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>0 \amp \leqslant e^{-t} - \left(1 - \frac{t}{n}\right)^n</mrow>
+                <mrow>\amp = e^{-t} \left\{1 - e^t \left(1 - \frac{t}{n}\right)^n\right\}</mrow>
+                <mrow>\amp \leqslant e^{-t} \left\{1 - \left(1 - \frac{t^2}{n^2}\right)^n\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, if <m>0 \leqslant a \leqslant 1</m>, <m>(1 - a)^n \geqslant 1 - na</m> by induction when <m>na \lt 1</m> and obviously when
+            <m>na \geqslant 1</m>; and, writing <m>t^2/n^2</m> for <m>a</m>, we get
+            <md>
+                <mrow>1 - \left(1 - \frac{t^2}{n^2}\right)^n \leqslant \frac{t^2}{n}</mrow>
+            </md>
+            and so<!-- Original: footnote * --><fn>This analysis is a modification of that given by Schlömilch, <pubtitle>Compendium der höheren
+            Analysis</pubtitle>, ii. p. 243. A simple method of obtaining a less precise inequality (which is sufficient
+            for the object required) is given by Bromwich, <pubtitle>Infinite Series</pubtitle>, p. 459.</fn>
+            <md>
+                <mrow>0 \leqslant e^{-t} - \left(1 - \frac{t}{n}\right)^n \leqslant e^{-t} t^2/n,</mrow>
+            </md>
+            which is the required result.]
+        </p>
+
+        <p>
+            From the inequalities, it follows at once that
+            <md>
+                <mrow>\left|\int_0^n \left\{e^{-t} - \left(1 - \frac{t}{n}\right)^n\right\} t^{z-1}\, dt\right| \amp \leqslant \int_0^n n^{-1} e^{-t} t^{x+1}\, dt</mrow>
+                <mrow>\amp \lt n^{-1} \int_0^{\infty} e^{-t} t^{x+1}\, dt \to 0,</mrow>
+            </md>
+            as <m>n \to \infty</m>, since the last integral converges.
+        </p>
+
+        <!-- page 237 (PDF 249) -->
+        <p>
+            Consequently <m>\Gamma_1(z) = \Gamma(z)</m> when the integral, by which <m>\Gamma_1(z)</m> is defined,
+            converges; that is to say that, when the real part of <m>z</m> is positive,
+            <md>
+                <mrow>\Gamma(z) = \int_0^{\infty} e^{-t} t^{z-1}\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            And so, when the real part of <m>z</m> is positive, <m>\Gamma(z)</m> may be defined either by
+            this integral or by the Weierstrassian product.
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 12·2) -->
+        <example xml:id="ch12-example-euler-integral-1">
+            <p>
+                Prove that when <m>R(z)</m> is positive
+                <md>
+                    <mrow>\Gamma(z) = \int_0^1 \left(\log \frac{1}{x}\right)^{z-1} dx.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 12·2) -->
+        <example xml:id="ch12-example-euler-integral-2">
+            <p>
+                Prove that, if <m>R(k) \gt 0</m> and <m>R(s) \gt 0</m>,
+                <md>
+                    <mrow>\int_0^{\infty} e^{-kx} x^{s-1}\, dx = \frac{\Gamma(s)}{k^s}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 12·2) -->
+        <example xml:id="ch12-example-euler-integral-3">
+            <p>
+                Prove that, if <m>R(z) \gt 0</m> and <m>R(s) \gt 1</m>,
+                <md>
+                    <mrow>\frac{1}{(z+1)^s} + \frac{1}{(z+2)^s} + \frac{1}{(z+3)^s} + \ldots = \frac{1}{\Gamma(s)} \int_0^{\infty} \frac{e^{-xz} x^{s-1}\, dx}{e^x - 1}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 12·2) -->
+        <example xml:id="ch12-example-euler-integral-4">
+            <p>
+                From § <xref ref="ch12-section-weierstrassian-product" text="custom">12·1</xref> <xref ref="ch12-example-weierstrass-2" text="custom">example 2</xref>, by using the inequality
+                <md>
+                    <mrow>0 \leqslant e^{-t} - \left(1 - \frac{t}{n}\right)^n \leqslant t^2 e^{-t}/n,</mrow>
+                </md>
+                deduce that
+                <md>
+                    <mrow>\gamma = \int_0^1 \frac{1 - e^{-t} - e^{-1/t}}{t}\, dt.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 12·21 -->
+    <!-- Small type in the original (the whole of § 12·21) -->
+    <section xml:id="ch12-section-negative-argument">
+        <title>Extension of the infinite integral to the case in which the argument of the Gamma-function is negative</title>
+
+        <p>
+            The formula of the last article is no longer applicable when the real part of <m>z</m> is
+            negative. Saalschütz<!-- Original: footnote * --><fn><pubtitle>Zeitschrift für Math. und Phys.</pubtitle> xxxii, xxxiii.</fn> has shewn however that, for negative arguments, an analogous
+            theorem exists. This can be obtained in the following way.
+        </p>
+
+        <p>
+            Consider the function
+            <md>
+                <mrow>\Gamma_2(z) = \int_0^{\infty} t^{z-1} \left(e^{-t} - 1 + t - \frac{t^2}{2!} + \ldots + (-)^{k+1} \frac{t^k}{k!}\right) dt,</mrow>
+            </md>
+            where <m>k</m> is the integer so chosen that <m>-k \gt x \gt -k-1</m>, <m>x</m> being the real part of <m>z</m>.
+        </p>
+
+        <p>
+            By partial integration we have, when <m>z \lt -1</m>,
+            <md>
+                <mrow>\Gamma_2(z) = \amp \left[\frac{t^z}{z} \left(e^{-t} - 1 + t - \frac{t^2}{2!} + \ldots + (-)^{k+1} \frac{t^k}{k!}\right)\right]_0^{\infty}</mrow>
+                <mrow>\amp + \frac{1}{z} \int_0^{\infty} t^z \left(e^{-t} - 1 + t - \ldots + (-)^k \frac{t^{k-1}}{(k-1)!}\right) dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The integrated part tends to zero at each limit, since <m>x + k</m> is negative and <m>x + k + 1</m> is
+            positive: so we have
+            <md>
+                <mrow>\Gamma_2(z) = \frac{1}{z} \Gamma_2(z+1).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The same proof applies when <m>x</m> lies between 0 and <m>-1</m>, and leads to the result
+            <md>
+                <mrow>\Gamma(z+1) = z \Gamma_2(z) \qquad (0 \gt x \gt -1).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The last equation shews that, between the values 0 and <m>-1</m> of <m>x</m>,
+            <md>
+                <mrow>\Gamma_2(z) = \Gamma(z).</mrow>
+            </md>
+        </p>
+
+        <!-- page 238 (PDF 250) -->
+        <p>
+            The preceding equation then shews that <m>\Gamma_2(z)</m> is the same as <m>\Gamma(z)</m> for all negative
+            values of <m>R(z)</m> less than <m>-1</m>. Thus for all negative values of <m>R(z)</m>, we have the result of
+            Saalschütz
+            <md>
+                <mrow>\Gamma(z) = \int_0^{\infty} t^{z-1} \left(e^{-t} - 1 + t - \frac{t^2}{2!} + \ldots + (-)^{k+1} \frac{t^k}{k!}\right) dt,</mrow>
+            </md>
+            <!-- A reader has written "= |R(z)|" in ink after this line in the scanned copy; not part of the print. -->
+            where <m>k</m> is the integer next less than <m>-R(z)</m>.
+        </p>
+
+        <!-- Original: Example (of § 12·21) -->
+        <example xml:id="ch12-example-negative-argument">
+            <p>
+                If a function <m>P(\mu)</m> be such that for positive values of <m>\mu</m> we have
+                <md>
+                    <mrow>P(\mu) = \int_0^1 x^{\mu-1} e^{-x}\, dx,</mrow>
+                </md>
+                and if for negative values of <m>\mu</m> we define <m>P_1(\mu)</m> by the equation
+                <md>
+                    <mrow>P_1(\mu) = \int_0^1 x^{\mu-1} \left(e^{-x} - 1 + x - \ldots + (-)^{k+1} \frac{x^k}{k!}\right) dx,</mrow>
+                </md>
+                where <m>k</m> is the integer next less than <m>-\mu</m>, shew that
+                <md>
+                    <mrow>P_1(\mu) = P(\mu) - \frac{1}{\mu} + \frac{1}{1!(\mu+1)} - \ldots + (-)^{k-1} \frac{1}{k!(\mu+k)}.</mrow>
+                </md>
+                (Saalschütz.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 12·22 -->
+    <section xml:id="ch12-section-hankel">
+        <title>Hankel's expression of <m>\Gamma(z)</m> as a contour integral</title>
+
+        <p>
+            The integrals obtained for <m>\Gamma(z)</m> in §§ <xref ref="ch12-section-euler-integral" text="custom">12·2</xref>, <xref ref="ch12-section-negative-argument" text="custom">12·21</xref> are members of a large
+            class of definite integrals by which the Gamma-function can be defined.
+            The most general integral of the class in question is due to Hankel<!-- Original: footnote * --><fn><pubtitle>Math. Annalen</pubtitle>, i.</fn>; this
+            integral will now be investigated.
+        </p>
+
+        <p>
+            Let <m>D</m> be a contour which starts from a point <m>\rho</m> on the real axis, encircles
+            the origin once counter-clockwise and returns to <m>\rho</m>.
+        </p>
+
+        <p>
+            Consider <m>\int_D (-t)^{z-1} e^{-t}\, dt</m>, when the real part of <m>z</m> is positive and <m>z</m> is not
+            an integer.
+        </p>
+
+        <p>
+            The many-valued function <m>(-t)^{z-1}</m> is to be made definite by the convention
+            that <m>(-t)^{z-1} = e^{(z-1) \log(-t)}</m> and <m>\log(-t)</m> is purely real when <m>t</m> is on the negative
+            part of the real axis, so that, on <m>D</m>, <m>-\pi \leqslant \arg(-t) \leqslant \pi</m>.
+        </p>
+
+        <p>
+            The integrand is not analytic inside <m>D</m>, but, by § 5·2 corollary 1<!-- XREF: ch5, § 5·2 corollary 1 -->, the path
+            of integration may be deformed (without affecting the value of the integral)
+            into the path of integration which starts from <m>\rho</m>, proceeds along the real axis
+            to <m>\delta</m>, describes a circle of radius <m>\delta</m> counter-clockwise round the origin and
+            returns to <m>\rho</m> along the real axis.
+        </p>
+
+        <p>
+            On the real axis in the first part of this new path we have <m>\arg(-t) = -\pi</m>,
+            so that <m>(-t)^{z-1} = e^{-i\pi(z-1)} t^{z-1}</m> (where <m>\log t</m> is purely real); and on the last
+            part of the new path <m>(-t)^{z-1} = e^{i\pi(z-1)} t^{z-1}</m>.
+        </p>
+
+        <p>
+            On the circle we write <m>-t = \delta e^{i\theta}</m>; then we get
+            <md>
+                <!-- As printed: in the second integral the closing parenthesis of the exponent's "(cos θ + i sin θ" is set after "δe^{iθ}". -->
+                <mrow>\int_D (-t)^{z-1} e^{-t}\, dt \amp = \int_{\rho}^{\delta} e^{-i\pi(z-1)} t^{z-1} e^{-t}\, dt + \int_{-\pi}^{\pi} (\delta e^{i\theta})^{z-1} e^{-\delta (\cos\theta + i \sin\theta} \delta e^{i\theta)} i\, d\theta</mrow>
+                <mrow>\amp \qquad + \int_{\delta}^{\rho} e^{i\pi(z-1)} t^{z-1} e^{-t}\, dt</mrow>
+                <mrow>\amp = -2i \sin(\pi z) \int_{\delta}^{\rho} t^{z-1} e^{-t}\, dt + i\delta^z \int_{-\pi}^{\pi} e^{iz\theta - \delta(\cos\theta + i \sin\theta)}\, d\theta.</mrow>
+            </md>
+        </p>
+
+        <!-- page 239 (PDF 251) -->
+        <p>
+            This is true for all positive values of <m>\delta \leqslant \rho</m>; now make <m>\delta \to 0</m>; then <m>\delta^z \to 0</m>
+            and <m>\int_{-\pi}^{\pi} e^{iz\theta - \delta(\cos\theta + i \sin\theta)}\, d\theta \to \int_{-\pi}^{\pi} e^{iz\theta}\, d\theta</m> since the integrand tends to its limit
+            uniformly.
+        </p>
+
+        <p>
+            <em>We consequently infer that</em>
+            <md>
+                <mrow>\int_D (-t)^{z-1} e^{-t}\, dt = -2i \sin(\pi z) \int_0^{\rho} t^{z-1} e^{-t}\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This is true for all positive values of <m>\rho</m>; make <m>\rho \to \infty</m>, and let <m>C</m> be the
+            limit of the contour <m>D</m>.
+        </p>
+
+        <!-- Original: unlabelled figure (Hankel's contour), page 239 (PDF 251) -->
+        <figure xml:id="ch12-figure-hankel-contour">
+            <caption/>
+            <image source="ch12-figure-1" width="65%">
+                <description><p>The contour C: a loop that comes in from the right above the real axis, with an arrow pointing left, passes round the origin O on the left, and goes back out to the right below the real axis, with an arrow pointing right. A straight line from O runs along the real axis between the two branches.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Then
+            <md>
+                <mrow>\int_C (-t)^{z-1} e^{-t}\, dt = -2i \sin(\pi z) \int_0^{\infty} t^{z-1} e^{-t}\, dt.</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow>\Gamma(z) = -\frac{1}{2i \sin \pi z} \int_C (-t)^{z-1} e^{-t}\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, since the contour <m>C</m> does not pass through the point <m>t = 0</m>, there
+            is no need longer to stipulate that the real part of <m>z</m> is positive; and
+            <m>\int_C (-t)^{z-1} e^{-t}\, dt</m> is a one-valued analytic function of <m>z</m> for all values of <m>z</m>.
+            <em>Hence, by § 5·5<!-- XREF: ch5, § 5·5 -->, the equation, just proved when the real part of <m>z</m> is positive,
+            persists for all values of <m>z</m> with the exception of the values <m>0, \pm 1, \pm 2, \ldots</m>.</em>
+        </p>
+
+        <p>
+            Consequently, for all except integer values of <m>z</m>,
+            <md>
+                <mrow>\Gamma(z) = -\frac{1}{2i \sin \pi z} \int_C (-t)^{z-1} e^{-t}\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This is Hankel's formula; if we write <m>1 - z</m> for <m>z</m> and make use of § <xref ref="ch12-section-circular-functions" text="custom">12·14</xref>,
+            we get the further result that
+            <md>
+                <mrow>\frac{1}{\Gamma(z)} = \frac{i}{2\pi} \int_C (-t)^{-z} e^{-t}\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We shall write <m>\int_{\infty}^{(0+)}</m> for <m>\int_C</m>, meaning thereby that the path of integration
+            starts at <sq>infinity</sq> on the real axis, encircles the origin in the positive
+            direction and returns to the starting point.
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 12·22) -->
+        <example xml:id="ch12-example-hankel-1">
+            <p>
+                Shew that if the real part of <m>z</m> be positive, <m>\int (-t)^{-z} e^{-t}\, dt</m> tends to zero as
+                <m>\rho \to \infty</m>, when the path of integration is either of the quadrants of circles of radius <m>\rho + 1</m>
+                with centres at <m>-1</m>, the end points of one quadrant being <m>\rho + 1</m>, <m>-1 + i(\rho + 1)</m>, and of the
+                other <m>\rho + 1</m>, <m>-1 - i(\rho + 1)</m>.
+            </p>
+            <!-- page 240 (PDF 252) -->
+            <p>
+                Deduce that
+                <md>
+                    <mrow>\lim_{\rho \to \infty} \int_{-1+i\rho}^{-1-i\rho} (-t)^{-z} e^{-t}\, dt = \lim_{\rho \to \infty} \int_C (-t)^{-z} e^{-t}\, dt,</mrow>
+                </md>
+                and putting <m>t = -1 + i \tan \theta</m> in the first integral shew that
+                <md>
+                    <mrow>\frac{1}{\Gamma(z)} = \frac{e}{\pi} \int_0^{\frac{1}{2}\pi} \cos(\tan \theta - z\theta) \cos^{z-2} \theta\, d\theta.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 12·22) -->
+        <example xml:id="ch12-example-hankel-2">
+            <p>
+                By taking as contour of integration a parabola whose focus is the origin,
+                shew that, if <m>a \gt 0</m>, then
+                <md>
+                    <mrow>\Gamma(z) = \frac{2a^z e^a}{\sin \pi z} \int_0^{\infty} e^{-at^2} (1 + t^2)^{z - \frac{1}{2}} \cos\{2at + (2z - 1) \arctan t\}\, dt.</mrow>
+                </md>
+                (Bourguet.)
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 12·22) -->
+        <example xml:id="ch12-example-hankel-3">
+            <p>
+                Investigate the values of <m>x</m> for which the integral
+                <md>
+                    <mrow>\frac{2}{\pi} \int_0^{\infty} t^{x-1} \sin t\, dt</mrow>
+                </md>
+                converges; for such values of <m>x</m> express it in terms of Gamma-functions, and thence shew
+                that it is equal to
+                <md>
+                    <mrow>e^{-\gamma x} \prod_{n=1}^{\infty} \left\{\left(1 - \frac{x}{2n}\right) e^{x/(2n)}\right\} \Big/ \prod_{n=1}^{\infty} \left\{\left(1 + \frac{x}{2n-1}\right) e^{-x/(2n-1)}\right\}.</mrow>
+                </md>
+                (St John's, 1902.)
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 12·22) -->
+        <example xml:id="ch12-example-hankel-4">
+            <p>
+                Prove that <m>\int_0^{\infty} (\log t)^m \dfrac{\sin t}{t}\, dt</m> converges when <m>m \gt 0</m>, and, by means
+                of <xref ref="ch12-example-hankel-3" text="custom">example 3</xref>, evaluate it when <m>m = 1</m> and when <m>m = 2</m>.
+                (St John's, 1902.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 12·3 -->
+    <section xml:id="ch12-section-gauss-integral">
+        <title>Gauss' expression for the logarithmic derivate of the Gamma-function as an infinite integral</title>
+
+        <p>
+            <!-- The footnote mark * is printed at the end of the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            We shall now<!-- Original: footnote * (on the heading) --><fn><pubtitle>Werke</pubtitle>, Bd. iii. p. 159.</fn> express the function <m>\dfrac{d}{dz} \log \Gamma(z) = \dfrac{\Gamma'(z)}{\Gamma(z)}</m> as an infinite
+            integral when the real part of <m>z</m> is positive; the function in question is
+            frequently written <m>\psi(z)</m>. We first need a new formula for <m>\gamma</m>.
+        </p>
+
+        <!-- Small type in the original (the derivation of the formula for γ) -->
+        <p>
+            Take the formula (§ <xref ref="ch12-section-euler-integral" text="custom">12·2</xref> <xref ref="ch12-example-euler-integral-4" text="custom">example 4</xref>)
+            <md>
+                <mrow>\gamma \amp = \int_0^1 \frac{1 - e^{-t}}{t}\, dt - \int_1^{\infty} \frac{e^{-t}}{t}\, dt = \lim_{\delta \to 0} \left\{\int_{\delta}^{1} \frac{dt}{t} - \int_{\delta}^{\infty} \frac{e^{-t}}{t}\, dt\right\}</mrow>
+                <mrow>\amp = \lim_{\delta \to 0} \left\{\int_{\Delta}^{1} \frac{dt}{t} - \int_{\delta}^{\infty} \frac{e^{-t}}{t}\, dt\right\},</mrow>
+            </md>
+            where <m>\Delta = 1 - e^{-\delta}</m>, since
+            <md>
+                <mrow>\int_{\Delta}^{\delta} \frac{dt}{t} = \log \frac{\delta}{1 - e^{-\delta}} \to 0 \text{ as } \delta \to 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Writing <m>t = 1 - e^{-u}</m> in the first of these integrals and then replacing <m>u</m> by <m>t</m> we have
+            <md>
+                <mrow>\gamma \amp = \lim_{\delta \to 0} \left\{\int_{\delta}^{\infty} \frac{e^{-t}}{1 - e^{-t}}\, dt - \int_{\delta}^{\infty} \frac{e^{-t}}{t}\, dt\right\}</mrow>
+                <mrow>\amp = \int_0^{\infty} \left\{\frac{1}{1 - e^{-t}} - \frac{1}{t}\right\} e^{-t}\, dt.</mrow>
+            </md>
+            This is the formula for <m>\gamma</m> which was required.
+        </p>
+
+        <!-- page 241 (PDF 253) -->
+        <p>
+            To get Gauss' formula, take the equation (§ <xref ref="ch12-section-logarithmic-derivates" text="custom">12·16</xref>)
+            <md>
+                <mrow>\frac{\Gamma'(z)}{\Gamma(z)} = -\gamma - \frac{1}{z} + \lim_{n \to \infty} \sum_{m=1}^{n} \left(\frac{1}{m} - \frac{1}{z+m}\right),</mrow>
+            </md>
+            and write
+            <md>
+                <mrow>\frac{1}{z+m} = \int_0^{\infty} e^{-t(z+m)}\, dt;</mrow>
+            </md>
+            this is permissible when <m>m = 0, 1, 2, \ldots</m> if the real part of <m>z</m> is positive.
+        </p>
+
+        <p>
+            It follows that
+            <md>
+                <mrow>\frac{\Gamma'(z)}{\Gamma(z)} \amp = -\gamma - \int_0^{\infty} e^{-zt}\, dt + \lim_{n \to \infty} \int_0^{\infty} \sum_{m=1}^{n} (e^{-mt} - e^{-(m+z)t})\, dt</mrow>
+                <mrow>\amp = -\gamma + \lim_{n \to \infty} \int_0^{\infty} \frac{e^{-t} - e^{-zt} - e^{-(n+1)t} + e^{-(z+n+1)t}}{1 - e^{-t}}\, dt</mrow>
+                <mrow>\amp = \int_0^{\infty} \left(\frac{e^{-t}}{t} - \frac{e^{-zt}}{1 - e^{-t}}\right) dt - \lim_{n \to \infty} \int_0^{\infty} \frac{1 - e^{-zt}}{1 - e^{-t}} e^{-(n+1)t}\, dt.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original (this paragraph) -->
+        <p>
+            Now, when <m>0 \lt t \leqslant 1</m>, <m>\left|\dfrac{1 - e^{-zt}}{1 - e^{-t}}\right|</m> is a bounded function of <m>t</m> whose limit as <m>t \to 0</m> is finite;
+            and when <m>t \geqslant 1</m>,
+            <md>
+                <mrow>\left|\frac{1 - e^{-zt}}{1 - e^{-t}}\right| \lt \frac{1 + |e^{-zt}|}{1 - e^{-1}} \lt \frac{2}{1 - e^{-1}}.</mrow>
+            </md>
+            Therefore we can find a number <m>K</m> independent of <m>t</m> such that, on the path of integration,
+            <md>
+                <mrow>\left|\frac{1 - e^{-zt}}{1 - e^{-t}}\right| \lt K;</mrow>
+            </md>
+            and so
+            <md>
+                <!-- The page prints the minus sign of the first exponent displaced, above the e ("ē^{(n+1)t}"); read as e^{-(n+1)t}. -->
+                <mrow>\left|\int_0^{\infty} \frac{1 - e^{-zt}}{1 - e^{-t}} e^{-(n+1)t}\, dt\right| \lt K \int_0^{\infty} e^{-(n+1)t}\, dt = K(n+1)^{-1} \to 0 \text{ as } n \to \infty.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We have thus proved the formula
+            <md>
+                <mrow>\psi(z) = \frac{d}{dz} \log \Gamma(z) = \int_0^{\infty} \left(\frac{e^{-t}}{t} - \frac{e^{-zt}}{1 - e^{-t}}\right) dt,</mrow>
+            </md>
+            which is Gauss' expression of <m>\psi(z)</m> as an infinite integral. It may be
+            remarked that this is the first integral which we have encountered connected
+            with the Gamma-function in which the integrand is a single-valued function.
+        </p>
+
+        <!-- Small type in the original (from here to the end of the examples of § 12·3) -->
+        <p>
+            Writing <m>t = \log(1 + x)</m> in Gauss' result, we get, if <m>\Delta = e^{\delta} - 1</m>,
+            <md>
+                <mrow>\frac{\Gamma'(z)}{\Gamma(z)} \amp = \lim_{\delta \to 0} \int_{\delta}^{\infty} \left\{\frac{e^{-t}}{t} - \frac{e^{-zt}}{1 - e^{-t}}\right\} dt</mrow>
+                <mrow>\amp = \lim_{\delta \to 0} \left\{\int_{\delta}^{\infty} \frac{e^{-t}}{t}\, dt - \int_{\Delta}^{\infty} \frac{dx}{x(1+x)^z}\right\}</mrow>
+                <mrow>\amp = \lim_{\delta \to 0} \left\{\int_{\Delta}^{\infty} \frac{e^{-t}}{t}\, dt - \int_{\Delta}^{\infty} \frac{dx}{x(1+x)^z}\right\},</mrow>
+            </md>
+            since
+            <md>
+                <mrow>0 \lt \int_{\delta}^{\Delta} \frac{e^{-t}}{t}\, dt \lt \int_{\delta}^{\Delta} \frac{dt}{t} = \log \frac{e^{\delta} - 1}{\delta} \to 0 \text{ as } \delta \to 0.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>\frac{\Gamma'(z)}{\Gamma(z)} = \lim_{\Delta \to 0} \int_{\Delta}^{\infty} \left\{e^{-x} - \frac{1}{(1+x)^z}\right\} \frac{dx}{x},</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>\Gamma'(z) = \Gamma(z) \int_0^{\infty} \left\{e^{-x} - \frac{1}{(1+x)^z}\right\} \frac{dx}{x},</mrow>
+            </md>
+            an equation due to Dirichlet<!-- Original: footnote * --><fn><pubtitle>Werke</pubtitle>, Bd. i. p. 275.</fn>.
+        </p>
+
+        <!-- page 242 (PDF 254) -->
+        <!-- Original: Example 1 (of § 12·3) -->
+        <example xml:id="ch12-example-gauss-integral-1">
+            <p>
+                Prove that, if the real part of <m>z</m> is positive,
+                <md>
+                    <mrow>\psi(z) = \int_0^1 \left\{\frac{1}{-\log t} - \frac{t^{z-1}}{1-t}\right\} dt.</mrow>
+                </md>
+                (Gauss.)
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 12·3) -->
+        <example xml:id="ch12-example-gauss-integral-2">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\gamma = \int_0^{\infty} \{(1+t)^{-1} - e^{-t}\} t^{-1}\, dt.</mrow>
+                </md>
+                (Dirichlet.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 12·31 -->
+    <section xml:id="ch12-section-binet-first">
+        <title>Binet's first expression for <m>\log \Gamma(z)</m> in terms of an infinite integral</title>
+
+        <p>
+            Binet<!-- Original: footnote * --><fn><pubtitle>Journal de l'École Polytechnique</pubtitle>, xvi. (1839), pp. 123<ndash/>143.</fn> has given two expressions for <m>\log \Gamma(z)</m> which are of great
+            importance as shewing the way in which <m>\log \Gamma(z)</m> behaves as <m>|z| \to \infty</m>. To
+            obtain the first of these expressions, we observe that, when the real part of
+            <m>z</m> is positive,
+            <md>
+                <mrow>\frac{\Gamma'(z+1)}{\Gamma(z+1)} = \int_0^{\infty} \left\{\frac{e^{-t}}{t} - \frac{e^{-tz}}{e^t - 1}\right\} dt,</mrow>
+            </md>
+            writing <m>z + 1</m> for <m>z</m> in § <xref ref="ch12-section-gauss-integral" text="custom">12·3</xref>.
+        </p>
+
+        <p>
+            Now, by § 6·222 example 6<!-- XREF: ch6, § 6·222 example 6 -->, we have
+            <md>
+                <mrow>\log z = \int_0^{\infty} \frac{e^{-t} - e^{-tz}}{t}\, dt,</mrow>
+            </md>
+            and so, since
+            <md>
+                <mrow>(2z)^{-1} = \int_0^{\infty} \frac{1}{2} e^{-tz}\, dt,</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\frac{d}{dz} \log \Gamma(z+1) = \frac{1}{2z} + \log z - \int_0^{\infty} \left\{\frac{1}{2} - \frac{1}{t} + \frac{1}{e^t - 1}\right\} e^{-tz}\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The integrand in the last integral is continuous as <m>t \to 0</m>; and since
+            <m>\dfrac{1}{2} - \dfrac{1}{t} + \dfrac{1}{e^t - 1}</m> is bounded as <m>t \to \infty</m>, it follows without difficulty that the
+            integral converges uniformly when the real part of <m>z</m> is positive; we may
+            consequently integrate from 1 to <m>z</m> under the sign of integration (§ 4·44<!-- XREF: ch4, § 4·44 -->) and
+            we get<!-- Original: footnote † --><fn><m>\operatorname{Log} \Gamma(z+1)</m> means the sum of the principal values of the logarithms in the factors of
+            the Weierstrassian product.</fn>
+            <md>
+                <mrow>\log \Gamma(z+1) = \left(z + \frac{1}{2}\right) \log z - z + 1 + \int_0^{\infty} \left\{\frac{1}{2} - \frac{1}{t} + \frac{1}{e^t - 1}\right\} \frac{e^{-tz} - e^{-t}}{t}\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since <m>\left\{\dfrac{1}{2} - \dfrac{1}{t} + \dfrac{1}{e^t - 1}\right\} \dfrac{1}{t}</m> is continuous as <m>t \to 0</m> by § 7·2<!-- XREF: ch7, § 7·2 -->, and since
+            <md>
+                <mrow>\log \Gamma(z+1) = \log z + \log \Gamma(z),</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\log \Gamma(z) = \amp \left(z - \frac{1}{2}\right) \log z - z + 1 + \int_0^{\infty} \left\{\frac{1}{2} - \frac{1}{t} + \frac{1}{e^t - 1}\right\} \frac{e^{-tz}}{t}\, dt</mrow>
+                <mrow>\amp - \int_0^{\infty} \left\{\frac{1}{2} - \frac{1}{t} + \frac{1}{e^t - 1}\right\} \frac{e^{-t}}{t}\, dt.</mrow>
+            </md>
+        </p>
+
+        <!-- page 243 (PDF 255) -->
+        <!-- Small type in the original (the evaluation of the second integral) -->
+        <p>
+            To evaluate the second of these integrals, let<!-- Original: footnote * --><fn>This artifice is due to Pringsheim, <pubtitle>Math. Annalen</pubtitle>, xxxi.</fn>
+            <md>
+                <!-- As printed: no "dt" in the second integral. -->
+                <mrow>\int_0^{\infty} \left(\frac{1}{2} - \frac{1}{t} + \frac{1}{e^t - 1}\right) \frac{e^{-t}}{t}\, dt = I, \quad \int_0^{\infty} \left(\frac{1}{2} - \frac{1}{t} + \frac{1}{e^t - 1}\right) \frac{e^{-\frac{1}{2}t}}{t} = J;</mrow>
+            </md>
+            so that, taking <m>z = \frac{1}{2}</m> in the last expression for <m>\log \Gamma(z)</m>, we get
+            <md>
+                <mrow>\tfrac{1}{2} \log \pi = \tfrac{1}{2} + J - I.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Also, since <m>I = \displaystyle\int_0^{\infty} \left(\frac{1}{2} - \frac{2}{t} + \frac{1}{e^{\frac{1}{2}t} - 1}\right) \frac{e^{-\frac{1}{2}t}}{t}\, dt</m>, we have
+            <md>
+                <mrow>J - I \amp = \int_0^{\infty} \left(\frac{1}{t} - \frac{e^{\frac{1}{2}t}}{e^t - 1}\right) \frac{e^{-\frac{1}{2}t}\, dt}{t}</mrow>
+                <mrow>\amp = \int_0^{\infty} \left(\frac{e^{-\frac{1}{2}t}}{t} - \frac{1}{e^t - 1}\right) \frac{dt}{t}.</mrow>
+            </md>
+            And so
+            <md>
+                <mrow>J \amp = \int_0^{\infty} \left\{\frac{e^{-\frac{1}{2}t}}{t} - \frac{1}{e^t - 1} + \tfrac{1}{2} e^{-t} - \frac{e^{-t}}{t} + \frac{e^{-t}}{e^t - 1}\right\} \frac{dt}{t}</mrow>
+                <mrow>\amp = \int_0^{\infty} \left\{\frac{e^{-\frac{1}{2}t} - e^{-t}}{t} - \tfrac{1}{2} e^{-t}\right\} \frac{dt}{t}</mrow>
+                <mrow>\amp = \int_0^{\infty} \left\{-\frac{d}{dt} \left(\frac{e^{-\frac{1}{2}t} - e^{-t}}{t}\right) - \frac{\frac{1}{2} e^{-\frac{1}{2}t} - e^{-t}}{t} - \frac{e^{-t}}{2t}\right\} dt</mrow>
+                <mrow>\amp = \left[-\frac{e^{-\frac{1}{2}t} - e^{-t}}{t}\right]_0^{\infty} + \frac{1}{2} \int_0^{\infty} \frac{e^{-t} - e^{-\frac{1}{2}t}}{t}\, dt</mrow>
+                <mrow>\amp = \tfrac{1}{2} + \tfrac{1}{2} \log \tfrac{1}{2}.</mrow>
+            </md>
+            Consequently
+            <md>
+                <mrow>I = 1 - \tfrac{1}{2} \log(2\pi).</mrow>
+            </md>
+        </p>
+
+        <p>
+            We therefore have Binet's result that, when the real part of <m>z</m> is positive,
+            <md>
+                <mrow>\log \Gamma(z) = \left(z - \frac{1}{2}\right) \log z - z + \frac{1}{2} \log(2\pi) + \int_0^{\infty} \left(\frac{1}{2} - \frac{1}{t} + \frac{1}{e^t - 1}\right) \frac{e^{-tz}}{t}\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- The page shows only the closing modulus bar (a short stroke after the last 1/t); the opening bar has failed to print. Read as a modulus, |(...) 1/t|. -->
+            If <m>z = x + iy</m>, we see that, if the upper bound of <m>\left|\left(\dfrac{1}{2} - \dfrac{1}{t} + \dfrac{1}{e^t - 1}\right) \dfrac{1}{t}\right|</m> for real
+            values of <m>t</m> is <m>K</m>, then
+            <md>
+                <mrow>\left|\log \Gamma(z) - \left(z - \frac{1}{2}\right) \log z + z - \frac{1}{2} \log(2\pi)\right| \amp \lt K \int_0^{\infty} e^{-tx}\, dt</mrow>
+                <mrow>\amp \lt K x^{-1},</mrow>
+            </md>
+            so that, when <m>x</m> is large, the terms <m>\left(z - \dfrac{1}{2}\right) \log z - z + \dfrac{1}{2} \log(2\pi)</m> furnish an
+            approximate expression for <m>\log \Gamma(z)</m>.
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 12·31) -->
+        <example xml:id="ch12-example-binet-first-1">
+            <p>
+                Prove that, when <m>R(z) \gt 0</m>,
+                <md>
+                    <mrow>\log \Gamma(z) = \int_0^{\infty} \left\{\frac{e^{-zt} - e^{-t}}{1 - e^{-t}} + (z - 1) e^{-t}\right\} \frac{dt}{t}.</mrow>
+                </md>
+                (Malmstén.)
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 12·31) -->
+        <example xml:id="ch12-example-binet-first-2">
+            <p>
+                Prove that, when <m>R(z) \gt 0</m>,
+                <md>
+                    <mrow>\log \Gamma(z) = \int_0^{\infty} \left\{(z - 1) e^{-t} + \frac{(1+t)^{-z} - (1+t)^{-1}}{\log(1+t)}\right\} \frac{dt}{t}.</mrow>
+                </md>
+                (Féaux.)
+            </p>
+        </example>
+
+        <!-- page 244 (PDF 256) -->
+        <!-- Original: Example 3 (of § 12·31) -->
+        <example xml:id="ch12-example-binet-first-3">
+            <p>
+                From the formula of § <xref ref="ch12-section-circular-functions" text="custom">12·14</xref>, shew that, if <m>0 \lt x \lt 1</m>,
+                <md>
+                    <mrow>2 \log \Gamma(x) - \log \pi + \log \sin \pi x = \int_0^{\infty} \left\{\frac{\sinh(\frac{1}{2} - x) t}{\sinh \frac{1}{2} t} - (1 - 2x) e^{-t}\right\} \frac{dt}{t}.</mrow>
+                </md>
+                (Kummer.)
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 12·31) -->
+        <example xml:id="ch12-example-binet-first-4">
+            <p>
+                By expanding <m>\sinh(\frac{1}{2} - x) t</m> and <m>1 - 2x</m> in Fourier sine series, shew from
+                <xref ref="ch12-example-binet-first-3" text="custom">example 3</xref> that, if <m>0 \lt x \lt 1</m>,
+                <md>
+                    <mrow>\log \Gamma(x) = \tfrac{1}{2} \log \pi - \tfrac{1}{2} \log \sin \pi x + 2 \sum_{n=1}^{\infty} a_n \sin 2n\pi x,</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>a_n = \int_0^{\infty} \left\{\frac{2n\pi}{t^2 + 4n^2\pi^2} - \frac{e^{-t}}{2n\pi}\right\} \frac{dt}{t}.</mrow>
+                </md>
+                Deduce from <xref ref="ch12-example-binet-first-2" text="custom">example 2</xref> that
+                <md>
+                    <mrow>a_n = \frac{1}{2n\pi} (\gamma + \log 2\pi + \log n).</mrow>
+                </md>
+                (Kummer.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 12·32 -->
+    <section xml:id="ch12-section-binet-second">
+        <title>Binet's second expression for <m>\log \Gamma(z)</m> in terms of an infinite integral</title>
+
+        <p>
+            Consider the application of example 7 of Chapter vii (p. 145)<!-- XREF: ch7, Miscellaneous Example 7, page 145 (PDF 157) --> to the
+            equation (§ <xref ref="ch12-section-logarithmic-derivates" text="custom">12·16</xref>)
+            <md>
+                <mrow>\frac{d^2}{dz^2} \log \Gamma(z) = \sum_{n=0}^{\infty} \frac{1}{(z+n)^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The conditions there stated as sufficient for the transformation of a
+            series into integrals are obviously satisfied by the function <m>\phi(\zeta) = \dfrac{1}{(z + \zeta)^2}</m>,
+            if the real part of <m>\zeta</m> be positive; and we have
+            <md>
+                <!-- As printed: ξ in the first integral, after ζ in the sentence above. -->
+                <mrow>\frac{d^2}{dz^2} \log \Gamma(z) = \frac{1}{2z^2} + \int_0^{\infty} \frac{d\xi}{(z + \xi)^2} - 2 \int_0^{\infty} \frac{q(t, z)}{e^{2\pi t} - 1}\, dt + 2 \lim_{n \to \infty} \int_0^{\infty} \frac{q(t, z+n)}{e^{2\pi t} - 1}\, dt,</mrow>
+            </md>
+            where
+            <md>
+                <mrow>2iq(t) = \frac{1}{(z + it)^2} - \frac{1}{(z - it)^2}.</mrow>
+            </md>
+            Since <m>|q(t, z+n)|</m> is easily seen to be less than <m>K_1 t/n</m>, where <m>K_1</m> is independent
+            of <m>t</m> and <m>n</m>, it follows that the limit of the last integral is zero.
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>\frac{d^2}{dz^2} \log \Gamma(z) = \frac{1}{2z^2} + \frac{1}{z} + \int_0^{\infty} \frac{4tz}{(z^2 + t^2)^2} \frac{dt}{e^{2\pi t} - 1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since <m>\left|\dfrac{2z}{z^2 + t^2}\right|</m> does not exceed <m>K</m> (where <m>K</m> depends only on <m>\delta</m>) when the
+            real part of <m>z</m> exceeds <m>\delta</m>, the integral converges uniformly and we may
+            integrate under the integral sign (§ 4·44<!-- XREF: ch4, § 4·44 -->) from 1 to <m>z</m>.
+        </p>
+
+        <p>
+            We get
+            <md>
+                <mrow>\frac{d}{dz} \log \Gamma(z) = -\frac{1}{2z} + \log z + C - 2 \int_0^{\infty} \frac{t\, dt}{(z^2 + t^2)(e^{2\pi t} - 1)},</mrow>
+            </md>
+            where <m>C</m> is a constant. Integrating again,
+            <md>
+                <mrow>\log \Gamma(z) = \left(z - \frac{1}{2}\right) \log z + (C - 1) z + C' + 2 \int_0^{\infty} \frac{\arctan(t/z)}{e^{2\pi t} - 1}\, dt,</mrow>
+            </md>
+            where <m>C'</m> is a constant.
+        </p>
+
+        <!-- page 245 (PDF 257) -->
+        <p>
+            Now if <m>z</m> is real
+            <md>
+                <mrow>0 \leqslant \arctan t/z \leqslant t/z,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\left|\log \Gamma(z) - \left(z - \frac{1}{2}\right) \log z - (C - 1) z - C'\right| \lt \frac{2}{z} \int_0^{\infty} \frac{t}{e^{2\pi t} - 1}\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But it has been shewn in § <xref ref="ch12-section-binet-first" text="custom">12·31</xref> that
+            <md>
+                <mrow>\left|\log \Gamma(z) - \left(z - \frac{1}{2}\right) \log z + z - \frac{1}{2} \log(2\pi)\right| \to 0,</mrow>
+            </md>
+            as <m>z \to \infty</m> through real values. Comparing these results we see that <m>C = 0</m>,
+            <m>C' = \dfrac{1}{2} \log(2\pi)</m>.
+        </p>
+
+        <p>
+            Hence for all values of <m>z</m> whose real part is positive,
+            <md>
+                <mrow>\log \Gamma(z) = \left(z - \frac{1}{2}\right) \log z - z + \frac{1}{2} \log(2\pi) + 2 \int_0^{\infty} \frac{\arctan(t/z)}{e^{2\pi t} - 1}\, dt,</mrow>
+            </md>
+            where <m>\arctan u</m> is defined by the equation
+            <md>
+                <mrow>\arctan u = \int_0^u \frac{dt}{1 + t^2},</mrow>
+            </md>
+            in which the path of integration is a straight line.
+        </p>
+
+        <p>
+            This is Binet's second expression for <m>\log \Gamma(z)</m>.
+        </p>
+
+        <!-- Small type in the original -->
+        <!-- Original: Example (of § 12·32) -->
+        <example xml:id="ch12-example-binet-second">
+            <p>
+                Justify differentiating with regard to <m>z</m> under the sign of integration, so as
+                to get the equation
+                <md>
+                    <mrow>\frac{\Gamma'(z)}{\Gamma(z)} = \log z - \frac{1}{2z} - 2 \int_0^{\infty} \frac{t\, dt}{(t^2 + z^2)(e^{2\pi t} - 1)}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 12·33 -->
+    <section xml:id="ch12-section-stirling">
+        <title>The asymptotic expansion of the logarithm of the Gamma-function (<em>Stirling's series</em>)</title>
+
+        <p>
+            We can now obtain an expansion which represents the function <m>\log \Gamma(z)</m>
+            <!-- The page shows "values of  z ," with wide spaces on both sides of z, where the modulus bars have failed to print; read as |z|. -->
+            asymptotically (§ 8·2<!-- XREF: ch8, § 8·2 -->) for large values of <m>|z|</m>, and which is used in the
+            calculation of the Gamma-function.
+        </p>
+
+        <p>
+            Let us assume that, if <m>z = x + iy</m>, then <m>x \geqslant \delta \gt 0</m>; and we have, by Binet's
+            second formula,
+            <md>
+                <mrow>\log \Gamma(z) = \left(z - \frac{1}{2}\right) \log z - z + \frac{1}{2} \log 2\pi + \phi(z),</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\phi(z) = 2 \int_0^{\infty} \frac{\arctan(t/z)}{e^{2\pi t} - 1}\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now
+            <md>
+                <!-- As printed: the denominator of the last term is z^{n-1}. -->
+                <mrow>\arctan(t/z) = \frac{t}{z} - \frac{1}{3} \frac{t^3}{z^3} + \frac{1}{5} \frac{t^5}{z^5} - \ldots + \frac{(-)^{n-1}}{2n-1} \frac{t^{2n-1}}{z^{2n-1}} + \frac{(-)^n}{z^{n-1}} \int_0^t \frac{u^{2n}\, du}{u^2 + z^2}.</mrow>
+            </md>
+            Substituting and remembering (§ 7·2<!-- XREF: ch7, § 7·2 -->) that
+            <md>
+                <mrow>\int_0^{\infty} \frac{t^{2n-1}\, dt}{e^{2\pi t} - 1} = \frac{B_n}{4n},</mrow>
+            </md>
+            <!-- page 246 (PDF 258) -->
+            where <m>B_1, B_2, \ldots</m> are Bernoulli's numbers, we have
+            <md>
+                <mrow>\phi(z) = \sum_{r=1}^{n} \frac{(-)^{r-1} B_r}{2r(2r-1) z^{2r-1}} + \frac{2(-)^n}{z^{2n-1}} \int_0^{\infty} \left\{\int_0^t \frac{u^{2n}\, du}{u^2 + z^2}\right\} \frac{dt}{e^{2\pi t} - 1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Let the upper bound<!-- Original: footnote * --><fn><m>K_z^{-2}</m> is the lower bound of <m>\dfrac{\{u^2 + (x^2 - y^2)\}^2 + 4x^2y^2}{(x^2 + y^2)^2}</m> and is consequently equal to
+            <m>\dfrac{4x^2y^2}{(x^2 + y^2)^2}</m> or 1 as <m>x^2 \lt y^2</m> or <m>x^2 \geqslant y^2</m>.</fn> of <m>\left|\dfrac{z^2}{u^2 + z^2}\right|</m> for positive values of <m>u</m> be <m>K_z</m>.
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>\left|\int_0^{\infty} \left\{\int_0^t \frac{u^{2n}\, du}{u^2 + z^2}\right\} \frac{dt}{e^{2\pi t} - 1}\right| \amp \leqslant K_z |z|^{-2} \int_0^{\infty} \left\{\int_0^t u^{2n}\, du\right\} \frac{dt}{e^{2\pi t} - 1}</mrow>
+                <mrow>\amp \leqslant \frac{K_z B_{n+1}}{4(n+1)(2n+1) |z|^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>\left|\frac{2(-)^n}{z^{2n-1}} \int_0^{\infty} \left\{\int_0^t \frac{u^{2n}\, du}{u^2 + z^2}\right\} \frac{dt}{e^{2\pi t} - 1}\right| \lt \frac{K_z B_{n+1}}{2(n+1)(2n+1) |z|^{2n+1}},</mrow>
+            </md>
+            and it is obvious that this tends to zero uniformly as <m>|z| \to \infty</m> if <m>|\arg z| \leqslant \frac{1}{2}\pi - \Delta</m>,
+            where <m>\frac{1}{4}\pi \gt \Delta \gt 0</m>, so that <m>K_z \leqslant \operatorname{cosec} 2\Delta</m>.
+        </p>
+
+        <p>
+            <!-- The left modulus bar of |arg z| is faint on the page. -->
+            Also it is clear that if <m>|\arg z| \leqslant \frac{1}{4}\pi</m> (so that <m>K_z = 1</m>) the error in taking the
+            first <m>n</m> terms of the series
+            <md>
+                <mrow>\sum_{r=1}^{\infty} \frac{(-)^{r-1} B_r}{2r(2r-1)} \frac{1}{z^{2r-1}}</mrow>
+            </md>
+            as an approximation to <m>\phi(z)</m> is numerically less than the <m>(n+1)</m>th term.
+        </p>
+
+        <p>
+            Since, if <m>|\arg z| \leqslant \frac{1}{2}\pi - \Delta</m>,
+            <md>
+                <!-- As printed: no power of z in the sum on the left; the bars of |z|^{-2} are faint, and a speck stands after "cosec". -->
+                <mrow>z^{2n-1} \amp \left\{\phi(z) - \sum_{r=1}^{n} \frac{(-)^{r-1} B_r}{2r(2r-1)}\right\} \lt \operatorname{cosec} 2\Delta \,.\, \frac{B_{n+1}}{2(n+1)(2n+1)} |z|^{-2}</mrow>
+                <mrow>\amp \to 0,</mrow>
+            </md>
+            as <m>z \to \infty</m>, it is clear that
+            <md>
+                <mrow>\frac{B_1}{1 \,.\, 2 \,.\, z} - \frac{B_2}{3 \,.\, 4 \,.\, z^3} + \frac{B_3}{5 \,.\, 6 \,.\, z^5} - \ldots</mrow>
+            </md>
+            is the asymptotic expansion<!-- Original: footnote † --><fn>The development is asymptotic; for if it converged when <m>|z| \geqslant \rho</m>, we could find <m>K</m>, by § 2·6<!-- XREF: ch2, § 2·6 -->,
+            such that <m>B_n \lt (2n-1) 2nK\rho^{2n}</m>; and then the series <m>\sum\limits_{n=1}^{\infty} \dfrac{(-)^{n-1} B_n t^{2n}}{(2n)!}</m> would define an integral
+            function; this is contrary to § 7·2<!-- XREF: ch7, § 7·2 -->.</fn> (§ 8·2<!-- XREF: ch8, § 8·2 -->) of <m>\phi(z)</m>.
+        </p>
+
+        <p>
+            We see therefore that the series
+            <md>
+                <mrow>\left(z - \frac{1}{2}\right) \log z - z + \frac{1}{2} \log 2\pi + \sum_{r=1}^{\infty} \frac{(-)^{r-1} B_r}{2r(2r-1) z^{2r-1}}</mrow>
+            </md>
+            <!-- The modulus bars of |arg z| here are faint on the page (wide spaces round "arg z"). -->
+            is the asymptotic expansion of <m>\log \Gamma(z)</m> when <m>|\arg z| \leqslant \frac{1}{2}\pi - \Delta</m>.
+        </p>
+
+        <!-- page 247 (PDF 259) -->
+        <p>
+            This is generally known as Stirling's series. In Chapter xiii<!-- XREF: ch13 -->, it will be
+            established over the extended range <m>|\arg z| \leqslant \pi - \Delta</m>.
+        </p>
+
+        <p>
+            In particular when <m>z</m> is positive (<m>= x</m>), we have
+            <md>
+                <mrow>0 \lt 2 \int_0^{\infty} \left\{\int_0^t \frac{u^{2n}\, du}{u^2 + x^2}\right\} \frac{dt}{e^{2\pi t} - 1} \lt \frac{B_{n+1}}{2(n+1)(2n+1) x^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>Hence, when <m>x \gt 0</m>, the value of <m>\phi(x)</m> always lies between the sum of
+            <m>n</m> terms and the sum of <m>n + 1</m> terms of the series for all values of <m>n</m>.</em>
+        </p>
+
+        <p>
+            In particular <m>0 \lt \phi(x) \lt \dfrac{B_1}{1 \,.\, 2x}</m>, so that <m>\phi(x) = \dfrac{\theta}{12x}</m> where <m>0 \lt \theta \lt 1</m>.
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>\Gamma(x) = x^{x - \frac{1}{2}} e^{-x} (2\pi)^{\frac{1}{2}} e^{\theta/(12x)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Also, taking the exponential of Stirling's series, we get
+            <md>
+                <mrow>\Gamma(x) = e^{-x} x^{x - \frac{1}{2}} (2\pi)^{\frac{1}{2}} \left\{1 + \frac{1}{12x} + \frac{1}{288x^2} - \frac{139}{51840x^3} - \frac{571}{2488320x^4} + O\left(\frac{1}{x^5}\right)\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This is an <em>asymptotic formula for the Gamma-function.</em> In conjunction
+            with the formula <m>\Gamma(x + 1) = x \Gamma(x)</m>, it is very useful for the purpose of computing
+            the numerical value of the function for real values of <m>x</m>.
+        </p>
+
+        <!-- Small type in the original (from here to the end of § 12·33) -->
+        <p>
+            Tables of the function <m>\log \Gamma(x)</m>, correct to 12 decimal places, for values of <m>x</m> between
+            1 and 2, were constructed in this way by Legendre, and published in his <pubtitle>Exercices de
+            Calcul Intégral</pubtitle>, Tome ii. p. 85, in 1817, and his <pubtitle>Traité des fonctions elliptiques</pubtitle> (1826),
+            p. 489.
+        </p>
+
+        <p>
+            It may be observed that <m>\Gamma(x)</m> has one minimum for positive values of <m>x</m>, when
+            <m>x = 1{\cdot}4616321\ldots</m>, the value of <m>\log \Gamma(x)</m> then being <m>\bar{1}{\cdot}9472391\ldots</m>.
+        </p>
+
+        <!-- Original: Example (of § 12·33) -->
+        <example xml:id="ch12-example-stirling">
+            <p>
+                Obtain the expansion, convergent when <m>R(z) \gt 0</m>,
+                <md>
+                    <mrow>\log \Gamma(z) = (z - \tfrac{1}{2}) \log z - z + \tfrac{1}{2} \log(2\pi) + J(z),</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>J(z) = \frac{1}{2} \left\{\frac{c_1}{z+1} + \frac{c_2}{2(z+1)(z+2)} + \frac{c_3}{3(z+1)(z+2)(z+3)} + \ldots\right\},</mrow>
+                </md>
+                in which
+                <md>
+                    <mrow>c_1 = \tfrac{1}{6}, \quad c_2 = \tfrac{1}{3}, \quad c_3 = \tfrac{59}{60}, \quad c_4 = \tfrac{227}{60},</mrow>
+                </md>
+                and generally
+                <md>
+                    <!-- A speck stands after (x+n-1) on the page; it is not a sign. -->
+                    <mrow>c_n = \int_0^1 (x+1)(x+2) \ldots (x+n-1)(2x-1) x\, dx.</mrow>
+                </md>
+                (Binet.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 12·4 -->
+    <section xml:id="ch12-section-eulerian-first-kind">
+        <title>The Eulerian Integral of the First Kind</title>
+
+        <p>
+            The name <em>Eulerian Integral of the First Kind</em> was given by Legendre to
+            the integral
+            <md>
+                <mrow>B(p, q) = \int_0^1 x^{p-1} (1 - x)^{q-1}\, dx,</mrow>
+            </md>
+            which was first studied by Euler and Legendre<!-- Original: footnote * --><fn>Euler, <pubtitle>Petrop. N. Comm.</pubtitle> xvi. (1772); Legendre, <pubtitle>Exercices</pubtitle>, i. p. 221.</fn>. In this integral, the real
+            parts of <m>p</m> and <m>q</m> are supposed to be positive; and <m>x^{p-1}</m>, <m>(1 - x)^{q-1}</m> are to be
+            understood to mean those values of <m>e^{(p-1) \log x}</m> and <m>e^{(q-1) \log(1-x)}</m> which correspond
+            to the real determinations of the logarithms.
+        </p>
+
+        <!-- page 248 (PDF 260) -->
+        <p>
+            With these stipulations, it is easily seen that <m>B(p, q)</m> exists, as a (possibly
+            improper) integral (§ 4·5 example 2<!-- XREF: ch4, § 4·5 example 2 -->).
+        </p>
+
+        <p>
+            We have, on writing <m>(1 - x)</m> for <m>x</m>,
+            <md>
+                <mrow>B(p, q) = B(q, p).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Also, integrating by parts,
+            <md>
+                <mrow>\int_0^1 x^{p-1} (1 - x)^q\, dx = \left[\frac{x^p (1 - x)^q}{p}\right]_0^1 + \frac{q}{p} \int_0^1 x^p (1 - x)^{q-1}\, dx,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>B(p, q + 1) = \frac{q}{p} B(p + 1, q).</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 12·4) -->
+        <example xml:id="ch12-example-eulerian-first-1">
+            <p>
+                Shew that
+                <md>
+                    <mrow>B(p, q) = B(p + 1, q) + B(p, q + 1).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 12·4) -->
+        <example xml:id="ch12-example-eulerian-first-2">
+            <p>
+                Deduce from <xref ref="ch12-example-eulerian-first-1" text="custom">example 1</xref> that
+                <md>
+                    <mrow>B(p, q + 1) = \frac{q}{p + q} B(p, q).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 12·4) -->
+        <example xml:id="ch12-example-eulerian-first-3">
+            <p>
+                Prove that if <m>n</m> is a positive integer,
+                <md>
+                    <mrow>B(p, n + 1) = \frac{1 \,.\, 2 \ldots n}{p(p+1) \ldots (p+n)}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 12·4) -->
+        <example xml:id="ch12-example-eulerian-first-4">
+            <p>
+                Prove that
+                <md>
+                    <mrow>B(x, y) = \int_0^{\infty} \frac{a^{x-1}}{(1+a)^{x+y}}\, da.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 5 (of § 12·4) -->
+        <example xml:id="ch12-example-eulerian-first-5">
+            <p>
+                Prove that
+                <md>
+                    <mrow>\Gamma(z) = \lim_{n \to \infty} n^z B(z, n).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 12·41 -->
+    <section xml:id="ch12-section-beta-gamma">
+        <title>Expression of the Eulerian Integral of the First Kind in terms of the Gamma-function</title>
+
+        <p>
+            We shall now establish the important theorem
+            <md>
+                <mrow>B(m, n) = \frac{\Gamma(m) \Gamma(n)}{\Gamma(m+n)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            First let the real parts of <m>m</m> and <m>n</m> exceed <m>\frac{1}{2}</m>; then
+            <md>
+                <mrow>\Gamma(m) \Gamma(n) = \int_0^{\infty} e^{-x} x^{m-1}\, dx \times \int_0^{\infty} e^{-y} y^{n-1}\, dy.</mrow>
+            </md>
+            On writing <m>x^2</m> for <m>x</m>, and <m>y^2</m> for <m>y</m>, this gives
+            <md>
+                <mrow>\Gamma(m) \Gamma(n) \amp = 4 \lim_{R \to \infty} \int_0^R e^{-x^2} x^{2m-1}\, dx \times \int_0^R e^{-y^2} y^{2n-1}\, dy</mrow>
+                <mrow>\amp = 4 \lim_{R \to \infty} \int_0^R \int_0^R e^{-(x^2+y^2)} x^{2m-1} y^{2n-1}\, dx\, dy.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now for the values of <m>m</m> and <m>n</m> under consideration the integrand is
+            continuous over the range of integration, and so the integral may be considered
+            as a double integral taken over a square <m>S_R</m>. Calling the integrand
+            <!-- page 249 (PDF 261) -->
+            <m>f(x, y)</m>, and calling <m>Q_R</m> the quadrant with centre at the origin and radius <m>R</m>,
+            we have, if <m>T_R</m> be the part of <m>S_R</m> outside <m>Q_R</m>,
+            <md>
+                <!-- As printed: in the last integral of the fourth line the closing modulus bar stands after "dxdy". -->
+                <mrow>\amp \left|\iint_{S_R} f(x, y)\, dx\, dy - \iint_{Q_R} f(x, y)\, dx\, dy\right|</mrow>
+                <mrow>\amp \qquad = \left|\iint_{T_R} f(x, y)\, dx\, dy\right|</mrow>
+                <mrow>\amp \qquad \leqslant \iint_{T_R} |f(x, y)|\, dx\, dy</mrow>
+                <mrow>\amp \qquad \leqslant \iint_{S_R} |f(x, y)|\, dx\, dy - \iint_{S_{\frac{1}{2}R}} |f(x, y)\, dx\, dy|</mrow>
+                <mrow>\amp \qquad \to 0 \text{ as } R \to \infty,</mrow>
+            </md>
+            since <m>\iint_{S_R} |f(x, y)|\, dx\, dy</m> converges to a limit, namely
+            <md>
+                <mrow>2 \int_0^{\infty} e^{-x^2} |x^{2m-1}|\, dx \times 2 \int_0^{\infty} e^{-y^2} |y^{2n-1}|\, dy.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>\lim_{R \to \infty} \iint_{S_R} f(x, y)\, dx\, dy = \lim_{R \to \infty} \iint_{Q_R} f(x, y)\, dx\, dy.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Changing to polar<!-- Original: footnote * --><fn>It is easily proved by the methods of § 4·11<!-- XREF: ch4, § 4·11 --> that the areas <m>A_{m, \mu}</m> of § 4·3<!-- XREF: ch4, § 4·3 --> need not be rectangles
+            provided only that their greatest diameters can be made arbitrarily small by taking the
+            number of areas sufficiently large; so the areas may be taken to be the regions bounded
+            by radii vectores and circular arcs.</fn> coordinates (<m>x = r \cos \theta</m>, <m>y = r \sin \theta</m>), we have
+            <md>
+                <mrow>\iint_{Q_R} f(x, y)\, dx\, dy = \int_0^R \int_0^{\frac{1}{2}\pi} e^{-r^2} (r \cos \theta)^{2m-1} (r \sin \theta)^{2n-1} r\, dr\, d\theta.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>\Gamma(m) \Gamma(n) \amp = 4 \int_0^{\infty} e^{-r^2} r^{2(m+n)-1}\, dr \int_0^{\frac{1}{2}\pi} \cos^{2m-1} \theta \sin^{2n-1} \theta\, d\theta</mrow>
+                <mrow>\amp = 2\Gamma(m+n) \int_0^{\frac{1}{2}\pi} \cos^{2m-1} \theta \sin^{2n-1} \theta\, d\theta.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Writing <m>\cos^2 \theta = u</m> we at once get
+            <md>
+                <mrow>\Gamma(m) \Gamma(n) = \Gamma(m+n) \,.\, B(m, n).</mrow>
+            </md>
+        </p>
+
+        <p>
+            This has only been proved when the real parts of <m>m</m> and <m>n</m> exceed <m>\frac{1}{2}</m>; but
+            it can obviously be deduced when these are less than <m>\frac{1}{2}</m> by § <xref ref="ch12-section-eulerian-first-kind" text="custom">12·4</xref> <xref ref="ch12-example-eulerian-first-2" text="custom">example 2</xref>.
+        </p>
+
+        <p>
+            This result connects the Eulerian Integral of the First Kind with the
+            Gamma-function.
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 12·41) -->
+        <example xml:id="ch12-example-beta-gamma-1">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\int_{-1}^{1} (1+x)^{p-1} (1-x)^{q-1}\, dx = 2^{p+q-1} \frac{\Gamma(p) \Gamma(q)}{\Gamma(p+q)}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- page 250 (PDF 262) -->
+        <!-- Original: Example 2 (of § 12·41) -->
+        <example xml:id="ch12-example-beta-gamma-2">
+            <p>
+                Shew that if
+                <md>
+                    <mrow>f(x, y) = \frac{1}{x} - y \frac{1}{x+1} + \frac{y(y-1)}{2!} \frac{1}{x+2} - \frac{y(y-1)(y-2)}{3!} \frac{1}{x+3} + \ldots</mrow>
+                </md>
+                then
+                <md>
+                    <mrow>f(x, y) = f(y + 1, x - 1),</mrow>
+                </md>
+                where <m>x</m> and <m>y</m> have such values that the series are convergent.
+                (Jesus, 1901.)
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 12·41) -->
+        <example xml:id="ch12-example-beta-gamma-3">
+            <p>
+                Prove that
+                <md>
+                    <mrow>\int_0^1 \int_0^1 f(xy) (1 - x)^{\mu-1} y^{\mu} (1 - y)^{\nu-1}\, dx\, dy = \frac{\Gamma(\mu) \Gamma(\nu)}{\Gamma(\mu+\nu)} \int_0^1 f(z) (1 - z)^{\mu+\nu-1}\, dz.</mrow>
+                </md>
+                (Math. Trip. 1894.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 12·42 -->
+    <section xml:id="ch12-section-trigonometrical-integrals">
+        <title>Evaluation of trigonometrical integrals in terms of the Gamma-function</title>
+
+        <p>
+            We can now evaluate the integral <m>\int_0^{\frac{1}{2}\pi} \cos^{m-1} x \sin^{n-1} x\, dx</m>, where <m>m</m> and <m>n</m>
+            are not restricted to be integers, but have their real parts positive.
+        </p>
+
+        <p>
+            For writing <m>\cos^2 x = t</m>, we have, as in § <xref ref="ch12-section-beta-gamma" text="custom">12·41</xref>,
+            <md>
+                <mrow>\int_0^{\frac{1}{2}\pi} \cos^{m-1} x \sin^{n-1} x\, dx = \frac{1}{2} \frac{\Gamma(\frac{1}{2}m) \Gamma(\frac{1}{2}n)}{\Gamma(\frac{1}{2}m + \frac{1}{2}n)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The well-known elementary formulae for the case in which <m>m</m> and <m>n</m> are
+            integers can be at once derived from this.
+        </p>
+
+        <!-- Small type in the original -->
+        <!-- Original: Example (of § 12·42) -->
+        <example xml:id="ch12-example-trigonometrical-integrals">
+            <p>
+                Prove that, when <m>|k| \lt 1</m>,
+                <md>
+                    <mrow>\int_0^{\frac{\pi}{2}} \frac{\cos^m \theta \sin^n \theta\, d\theta}{(1 - k \sin^2 \theta)^{\frac{1}{2}}} = \frac{\Gamma\left(\frac{m+1}{2}\right) \Gamma\left(\frac{n+1}{2}\right)}{\sqrt{\pi}\, \Gamma\left(\frac{m+n+1}{2}\right)} \int_0^{\frac{\pi}{2}} \frac{\cos^{m+n} \theta\, d\theta}{(1 - k \sin^2 \theta)^{\frac{n+1}{2}}}.</mrow>
+                </md>
+                (Trinity, 1898.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 12·43 -->
+    <section xml:id="ch12-section-pochhammer">
+        <title>Pochhammer's extension of the Eulerian Integral of the First Kind</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "Pochhammer's" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            We have seen<!-- Original: footnote * (on "Pochhammer's" in the heading) --><fn><pubtitle>Math. Annalen</pubtitle>, Bd. xxxv. p. 495.</fn> in § <xref ref="ch12-section-hankel" text="custom">12·22</xref> that it is possible to replace the second Eulerian
+            integral for <m>\Gamma(z)</m> by a contour integral which converges for all values of <m>z</m>.
+            A similar process has been carried out by Pochhammer for Eulerian integrals
+            of the first kind.
+        </p>
+
+        <p>
+            Let <m>P</m> be any point on the real axis between 0 and 1; consider the
+            integral
+            <md>
+                <mrow>e^{-\pi i(\alpha+\beta)} \int_P^{(1+, 0+, 1-, 0-)} t^{\alpha-1} (1 - t)^{\beta-1}\, dt = \epsilon(\alpha, \beta).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The notation employed is that introduced at the end of § <xref ref="ch12-section-hankel" text="custom">12·22</xref> and
+            means that the path of integration starts from <m>P</m>, encircles the point 1 in the
+            positive (counter-clockwise) direction and returns to <m>P</m>, then encircles the
+            origin in the positive direction and returns to <m>P</m>, and so on.
+        </p>
+
+        <!-- page 251 (PDF 263) -->
+        <p>
+            At the starting-point the arguments of <m>t</m> and <m>1 - t</m> are both zero; after
+            the circuit <m>(1+)</m> they are 0 and <m>2\pi</m>; after the circuit <m>(0+)</m> they are <m>2\pi</m> and
+            <m>2\pi</m>; after the circuit <m>(1-)</m> they are <m>2\pi</m> and 0 and after the circuit <m>(0-)</m> they
+            are both zero, so that the final value of the integrand is the same as the
+            initial value.
+        </p>
+
+        <p>
+            It is easily seen that, since the path of integration may be deformed in
+            any way so long as it does not pass over the branch points 0, 1 of the
+            integrand, the path may be taken to be that shewn in the figure, wherein
+            the four parallel lines are supposed to coincide with the real axis.
+        </p>
+
+        <!-- Original: unlabelled figure (Pochhammer's contour), page 251 (PDF 263) -->
+        <figure xml:id="ch12-figure-pochhammer-contour">
+            <caption/>
+            <image source="ch12-figure-2" width="85%">
+                <description><p>Pochhammer's double-loop contour. The point 0 is on the left and the point 1 on the right, each inside two concentric circles, and the point P lies on the real axis between them. Four parallel horizontal lines join the circles: from top to bottom, b with an arrow pointing left, c with an arrow pointing right, a (through P) with an arrow pointing right, and d with an arrow pointing left. Arrows on the circles show the direction of the circuits.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            <em>If the real parts of <m>\alpha</m> and <m>\beta</m> are positive</em> the integrals round the circles
+            tend to zero as the radii of the circles tend to zero<!-- Original: footnote * --><fn>The reader ought to have no difficulty in proving this.</fn>; the integrands on the
+            paths marked <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> are
+            <md>
+                <mrow>t^{\alpha-1} (1 - t)^{\beta-1}, \quad t^{\alpha-1} (1 - t)^{\beta-1} e^{2\pi i(\beta-1)},</mrow>
+                <mrow>t^{\alpha-1} e^{2\pi i(\alpha-1)} (1 - t)^{\beta-1} e^{2\pi i(\beta-1)}, \quad t^{\alpha-1} e^{2\pi i(\alpha-1)} (1 - t)^{\beta-1}</mrow>
+            </md>
+            respectively, the arguments of <m>t</m> and <m>1 - t</m> <em>now being zero in each case.</em>
+        </p>
+
+        <p>
+            Hence we may write <m>\epsilon(\alpha, \beta)</m> as the sum of four (possibly improper)
+            integrals, thus:
+            <md>
+                <mrow>\epsilon(\alpha, \beta) = e^{-\pi i(\alpha+\beta)} \amp \left[\int_0^1 t^{\alpha-1} (1 - t)^{\beta-1}\, dt + \int_1^0 t^{\alpha-1} (1 - t)^{\beta-1} e^{2\pi i\beta}\, dt\right.</mrow>
+                <mrow>\amp \left. + \int_0^1 t^{\alpha-1} (1 - t)^{\beta-1} e^{2\pi i(\alpha+\beta)}\, dt + \int_1^0 t^{\alpha-1} (1 - t)^{\beta-1} e^{2\pi i\alpha}\, dt\right].</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>\epsilon(\alpha, \beta) \amp = e^{-\pi i(\alpha+\beta)} (1 - e^{2\pi i\alpha}) (1 - e^{2\pi i\beta}) \int_0^1 t^{\alpha-1} (1 - t)^{\beta-1}\, dt</mrow>
+                <mrow>\amp = -4 \sin(\alpha\pi) \sin(\beta\pi) \frac{\Gamma(\alpha) \Gamma(\beta)}{\Gamma(\alpha+\beta)}</mrow>
+                <mrow>\amp = \frac{-4\pi^2}{\Gamma(1-\alpha) \Gamma(1-\beta) \Gamma(\alpha+\beta)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now <m>\epsilon(\alpha, \beta)</m> and this last expression are analytic functions of <m>\alpha</m> and of <m>\beta</m>
+            for <em>all</em> values of <m>\alpha</m> and <m>\beta</m>. So, by the theory of analytic continuation, this
+            equality, proved when the real parts of <m>\alpha</m> and <m>\beta</m> are positive, holds for all
+            values of <m>\alpha</m> and <m>\beta</m>. <em>Hence for all values of <m>\alpha</m> and <m>\beta</m> we have proved that</em>
+            <md>
+                <mrow>\epsilon(\alpha, \beta) = \frac{-4\pi^2}{\Gamma(1-\alpha) \Gamma(1-\beta) \Gamma(\alpha+\beta)}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 252 (PDF 264) -->
+    <!-- Original: § 12·5 -->
+    <section xml:id="ch12-section-dirichlet-integral">
+        <title>Dirichlet's integral</title>
+
+        <p>
+            <!-- The footnote mark * is printed at the end of the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            We shall now<!-- Original: footnote * (on the heading) --><fn><pubtitle>Ges. Werke</pubtitle>, i. pp. 375, 391.</fn> shew how the repeated integral
+            <md>
+                <mrow>I = \iint \ldots \int f(t_1 + t_2 + \ldots + t_n) t_1^{\alpha_1 - 1} t_2^{\alpha_2 - 1} \ldots t_n^{\alpha_n - 1}\, dt_1\, dt_2 \ldots dt_n</mrow>
+            </md>
+            may be reduced to a simple integral, where <m>f</m> is continuous, <m>\alpha_r \gt 0</m> <m>(r = 1, 2, \ldots n)</m>
+            and the integration is extended over all positive values of the variables such
+            that <m>t_1 + t_2 + \ldots + t_n \leqslant 1</m>.
+        </p>
+
+        <p>
+            To simplify
+            <md>
+                <mrow>\int_0^{1-\lambda} \int_0^{1-\lambda-T} f(t + T + \lambda) t^{\alpha-1} T^{\beta-1}\, dt\, dT</mrow>
+            </md>
+            (where we have written <m>t</m>, <m>T</m>, <m>\alpha</m>, <m>\beta</m> for <m>t_1</m>, <m>t_2</m>, <m>\alpha_1</m>, <m>\alpha_2</m> and <m>\lambda</m> for <m>t_3 + t_4 + \ldots + t_n</m>),
+            put <m>t = T(1 - v)/v</m>; the integral becomes (if <m>\lambda \neq 0</m>)
+            <md>
+                <mrow>\int_0^{1-\lambda} \int_{T/(1-\lambda)}^{1} f(\lambda + T/v) (1 - v)^{\alpha-1} v^{-\alpha-1} T^{\alpha+\beta-1}\, dv\, dT.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Changing the order of integration (§ 4·51<!-- XREF: ch4, § 4·51 -->), the integral becomes
+            <md>
+                <mrow>\int_0^1 \int_0^{(1-\lambda)v} f(\lambda + T/v) (1 - v)^{\alpha-1} v^{-\alpha-1} T^{\alpha+\beta-1}\, dT\, dv.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Putting <m>T = v\tau_2</m>, the integral becomes
+            <md>
+                <!-- The "dv" after dτ_2 is faint on the page; read as dv. -->
+                <mrow>\amp \int_0^1 \int_0^{1-\lambda} f(\lambda + \tau_2) (1 - v)^{\alpha-1} v^{\beta-1} \tau_2^{\alpha+\beta-1}\, d\tau_2\, dv</mrow>
+                <mrow>\amp \qquad = \frac{\Gamma(\alpha) \Gamma(\beta)}{\Gamma(\alpha+\beta)} \int_0^{1-\lambda} f(\lambda + \tau_2) \tau_2^{\alpha+\beta-1}\, d\tau_2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>I = \frac{\Gamma(\alpha_1) \Gamma(\alpha_2)}{\Gamma(\alpha_1 + \alpha_2)} \iint \ldots \int f(\tau_2 + t_3 + \ldots + t_n) \tau_2^{\alpha_1 + \alpha_2 - 1} t_3^{\alpha_3 - 1} \ldots t_n^{\alpha_n - 1}\, d\tau_2\, dt_3 \ldots dt_n,</mrow>
+            </md>
+            the integration being extended over all positive values of the variables such
+            that <m>\tau_2 + t_3 + \ldots + t_n \leqslant 1</m>.
+        </p>
+
+        <p>
+            Continually reducing in this way we get
+            <md>
+                <mrow>I = \frac{\Gamma(\alpha_1) \Gamma(\alpha_2) \ldots \Gamma(\alpha_n)}{\Gamma(\alpha_1 + \alpha_2 + \ldots + \alpha_n)} \int_0^1 f(\tau) \tau^{\Sigma\alpha - 1}\, d\tau,</mrow>
+            </md>
+            which is Dirichlet's result.
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 12·5) -->
+        <example xml:id="ch12-example-dirichlet-integral-1">
+            <p>
+                Reduce
+                <md>
+                    <mrow>\iiint f\left\{\left(\frac{x}{a}\right)^{\alpha} + \left(\frac{y}{b}\right)^{\beta} + \left(\frac{z}{c}\right)^{\gamma}\right\} x^{p-1} y^{q-1} z^{r-1}\, dx\, dy\, dz</mrow>
+                </md>
+                to a simple integral; the range of integration being extended over all positive values
+                of the variables such that
+                <md>
+                    <mrow>\left(\frac{x}{a}\right)^{\alpha} + \left(\frac{y}{b}\right)^{\beta} + \left(\frac{z}{c}\right)^{\gamma} \leqslant 1,</mrow>
+                </md>
+                it being assumed that <m>a</m>, <m>b</m>, <m>c</m>, <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>p</m>, <m>q</m>, <m>r</m> are positive.
+                (Dirichlet.)
+            </p>
+        </example>
+
+        <!-- page 253 (PDF 265) -->
+        <!-- Original: Example 2 (of § 12·5) -->
+        <example xml:id="ch12-example-dirichlet-integral-2">
+            <p>
+                Evaluate
+                <md>
+                    <mrow>\iint x^p y^q\, dx\, dy,</mrow>
+                </md>
+                <m>m</m> and <m>n</m> being positive and
+                <md>
+                    <mrow>x \geqslant 0, \quad y \geqslant 0, \quad x^m + y^n \leqslant 1.</mrow>
+                </md>
+                (Pembroke, 1907.)
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 12·5) -->
+        <example xml:id="ch12-example-dirichlet-integral-3">
+            <p>
+                Shew that the moment of inertia of a homogeneous ellipsoid of unit
+                density, taken about the axis of <m>z</m>, is
+                <md>
+                    <!-- As printed: "− 4/5", with a minus sign. -->
+                    <mrow>-\tfrac{4}{5} (a^2 + b^2) \pi abc,</mrow>
+                </md>
+                where <m>a</m>, <m>b</m>, <m>c</m> are the semi-axes.
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 12·5) -->
+        <example xml:id="ch12-example-dirichlet-integral-4">
+            <p>
+                Shew that the area of the epicycloid <m>x^{\frac{2}{3}} + y^{\frac{2}{3}} = l^{\frac{2}{3}}</m> is <m>\frac{3}{8}\pi l^2</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: unnumbered "References.", page 253 (PDF 265) -->
+    <!-- Small capitals in the authors' names are not kept. -->
+    <references xml:id="ch12-references">
+        <title>References</title>
+        <biblio type="raw" xml:id="ch12-biblio-nielsen">N. Nielsen, <pubtitle>Handbuch der Gamma-funktion</pubtitle>.<!-- Original: footnote * on the title, "This work contains a complete bibliography."; a biblio holds no fn, so the footnote is given as the entry's note. --><note><p>This work contains a complete bibliography.</p></note></biblio>
+        <biblio type="raw" xml:id="ch12-biblio-schlomilch">O. Schlömilch, <pubtitle>Compendium der höheren Analysis</pubtitle>, Bd. ii.</biblio>
+        <biblio type="raw" xml:id="ch12-biblio-lindelof">E. L. Lindelöf, <pubtitle>Le Calcul des Résidus</pubtitle>, Ch. iv.</biblio>
+        <biblio type="raw" xml:id="ch12-biblio-pringsheim">A. Pringsheim, <pubtitle>Math. Ann.</pubtitle> xxxi.</biblio>
+    </references>
+
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 253 (PDF 265) -->
+    <exercises xml:id="ch12-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch12-example-1">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>(1 - z) \left(1 + \frac{z}{2}\right) \left(1 - \frac{z}{3}\right) \left(1 + \frac{z}{4}\right) \ldots = \frac{\pi^{\frac{1}{2}}}{\Gamma(1 + \frac{1}{2}z) \Gamma(\frac{1}{2} - \frac{1}{2}z)}.</mrow>
+                    </md>
+                    (Trinity, 1897.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch12-example-2">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\lim_{n \to \infty} \frac{1}{1 + x} \frac{1}{1 + \frac{1}{2}x} \frac{1}{1 + \frac{1}{3}x} \ldots \frac{1}{1 + \frac{1}{n}x} n^x = \Gamma(x + 1).</mrow>
+                    </md>
+                    (Trinity, 1885.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch12-example-3">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\frac{\Gamma'(1)}{\Gamma(1)} - \frac{\Gamma'(\frac{1}{2})}{\Gamma(\frac{1}{2})} = 2 \log 2.</mrow>
+                    </md>
+                    (Jesus, 1903.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch12-example-4">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\frac{\{\Gamma(\frac{1}{4})\}^4}{16\pi^2} = \frac{3^2}{3^2 - 1} \cdot \frac{5^2 - 1}{5^2} \cdot \frac{7^2}{7^2 - 1} \cdot \frac{9^2 - 1}{9^2} \cdot \frac{11^2}{11^2 - 1} \ldots.</mrow>
+                    </md>
+                    (Trinity, 1891.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 5 -->
+        <exercise xml:id="ch12-example-5">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\prod_{n=0}^{\infty} \left\{\frac{(n - a)(n + \beta + \gamma)}{(n + \beta)(n + \gamma)} \left(1 + \frac{a}{n+1}\right)\right\} = -\frac{1}{\pi} \sin(a\pi) B(\beta, \gamma).</mrow>
+                    </md>
+                    (Trinity, 1905.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 6 -->
+        <exercise xml:id="ch12-example-6">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\prod_{r=1}^{8} \Gamma\left(\frac{r}{3}\right) = \frac{640}{3^6} \left(\frac{\pi}{\sqrt{3}}\right)^3.</mrow>
+                    </md>
+                    (Peterhouse, 1906.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 7 -->
+        <exercise xml:id="ch12-example-7">
+            <statement>
+                <p>
+                    Shew that, if <m>z = i\zeta</m> where <m>\zeta</m> is real, then
+                    <md>
+                        <mrow>|\Gamma(z)| = \sqrt{\left(\frac{\pi}{\zeta \sinh \pi\zeta}\right)}.</mrow>
+                    </md>
+                    (Trinity, 1904.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 8 -->
+        <exercise xml:id="ch12-example-8">
+            <statement>
+                <p>
+                    When <m>x</m> is positive, shew that<!-- Original: footnote † --><fn>This and some other examples are most easily proved by the result of § 14·11<!-- XREF: ch14, § 14·11 -->.</fn>
+                    <md>
+                        <mrow>\sqrt{\pi} \frac{\Gamma(x)}{\Gamma(x + \frac{1}{2})} = \sum_{n=0}^{\infty} \frac{2n!}{2^{2n} \,.\, n! \, n!} \frac{1}{x + n}.</mrow>
+                    </md>
+                    <!-- As printed: no point after "Trip". -->
+                    (Math. Trip 1897.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 254 (PDF 266) -->
+        <!-- Original: Example 9 -->
+        <exercise xml:id="ch12-example-9">
+            <statement>
+                <p>
+                    If <m>a</m> is positive, shew that
+                    <md>
+                        <mrow>\frac{\Gamma(z) \Gamma(a+1)}{\Gamma(z+a)} = \sum_{n=0}^{\infty} \frac{(-)^n a(a-1)(a-2) \ldots (a-n)}{n!} \frac{1}{z+n}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 10 -->
+        <exercise xml:id="ch12-example-10">
+            <statement>
+                <p>
+                    If <m>x \gt 0</m> and
+                    <md>
+                        <mrow>P(x) = \int_0^1 e^{-t} t^{x-1}\, dt,</mrow>
+                    </md>
+                    shew that
+                    <md>
+                        <mrow>P(x) = \frac{1}{x} - \frac{1}{1!} \frac{1}{x+1} + \frac{1}{2!} \frac{1}{x+2} - \frac{1}{3!} \frac{1}{x+3} + \ldots,</mrow>
+                    </md>
+                    and
+                    <md>
+                        <mrow>P(x+1) = xP(x) - e^{-1}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 11 -->
+        <exercise xml:id="ch12-example-11">
+            <statement>
+                <p>
+                    <!-- The letter a of this example is read as Latin a (closed bowl with a stem), in the heavier type of these lines. -->
+                    Shew that if <m>\lambda \gt 0</m>, <m>x \gt 0</m>, <m>-\frac{1}{2}\pi \lt a \lt \frac{1}{2}\pi</m>, then
+                    <md>
+                        <mrow>\int_0^{\infty} t^{x-1} e^{-\lambda t \cos a} \cos(\lambda t \sin a)\, dt = \lambda^{-x} \Gamma(x) \cos ax,</mrow>
+                        <mrow>\int_0^{\infty} t^{x-1} e^{-\lambda t \cos a} \sin(\lambda t \sin a)\, dt = \lambda^{-x} \Gamma(x) \sin ax.</mrow>
+                    </md>
+                    (Euler.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 12 -->
+        <exercise xml:id="ch12-example-12">
+            <statement>
+                <p>
+                    Prove that, if <m>b \gt 0</m> then, when <m>0 \lt z \lt 2</m>,
+                    <md>
+                        <mrow>\int_0^{\infty} \frac{\sin bx}{x^z}\, dx = \tfrac{1}{2}\pi b^{z-1} \operatorname{cosec}(\tfrac{1}{2}\pi z)/\Gamma(z),</mrow>
+                    </md>
+                    and, when <m>0 \lt z \lt 1</m>,
+                    <md>
+                        <mrow>\int_0^{\infty} \frac{\cos bx}{x^z}\, dx = \tfrac{1}{2}\pi b^{z-1} \sec(\tfrac{1}{2}\pi z)/\Gamma(z).</mrow>
+                    </md>
+                    (Euler.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 13 -->
+        <exercise xml:id="ch12-example-13">
+            <statement>
+                <p>
+                    If <m>0 \lt n \lt 1</m>, prove that
+                    <md>
+                        <mrow>\int_0^{\infty} (1+x)^{n-1} \cos x\, dx = \Gamma(n) \left\{\cos\left(\frac{n\pi}{2} - 1\right) - \frac{1}{\Gamma(n+1)} + \frac{1}{\Gamma(n+3)} - \ldots\right\}.</mrow>
+                    </md>
+                    (Peterhouse, 1895.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 14 -->
+        <exercise xml:id="ch12-example-14">
+            <statement>
+                <p>
+                    By taking as contour of integration a parabola with its vertex at the origin, derive
+                    from the formula
+                    <md>
+                        <mrow>\Gamma(a) = -\frac{1}{2i \sin a\pi} \int_{\infty}^{(0+)} (-z)^{a-1} e^{-z}\, dz</mrow>
+                    </md>
+                    the result
+                    <md>
+                        <mrow>\Gamma(a) = \frac{1}{2 \sin a\pi} \int_0^{\infty} \amp e^{-x^2} x^{a-1} (1 + x^2)^{\frac{1}{2}a} [3 \sin\{x + a \operatorname{arc\,cot}(-x)\}</mrow>
+                        <mrow>\amp + \sin\{x + (a - 2) \operatorname{arc\,cot}(-x)\}]\, dx,</mrow>
+                    </md>
+                    the arc cot denoting an obtuse angle.
+                    (Bourguet, <pubtitle>Acta Mathematica</pubtitle>, i. p. 367.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 15 -->
+        <exercise xml:id="ch12-example-15">
+            <statement>
+                <p>
+                    Shew that, if the real part of <m>a_n</m> is positive and <m>R(a_n) \to \infty</m>, then
+                    <md>
+                        <mrow>\prod_{n=1}^{\infty} \left[\frac{\Gamma(a_n)}{\Gamma(z + a_n)} \exp\left\{\sum_{s=1}^{m} \frac{z^s}{s!} \psi^{(s)}(a_n)\right\}\right]</mrow>
+                    </md>
+                    is convergent when <m>m \gt 2</m>, where <m>\psi^{(s)}(z) = \dfrac{d^s}{dz^s} \log \Gamma(z)</m>.
+                    (Math. Trip. 1907.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 16 -->
+        <exercise xml:id="ch12-example-16">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <!-- First line: the letter is set in a heavier type and is read as Latin a (as in examples 11, 29 and 30), not α; the minus sign before za is faint on the page. -->
+                        <mrow>\frac{d \log \Gamma(z)}{dz} \amp = \int_0^{\infty} \frac{e^{-a} - e^{-za}}{1 - e^{-a}}\, da - \gamma</mrow>
+                        <mrow>\amp = \int_0^{\infty} \{(1+a)^{-1} - (1+a)^{-z}\} \frac{da}{a} - \gamma</mrow>
+                        <mrow>\amp = \int_0^1 \frac{x^{z-1} - 1}{x - 1}\, dx - \gamma.</mrow>
+                    </md>
+                    (Legendre.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 255 (PDF 267) -->
+        <!-- Original: Example 17 -->
+        <exercise xml:id="ch12-example-17">
+            <statement>
+                <p>
+                    Prove that, when <m>R(z) \gt 0</m>,
+                    <md>
+                        <mrow>\log \Gamma(z) = \int_0^1 \left\{\frac{x^z - x}{x - 1} - x(z - 1)\right\} \frac{dx}{x \log x}.</mrow>
+                    </md>
+                    (Binet.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 18 -->
+        <exercise xml:id="ch12-example-18">
+            <statement>
+                <p>
+                    Prove that, for all values of <m>z</m> except negative real values,
+                    <md>
+                        <mrow>\log \Gamma(z) = \amp (z - \tfrac{1}{2}) \log z - z + \tfrac{1}{2} \log(2\pi)</mrow>
+                        <mrow>\amp + \frac{1}{2} \left\{\frac{1}{2 \,.\, 3} \sum_{r=1}^{\infty} \frac{1}{(z+r)^2} + \frac{2}{3 \,.\, 4} \sum_{r=1}^{\infty} \frac{1}{(z+r)^3} + \frac{3}{4 \,.\, 5} \sum_{r=1}^{\infty} \frac{1}{(z+r)^4} + \ldots\right\}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 19 -->
+        <exercise xml:id="ch12-example-19">
+            <statement>
+                <p>
+                    Prove that, when <m>R(z) \gt 0</m>,
+                    <md>
+                        <mrow>\frac{d}{dz} \log \Gamma(z) = \log z - \int_0^1 \frac{x^{z-1}\, dx}{(1 - x) \log x} \{1 - x + \log x\}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 20 -->
+        <exercise xml:id="ch12-example-20">
+            <statement>
+                <p>
+                    Prove that, when <m>R(z) \gt 0</m>,
+                    <md>
+                        <mrow>\frac{d^2}{dz^2} \log \Gamma(z) = \int_0^{\infty} \frac{xe^{-xz}\, dx}{1 - e^{-x}}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 21 -->
+        <exercise xml:id="ch12-example-21">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>\int_z^{z+1} \log \Gamma(t)\, dt = u,</mrow>
+                    </md>
+                    shew that
+                    <md>
+                        <mrow>\frac{du}{dz} = \log z,</mrow>
+                    </md>
+                    and deduce from § <xref ref="ch12-section-stirling" text="custom">12·33</xref> that, for all values of <m>z</m> except negative real values,
+                    <md>
+                        <mrow>u = z \log z - z + \tfrac{1}{2} \log 2\pi.</mrow>
+                    </md>
+                    (Raabe, <pubtitle>Crelle</pubtitle>, xxv.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 22 -->
+        <exercise xml:id="ch12-example-22">
+            <statement>
+                <p>
+                    Prove that, for all values of <m>z</m> except negative real values,
+                    <md>
+                        <mrow>\log \Gamma(z) = (z - \tfrac{1}{2}) \log z - z + \tfrac{1}{2} \log(2\pi) + \sum_{n=1}^{\infty} \int_0^{\infty} \frac{dx}{x + z} \frac{\sin 2n\pi x}{n\pi}.</mrow>
+                    </md>
+                    (Bourguet<!-- Original: footnote * --><fn>This result is attributed to Bourguet by Stieltjes, <pubtitle>Liouville's Journal</pubtitle>, (4) v. p. 432.</fn>.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 23 -->
+        <exercise xml:id="ch12-example-23">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>B(p, p) B(p + \tfrac{1}{2}, p + \tfrac{1}{2}) = \frac{\pi}{2^{4p-1} p}.</mrow>
+                    </md>
+                    (Binet.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 24 -->
+        <exercise xml:id="ch12-example-24">
+            <statement>
+                <p>
+                    Prove that, when <m>-t \lt r \lt t</m>,
+                    <md>
+                        <mrow>B(t + r, t - r) = \frac{1}{4^{t-1}} \int_0^{\infty} \frac{\cosh(2ru)\, du}{\cosh^{2t} u}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 25 -->
+        <exercise xml:id="ch12-example-25">
+            <statement>
+                <p>
+                    Prove that, when <m>q \gt 1</m>,
+                    <md>
+                        <mrow>B(p, q) + B(p + 1, q) + B(p + 2, q) + \ldots = B(p, q - 1).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 26 -->
+        <exercise xml:id="ch12-example-26">
+            <statement>
+                <p>
+                    Prove that, when <m>p - a \gt 0</m>,
+                    <md>
+                        <mrow>\frac{B(p - a, q)}{B(p, q)} = 1 + \frac{aq}{p + q} + \frac{a(a+1) q(q+1)}{1 \,.\, 2 \,.\, (p+q)(p+q+1)} + \ldots.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 27 -->
+        <exercise xml:id="ch12-example-27">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>B(p, q) B(p + q, r) = B(q, r) B(q + r, p).</mrow>
+                    </md>
+                    (Euler.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 28 -->
+        <exercise xml:id="ch12-example-28">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\int_0^1 x^{a-1} (1 - x)^{b-1} \frac{dx}{(x + p)^{a+b}} = \frac{\Gamma(a) \Gamma(b)}{\Gamma(a+b)} \frac{1}{(1+p)^a p^b},</mrow>
+                    </md>
+                    if <m>a \gt 0</m>, <m>b \gt 0</m>, <m>p \gt 0</m>.
+                    (Trinity, 1908.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 256 (PDF 268) -->
+        <!-- Original: Example 29 -->
+        <exercise xml:id="ch12-example-29">
+            <statement>
+                <p>
+                    Shew that, if <m>m \gt 0</m>, <m>n \gt 0</m>, then
+                    <md>
+                        <mrow>\int_{-1}^{1} \frac{(1+x)^{2m-1} (1-x)^{2n-1}}{(1+x^2)^{m+n}}\, dx = 2^{m+n-2} \frac{\Gamma(m) \Gamma(n)}{\Gamma(m+n)};</mrow>
+                    </md>
+                    <!-- The letter a here is set in a heavier type; read as Latin a. -->
+                    and deduce that, when <m>a</m> is real and not an integer multiple of <m>\frac{1}{2}\pi</m>,
+                    <md>
+                        <mrow>\int_{-\frac{1}{4}\pi}^{\frac{1}{4}\pi} \left(\frac{\cos \theta + \sin \theta}{\cos \theta - \sin \theta}\right)^{\cos 2a} d\theta = \frac{\pi}{2 \sin(\pi \cos^2 a)}.</mrow>
+                    </md>
+                    (St John's, 1904.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 30 -->
+        <exercise xml:id="ch12-example-30">
+            <statement>
+                <p>
+                    <!-- The letter a here (beside β) is read as Latin a: in ψ(½ + ½a) it has a clear stem; in the condition and the exponents it is set in a heavier type. -->
+                    Shew that, if <m>a \gt 0</m>, <m>\beta \gt 0</m>,
+                    <md>
+                        <mrow>\int_0^1 \frac{t^{a-1}}{1+t}\, dt = \tfrac{1}{2} \psi(\tfrac{1}{2} + \tfrac{1}{2}a) - \tfrac{1}{2} \psi(\tfrac{1}{2}a),</mrow>
+                    </md>
+                    and
+                    <md>
+                        <mrow>\int_0^1 \frac{t^{a-1} - t^{\beta-1}}{(1+t) \log t}\, dt = \log \frac{\Gamma(\frac{1}{2} + \frac{1}{2}a) \Gamma(\frac{1}{2}\beta)}{\Gamma(\frac{1}{2}a) \Gamma(\frac{1}{2} + \frac{1}{2}\beta)}.</mrow>
+                    </md>
+                    (Kummer.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 31 -->
+        <exercise xml:id="ch12-example-31">
+            <statement>
+                <p>
+                    Shew that, if <m>a \gt 0</m>, <m>a + b \gt 0</m>,
+                    <md>
+                        <mrow>\int_0^1 \frac{x^{a-1} (1 - x^b)}{1 - x}\, dx = \lim_{\delta \to 0} \left\{\frac{\Gamma(a) \Gamma(\delta)}{\Gamma(a + \delta)} - \frac{\Gamma(a+b) \Gamma(\delta)}{\Gamma(a + b + \delta)}\right\} = \psi(a + b) - \psi(a).</mrow>
+                    </md>
+                </p>
+                <p>
+                    Deduce that, if in addition <m>a + c \gt 0</m>, <m>a + b + c \gt 0</m>,
+                    <md>
+                        <mrow>\int_0^1 \frac{x^{a-1} (1 - x^b)(1 - x^c)}{(1 - x)(-\log x)}\, dx = \log \frac{\Gamma(a) \Gamma(a + b + c)}{\Gamma(a + b) \Gamma(a + c)}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 32 -->
+        <exercise xml:id="ch12-example-32">
+            <statement>
+                <p>
+                    Shew that, if <m>a</m>, <m>b</m>, <m>c</m> be such that the integral converges,
+                    <md>
+                        <mrow>\int_0^1 \frac{(1 - x^a)(1 - x^b)(1 - x^c)}{(1 - x)(-\log x)}\, dx = \log \frac{\Gamma(b + c + 1) \Gamma(c + a + 1) \Gamma(a + b + 1)}{\Gamma(a + 1) \Gamma(b + 1) \Gamma(c + 1) \Gamma(a + b + c + 1)}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 33 -->
+        <exercise xml:id="ch12-example-33">
+            <statement>
+                <p>
+                    By the substitution <m>\cos \theta = 1 - 2 \tan \frac{1}{2}\phi</m>, shew that
+                    <md>
+                        <mrow>\int_0^{\pi} \frac{d\theta}{(3 - \cos \theta)^{\frac{1}{2}}} = \frac{\{\Gamma(\frac{1}{4})\}^2}{4 \sqrt{\pi}}.</mrow>
+                    </md>
+                    (St John's, 1896.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 34 -->
+        <exercise xml:id="ch12-example-34">
+            <statement>
+                <p>
+                    Evaluate in terms of Gamma-functions the integral <m>\displaystyle\int_0^{\infty} \frac{\sin^p x}{x}\, dx</m>, when <m>p</m> is a
+                    fraction greater than unity whose numerator and denominator are both odd integers.
+                </p>
+                <p>
+                    [Shew that the integral is <m>\displaystyle\frac{1}{2} \int_0^{\pi} \sin^p x \left\{\frac{1}{x} + \sum_{n=1}^{\infty} (-)^n \left(\frac{1}{x + n\pi} + \frac{1}{x - n\pi}\right)\right\} dx</m>.]
+                    (Clare, 1898.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 35 -->
+        <exercise xml:id="ch12-example-35">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\int_0^{\frac{1}{2}\pi} (1 - \tfrac{1}{2} \sin^2 x)^{\frac{2n-1}{2}}\, dx = \frac{n!}{2^{n+2} \pi^{\frac{1}{2}}} \sum_{r=0}^{n} \frac{2^{3r}}{2r! \, (n-r)!} \left\{\Gamma\left(\frac{2r+1}{4}\right)\right\}^2.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 36 -->
+        <exercise xml:id="ch12-example-36">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\log B(p, q) = \log\left(\frac{p+q}{pq}\right) + \int_0^1 \frac{(1 - v^p)(1 - v^q)}{(1 - v) \log v}\, dv.</mrow>
+                    </md>
+                    (Euler.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 37 -->
+        <exercise xml:id="ch12-example-37">
+            <statement>
+                <p>
+                    Prove that, if <m>p \gt 0</m>, <m>p + s \gt 0</m>, then
+                    <md>
+                        <mrow>B(p, p + s) = \frac{B(p, p)}{2^s} \left\{1 + \frac{s(s-1)}{2(2p+1)} + \frac{s(s-1)(s-2)(s-3)}{2 \,.\, 4 \,.\, (2p+1)(2p+3)} + \ldots\right\}.</mrow>
+                    </md>
+                    (Binet.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 38 -->
+        <exercise xml:id="ch12-example-38">
+            <statement>
+                <p>
+                    The curve <m>r^m = 2^{m-1} a^m \cos m\theta</m> is composed of <m>m</m> equal closed loops. Shew that
+                    the length of the arc of half of one of the loops is
+                    <md>
+                        <mrow>m^{-1} a \int_0^{\frac{1}{2}\pi} (\tfrac{1}{2} \cos x)^{\frac{1}{m} - 1}\, dx,</mrow>
+                    </md>
+                    and hence that the total perimeter of the curve is
+                    <md>
+                        <mrow>a \left\{\Gamma\left(\frac{1}{2m}\right)\right\}^2 \Big/ \Gamma\left(\frac{1}{m}\right).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 257 (PDF 269) -->
+        <!-- Original: Example 39 -->
+        <exercise xml:id="ch12-example-39">
+            <statement>
+                <p>
+                    Draw the straight line joining the points <m>\pm i</m>, and the semicircle of <m>|z| = 1</m> which
+                    lies on the right of this line. Let <m>C</m> be the contour formed by indenting this figure at
+                    <m>-i, 0, i</m>. By considering <m>\int_C z^{p-q} (z + z^{-1})^{p+q-2}\, dz</m>, shew that, if <m>p + q \gt 1</m>, <m>q \lt \frac{3}{2}</m>,
+                    <md>
+                        <mrow>\int_0^{\frac{1}{2}\pi} \cos^{p+q-2} \theta \cos(p - q) \theta\, d\theta = \frac{\pi}{(p + q - 1) 2^{p+q-1} B(p, q)}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Prove that the result is true for all values of <m>p</m> and <m>q</m> such that <m>p + q \gt 1</m>.
+                    (Cauchy.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 40 -->
+        <exercise xml:id="ch12-example-40">
+            <statement>
+                <p>
+                    If <m>s</m> is positive (not necessarily integral), and <m>-\frac{1}{2}\pi \leqslant x \leqslant \frac{1}{2}\pi</m>, shew that
+                    <md>
+                        <mrow>\cos^s x = \frac{1}{2^{s-1}} \frac{\Gamma(s+1)}{\{\Gamma(\frac{1}{2}s + 1)\}^2} \left\{\frac{1}{2} + \frac{s}{s+2} \cos 2x + \frac{s(s-2)}{(s+2)(s+4)} \cos 4x + \ldots\right\},</mrow>
+                    </md>
+                    and draw graphs of the series and of the function <m>\cos^s x</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 41 -->
+        <exercise xml:id="ch12-example-41">
+            <statement>
+                <p>
+                    Obtain the expansion
+                    <md>
+                        <mrow>\cos^s x = \frac{a}{2^{s-1}} \Gamma(s+1) \left[\frac{\cos ax}{\Gamma(\frac{1}{2}s + \frac{1}{2}a + 1) \Gamma(\frac{1}{2}s - \frac{1}{2}a + 1)} + \frac{\cos 3ax}{\Gamma(\frac{1}{2}s + \frac{3}{2}a + 1) \Gamma(\frac{1}{2}s - \frac{3}{2}a + 1)} + \ldots\right],</mrow>
+                    </md>
+                    and find the values of <m>x</m> for which it is applicable.
+                    (Cauchy.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 42 -->
+        <exercise xml:id="ch12-example-42">
+            <statement>
+                <p>
+                    Prove that, if <m>p \gt \frac{1}{2}</m>,
+                    <md>
+                        <mrow>\Gamma(2p) = \frac{2^{2p-1}}{\sqrt{\pi}} \{\Gamma(p)\}^2 \left[\frac{2p^2}{2p+1} \left\{1 + \frac{1^2}{2(2p+3)} + \frac{1^2 \,.\, 3^2}{2 \,.\, 4 \,.\, (2p+3)(2p+5)} + \ldots\right\}\right]^{\frac{1}{2}}.</mrow>
+                    </md>
+                    (Binet.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 43 -->
+        <exercise xml:id="ch12-example-43">
+            <statement>
+                <p>
+                    Shew that, if <m>x \lt 0</m>, <m>x + z \gt 0</m>, then
+                    <md>
+                        <mrow>\amp \frac{\Gamma(-x)}{\Gamma(z)} \left\{\frac{-x}{z} + \frac{1}{2} \frac{(-x)(1-x)}{z(1+z)} + \frac{1}{3} \frac{(-x)(1-x)(2-x)}{z(1+z)(2+z)} + \ldots\right\}</mrow>
+                        <mrow>\amp \qquad = \frac{1}{\Gamma(x+z)} \int_0^1 t^{-x-1} \{-\log(1-t)\} (1-t)^{x+z-1}\, dt,</mrow>
+                    </md>
+                    and deduce that, when <m>x + z \gt 0</m>,
+                    <md>
+                        <mrow>\frac{d}{dz} \log \frac{\Gamma(z+x)}{\Gamma(z)} = \frac{x}{z} - \frac{1}{2} \frac{x(x-1)}{z(z+1)} + \frac{1}{3} \frac{x(x-1)(x-2)}{z(z+1)(z+2)} - \ldots.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 44 -->
+        <exercise xml:id="ch12-example-44">
+            <statement>
+                <p>
+                    Using the result of <xref ref="ch12-example-43" text="custom">example 43</xref>, prove that
+                    <md>
+                        <mrow>\log \Gamma(z+a) = \amp \log \Gamma(z) + a \log z - \frac{a - a^2}{2z}</mrow>
+                        <mrow>\amp - \sum_{n=1}^{\infty} \frac{a \int_0^1 t(1-t)(2-t) \ldots (n-t)\, dt - \int_0^a t(1-t)(2-t) \ldots (n-t)\, dt}{(n+1) z(z+1)(z+2) \ldots (z+n)},</mrow>
+                    </md>
+                    investigating the region of convergence of the series.
+                    (Binet, <pubtitle>Journal de l'école polytechnique</pubtitle>, 1839, cahier 27, p. 256.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 45 -->
+        <exercise xml:id="ch12-example-45">
+            <statement>
+                <p>
+                    Prove that, if <m>p \gt 0</m>, <m>q \gt 0</m>, then
+                    <md>
+                        <mrow>B(p, q) = \frac{p^{p - \frac{1}{2}} q^{q - \frac{1}{2}}}{(p+q)^{p + q - \frac{1}{2}}} (2\pi)^{\frac{1}{2}} e^{M(p, q)},</mrow>
+                    </md>
+                    <!-- page 258 (PDF 270) -->
+                    where
+                    <md>
+                        <mrow>M(p, q) = 2\rho \int_0^{\infty} \frac{dt}{e^{2\pi t\rho} - 1} \arctan\left\{\frac{(t^3 + t) \rho^3}{pq(p+q)}\right\},</mrow>
+                    </md>
+                    and
+                    <md>
+                        <mrow>\rho^2 = p^2 + q^2 + pq.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 46 -->
+        <exercise xml:id="ch12-example-46">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>U = 2^{\frac{1}{2}x}/\Gamma(1 - \tfrac{1}{2}x), \quad V = 2^{\frac{1}{2}x}/\Gamma(\tfrac{1}{2} - \tfrac{1}{2}x),</mrow>
+                    </md>
+                    and if the function <m>F(x)</m> be defined by the equation
+                    <md>
+                        <mrow>F(x) = \sqrt{\pi} \left(V \frac{dU}{dx} - U \frac{dV}{dx}\right),</mrow>
+                    </md>
+                    shew (1) that <m>F(x)</m> satisfies the equation
+                    <md>
+                        <mrow>F(x+1) = xF(x) + \frac{1}{\Gamma(1-x)},</mrow>
+                    </md>
+                </p>
+                <p>
+                    (2) that, for all positive integral values of <m>x</m>,
+                    <md>
+                        <mrow>F(x) = \Gamma(x),</mrow>
+                    </md>
+                </p>
+                <p>
+                    (3) that <m>F(x)</m> is analytic for all finite values of <m>x</m>,
+                </p>
+                <p>
+                    (4) that
+                    <md>
+                        <mrow>F(x) = \frac{1}{\Gamma(1-x)} \frac{d}{dx} \log \frac{\Gamma\left(\frac{1-x}{2}\right)}{\Gamma\left(1 - \frac{x}{2}\right)}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 47 -->
+        <exercise xml:id="ch12-example-47">
+            <statement>
+                <p>
+                    <!-- The letter in Γ(a) and "powers of a" is read as Latin a; at the end of the line it is less clear (its right side curls out like α). -->
+                    Expand
+                    <md>
+                        <mrow>\{\Gamma(a)\}^{-1}</mrow>
+                    </md>
+                    as a series of ascending powers of <m>a</m>.
+                </p>
+                <p>
+                    (Various evaluations of the coefficients in this expansion have been given by Bourguet,
+                    <pubtitle>Bull. des Sci. Math.</pubtitle> v. (1881), p. 43; Bourguet, <pubtitle>Acta Math.</pubtitle> ii. (1883), p. 261; Schlömilch,
+                    <pubtitle>Zeitschrift für Math.</pubtitle> xxv. (1880), pp. 35, 351.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 48 -->
+        <exercise xml:id="ch12-example-48">
+            <statement>
+                <p>
+                    Prove that the <m>G</m>-function, defined by the equation
+                    <md>
+                        <mrow>G(z+1) = (2\pi)^{\frac{1}{2}z} e^{-\frac{1}{2}z(z+1) - \frac{1}{2}\gamma z^2} \prod_{n=1}^{\infty} \left\{\left(1 + \frac{z}{n}\right)^n e^{-z + z^2/(2n)}\right\},</mrow>
+                    </md>
+                    is an integral function which satisfies the relations
+                    <md>
+                        <mrow>G(z+1) = \Gamma(z) G(z), \quad G(1) = 1,</mrow>
+                        <mrow>(n!)^n / G(n+1) = 1^1 \,.\, 2^2 \,.\, 3^3 \ldots n^n.</mrow>
+                    </md>
+                    (Alexeiewsky.)
+                </p>
+                <p>
+                    (The most important properties of the <m>G</m>-function are discussed in Barnes' memoir
+                    <pubtitle>Quarterly Journal</pubtitle>, xxxi.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 49 -->
+        <exercise xml:id="ch12-example-49">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\frac{G'(z+1)}{G(z+1)} = \tfrac{1}{2} \log(2\pi) + \tfrac{1}{2} - z + z \frac{\Gamma'(z)}{\Gamma(z)}</mrow>
+                    </md>
+                    and deduce that
+                    <md>
+                        <mrow>\log \frac{G(1-z)}{G(1+z)} = \int_0^z \pi z \cot \pi z\, dz - z \log(2\pi).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 50 -->
+        <exercise xml:id="ch12-example-50">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\int_0^z \log \Gamma(t+1)\, dt = \tfrac{1}{2} z \log(2\pi) - \tfrac{1}{2} z(z+1) + z \log \Gamma(z+1) - \log G(z+1).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
+
 </chapter>
