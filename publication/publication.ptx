@@ -15,6 +15,10 @@
         <figures level="1" distinct="yes"/>
         <footnotes level="0"/>
     </numbering>
+    <html>
+        <!-- A link at the foot of every page; xsl/porism-html.xsl adds the page and its entry to it. -->
+        <feedback href="https://github.com/porism-library/whittaker-watson-modern-analysis-1915/issues/new?template=report.yml">Report a problem</feedback>
+    </html>
     <latex>
         <page>
             <!-- Count the running head inside the 9in text block, so it sits a full inch below the page edge. -->

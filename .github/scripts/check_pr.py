@@ -7,9 +7,9 @@ too.  Standard library only.
 
 DIR is a checkout of the book.  With --base (the branch the pull request targets) the checks
 compare the two: which files changed, and what changed in source/main.ptx.  --branch is the
-pull request's branch; `entry/<id>` may touch only that entry's files, and `figures/<name>`
-(a figures job's redraws) only the figures inside the entries, `figures.yml` and its own
-working papers.
+pull request's branch; `entry/<id>` may touch only that entry's files, and so may `fix/<id>`
+(a fix answering readers' reports on a published entry); `figures/<name>` (a figures job's
+redraws) only the figures inside the entries, `figures.yml` and its own working papers.
 
 This script is always run from the base branch's checkout, never from the pull request's,
 so a pull request cannot change the rules it is judged by.
@@ -24,6 +24,9 @@ import xml.etree.ElementTree as ET
 
 XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
 XI_INCLUDE = "{http://www.w3.org/2001/XInclude}include"
+# Entry ids PreTeXt will not take as an xml:id ("index" clashes with the HTML build's index.html);
+# the same map as the catalog's book-skeleton.mjs and the worker's RESERVED_XML_IDS.
+RESERVED_XML_IDS = {"index": "book-index"}
 # Elements that put running code, forms or other sites' content into the published pages.
 # A faithful transcription of a printed book needs none of them.
 FORBIDDEN = {"script", "interactive", "slate", "iframe", "webwork", "sage", "sageplot", "video", "audio",
@@ -51,6 +54,7 @@ def changed_files(base, head):
 def allowed_for_entry(eid):
     return [f"source/entries/{eid}.ptx", "source/main.ptx", f"assets/{eid}-*",
             f"transcription/entries/{eid}/*", f"transcription/review/{eid}.yml",
+            f"transcription/review/{eid}-fix-*.yml",
             "transcription/conventions.md"]
 
 
@@ -120,7 +124,7 @@ def check(head, base=None, branch=None):
     # 1. Which files a pull request may touch.
     if base:
         changed = changed_files(base, head)
-        m = re.fullmatch(r"entry/([a-z0-9]+(?:-[a-z0-9]+)*)", branch or "")
+        m = re.fullmatch(r"(?:entry|fix)/([a-z0-9]+(?:-[a-z0-9]+)*)", branch or "")
         fm = re.fullmatch(r"figures/([a-z0-9]+(?:-[a-z0-9]+)*)", branch or "")
         if fm:
             allow = allowed_for_figures(fm.group(1))
@@ -149,9 +153,7 @@ def check(head, base=None, branch=None):
         except ET.ParseError as e:
             errors.append(f"{rel}: not well-formed XML: {e}")
             continue
-        # PreTeXt reserves some ids (an xml:id "index" would clash with index.html): such an
-        # entry keeps its id and file name, but its root element's xml:id is "book-<id>".
-        want = {"index": "book-index"}.get(eid, eid)
+        want = RESERVED_XML_IDS.get(eid, eid)
         if root.get(XML_ID) != want:
             errors.append(f'{rel}: the root element\'s xml:id is "{root.get(XML_ID)}"; it must be "{want}"')
         bad = sorted({e.get(XML_ID) for e in root.iter()
@@ -181,7 +183,7 @@ def check(head, base=None, branch=None):
             errors.append("source/main.ptx: macros defined twice with different bodies: "
                           + ", ".join("\\" + c for c in clashes))
         base_main_path = os.path.join(base, "source", "main.ptx") if base else None
-        if base_main_path and os.path.exists(base_main_path) and re.fullmatch(r"entry/.+", branch or ""):
+        if base_main_path and os.path.exists(base_main_path) and re.fullmatch(r"(?:entry|fix)/.+", branch or ""):
             old = read(base_main_path)
             if without_macros(old) != without_macros(main):
                 errors.append("source/main.ptx: an entry pull request may change only docinfo/macros")
