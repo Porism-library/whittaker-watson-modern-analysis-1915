@@ -1,0 +1,45 @@
+entry: ch1
+decisions:
+  - pdf_page: 16
+    where: "§ 1·1, small type, \"Algebra, Trigonometry, etc.,\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    note: "The page plainly prints \"etc.,\" (et cetera). It is not OCR damage for \"ete\"."
+  - pdf_page: 16
+    where: "§ 1·2 heading, footnote * on \"Dedekind's\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt allows no fn inside a title. The footnote already hangs on the first words of the section, and a comment says where the mark is printed. new rule: added to conventions.md (Markup, footnote mark on a heading)."
+  - pdf_page: 16
+    where: "§ 1·2, properties (i) and (ii)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page sets (i) and (ii) as ordinary paragraphs: each has the normal first-line indent, and the run-over \"R-class.\" returns to the left margin. There is no hanging list. They are kept as two p elements. new rule: added to conventions.md (Markup, enumerated items set as paragraphs)."
+  - pdf_page: 20
+    where: "end of § 1·3, quaternion w + xi + yj + zk and the units 1, i, j, k"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "When zoomed, both k's have a tall ascender above the x-height, so they are italic Latin k, not κ. The transcription is right. new rule: the k/κ entry in conventions.md is settled by shape (a k with an ascender is k; flag only an x-height κ-like letter)."
+  - pdf_page: 20
+    where: "§ 1·4, first line of the display after \"But\", closing bar of | u + iv |"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "At the largest zoom the closing bar is only a faint grey blur before the brace. The modulus needs it and the line has the same shape as | x + iy |, so the bar is kept. Added a comment saying what the page shows. The mathematics is unchanged."
+  - pdf_page: 22
+    where: "References, three italic subject headings"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "A PreTeXt references division holds only biblio elements and has no subheadings. The headings stay as raw biblio entries in em, in their printed places, with an explaining comment. new rule: added to conventions.md (Markup, subject headings in the chapter References)."
+  - pdf_page: 22
+    where: "Miscellaneous Examples, no. 3, a, b, c, … k and the three denominators abc … k"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "When zoomed, all four k's have a tall ascender, so they are italic Latin k. The transcription is right (covered by the same new k/κ rule as on PDF 20)."
+summary: "Of the seven findings, one was fixed: a comment now records the faint modulus bar on PDF 20. The other six were rejected because the transcription already matches the page or PreTeXt cannot express the request. The k/κ question is now settled by shape, and the pilot's markup choices (footnote on a heading, paragraph-set (i)/(ii) items, subject headings in the References) are written into conventions.md."
