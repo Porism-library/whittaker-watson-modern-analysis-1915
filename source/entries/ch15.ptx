@@ -139,7 +139,7 @@
             <md>
                 <mrow>P_n(z) = \frac{1}{2\pi i} \int_C \frac{(t^2 - 1)^n}{2^n (t - z)^{n+1}} \, dt,</mrow>
             </md>
-            where <m>C</m> is a contour which encircles the point <m>z</m> once counter-clockwise; this
+            where <m>C</m> is a contour which encircles the point <m>z</m> once counter-clockwise: this
             result is called <em>Schläfli's integral formula</em> for the Legendre polynomials.
         </p>
     </section>
@@ -464,7 +464,7 @@
             Consequently
             <!-- Original: (A); the dotted leader before the label is not kept. -->
             <md>
-                <mrow xml:id="ch15-eq-A">P_{n+1}(z) - zP_n(z) = \frac{1}{2^{n+1} \pi i} \int_C \frac{(t^2 - 1)^n}{(t - z)^n} \, dt \tag{A}</mrow>
+                <mrow xml:id="ch15-eq-A">P_{n+1}(z) - zP_n(z) = \frac{1}{2^{n+1} \pi i} \int_C \frac{(t^2 - 1)^n}{(t - z)^n} \, dt. \tag{A}</mrow>
             </md>
         </p>
 
@@ -476,7 +476,7 @@
             and so
             <!-- Original: (I) -->
             <md>
-                <mrow xml:id="ch15-eq-I">P'_{n+1}(z) - zP'_n(z) = (n + 1) P_n(z) \tag{I}</mrow>
+                <mrow xml:id="ch15-eq-I">P'_{n+1}(z) - zP'_n(z) = (n + 1) P_n(z). \tag{I}</mrow>
             </md>
             This is the first of the required formulae.
         </p>
@@ -510,7 +510,7 @@
             That is to say
             <!-- Original: (II) -->
             <md>
-                <mrow xml:id="ch15-eq-II">(n + 1) P_{n+1}(z) - (2n + 1) zP_n(z) + nP_{n-1}(z) = 0 \tag{II}</mrow>
+                <mrow xml:id="ch15-eq-II">(n + 1) P_{n+1}(z) - (2n + 1) zP_n(z) + nP_{n-1}(z) = 0, \tag{II}</mrow>
             </md>
             a relation<!-- Original: footnote † --><fn>Heine states that this relation is due to Gauss.</fn> connecting three Legendre functions of consecutive degrees. This
             is the second of the required formulae.
@@ -531,7 +531,7 @@
             Using <xref ref="ch15-eq-I" text="custom">(I)</xref> to eliminate <m>P'_{n+1}(z)</m>, and then dividing by<!-- Original: footnote ‡ --><fn>If <m>n = 0</m>, we have <m>P_0(z) = 1</m>, <m>P_{-1}(z) = 1</m>, and the result <xref ref="ch15-eq-III" text="custom">(III)</xref> is true but trivial.</fn> <m>n</m>, we get
             <!-- Original: (III) -->
             <md>
-                <mrow xml:id="ch15-eq-III">zP'_n(z) - P'_{n-1}(z) = nP_n(z) \tag{III}</mrow>
+                <mrow xml:id="ch15-eq-III">zP'_n(z) - P'_{n-1}(z) = nP_n(z). \tag{III}</mrow>
             </md>
         </p>
 
@@ -540,7 +540,7 @@
             Adding <xref ref="ch15-eq-I" text="custom">(I)</xref> and <xref ref="ch15-eq-III" text="custom">(III)</xref> we get
             <!-- Original: (IV) -->
             <md>
-                <mrow xml:id="ch15-eq-IV">P'_{n+1}(z) - P'_{n-1}(z) = (2n + 1) P_n(z) \tag{IV}</mrow>
+                <mrow xml:id="ch15-eq-IV">P'_{n+1}(z) - P'_{n-1}(z) = (2n + 1) P_n(z). \tag{IV}</mrow>
             </md>
         </p>
 
@@ -549,7 +549,7 @@
             equation so obtained and <xref ref="ch15-eq-III" text="custom">(III)</xref>, we have
             <!-- Original: (V) -->
             <md>
-                <mrow xml:id="ch15-eq-V">(z^2 - 1) P'_n(z) = nzP_n(z) - nP_{n-1}(z) \tag{V}</mrow>
+                <mrow xml:id="ch15-eq-V">(z^2 - 1) P'_n(z) = nzP_n(z) - nP_{n-1}(z). \tag{V}</mrow>
             </md>
         </p>
 
@@ -994,11 +994,11 @@
         <!-- page 308 (PDF 320) -->
         <!-- Relation signs on PDF 320 zoomed at 600 dpi (p320a): "|\arg z| \lt \frac{1}{2}\pi". -->
         <p>
-            Therefore, <em>when <m>|\arg z| \lt \frac{1}{2}\pi</m> and <m>n</m> is unrestricted</em>,
+            Therefore, when <m>|\arg z| \lt \frac{1}{2}\pi</m> and <m>n</m> is unrestricted,
             <md>
                 <mrow>P_n(z) = \frac{1}{2\pi} \int_{-\pi}^{\pi} \{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n \, d\phi,</mrow>
             </md>
-            <em>where <m>\arg\{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}</m> is to be taken equal to <m>\arg z</m> when <m>\phi = \frac{1}{2}\pi</m>.</em>
+            where <m>\arg\{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}</m> is to be taken equal to <m>\arg z</m> when <m>\phi = \frac{1}{2}\pi</m>.
         </p>
 
         <p>
@@ -1334,6 +1334,8 @@
                 <md>
                     <mrow>(z^2 - 1)^n \text{ and } (z^2 - 1)^n \int_z^{\infty} (v^2 - 1)^{-n-1} \, dv.</mrow>
                 </md>
+            </p>
+            <p>
                 It follows that
                 <md>
                     <mrow>\frac{d^n}{dz^n} \left\{(z^2 - 1)^n \int_z^{\infty} (v^2 - 1)^{-n-1} \, dv\right\}</mrow>
@@ -1837,8 +1839,8 @@
                 <mrow>P_n^m(z) = (1 - z^2)^{\frac{1}{2}m} \frac{d^m P_n(z)}{dz^m}, \quad Q_n^m(z) = (1 - z^2)^{\frac{1}{2}m} \frac{d^m Q_n(z)}{dz^m}</mrow>
             </md>
             <!-- page 318 (PDF 330) -->
-            will be called <em>Ferrers' associated Legendre functions of degree <m>n</m> and order <m>m</m>
-            of the first and second kinds respectively</em>.
+            will be called Ferrers' associated Legendre functions of degree <m>n</m> and order <m>m</m>
+            of the first and second kinds respectively.
         </p>
 
         <p>

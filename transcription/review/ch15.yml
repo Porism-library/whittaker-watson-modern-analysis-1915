@@ -1,0 +1,76 @@
+entry: ch15
+decisions:
+  - pdf_page: 309
+    where: "§ 15·12, sentence after Schläfli's integral"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints 'counter-clockwise : this' (zoom p309colon); the semicolon is now a colon."
+  - pdf_page: 313
+    where: "§ 15·2, contour diagram"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The diagram has no number or caption on the page, but the transcription uses a figure with an empty caption, as ch12 already does for its two uncaptioned contours, and the comment records that it is unnumbered. A bare image placed directly in the section would render without a number. Someone must decide for the whole book whether uncaptioned diagrams become bare images or stay as figures. The file is unchanged."
+  - pdf_page: 314
+    pdf_pages: [314, 315]
+    where: "§ 15·21, displays (A), (I), (II), (III) on PDF 314 and (IV), (V) on PDF 315"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints '(A).', '(I).', '(II),', '(III).', '(IV).', '(V).' The full stops, and the comma after (II), are now placed before each \\tag, as another entry of the book already does (', \\tag{I}')."
+  - pdf_page: 315
+    where: "§ 15·21, 'Similarly, equating coefficients* of powers of h'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    note: "Under the standing rules, a footnote mark printed a second time for the same footnote is kept as a comment. The comment is already in the file."
+  - pdf_page: 318
+    where: "§ 15·23, '(A) Proof applicable only to the Legendre polynomials.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "Zoomed (p318app), the letter is an italic a with a stray mark above it, which makes it look like a d. Only 'applicable' makes sense, the meaning is unaffected, and the existing comment already records what the page shows."
+  - pdf_page: 320
+    where: "§ 15·23, statement of Laplace's first integral"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Both 'when |arg z| < ½π and n is unrestricted' and the 'where arg{…} …' clause are set in roman type (zoom p320top). The em is removed."
+  - pdf_page: 324
+    where: "§ 15·31, Example 1, 'It follows that'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "'It follows that' is indented as the start of a paragraph, level with 'Two independent solutions', on the line of the display. The p is now split there."
+  - pdf_page: 325
+    where: "§ 15·32, Example 2, footnote *"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The footnote is printed as two paragraphs, but a PreTeXt fn cannot hold p elements. The existing comment records the split."
+  - pdf_page: 330
+    where: "§ 15·5, 'will be called Ferrers' associated Legendre functions …'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The definition is set in roman type on the page (zoom p330top). The em is removed."
+  - pdf_page: 333
+    where: "§ 15·7, display after 'converges uniformly with regard to φ', last line"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The full stop is already in the transcription, at the end of the last mrow."
+  - pdf_page: 333
+    where: "§ 15·7, A_m display, last line, exponent of {x' + (x'^2 − 1)^½ cos φ}"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: question
+    note: "At the scan's highest resolution (300 dpi, zooms p333exp2 and p333exp3), the exponent shows a level dash with no visible upright stroke, so it reads 'n − 1'. The line above clearly prints 'n + 1'. This line is badly worn, though: parts of the brace and of '(x'^2 − 1' are missing too. The mathematics needs n + 1, carried over unchanged from the line above. The transcription keeps n + 1. Someone must check a better copy and decide whether the page has a worn + (keep it, and change the comment's 'faint upright stroke', which is not visible here, to 'worn') or a misprinted − (write n - 1 with a misprint comment)."
+  - pdf_page: 336
+    where: "References, H. E. Heine* and its footnote"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "A biblio cannot contain an fn, so the footnote is kept as a note of the entry, with a comment recording the printed mark."
+summary: "Fixed the semicolon for a colon on PDF 309, the punctuation after labels (A)–(V), two stretches wrongly set in italic on PDF 320 and 330, and a missed paragraph break on PDF 324. Two questions remain: the worn exponent n ± 1 on PDF 333 (kept as n + 1) and whether uncaptioned diagrams should stay as figures with empty captions."
