@@ -1,0 +1,21 @@
+entry: ch11
+decisions:
+  - pdf_page: 229
+    where: "§ 11·5, display after 'But then' and the following 'and so K_{2^{n-1}}(x, ξ) ≡ 0'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Zoomed: in all four subscripts only the n is raised and the −1 sits level with the 2. This is how the printer set an exponent inside a subscript, not a different index: the argument needs 2^{n−1} + 2^{n−1} = 2^n (after 2^{n−1} < p ⩽ 2^n), and K_{2^n−1} would make it false. I kept the reading K_{2^{n-1}} and added an XML comment saying what the page shows. The math itself is unchanged."
+  - pdf_page: 229
+    where: "§ 11·51, heading 'Schmidt's* theorem.' and the run-in italic statement"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The skill's scan rules turn a run-in theorem head into the matching block, so the italic statement becomes a theorem block. The section title carries the printed heading, a comment records the run-in setting, and the footnote mark is moved as conventions.md says. § 11·81 (Schlömilch) is handled the same way."
+  - pdf_page: 229
+    where: "§ 11·51, 'U_4/U_2 = ν', 'ν^n', '|λ^2| ⩾ ν^{-1}', and on PDF 230 '|λ| = ν^{-1/2}'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "Zoomed at 300 dpi next to the Latin v in 'v(x) + iw(x)' (PDF 232). The letter here has a rounded foot and a curved right arm, which is the Greek ν. The Latin v has a pointed foot. The \\nu in the transcription is right, so no change. conventions.md (u/υ, v/ν entry) still says no ν was seen; a maintainer may want to record this occurrence there."
+summary: "Three findings, all on PDF 229. The K_{2^{n-1}} subscripts keep their reading with a new comment on how they are printed; the theorem-block structure and the Greek ν are confirmed against the scan and left as they are."

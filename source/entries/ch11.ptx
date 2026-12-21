@@ -908,6 +908,7 @@
         </p>
 
         <p>
+            <!-- In the four subscripts K_{2^{n-1}} below the page raises only the n and sets the "-1" level with the 2 (as if 2^n - 1), the printer's way of setting an exponent inside a subscript; the argument (2^{n-1} + 2^{n-1} = 2^n, after 2^{n-1} < p <= 2^n) requires 2^{n-1}. -->
             But then
             <md>
                 <mrow>0 = K_{2^n}(x, x) \amp= \int_a^b K_{2^{n-1}}(x, \xi) K_{2^{n-1}}(\xi, x)\, d\xi</mrow>
