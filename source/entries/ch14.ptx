@@ -169,7 +169,7 @@
             equation; and, carrying out the change, we see that a solution of Riemann's
             equation is
             <md>
-                <mrow>\left(\frac{z - a}{z - b}\right)^{\alpha} \left(\frac{z - c}{z - b}\right)^{\gamma} F\left\{\alpha + \beta + \gamma, \alpha + \beta' + \gamma; 1 + \alpha - \alpha'; \frac{(z - a)(c - b)}{(z - b)(c - a)}\right\},</mrow>
+                <mrow>\left(\frac{z - a}{z - b}\right)^{\alpha} \left(\frac{z - c}{z - b}\right)^{\gamma} F\left\{\alpha + \beta + \gamma, \alpha + \beta' + \gamma; 1 + \alpha - \alpha'; \frac{(z - a)(c - b)}{(z - b)(c - a)}\right\};</mrow>
             </md>
             provided that <m>\alpha - \alpha'</m> is not a negative integer; for simplicity, we shall,
             throughout this section, suppose that no one of the exponent differences
@@ -380,7 +380,7 @@
             <md>
                 <mrow>(-z)^s \operatorname{cosec} s\pi \amp = O \left[\exp\left\{\left(N + \frac{1}{2}\right) \cos\theta \log|z| - \left(N + \frac{1}{2}\right) \sin\theta \arg(-z)\right.\right.</mrow>
                 <mrow>\amp \qquad\qquad\qquad\qquad \left.\left. - \left(N + \frac{1}{2}\right) \pi |\sin\theta|\right\}\right]</mrow>
-                <mrow>\amp = O \left[\exp\left\{\left(N + \frac{1}{2}\right) \cos\theta \log|z| - \left(N + \frac{1}{2}\right) \delta |\sin\theta|\right\}\right]</mrow>
+                <mrow>\amp = O \left[\exp\left\{\left(N + \frac{1}{2}\right) \cos\theta \log|z| - \left(N + \frac{1}{2}\right) \delta |\sin\theta\right\}\right]</mrow><!-- Misprint kept as printed: PDF 293 shows "delta | sin theta }]" with no closing bar after sin theta (the line above has |sin theta|). -->
                 <mrow>\amp = \begin{cases} O \left[\exp\left\{2^{-\frac{1}{2}} \left(N + \frac{1}{2}\right) \log|z|\right\}\right] \amp 0 \leqslant |\theta| \leqslant \frac{1}{4}\pi, \\ O \left[\exp\left\{-2^{-\frac{1}{2}} \delta \left(N + \frac{1}{2}\right)\right\}\right] \amp \frac{1}{4}\pi \leqslant |\theta| \leqslant \frac{1}{2}\pi. \end{cases}</mrow>
             </md>
         </p>
@@ -728,9 +728,9 @@
         <p>
             It follows that the condition to be satisfied reduces to <m>\displaystyle\int_C \frac{dV}{dt}\, dt = 0</m>, where
             <md>
-                <mrow>V = (t - a)^{\alpha' + \beta + \gamma} (t - b)^{\alpha + \beta' + \gamma} (t - c)^{\alpha + \beta + \gamma'} (t - z)^{-(1 + \alpha + \beta + \gamma)}.</mrow>
+                <mrow>V = (t - a)^{\alpha' + \beta + \gamma} (t - b)^{\alpha + \beta + \gamma} (t - c)^{\alpha + \beta + \gamma'} (t - z)^{-(1 + \alpha + \beta + \gamma)}.</mrow>
             </md>
-            <!-- In the exponent of (t - b) the page shows "alpha + beta  + gamma" with a gap after beta where the prime has not printed (zoomed at 1200 dpi, PDF 298); the prime is supplied, as the line "V = ... U" below and the integrand require. -->
+            <!-- Misprint kept as printed: in the exponent of (t - b) PDF 298 shows "alpha + beta  + gamma", with a gap after beta and no prime; the line "V = ... U" below and the integrand require alpha + beta' + gamma. -->
         </p>
 
         <p>
@@ -887,7 +887,7 @@
             Then
             <md>
                 <mrow>(z - b)^{\beta} \amp = (a - b)^{\beta} \left\{1 + \beta \left(\frac{z - a}{a - b}\right) + \ldots\right\},</mrow>
-                <mrow>(z - c)^{\gamma} \amp = (a - c)^{\gamma} \left\{1 + \gamma \left(\frac{z - a}{a - c}\right) + \ldots\right\};</mrow>
+                <mrow>(z - c)^{\gamma} \amp = (a - c)^{\gamma} \left\{1 + \gamma \left(\frac{z - a}{a - c}\right) + \ldots\right\},</mrow>
             </md>
             and since we can expand <m>(t - z)^{-\alpha - \beta - \gamma}</m> into an absolutely and uniformly convergent series
             <md>
@@ -951,7 +951,7 @@
         </p>
 
         <p>
-            On performing the differentiation by differentiating each factor in turn,
+            On performing the differentiation<!-- PDF 301 prints "differentiaticn": the penultimate letter is an open c-like shape, most likely a broken o; read as "differentiation". --> by differentiating each factor in turn,
             we get
             <md>
                 <mrow>(\alpha' + \beta + \gamma) P + (\alpha + \beta' + \gamma - 1) P_{\alpha'+1, \beta'-1} + (\alpha + \beta + \gamma' - 1) P_{\alpha'+1, \gamma'-1} \amp</mrow>
