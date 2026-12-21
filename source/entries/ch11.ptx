@@ -2,7 +2,1651 @@
 <!-- Original: XI. Integral equations -->
 <chapter xml:id="ch11" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Integral equations</title>
-    <p>
-        Not yet transcribed (printed pages 205-225).
-    </p>
+    <!-- page 205 (PDF 217) -->
+    <!-- The book's sections 11·1, 11·11, 11·2, 11·21, ... are all sections here, numbered by PreTeXt in sequence; every reference to them is an xref carrying the printed label. -->
+    <!-- Determinants: a dotted row of the original is written as a row of \cdots. -->
+
+    <!-- Original: § 11·1 -->
+    <section xml:id="ch11-section-definition">
+        <title>Definition of an integral equation</title>
+
+        <p>
+            An integral equation is one which involves an unknown function under
+            the sign of integration; and the process of determining the unknown function
+            is called solving the equation<!-- Original: footnote * --><fn>Except in the case of Fourier's integral (§ 9·7<!-- XREF: ch9, § 9·7 -->) we practically <em>always</em> need <em>continuous</em>
+            solutions of integral equations.</fn>.
+        </p>
+
+        <p>
+            The introduction of integral equations into analysis is due to Laplace
+            (1782) who considered the equations
+            <md>
+                <mrow>f(x) = \int e^{xt} \phi(t)\, dt, \quad g(x) = \int t^{x-1} \phi(t)\, dt</mrow>
+            </md>
+            (where in each case <m>\phi</m> represents the unknown function), in connexion with
+            the solution of differential equations. The first integral equation of which
+            a solution was obtained, was Fourier's equation
+            <md>
+                <mrow>f(x) = \int_{-\infty}^{\infty} \cos(xt) \phi(t)\, dt,</mrow>
+            </md>
+            of which, in certain circumstances, a solution is<!-- Original: footnote † --><fn>If this value of <m>\phi</m> be substituted in the equation we obtain a result which is, effectively, that
+            of § 9·7<!-- XREF: ch9, § 9·7 -->.</fn>
+            <md>
+                <mrow>\phi(x) = \frac{2}{\pi} \int_0^{\infty} \cos(ux) f(u)\, du,</mrow>
+            </md>
+            <m>f(x)</m> being an even function of <m>x</m>, since <m>\cos(xt)</m> is an even function.
+        </p>
+
+        <p>
+            Later, Abel was led to an integral equation in connexion with a mechanical
+            problem and obtained two solutions of it; after this, Liouville investigated an
+            integral equation which arose in the course of his researches on differential
+            equations and discovered an important method for solving integral equations,
+            which will be discussed in § <xref ref="ch11-section-successive-substitutions" text="custom">11·4</xref>.
+        </p>
+
+        <p>
+            In recent years, the subject of integral equations has become of some
+            importance in various branches of Mathematics; such equations (in physical
+            problems) frequently involve repeated integrals and the investigation of them
+            naturally presents greater difficulties than do those elementary equations
+            which will be treated in this chapter.
+        </p>
+
+        <p>
+            To render the analysis as easy as possible, we shall suppose throughout
+            that the constants <m>a</m>, <m>b</m> and the variables <m>x</m>, <m>y</m>, <m>\xi</m> are real and further that
+            <!-- page 206 (PDF 218) -->
+            <m>a \leqslant x, y, \xi \leqslant b</m>; also that the given function<!-- Original: footnote * --><fn>Bôcher in his important work on integral equations (<pubtitle>Camb. Math. Tracts</pubtitle>, No. 10), always
+            considers the more general case in which <m>K(x, y)</m> has discontinuities <em>regularly distributed</em>,
+            i.e. the discontinuities are of the nature described in Chapter iv, example 10<!-- XREF: ch4, Miscellaneous Example 10 -->. The reader will
+            see from that example that the results of this chapter can almost all be generalised in this
+            way. To make this chapter more simple we shall not consider such generalisations.</fn> <m>K(x, y)</m>, which occurs under the
+            integral sign in the majority of equations considered, is a real function of
+            <m>x</m> and <m>y</m> and either (i) it is a continuous function of both variables in the
+            range <m>(a \leqslant x \leqslant b, a \leqslant y \leqslant b)</m>, or (ii) it is a continuous function of both variables
+            in the range <m>a \leqslant y \leqslant x \leqslant b</m> and <m>K(x, y) = 0</m> when <m>y \gt x</m>; in the latter case
+            <m>K(x, y)</m> has its discontinuities regularly distributed, and in either case it is
+            easily proved that, if <m>f(y)</m> is continuous when <m>a \leqslant y \leqslant b</m>, <m>\int_a^b f(y) K(x, y)\, dy</m> is a
+            continuous function of <m>x</m> when <m>a \leqslant x \leqslant b</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 11·11 -->
+    <!-- Small type in the original (the whole of § 11·11) -->
+    <section xml:id="ch11-section-algebraical-lemma">
+        <title>An algebraical lemma</title>
+
+        <p>
+            The algebraical result which will now be obtained is of great importance in Fredholm's
+            theory of integral equations.
+        </p>
+
+        <p>
+            Let <m>(x_1, y_1, z_1)</m>, <m>(x_2, y_2, z_2)</m>, <m>(x_3, y_3, z_3)</m> be three points at unit distance from the origin.
+            The greatest (numerical) value of the volume of the parallelepiped, of which the lines
+            joining the origin to these points are conterminous edges, is <m>+1</m>, the edges then being
+            perpendicular. Therefore, if <m>x_r^2 + y_r^2 + z_r^2 = 1</m> <m>(r = 1, 2, 3)</m>, the upper and lower bounds of
+            the determinant
+            <md>
+                <mrow>\begin{vmatrix} x_1 \amp y_1 \amp z_1 \\ x_2 \amp y_2 \amp z_2 \\ x_3 \amp y_3 \amp z_3 \end{vmatrix}</mrow>
+            </md>
+            are <m>\pm 1</m>.
+        </p>
+
+        <p>
+            A lemma due to Hadamard<!-- Original: footnote † --><fn><pubtitle>Bulletin des Sciences Math.</pubtitle> sér. 2, t. xvii.</fn> generalises this result.
+        </p>
+
+        <p>
+            Let
+            <md>
+                <mrow>\begin{vmatrix} a_{11}, \amp a_{12}, \ldots \amp a_{1n} \\ a_{21}, \amp a_{22}, \ldots \amp a_{2n} \\ \cdots \amp \cdots \amp \cdots \\ a_{n1}, \amp a_{n2}, \ldots \amp a_{nn} \end{vmatrix} = D,</mrow>
+            </md>
+            where <m>a_{mr}</m> is real and <m>\sum\limits_{r=1}^{n} a^2_{mr} = 1</m> <m>(m = 1, 2, \ldots n)</m>; let <m>A_{mr}</m> be the cofactor of <m>a_{mr}</m> in <m>D</m> and
+            let <m>\Delta</m> be the determinant whose elements are <m>A_{mr}</m>, so that, by a well-known theorem<!-- Original: footnote ‡ --><fn>Burnside and Panton, <pubtitle>Theory of Equations</pubtitle>, Vol. ii. p. 40.</fn>,
+            <md>
+                <mrow>\Delta = D^{n-1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since <m>D</m> is a continuous function of its elements, and is obviously bounded, the
+            ordinary theory of maxima and minima is applicable, and if we consider variations in
+            <m>a_{1r}</m> <m>(r = 1, 2, \ldots n)</m> only, <m>D</m> is stationary for such variations if <m>\sum\limits_{r=1}^{n} \dfrac{\partial D}{\partial a_{1r}} \delta a_{1r} = 0</m>, where <m>\delta a_{1r}, \ldots</m>
+            are variations subject to the sole condition <m>\sum\limits_{r=1}^{n} a_{1r} \delta a_{1r} = 0</m>; therefore<!-- Original: footnote § --><fn>By the ordinary theory of undetermined multipliers.</fn>
+            <md>
+                <mrow>A_{1r} = \frac{\partial D}{\partial a_{1r}} = \lambda a_{1r},</mrow>
+            </md>
+            but <m>\sum\limits_{r=1}^{n} a_{1r} A_{1r} = D</m>, and so <m>\lambda \Sigma a^2_{1r} = D</m>; therefore <m>A_{1r} = D a_{1r}</m>.
+        </p>
+
+        <!-- page 207 (PDF 219) -->
+        <p>
+            Considering variations in the other elements of <m>D</m>, we see that <m>D</m> is stationary for
+            variations in all elements when <m>A_{mr} = D a_{mr}</m> <m>(m = 1, 2, \ldots n;\ r = 1, 2, \ldots n)</m>. Consequently
+            <m>\Delta = D^n \,.\, D</m>, and so <m>D^{n+1} = D^{n-1}</m>. Hence the maximum and minimum values of <m>D</m> are <m>\pm 1</m>.
+        </p>
+
+        <!-- Original: unnumbered Corollary (of § 11·11), page 207 -->
+        <corollary xml:id="ch11-corollary-hadamard">
+            <statement>
+                <p>
+                    If <m>a_{mr}</m> be real and subject only to the condition <m>| a_{mr} | \lt M</m>, since
+                    <md>
+                        <mrow>\sum_{r=1}^{n} \{a_{mr}/(n^{\frac{1}{2}} M)\}^2 \leqslant 1,</mrow>
+                    </md>
+                    we easily see that the maximum value of <m>| D |</m> is <m>(n^{\frac{1}{2}} M)^n = n^{\frac{1}{2}n} M^n</m>.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 11·2 -->
+    <section xml:id="ch11-section-fredholm-equation">
+        <title>Fredholm's equation and its tentative solution</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "Fredholm's" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            An important<!-- Original: footnote * (on the heading) --><fn>Fredholm's first paper on the subject appeared in the <pubtitle>Proceedings of the Swedish Academy</pubtitle>,
+            Vol. lvii. (1900). His researches are also given in <pubtitle>Acta Mathematica</pubtitle>, Vol. xxvii. (1903).</fn> integral equation of a general type is
+            <md>
+                <mrow>\phi(x) = f(x) + \lambda \int_a^b K(x, \xi) \phi(\xi)\, d\xi,</mrow>
+            </md>
+            where <m>f(x)</m> is a given continuous function, <m>\lambda</m> is a parameter (in general
+            complex) and <m>K(x, \xi)</m> is subject to the conditions<!-- Original: footnote † --><fn>The reader will observe that if <m>K(x, \xi) = 0</m> <m>(\xi \gt x)</m>, the equation may be written
+            <!-- Displayed in the original; PreTeXt allows no display inside a footnote, so it is inline here. -->
+            <m>\displaystyle \phi(x) = f(x) + \lambda \int_a^x K(x, \xi) \phi(\xi)\, d\xi.</m>
+            This is called an equation with <em>variable upper limit</em>.</fn> laid down in § <xref ref="ch11-section-definition" text="custom">11·1</xref>.
+            <m>K(x, \xi)</m> is called the <em>nucleus</em><!-- Original: footnote ‡ --><fn>Another term is <em>kernel</em>; French <em>noyau</em>, German <em>Kern</em>.</fn> of the equation.
+        </p>
+
+        <p>
+            This integral equation is known as <em>Fredholm's equation</em> or <em>the integral
+            equation of the second kind</em> (see § <xref ref="ch11-section-first-second-kinds" text="custom">11·3</xref>). It was observed by Volterra that an
+            equation of this type could be regarded as a limiting form of a system
+            of linear equations. Fredholm's investigation involved the tentative carrying
+            out of a similar limiting process, and justifying it by the reasoning given
+            below in § <xref ref="ch11-section-fredholm-solution" text="custom">11·21</xref>. Hilbert (<pubtitle>Gött. Nach.</pubtitle> 1904) justified the limiting process
+            directly.
+        </p>
+
+        <p>
+            We now proceed to write down the system of linear equations in question,
+            and shall then investigate Fredholm's method of justifying the passage to
+            the limit.
+        </p>
+
+        <!-- Small type in the original (from here to the end of page 208, before the examples) -->
+        <p>
+            The integral equation is the limiting form (when <m>\delta \to 0</m>) of the equation
+            <md>
+                <mrow>\phi(x) = f(x) + \lambda \sum_{q=1}^{n} K(x, x_q) \phi(x_q) \delta,</mrow>
+            </md>
+            where <m>x_q - x_{q-1} = \delta</m>, <m>x_0 = a</m>, <m>x_n = b</m>.
+        </p>
+
+        <p>
+            Since this equation is to be true when <m>a \leqslant x \leqslant b</m>, it is true when <m>x</m> takes the values
+            <m>x_1, x_2, \ldots x_n</m>; and so
+            <md>
+                <mrow>-\lambda\delta \sum_{q=1}^{n} K(x_p, x_q) \phi(x_q) + \phi(x_p) = f(x_p) \qquad (p = 1, 2, \ldots n).</mrow>
+            </md>
+        </p>
+
+        <!-- page 208 (PDF 220) -->
+        <p>
+            This system of equations for <m>\phi(x_p)</m>, <m>(p = 1, 2, \ldots n)</m> has a unique solution if the
+            determinant formed by the coefficients of <m>\phi(x_p)</m> does not vanish. This determinant is
+            <md>
+                <mrow>D_n(\lambda) \amp= \begin{vmatrix} 1 - \lambda\delta K(x_1, x_1) \amp -\lambda\delta K(x_1, x_2) \ldots \amp -\lambda\delta K(x_1, x_n) \\ -\lambda\delta K(x_2, x_1) \amp 1 - \lambda\delta K(x_2, x_2) \ldots \amp -\lambda\delta K(x_2, x_n) \\ \cdots \amp \cdots \amp \cdots \\ -\lambda\delta K(x_n, x_1) \amp -\lambda\delta K(x_n, x_2) \ldots \amp 1 - \lambda\delta K(x_n, x_n) \end{vmatrix}</mrow>
+                <mrow>\amp= 1 - \lambda \sum_{p=1}^{n} \delta K(x_p, x_p) + \frac{\lambda^2}{2!} \sum_{p, q=1}^{n} \delta^2 \begin{vmatrix} K(x_p, x_p) \amp K(x_p, x_q) \\ K(x_q, x_p) \amp K(x_q, x_q) \end{vmatrix}</mrow>
+                <mrow>\amp\quad - \frac{\lambda^3}{3!} \sum_{p, q, r=1}^{n} \delta^3 \begin{vmatrix} K(x_p, x_p) \amp K(x_p, x_q) \amp K(x_p, x_r) \\ K(x_q, x_p) \amp K(x_q, x_q) \amp K(x_q, x_r) \\ K(x_r, x_p) \amp K(x_r, x_q) \amp K(x_r, x_r) \end{vmatrix} + \ldots</mrow>
+            </md>
+            on expanding<!-- Original: footnote * --><fn>The factorials appear because each determinant of <m>s</m> rows and columns occurs <m>s!</m> times as
+            <m>p, q, \ldots</m> take <em>all</em> the values <m>1, 2, \ldots n</m>, whereas it appears only once in the original determinant
+            for <m>D_n(\lambda)</m>.</fn> in powers of <m>\lambda</m>.
+        </p>
+
+        <p>
+            Making <m>\delta \to 0</m>, <m>n \to \infty</m>, and writing the summations as integrations, we are thus led to
+            consider the series
+            <md>
+                <mrow>D(\lambda) = 1 - \lambda \int_a^b K(\xi_1, \xi_1)\, d\xi_1 + \frac{\lambda^2}{2!} \int_a^b \int_a^b \begin{vmatrix} K(\xi_1, \xi_1) \amp K(\xi_1, \xi_2) \\ K(\xi_2, \xi_1) \amp K(\xi_2, \xi_2) \end{vmatrix} d\xi_1\, d\xi_2 - \ldots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Further, if <m>D_n(x_\mu, x_\nu)</m> is the cofactor of the term in <m>D_n(\lambda)</m> which involves <m>K(x_\nu, x_\mu)</m>,
+            the solution of the system of linear equations is
+            <md>
+                <mrow>\phi(x_\mu) = \frac{f(x_1) D_n(x_\mu, x_1) + f(x_2) D_n(x_\mu, x_2) + \ldots + f(x_n) D_n(x_\mu, x_n)}{D_n(\lambda)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now it is easily seen that the appropriate limiting form to be considered in association
+            with <m>D_n(x_\mu, x_\mu)</m> is <m>D(\lambda)</m>; also that, if <m>\mu \neq \nu</m>,
+            <md>
+                <mrow>D_n(x_\mu, x_\nu) = \lambda\delta \left\{ K(x_\mu, x_\nu) - \lambda\delta \sum_{p=1}^{n} \begin{vmatrix} K(x_\mu, x_\nu) \amp K(x_\mu, x_p) \\ K(x_p, x_\nu) \amp K(x_p, x_p) \end{vmatrix} \right.</mrow>
+                <mrow>\left. + \frac{1}{2!} \lambda^2 \delta^2 \sum_{p, q=1}^{n} \begin{vmatrix} K(x_\mu, x_\nu) \amp K(x_\mu, x_p) \amp K(x_\mu, x_q) \\ K(x_p, x_\nu) \amp K(x_p, x_p) \amp K(x_p, x_q) \\ K(x_q, x_\nu) \amp K(x_q, x_p) \amp K(x_q, x_q) \end{vmatrix} - \ldots \right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- As printed: "D" with no subscript n in the next line. -->
+            So that the limiting form for <m>\delta^{-1} D(x_\mu, x_\nu)</m> to be considered<!-- Original: footnote † --><fn>The law of formation of successive terms is obvious from those written down.</fn> is
+            <md>
+                <mrow>D(x_\mu, x_\nu; \lambda) = \lambda K(x_\mu, x_\nu) - \lambda^2 \int_a^b \begin{vmatrix} K(x_\mu, x_\nu) \amp K(x_\mu, \xi_1) \\ K(\xi_1, x_\nu) \amp K(\xi_1, \xi_1) \end{vmatrix} d\xi_1</mrow>
+                <mrow>+ \frac{1}{2!} \lambda^3 \int_a^b \int_a^b \begin{vmatrix} K(x_\mu, x_\nu) \amp K(x_\mu, \xi_1) \amp K(x_\mu, \xi_2) \\ K(\xi_1, x_\nu) \amp K(\xi_1, \xi_1) \amp K(\xi_1, \xi_2) \\ K(\xi_2, x_\nu) \amp K(\xi_2, \xi_1) \amp K(\xi_2, \xi_2) \end{vmatrix} d\xi_1\, d\xi_2 - \ldots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Consequently we are led to consider the possibility of the equation
+            <md>
+                <mrow>\phi(x) = f(x) + \frac{1}{D(\lambda)} \int_a^b D(x, \xi; \lambda) f(\xi)\, d\xi,</mrow>
+            </md>
+            giving the solution of the integral equation.
+        </p>
+
+        <!-- page 209 (PDF 221) -->
+        <!-- Small type in the original (the examples, here and below) -->
+        <!-- Original: Example 1 (of § 11·2) -->
+        <example xml:id="ch11-example-2-1">
+            <p>
+                Shew that, in the case of the equation
+                <md>
+                    <mrow>\phi(x) = x + \lambda \int_0^1 xy \phi(y)\, dy,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>D(\lambda) = 1 - \tfrac{1}{3}\lambda, \quad D(x, y; \lambda) = \lambda xy</mrow>
+                </md>
+                and a solution is
+                <md>
+                    <mrow>\phi(x) = \frac{3x}{3 - \lambda}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 11·2) -->
+        <example xml:id="ch11-example-2-2">
+            <p>
+                Shew that, in the case of the equation
+                <md>
+                    <mrow>\phi(x) = x + \lambda \int_0^1 (xy + y^2) \phi(y)\, dy,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>D(\lambda) \amp= 1 - \tfrac{2}{3}\lambda - \tfrac{1}{72}\lambda^2,</mrow>
+                    <mrow>D(x, y; \lambda) \amp= \lambda (xy + y^2) + \lambda^2 (\tfrac{1}{2}xy^2 - \tfrac{1}{3}xy - \tfrac{1}{3}y^2 + \tfrac{1}{4}y),</mrow>
+                </md>
+                and obtain a solution of the equation.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 11·21 -->
+    <section xml:id="ch11-section-fredholm-solution">
+        <title>Investigation of Fredholm's solution</title>
+
+        <p>
+            So far the construction of the solution has been purely tentative; we now
+            start <em>ab initio</em> and verify that we actually do get a solution of the equation;
+            to do this we consider the two functions <m>D(\lambda)</m>, <m>D(x, y; \lambda)</m> arrived at in § <xref ref="ch11-section-fredholm-equation" text="custom">11·2</xref>.
+        </p>
+
+        <p>
+            We write the series, by which <m>D(\lambda)</m> was defined in § <xref ref="ch11-section-fredholm-equation" text="custom">11·2</xref>, in the form
+            <m>1 + \sum\limits_{n=1}^{\infty} \dfrac{a_n \lambda^n}{n!}</m> so that
+            <md>
+                <mrow>a_n = (-)^n \int_a^b \int_a^b \ldots \int_a^b \begin{vmatrix} K(\xi_1, \xi_1) \amp K(\xi_1, \xi_2) \ldots \amp K(\xi_1, \xi_n) \\ K(\xi_2, \xi_1) \amp K(\xi_2, \xi_2) \ldots \amp K(\xi_2, \xi_n) \\ \cdots \amp \cdots \amp \cdots \\ K(\xi_n, \xi_1) \amp K(\xi_n, \xi_2) \ldots \amp K(\xi_n, \xi_n) \end{vmatrix} d\xi_1\, d\xi_2 \ldots d\xi_n;</mrow>
+            </md>
+            <!-- The closing bar of |K(x, y)| is not visible on the page (only a speck where it should be); supplied. -->
+            since <m>K(x, y)</m> is continuous and therefore bounded, we have <m>| K(x, y) | \lt M</m>,
+            where <m>M</m> is independent of <m>x</m> and <m>y</m>; since <m>K(x, y)</m> is real, we may employ
+            Hadamard's lemma (§ <xref ref="ch11-section-algebraical-lemma" text="custom">11·11</xref>) and we see at once that
+            <md>
+                <mrow>| a_n | \lt n^{\frac{1}{2}n} M^n \,.\, (b - a)^n.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- As printed: the exponent of n is 1/2 (not 1/2 n) in "n^{1/2} M^n (b - a)^n = n! b_n". -->
+            <!-- Under the second lim the ∞ prints thin, like an x (as do several small ∞ on page 222 (PDF 234)); read as ∞. -->
+            Write <m>n^{\frac{1}{2}} M^n (b - a)^n = n!\, b_n</m>; then
+            <md>
+                <mrow>\lim_{n \to \infty} (b_{n+1}/b_n) = \lim_{n \to \infty} \frac{(b - a) M}{(n + 1)^{\frac{1}{2}}} \left\{ \left(1 + \frac{1}{n}\right)^n \right\}^{\frac{1}{2}} = 0,</mrow>
+            </md>
+            since <m>\left(1 + \dfrac{1}{n}\right)^n \to e</m>.
+        </p>
+
+        <p>
+            The series <m>\sum\limits_{n=1}^{\infty} b_n \lambda^n</m> is therefore absolutely convergent for all values of <m>\lambda</m>;
+            and so (§ 2·34<!-- XREF: ch2, § 2·34 -->) the series <m>1 + \sum\limits_{n=1}^{\infty} \dfrac{a_n \lambda^n}{n!}</m> converges for all values of <m>\lambda</m> and therefore
+            (§ 5·64<!-- XREF: ch5, § 5·64 -->) represents an integral function of <m>\lambda</m>.
+        </p>
+
+        <p>
+            Now write the series for <m>D(x, y; \lambda)</m> in the form <m>\sum\limits_{n=0}^{\infty} \dfrac{v_n(x, y) \lambda^{n+1}}{n!}</m>.
+        </p>
+
+        <!-- page 210 (PDF 222) -->
+        <p>
+            Then, by Hadamard's lemma (§ <xref ref="ch11-section-algebraical-lemma" text="custom">11·11</xref>),
+            <md>
+                <mrow>| v_{n-1}(x, y) | \lt n^{\frac{1}{2}n} M^n (b - a)^{n-1},</mrow>
+            </md>
+            and hence <m>\left| \dfrac{v_n(x, y)}{n!} \right| \lt c_n</m>, where <m>c_n</m> is independent of <m>x</m> and <m>y</m> and <m>\sum\limits_{n=0}^{\infty} c_n \lambda^{n+1}</m> is
+            absolutely convergent.
+        </p>
+
+        <p>
+            Therefore <m>D(x, y; \lambda)</m> is an integral function of <m>\lambda</m> and the series for
+            <m>D(x, y; \lambda) - \lambda K(x, y)</m> is a uniformly convergent (§ 3·34<!-- XREF: ch3, § 3·34 -->) series of continuous<!-- Original: footnote * --><fn>It is easy to verify that every term (except possibly the first) of the series for <m>D(x, y; \lambda)</m>
+            is a continuous function under either hypothesis (i) or hypothesis (ii) of § <xref ref="ch11-section-definition" text="custom">11·1</xref>.</fn>
+            functions of <m>x</m> and <m>y</m> when <m>a \leqslant x \leqslant b</m>, <m>a \leqslant y \leqslant b</m>.
+        </p>
+
+        <p>
+            Now pick out the coefficient of <m>K(x, y)</m> in <m>D(x, y; \lambda)</m>; and we get
+            <md>
+                <mrow>D(x, y; \lambda) = \lambda D(\lambda) K(x, y) + \sum_{n=1}^{\infty} (-)^n \lambda^{n+1} \frac{Q_n(x, y)}{n!},</mrow>
+            </md>
+            where
+            <md>
+                <mrow>Q_n(x, y) = \int_a^b \int_a^b \ldots \int_a^b \begin{vmatrix} 0, \amp K(x, \xi_1), \amp K(x, \xi_2), \ldots \amp K(x, \xi_n) \\ K(\xi_1, y), \amp K(\xi_1, \xi_1), \amp K(\xi_1, \xi_2), \ldots \amp K(\xi_1, \xi_n) \\ \cdots \amp \cdots \amp \cdots \amp \cdots \\ K(\xi_n, y), \amp K(\xi_n, \xi_1), \amp K(\xi_n, \xi_2), \ldots \amp K(\xi_n, \xi_n) \end{vmatrix} d\xi_1 \ldots d\xi_n.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Expanding in minors of the first column, we get <m>Q_n(x, y)</m> equal to the
+            integral of the sum of <m>n</m> determinants; writing <m>\xi_1, \xi_2, \ldots \xi_{m-1}, \xi, \xi_m, \ldots \xi_{n-1}</m>
+            in place of <m>\xi_1, \xi_2, \ldots \xi_n</m> in the <m>m</m>th of them, we see that the integrals of all
+            the determinants<!-- Original: footnote † --><fn>The order of integration is immaterial (§ 4·3<!-- XREF: ch4, § 4·3 -->).</fn> are equal and so
+            <md>
+                <mrow>Q_n(x, y) = -n \int_a^b \int_a^b \ldots \int_a^b K(\xi, y) P_n\, d\xi\, d\xi_1 \ldots d\xi_{n-1},</mrow>
+            </md>
+            where
+            <md>
+                <mrow>P_n = \begin{vmatrix} K(x, \xi), \amp K(x, \xi_1), \amp \ldots K(x, \xi_{n-1}) \\ K(\xi_1, \xi), \amp K(\xi_1, \xi_1), \amp \ldots K(\xi_1, \xi_{n-1}) \\ \cdots \amp \cdots \amp \cdots \\ K(\xi_{n-1}, \xi), \amp K(\xi_{n-1}, \xi_1), \amp \ldots K(\xi_{n-1}, \xi_{n-1}) \end{vmatrix}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            It follows at once that
+            <md>
+                <mrow>D(x, y; \lambda) = \lambda D(\lambda) K(x, y) + \lambda \int_a^b D(x, \xi; \lambda) K(\xi, y)\, d\xi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now take the equation
+            <md>
+                <mrow>\phi(\xi) = f(\xi) + \lambda \int_a^b K(\xi, y) \phi(y)\, dy,</mrow>
+            </md>
+            multiply by <m>D(x, \xi; \lambda)</m> and integrate, and we get
+            <md>
+                <mrow>\amp \int_a^b f(\xi) D(x, \xi; \lambda)\, d\xi</mrow>
+                <mrow>\amp\quad = \int_a^b \phi(\xi) D(x, \xi; \lambda)\, d\xi - \lambda \int_a^b \int_a^b D(x, \xi; \lambda) K(\xi, y) \phi(y)\, dy\, d\xi,</mrow>
+            </md>
+            the integrations in the repeated integral being in either order.
+        </p>
+        <!-- page 211 (PDF 223) -->
+        <p>
+            That is to say
+            <md>
+                <mrow>\amp \int_a^b f(\xi) D(x, \xi; \lambda)\, d\xi</mrow>
+                <mrow>\amp\quad = \int_a^b \phi(\xi) D(x, \xi; \lambda)\, d\xi - \int_a^b \{D(x, y; \lambda) - \lambda D(\lambda) K(x, y)\} \phi(y)\, dy</mrow>
+                <mrow>\amp\quad = \lambda D(\lambda) \int_a^b K(x, y) \phi(y)\, dy</mrow>
+                <mrow>\amp\quad = D(\lambda) \{\phi(x) - f(x)\},</mrow>
+            </md>
+            in virtue of the given equation.
+        </p>
+
+        <p>
+            Therefore if <m>D(\lambda) \neq 0</m> and if Fredholm's equation has a solution it can be
+            none other than
+            <md>
+                <mrow>\phi(x) = f(x) + \int_a^b f(\xi) \frac{D(x, \xi; \lambda)}{D(\lambda)}\, d\xi;</mrow>
+            </md>
+            and, by actual substitution of this value of <m>\phi(x)</m> in the integral equation,
+            we see that it actually is a solution.
+        </p>
+
+        <p>
+            This is, therefore, the unique continuous solution of the equation if
+            <m>D(\lambda) \neq 0</m>.
+        </p>
+
+        <!-- Original: unnumbered Corollary (of § 11·21), page 211; small type -->
+        <corollary xml:id="ch11-corollary-homogeneous">
+            <statement>
+                <p>
+                    If we put <m>f(x) \equiv 0</m>, the <sq>homogeneous</sq> equation
+                    <md>
+                        <mrow>\phi(x) = \lambda \int_a^b K(x, \xi) \phi(\xi)\, d\xi</mrow>
+                    </md>
+                    has no continuous solution except <m>\phi(x) = 0</m> unless <m>D(\lambda) = 0</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 11·21) -->
+        <example xml:id="ch11-example-21-1">
+            <p>
+                By expanding the determinant involved in <m>Q_n(x, y)</m> in minors of its first
+                row, shew that
+                <md>
+                    <mrow>D(x, y; \lambda) = \lambda D(\lambda) K(x, y) + \lambda \int_a^b K(x, \xi) D(\xi, y; \lambda)\, d\xi.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 11·21) -->
+        <example xml:id="ch11-example-21-2">
+            <p>
+                By using the formulae
+                <md>
+                    <mrow>D(\lambda) = 1 + \sum_{n=1}^{\infty} \frac{a_n \lambda^n}{n!}, \quad D(x, y; \lambda) = \lambda D(\lambda) K(x, y) + \sum_{n=1}^{\infty} (-)^n \frac{\lambda^{n+1} Q_n(x, y)}{n!},</mrow>
+                </md>
+                shew that
+                <md>
+                    <mrow>\int_a^b D(\xi, \xi; \lambda)\, d\xi = -\lambda \frac{dD(\lambda)}{d\lambda}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 11·21) -->
+        <example xml:id="ch11-example-21-3">
+            <p>
+                If
+                <md>
+                    <mrow>K(x, y) = 1 \quad (y \leqslant x), \qquad K(x, y) = 0 \quad (y \gt x),</mrow>
+                </md>
+                shew that
+                <md>
+                    <mrow>D(\lambda) = 1 - (b - a) \lambda.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 11·21) -->
+        <example xml:id="ch11-example-21-4">
+            <p>
+                Shew that, if <m>K(x, y) = f_1(x) \,.\, f_2(y)</m>, and if
+                <md>
+                    <mrow>\int_a^b f_1(x) f_2(x)\, dx = A,</mrow>
+                </md>
+                then
+                <md>
+                    <mrow>D(\lambda) = 1 - A\lambda, \quad D(x, y; \lambda) = \lambda f_1(x) f_2(y),</mrow>
+                </md>
+                and the solution of the corresponding integral equation is
+                <md>
+                    <mrow>\phi(x) = f(x) + \frac{\lambda f_1(x)}{1 - A\lambda} \int_a^b f(\xi) f_2(\xi)\, d\xi.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- page 212 (PDF 224) -->
+        <!-- Original: Example 5 (of § 11·21) -->
+        <example xml:id="ch11-example-21-5">
+            <p>
+                Shew that if
+                <md>
+                    <mrow>K(x, y) = f_1(x) g_1(y) + f_2(x) g_2(y),</mrow>
+                </md>
+                then <m>D(\lambda)</m> and <m>D(x, y; \lambda)</m> are quadratic in <m>\lambda</m>; and, more generally, if
+                <md>
+                    <mrow>K(x, y) = \sum_{m=1}^{n} f_m(x) g_m(y),</mrow>
+                </md>
+                <!-- As printed: "D(x, y, λ)" with a comma before λ. -->
+                then <m>D(\lambda)</m> and <m>D(x, y, \lambda)</m> are polynomials of degree <m>n</m> in <m>\lambda</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 11·22 -->
+    <section xml:id="ch11-section-reciprocal-functions">
+        <title>Volterra's reciprocal functions</title>
+
+        <p>
+            Two functions <m>K(x, y)</m>, <m>k(x, y; \lambda)</m> are said to be <em>reciprocal</em> if they are
+            bounded in the ranges <m>a \leqslant x, y \leqslant b</m>, if any discontinuities they may have are
+            regularly distributed (§ <xref ref="ch11-section-definition" text="custom">11·1</xref>, footnote), and if
+            <md>
+                <mrow>K(x, y) + k(x, y; \lambda) = \lambda \int_a^b k(x, \xi; \lambda) K(\xi, y)\, d\xi.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original (the next two paragraphs) -->
+        <p>
+            We observe that, since the right-hand side is continuous<!-- Original: footnote * --><fn>By example 10 at the end of Chapter iv<!-- XREF: ch4, Miscellaneous Example 10 -->.</fn>, the sum of two reciprocal
+            functions is continuous.
+        </p>
+
+        <p>
+            Also, a function <m>K(x, y)</m> can only have one reciprocal if <m>D(\lambda) \neq 0</m>; for if there were two,
+            their difference <m>k_1(x, y)</m> would be a continuous solution of the homogeneous equation
+            <md>
+                <mrow>k_1(x, y; \lambda) = \lambda \int_a^b k_1(x, \xi; \lambda) K(\xi, y)\, d\xi,</mrow>
+            </md>
+            (where <m>x</m> is to be regarded as a parameter), and by § <xref ref="ch11-section-fredholm-solution" text="custom">11·21</xref> corollary, the only continuous
+            solution of this equation is zero.
+        </p>
+
+        <p>
+            By the use of reciprocal functions, Volterra has obtained an elegant
+            reciprocal relation between pairs of equations of Fredholm's type.
+        </p>
+
+        <p>
+            We first observe, from the relation
+            <md>
+                <mrow>D(x, y; \lambda) = \lambda D(\lambda) K(x, y) + \lambda \int_a^b D(x, \xi; \lambda) K(\xi, y)\, d\xi,</mrow>
+            </md>
+            proved in § <xref ref="ch11-section-fredholm-solution" text="custom">11·21</xref> that the value of <m>k(x, y; \lambda)</m> is
+            <md>
+                <mrow>-D(x, y; \lambda)/\{\lambda D(\lambda)\},</mrow>
+            </md>
+            and from § <xref ref="ch11-section-fredholm-solution" text="custom">11·21</xref> example <xref ref="ch11-example-21-1" text="custom">1</xref>, the equation
+            <md>
+                <mrow>k(x, y; \lambda) + K(x, y) = \lambda \int_a^b K(x, \xi) k(\xi, y; \lambda)\, d\xi</mrow>
+            </md>
+            is evidently true.
+        </p>
+
+        <p>
+            Then, if we take the integral equation
+            <md>
+                <mrow>\phi(x) = f(x) + \lambda \int_a^b K(x, \xi) \phi(\xi)\, d\xi,</mrow>
+            </md>
+            when <m>a \leqslant x \leqslant b</m>, we have, on multiplying the equation
+            <md>
+                <mrow>\phi(\xi) = f(\xi) + \lambda \int_a^b K(\xi, \xi_1) \phi(\xi_1)\, d\xi_1</mrow>
+            </md>
+            <!-- page 213 (PDF 225) -->
+            by <m>k(x, \xi; \lambda)</m> and integrating,
+            <md>
+                <mrow>\amp \int_a^b k(x, \xi; \lambda) \phi(\xi)\, d\xi</mrow>
+                <mrow>\amp\quad = \int_a^b k(x, \xi; \lambda) f(\xi)\, d\xi + \lambda \int_a^b \int_a^b k(x, \xi; \lambda) K(\xi, \xi_1) \phi(\xi_1)\, d\xi_1\, d\xi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Reversing the order of integration<!-- Original: footnote * --><fn>The reader will have no difficulty in extending the result of § 4·3<!-- XREF: ch4, § 4·3 --> to the integral under
+            consideration.</fn> in the repeated integral and making
+            use of the relation defining reciprocal functions, we get
+            <md>
+                <mrow>\amp \int_a^b k(x, \xi; \lambda) \phi(\xi)\, d\xi</mrow>
+                <!-- As printed: "k(x, ξ; λ)" (not ξ_1) inside the braces. -->
+                <mrow>\amp\quad = \int_a^b k(x, \xi; \lambda) f(\xi)\, d\xi + \int_a^b \{K(x, \xi_1) + k(x, \xi; \lambda)\} \phi(\xi_1)\, d\xi_1,</mrow>
+            </md>
+            and so
+            <md>
+                <!-- As printed: the lower limit of the integral on the right is -a. -->
+                <mrow>\lambda \int_a^b k(x, \xi; \lambda) f(\xi)\, d\xi \amp= -\lambda \int_{-a}^b K(x, \xi_1) \phi(\xi_1)\, d\xi_1</mrow>
+                <mrow>\amp= -\phi(x) + f(x).</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>f(x) = \phi(x) + \lambda \int_a^b k(x, \xi; \lambda) f(\xi)\, d\xi;</mrow>
+            </md>
+            similarly, from this equation we can derive the equation
+            <md>
+                <mrow>\phi(x) = f(x) + \lambda \int_a^b K(x, \xi) \phi(\xi)\, d\xi,</mrow>
+            </md>
+            so that either of these equations with reciprocal nuclei may be regarded as
+            the solution of the other.
+        </p>
+    </section>
+
+    <!-- Original: § 11·23 -->
+    <section xml:id="ch11-section-homogeneous">
+        <title>Homogeneous integral equations</title>
+
+        <p>
+            The equation <m>\phi(x) = \lambda \int_a^b K(x, \xi) \phi(\xi)\, d\xi</m> is called a homogeneous integral
+            equation. We have seen (§ <xref ref="ch11-section-fredholm-solution" text="custom">11·21</xref> corollary) that the only continuous solution
+            of the homogeneous equation, when <m>D(\lambda) \neq 0</m>, is <m>\phi(x) = 0</m>.
+        </p>
+
+        <p>
+            The roots of the equation <m>D(\lambda) = 0</m> are therefore of considerable
+            importance in the theory of the integral equation. They are called the
+            <em>characteristic numbers</em><!-- Original: footnote † --><fn>French <em>valeurs caractéristiques</em>, German <em>Eigenwerthe</em>.</fn> <em>of the nucleus</em>.
+        </p>
+
+        <p>
+            It will now be shewn that, when <m>D(\lambda) = 0</m>, a solution which is not
+            identically zero can be obtained.
+        </p>
+
+        <p>
+            Let<!-- Original: footnote ‡ --><fn>It will be proved in § <xref ref="ch11-section-schmidt-theorem" text="custom">11·51</xref> that, if <m>K(x, y) \equiv K(y, x)</m>, the equation <m>D(\lambda) = 0</m> has at least one
+            root.</fn> <m>\lambda = \lambda_0</m> be a root <m>m</m> times repeated of the equation <m>D(\lambda) = 0</m>.
+        </p>
+
+        <p>
+            Since <m>D(\lambda)</m> is an integral function, we may expand it into the convergent
+            series
+            <md>
+                <mrow>D(\lambda) = c_m (\lambda - \lambda_0)^m + c_{m+1} (\lambda - \lambda_0)^{m+1} + \ldots \qquad (m \gt 0,\ c_m \neq 0).</mrow>
+            </md>
+        </p>
+
+        <!-- page 214 (PDF 226) -->
+        <p>
+            Similarly, since <m>D(x, y; \lambda)</m> is an integral function of <m>\lambda</m>, there exists
+            a Taylor series of the form
+            <md>
+                <mrow>D(x, y; \lambda) = \frac{g_l(x, y)}{l!} (\lambda - \lambda_0)^l + \frac{g_{l+1}(x, y)}{(l + 1)!} (\lambda - \lambda_0)^{l+1} + \ldots \qquad (l \geqslant 0,\ g_l \not\equiv 0);</mrow>
+            </md>
+            by § 3·34<!-- XREF: ch3, § 3·34 --> it is easily verified that the series defining <m>g_n(x, y)</m>, <m>(n = l, l + 1, \ldots)</m>
+            converge absolutely and uniformly when <m>a \leqslant x \leqslant b</m>, <m>a \leqslant y \leqslant b</m>, and thence that
+            the series for <m>D(x, y; \lambda)</m> converges absolutely and uniformly in the same
+            domain of values of <m>x</m> and <m>y</m>.
+        </p>
+
+        <p>
+            But, by § <xref ref="ch11-section-fredholm-solution" text="custom">11·21</xref> example <xref ref="ch11-example-21-2" text="custom">2</xref>,
+            <md>
+                <mrow>\int_a^b D(\xi, \xi; \lambda)\, d\xi = -\lambda \frac{dD(\lambda)}{d\lambda};</mrow>
+            </md>
+            now the right-hand side has a zero of order <m>m - 1</m> at <m>\lambda_0</m>, while the left-hand
+            side has a zero of order at least <m>l</m>, <em>and so we have</em> <m>m - 1 \geqslant l</m>.
+        </p>
+
+        <p>
+            <!-- As printed: this result is § 11·21 example 1, though the text says example 2. -->
+            Substituting the series just given for <m>D(\lambda)</m> and <m>D(x, y; \lambda)</m> in the result of
+            § <xref ref="ch11-section-fredholm-solution" text="custom">11·21</xref> example <xref ref="ch11-example-21-2" text="custom">2</xref>, viz.
+            <md>
+                <mrow>D(x, y; \lambda) = \lambda D(\lambda) K(x, y) + \lambda \int_a^b K(x, \xi) D(\xi, y; \lambda)\, d\xi,</mrow>
+            </md>
+            dividing by <m>(\lambda - \lambda_0)^l</m> and making <m>\lambda \to \lambda_0</m>, we get
+            <md>
+                <mrow>g_l(x, y) = \lambda_0 \int_a^b K(x, \xi) g_l(\xi, y)\, d\xi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence if <m>y</m> have any constant value, <m>g_l(x, y)</m> satisfies the homogeneous
+            integral equation, and any linear combination of such solutions, obtained by
+            giving <m>y</m> various values, is a solution.
+        </p>
+
+        <!-- Original: unnumbered Corollary (of § 11·23), page 214; small type -->
+        <corollary xml:id="ch11-corollary-infinite-number">
+            <statement>
+                <p>
+                    The equation
+                    <md>
+                        <mrow>\phi(x) = f(x) + \lambda_0 \int_a^b K(x, \xi) \phi(\xi)\, d\xi</mrow>
+                    </md>
+                    has no solution or an infinite number. For if <m>\phi(x)</m> is a solution, so is <m>\phi(x) + \sum\limits_{y} c_y g_l(x, y)</m>,
+                    where <m>c_y</m> may be any function of <m>y</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 11·23) -->
+        <example xml:id="ch11-example-23-1">
+            <p>
+                Shew that solutions of
+                <md>
+                    <mrow>\phi(x) = \lambda \int_{-\pi}^{\pi} \cos^n (x - \xi) \phi(\xi)\, d\xi</mrow>
+                </md>
+                are <m>\phi(x) = \cos(n - 2r) x</m>, and <m>\phi(x) = \sin(n - 2r) x</m>; where <m>r</m> assumes all positive integral
+                values (zero included) not exceeding <m>\frac{1}{2}n</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 11·23) -->
+        <example xml:id="ch11-example-23-2">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\phi(x) = \lambda \int_{-\pi}^{\pi} \cos^n (x + \xi) \phi(\xi)\, d\xi</mrow>
+                </md>
+                has the same solutions as those given in example <xref ref="ch11-example-23-1" text="custom">1</xref>, and shew that the corresponding
+                values of <m>\lambda</m> give all the roots of <m>D(\lambda) = 0</m>.
+            </p>
+        </example>
+    </section>
+    <!-- page 215 (PDF 227) -->
+    <!-- Original: § 11·3 -->
+    <section xml:id="ch11-section-first-second-kinds">
+        <title>Integral equations of the first and second kinds</title>
+
+        <p>
+            Fredholm's equation is sometimes called an <em>integral equation of the second
+            kind</em>; while the equation
+            <md>
+                <mrow>f(x) = \lambda \int_a^b K(x, \xi) \phi(\xi)\, d\xi</mrow>
+            </md>
+            is called the <em>integral equation of the first kind</em>.
+        </p>
+
+        <p>
+            In the case when <m>K(x, \xi) = 0</m> if <m>\xi \gt x</m>, we may write the equations of the
+            first and second kinds in the respective forms
+            <md>
+                <mrow>f(x) \amp= \lambda \int_a^x K(x, \xi) \phi(\xi)\, d\xi,</mrow>
+                <mrow>\phi(x) \amp= f(x) + \lambda \int_a^x K(x, \xi) \phi(\xi)\, d\xi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            These are described as equations with <em>variable upper limits</em>.
+        </p>
+    </section>
+
+    <!-- Original: § 11·31 -->
+    <section xml:id="ch11-section-volterra-equation">
+        <title>Volterra's equation</title>
+
+        <p>
+            The equation of the first kind with variable upper limit is frequently
+            known as Volterra's equation. The problem of solving it has been reduced
+            by that writer to the solution of Fredholm's equation.
+        </p>
+
+        <p>
+            Assuming that <m>K(x, \xi)</m> is a continuous function of both variables when
+            <m>\xi \leqslant x</m>, we have
+            <md>
+                <mrow>f(x) = \lambda \int_a^x K(x, \xi) \phi(\xi)\, d\xi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The right-hand side has a differential coefficient (§ 4·2 example 1<!-- XREF: ch4, § 4·2, example 1 -->) if
+            <m>\dfrac{\partial K}{\partial x}</m> exists and is continuous, and so
+            <md>
+                <mrow>f'(x) = \lambda K(x, x) \phi(x) + \lambda \int_a^x \frac{\partial K}{\partial x} \phi(\xi)\, d\xi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This is an equation of Fredholm's type. If we denote its solution by
+            <m>\phi(x)</m>, we get on integrating from <m>a</m> to <m>x</m>,
+            <md>
+                <mrow>f(x) - f(a) = \lambda \int_a^x K(x, \xi) \phi(\xi)\, d\xi,</mrow>
+            </md>
+            and so the solution of the Fredholm equation gives a solution of Volterra's
+            equation if <m>f(a) = 0</m>.
+        </p>
+
+        <p>
+            The solution of the equation of the first kind with constant upper limit
+            can frequently be obtained in the form of a series<!-- Original: footnote * --><fn>See example <xref ref="ch11-example-7" text="custom">7</xref>, <xref ref="ch11-example-7" text="custom">p. 225</xref>; a solution valid under fewer restrictions is given by Bôcher.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: § 11·4 -->
+    <section xml:id="ch11-section-successive-substitutions">
+        <title>The Liouville-Neumann method of successive substitutions</title>
+
+        <p>
+            <!-- The footnote mark † is printed on "substitutions" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            A method<!-- Original: footnote † (on the heading) --><fn><pubtitle>Liouville's Journal</pubtitle>, ii. (1837), iii. (1838). K. Neumann's investigations were later (1870);
+            see his <pubtitle>Untersuchungen über das logarithmische und Newton'sche Potential</pubtitle>.</fn> of solving the equation
+            <md>
+                <mrow>\phi(x) = f(x) + \lambda \int_a^b K(x, \xi) \phi(\xi)\, d\xi,</mrow>
+            </md>
+            which is of historical importance, is due to Liouville.
+        </p>
+
+        <!-- page 216 (PDF 228) -->
+        <p>
+            It consists in continually substituting the value of <m>\phi(x)</m> given by the
+            right-hand side in the expression <m>\phi(\xi)</m> which occurs on the right-hand side.
+        </p>
+
+        <p>
+            This gives the series
+            <md>
+                <mrow>S(x) = f(x) + \lambda \int_a^b K(x, \xi) f(\xi)\, d\xi + \sum_{m=2}^{\infty} \lambda^m \int_a^b K(x, \xi_1) \int_a^b K(\xi_1, \xi_2) \amp</mrow>
+                <mrow>\ldots \int_a^b K(\xi_{m-1}, \xi_m) f(\xi_m)\, d\xi_m \ldots d\xi_1 + \ldots. \amp</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since <m>| K(x, y) |</m> and <m>| f(x) |</m> are bounded, let their upper bounds be <m>M</m>, <m>M'</m>.
+        </p>
+
+        <p>
+            Then the modulus of the general term of the series does not exceed
+            <md>
+                <mrow>| \lambda |^m M^m M' (b - a)^m.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The series for <m>S(x)</m> therefore converges uniformly when
+            <md>
+                <mrow>| \lambda | \lt M^{-1} (b - a)^{-1};</mrow>
+            </md>
+            and, by actual substitution, it satisfies the integral equation.
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            If <m>K(x, y) = 0</m> when <m>y \gt x</m>, we find by induction that the modulus of the general
+            term in the series for <m>S(x)</m> does not exceed
+            <md>
+                <mrow>| \lambda |^m M^m M' (x - a)^m/(m!) \leqslant | \lambda |^m M^m M' (b - a)^m/m!,</mrow>
+            </md>
+            and so the series converges uniformly for <em>all</em> values of <m>\lambda</m>; and we infer that in this case
+            Fredholm's solution is an integral function of <m>\lambda</m>.
+        </p>
+
+        <p>
+            It is obvious from the form of the solution that when <m>| \lambda | \lt M^{-1} (b - a)^{-1}</m>,
+            the reciprocal function <m>k(x, \xi; \lambda)</m> may be written in the form
+            <md>
+                <mrow>k(x, \xi; \lambda) = -K(x, \xi) - \sum_{m=2}^{\infty} \lambda^{m-1} \int_a^b K(x, \xi_1) \int_a^b K(\xi_1, \xi_2) \amp</mrow>
+                <mrow>\ldots \int_a^b K(\xi_{m-1}, \xi)\, d\xi_{m-1}\, d\xi_{m-2} \ldots d\xi_1, \amp</mrow>
+            </md>
+            for with this definition of <m>k(x, \xi; \lambda)</m>, we see that
+            <md>
+                <mrow>S(x) = f(x) - \lambda \int_a^b k(x, \xi; \lambda) f(\xi)\, d\xi,</mrow>
+            </md>
+            so that <m>k(x, \xi; \lambda)</m> is a reciprocal function, and by § <xref ref="ch11-section-reciprocal-functions" text="custom">11·22</xref> there is <em>only one</em>
+            reciprocal function.
+        </p>
+
+        <p>
+            Write
+            <md>
+                <mrow>K(x, \xi) = K_1(x, \xi), \quad \int_a^b K(x, \xi') K_n(\xi', \xi)\, d\xi' = K_{n+1}(x, \xi),</mrow>
+            </md>
+            and then we have
+            <md>
+                <mrow>-k(x, \xi; \lambda) = \sum_{m=0}^{\infty} \lambda^m K_{m+1}(x, \xi),</mrow>
+            </md>
+            while
+            <md>
+                <!-- As printed: the right-hand side reads K_{m+n}(ξ, ξ′). -->
+                <mrow>\int_a^b K_m(x, \xi') K_n(\xi', \xi)\, d\xi' = K_{m+n}(\xi, \xi'),</mrow>
+            </md>
+            as may be seen at once on writing each side as an <m>(m + n - 1)</m>-tuple integral.
+        </p>
+
+        <p>
+            The functions <m>K_m(x, \xi)</m> are called <em>iterated</em> functions.
+        </p>
+    </section>
+    <!-- page 217 (PDF 229) -->
+    <!-- Original: § 11·5 -->
+    <section xml:id="ch11-section-symmetric-nuclei">
+        <title>Symmetric nuclei</title>
+
+        <p>
+            Let <m>K_1(x, y) \equiv K_1(y, x)</m>; then the nucleus <m>K(x, y)</m> is said to be <em>symmetric</em>.
+        </p>
+
+        <p>
+            The iterated functions of such a nucleus are also symmetric, i.e.
+            <m>K_n(x, y) = K_n(y, x)</m> for all values of <m>n</m>; for, if <m>K_n(x, y)</m> is symmetric, then
+            <md>
+                <mrow>K_{n+1}(x, y) = \int_a^b K_1(x, \xi) K_n(\xi, y)\, d\xi \amp= \int_a^b K_1(\xi, x) K_n(y, \xi)\, d\xi</mrow>
+                <mrow>\amp= \int_a^b K_n(y, \xi) K_1(\xi, x)\, d\xi = K_{n+1}(y, x),</mrow>
+            </md>
+            and the required result follows by induction.
+        </p>
+
+        <p>
+            Also, none of the iterated functions are identically zero; for, if possible, let
+            <m>K_p(x, y) \equiv 0</m>; let <m>n</m> be chosen so that <m>2^{n-1} \lt p \leqslant 2^n</m>, and, since <m>K_p(x, y) \equiv 0</m>, it
+            follows that <m>K_{2^n}(x, y) \equiv 0</m>, from the recurrence formula.
+        </p>
+
+        <p>
+            <!-- In the four subscripts K_{2^{n-1}} below the page raises only the n and sets the "-1" level with the 2 (as if 2^n - 1), the printer's way of setting an exponent inside a subscript; the argument (2^{n-1} + 2^{n-1} = 2^n, after 2^{n-1} < p <= 2^n) requires 2^{n-1}. -->
+            But then
+            <md>
+                <mrow>0 = K_{2^n}(x, x) \amp= \int_a^b K_{2^{n-1}}(x, \xi) K_{2^{n-1}}(\xi, x)\, d\xi</mrow>
+                <mrow>\amp= \int_a^b \{K_{2^{n-1}}(x, \xi)\}^2\, d\xi,</mrow>
+            </md>
+            and so <m>K_{2^{n-1}}(x, \xi) \equiv 0</m>; carrying on this argument, we get ultimately that
+            <m>K_1(x, y) \equiv 0</m>, and the integral equation is trivial.
+        </p>
+    </section>
+
+    <!-- Original: § 11·51 -->
+    <section xml:id="ch11-section-schmidt-theorem">
+        <title>Schmidt's theorem</title>
+
+        <!-- Original: the theorem is run in after the heading "11·51. Schmidt's* theorem." (small capitals), its statement in italics. -->
+        <theorem xml:id="ch11-theorem-schmidt">
+            <statement>
+                <p>
+                    <!-- The footnote mark * is printed on "Schmidt's" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the statement. -->
+                    If the nucleus<!-- Original: footnote * (on the heading) --><fn>The proof given is due to Kneser, <pubtitle>Palermo Rendiconti</pubtitle>, xxii.</fn> is symmetric, the equation
+                    <m>D(\lambda) = 0</m> has at least one root.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            To prove this theorem, let
+            <md>
+                <mrow>U_n = \int_a^b K_n(x, x)\, dx,</mrow>
+            </md>
+            so that, when <m>| \lambda | \lt M^{-1} (b - a)^{-1}</m>, we have, by § <xref ref="ch11-section-fredholm-solution" text="custom">11·21</xref> example <xref ref="ch11-example-21-2" text="custom">2</xref> and § <xref ref="ch11-section-successive-substitutions" text="custom">11·4</xref>,
+            <md>
+                <mrow>-\frac{1}{D(\lambda)} \frac{dD(\lambda)}{d\lambda} = \sum_{n=1}^{\infty} U_n \lambda^{n-1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now since
+            <md>
+                <mrow>\int_a^b \int_a^b \{\mu K_{n+1}(x, \xi) + K_{n-1}(x, \xi)\}^2\, d\xi\, dx \geqslant 0</mrow>
+            </md>
+            for all real values of <m>\mu</m>, we have
+            <md>
+                <mrow>\mu^2 U_{2n+2} + 2\mu U_{2n} + U_{2n-2} \geqslant 0,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>U_{2n+2} U_{2n-2} \geqslant U_{2n}^2, \quad U_{2n-2} \gt 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore <m>U_2</m>, <m>U_4</m>, <m>\ldots</m> are all positive, and if <m>U_4/U_2 = \nu</m>, it follows, by induction
+            from the inequality <m>U_{2n+2} U_{2n-2} \geqslant U_{2n}^2</m>, that <m>U_{2n+2}/U_{2n} \geqslant \nu^n</m>.
+        </p>
+
+        <p>
+            Therefore when <m>| \lambda^2 | \geqslant \nu^{-1}</m>, the terms of <m>\sum\limits_{n=1}^{\infty} U_n \lambda^{n-1}</m> do not tend to zero;
+            and so, by § 5·4<!-- XREF: ch5, § 5·4 -->, the function <m>\dfrac{1}{D(\lambda)} \dfrac{dD(\lambda)}{d\lambda}</m> has a singularity inside or on the
+            <!-- page 218 (PDF 230) -->
+            circle <m>| \lambda | = \nu^{-\frac{1}{2}}</m>; but since <m>D(\lambda)</m> is an integral function, the only possible
+            singularities of <m>\dfrac{1}{D(\lambda)} \dfrac{dD(\lambda)}{d\lambda}</m> are at zeros of <m>D(\lambda)</m>; therefore <m>D(\lambda)</m> has a zero
+            inside or on the circle <m>| \lambda | = \nu^{-\frac{1}{2}}</m>.
+        </p>
+
+        <!-- Small type in the original; "Note" in small capitals -->
+        <p>
+            [Note. By § <xref ref="ch11-section-fredholm-solution" text="custom">11·21</xref>, <m>D(\lambda)</m> is either an integral function or else a mere polynomial; in
+            the latter case, it has a zero by § 6·31 example 1<!-- XREF: ch6, § 6·31, example 1 -->; the point of the theorem is that in
+            the former case <m>D(\lambda)</m> cannot be such a function as <m>e^{\lambda^2}</m>, which has no zeros.]
+        </p>
+    </section>
+
+    <!-- Original: § 11·6 -->
+    <section xml:id="ch11-section-orthogonal-functions">
+        <title>Orthogonal functions</title>
+
+        <p>
+            The real continuous functions <m>\phi_1(x)</m>, <m>\phi_2(x)</m>, <m>\ldots</m> are said to be orthogonal
+            and normal<!-- Original: footnote * --><fn>They are said to be orthogonal if the first equation only is satisfied; the systematic study
+            of such functions is due to Murphy, <pubtitle>Camb. Phil. Trans.</pubtitle>, Vols. iv. and v.</fn> for the range <m>(a, b)</m> if
+            <md>
+                <mrow>\int_a^b \phi_m(x) \phi_n(x)\, dx \begin{cases} = 0 \amp (m \neq n), \\ = 1 \amp (m = n). \end{cases}</mrow>
+            </md>
+        </p>
+
+        <p>
+            If we are given <m>n</m> real continuous linearly independent functions
+            <m>u_1(x)</m>, <m>u_2(x)</m>, <m>\ldots</m> <m>u_n(x)</m>, we can form <m>n</m> linear combinations of them which
+            are orthogonal.
+        </p>
+
+        <p>
+            For suppose we can construct <m>m - 1</m> orthogonal functions <m>\phi_1, \ldots \phi_{m-1}</m> such
+            that <m>\phi_p</m> is a linear combination of <m>u_1, u_2, \ldots u_p</m> (where <m>p = 1, 2, \ldots m - 1</m>);
+            we shall now shew how to construct the function <m>\phi_m</m> such that <m>\phi_1, \phi_2, \ldots \phi_m</m>
+            are all normal and orthogonal.
+        </p>
+
+        <p>
+            Let
+            <md>
+                <mrow>{}_1\phi_m(x) = c_{1, m} \phi_1(x) + c_{2, m} \phi_2(x) + \ldots + c_{m-1} \phi_{m-1}(x) + u_m(x),</mrow>
+            </md>
+            so that <m>{}_1\phi_m</m> is a function of <m>u_1, u_2, \ldots u_m</m>.
+        </p>
+
+        <p>
+            Then, multiplying by <m>\phi_p</m> and integrating,
+            <md>
+                <mrow>\int_a^b {}_1\phi_m(x) \phi_p(x)\, dx = c_{p, m} + \int_a^b u_m(x) \phi_p(x)\, dx \qquad (p \lt m).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>\int_a^b {}_1\phi_m(x) \phi_p(x)\, dx = 0</mrow>
+            </md>
+            if
+            <md>
+                <mrow>c_{p, m} = -\int_a^b u_m(x) \phi_p(x)\, dx;</mrow>
+            </md>
+            a function <m>{}_1\phi_m(x)</m>, orthogonal to <m>\phi_1(x)</m>, <m>\phi_2(x)</m>, <m>\ldots</m> <m>\phi_{m-1}(x)</m>, is therefore constructed.
+        </p>
+
+        <p>
+            Now choose <m>\alpha</m> so that
+            <md>
+                <mrow>\alpha^2 \int_a^b \{{}_1\phi_m(x)\}^2\, dx = 1;</mrow>
+            </md>
+            and take
+            <md>
+                <mrow>\phi_m(x) = \alpha \,.\, {}_1\phi_m(x).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>\int_a^b \phi_m(x) \phi_p(x)\, dx \begin{cases} = 0 \amp (p \lt m), \\ = 1 \amp (p = m). \end{cases}</mrow>
+            </md>
+            We can thus obtain the functions <m>\phi_1</m>, <m>\phi_2</m>, <m>\ldots</m> in order.
+        </p>
+        <!-- page 219 (PDF 231) -->
+        <p>
+            The members of a finite set of orthogonal functions are linearly independent.
+            For if
+            <md>
+                <mrow>\alpha_1 \phi_1(x) + \alpha_2 \phi_2(x) + \ldots + \alpha_n \phi_n(x) \equiv 0,</mrow>
+            </md>
+            we should get, on multiplying by <m>\phi_p(x)</m> and integrating, <m>\alpha_p = 0</m>; therefore all
+            the coefficients <m>\alpha_p</m> vanish and the relation is nugatory.
+        </p>
+
+        <!-- Small type in the original (to the end of § 11·6) -->
+        <p>
+            It is obvious that <m>\pi^{-\frac{1}{2}} \cos mx</m>, <m>\pi^{-\frac{1}{2}} \sin mx</m> form a set of normal orthogonal functions
+            for the range <m>(-\pi, \pi)</m>.
+        </p>
+
+        <!-- Original: Example 1 (of § 11·6) -->
+        <example xml:id="ch11-example-6-1">
+            <p>
+                From the functions <m>1, x, x^2, \ldots</m> construct the following set of functions
+                which are orthogonal (but not normal) for the range <m>-1, 1</m>:
+                <md>
+                    <mrow>1, \ x, \ x^2 - \tfrac{1}{3}, \ x^3 - \tfrac{3}{5}x, \ x^4 - \tfrac{6}{7}x^2 + \tfrac{3}{35}, \ \ldots.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 11·6) -->
+        <example xml:id="ch11-example-6-2">
+            <p>
+                From the functions <m>1, x, x^2, \ldots</m> construct a set of functions
+                <md>
+                    <mrow>f_0(x), \ f_1(x), \ f_2(x), \ \ldots</mrow>
+                </md>
+                which are orthogonal (but not normal) for the range <m>a, b</m>; where
+                <md>
+                    <mrow>f_n(x) = \frac{d^n}{dx^n} \{(x - a)^n (x - b)^n\}.</mrow>
+                </md>
+            </p>
+            <p>
+                [A similar investigation is given in § 15·14<!-- XREF: ch15, § 15·14 -->.]
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 11·61 -->
+    <section xml:id="ch11-section-orthogonal-homogeneous">
+        <title>The connexion of orthogonal functions with homogeneous integral equations</title>
+
+        <p>
+            Consider the homogeneous equation
+            <md>
+                <mrow>\phi(x) = \lambda_0 \int_a^b \phi(\xi) K(x, \xi)\, d\xi,</mrow>
+            </md>
+            where <m>\lambda_0</m> is a <em>real</em><!-- Original: footnote * --><fn>It will be seen immediately that the characteristic numbers of a symmetric nucleus are all
+            real.</fn> characteristic number for <m>K(x, \xi)</m>; we have already seen
+            how to construct solutions of the equation; let <m>n</m> linearly independent solutions
+            be taken and construct from them <m>n</m> orthogonal functions <m>\phi_1, \phi_2, \ldots \phi_n</m>.
+        </p>
+
+        <p>
+            Then since the functions <m>\phi_m</m> are orthogonal
+            <md>
+                <!-- As printed: no dξ inside the square bracket on the right. -->
+                <mrow>\int_a^b \left[ \sum_{m=1}^{n} \phi_m(y) \int_a^b K(x, \xi) \phi_m(\xi)\, d\xi \right]^2 dy = \sum_{m=1}^{n} \int_a^b \left[ \phi_m(y) \int_a^b K(x, \xi) \phi_m(\xi) \right]^2 dy,</mrow>
+            </md>
+            and it is easily seen that the expression on the right may be written in the
+            form
+            <md>
+                <mrow>\sum_{m=1}^{n} \left\{ \int_a^b K(x, \xi) \phi_m(\xi)\, d\xi \right\}^2</mrow>
+            </md>
+            on performing the integration with regard to <m>y</m>; and this is the same as
+            <md>
+                <mrow>\sum_{m=1}^{n} \int_a^b K(x, y) \phi_m(y)\, dy \int_a^b K(x, \xi) \phi_m(\xi)\, d\xi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore if we write <m>K</m> for <m>K(x, y)</m> and <m>\Lambda</m> for
+            <md>
+                <mrow>\sum_{m=1}^{n} \phi_m(y) \int_a^b K(x, \xi) \phi_m(\xi)\, d\xi,</mrow>
+            </md>
+            <!-- page 220 (PDF 232) -->
+            we have
+            <md>
+                <mrow>\int_a^b \Lambda^2\, dy = \int_a^b K \Lambda\, dy,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\int_a^b \Lambda^2\, dy = \int_a^b K^2\, dy - \int_a^b (K - \Lambda)^2\, dy.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>\int_a^b \left\{ \sum_{m=1}^{n} \lambda_0 \phi_m(y) \phi_m(x) \right\}^2 dy \leqslant \int_a^b \{K(x, y)\}^2\, dy,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\lambda_0 \sum_{m=1}^{n} \{\phi_m(x)\}^2 \leqslant \int_a^b \{K(x, y)\}^2\, dy.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Integrating, we get
+            <md>
+                <mrow>n \leqslant \lambda_0^{-1} \int_a^b \int_a^b \{K(x, y)\}^2\, dy\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This formula gives an upper limit to the number, <m>n</m>, of orthogonal functions
+            corresponding to any characteristic number <m>\lambda_0</m>.
+        </p>
+
+        <p>
+            These <m>n</m> orthogonal functions are called <em>characteristic functions</em> (or <em>autofunctions</em>) corresponding to <m>\lambda_0</m>.
+        </p>
+
+        <p>
+            Now let <m>\phi^{(0)}(x)</m>, <m>\phi^{(1)}(x)</m> be characteristic functions corresponding to
+            <em>different</em> characteristic numbers <m>\lambda_0</m>, <m>\lambda_1</m>.
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>\phi^{(0)}(x) \phi^{(1)}(x) = \lambda_0 \int_a^b K(x, \xi) \phi^{(0)}(x) \phi^{(1)}(\xi)\, d\xi,</mrow>
+            </md>
+            and so
+            <md>
+                <!-- The upper index of the second φ on the left is worn: it reads as (1), but its foot could be taken for a 2. -->
+                <mrow xml:id="ch11-eq-1">\int_a^b \phi^{(0)}(x) \phi^{(1)}(x)\, dx = \lambda_0 \int_a^b \int_a^b K(x, \xi) \phi^{(0)}(x) \phi^{(1)}(\xi)\, d\xi\, dx \tag{1}</mrow>
+            </md>,
+            and similarly
+            <md>
+                <mrow>\int_a^b \phi^{(0)}(x) \phi^{(1)}(x)\, dx \amp= \lambda_1 \int_a^b \int_a^b K(x, \xi) \phi^{(0)}(\xi) \phi^{(1)}(x)\, d\xi\, dx</mrow>
+                <mrow xml:id="ch11-eq-2">\amp= \lambda_1 \int_a^b \int_a^b K(\xi, x) \phi^{(0)}(x) \phi^{(1)}(\xi)\, dx\, d\xi \tag{2}</mrow>
+            </md>,
+            on interchanging <m>x</m> and <m>\xi</m>.
+        </p>
+
+        <p>
+            We infer from <xref ref="ch11-eq-1" text="custom">(1)</xref> and <xref ref="ch11-eq-2" text="custom">(2)</xref> that if <m>\lambda_1 \neq \lambda_0</m> <em>and if</em> <m>K(x, \xi) = K(\xi, x)</m>,
+            <md>
+                <mrow>\int_a^b \phi^{(0)}(x) \phi^{(1)}(x)\, dx = 0,</mrow>
+            </md>
+            and so the functions <m>\phi^{(0)}(x)</m>, <m>\phi^{(1)}(x)</m> are <em>mutually</em> orthogonal.
+        </p>
+
+        <p>
+            If therefore the <em>nucleus be symmetric</em> and if corresponding to each
+            characteristic number we construct the complete system of orthogonal
+            functions, <em>all</em> the functions so obtained will be orthogonal.
+        </p>
+
+        <p>
+            Further, if the nucleus be symmetric <em>all the characteristic numbers are
+            real</em>; for if <m>\lambda_0</m>, <m>\lambda_1</m> be conjugate complex roots and if<!-- Original: footnote * --><fn><m>v(x)</m> and <m>w(x)</m> being real.</fn> <m>u_0(x) = v(x) + iw(x)</m> be
+            <!-- page 221 (PDF 233) -->
+            a solution for the characteristic number <m>\lambda_0</m>, then <m>u_1(x) = v(x) - iw(x)</m> is
+            a solution for the characteristic number <m>\lambda_1</m>; replacing <m>\phi^{(0)}(x)</m>, <m>\phi^{(1)}(x)</m> in the
+            equation
+            <md>
+                <mrow>\int_a^b \phi^{(0)}(x) \phi^{(1)}(x)\, dx = 0</mrow>
+            </md>
+            by <m>v(x) + iw(x)</m>, <m>v(x) - iw(x)</m>, (which is obviously permissible), we get
+            <md>
+                <mrow>\int_a^b [\{v(x)\}^2 + \{w(x)\}^2]\, dx = 0,</mrow>
+            </md>
+            which implies <m>v(x) \equiv w(x) \equiv 0</m>, so that the integral equation has no solution
+            except zero corresponding to the characteristic numbers <m>\lambda_0</m>, <m>\lambda_1</m>; this is
+            contrary to § <xref ref="ch11-section-homogeneous" text="custom">11·23</xref>; hence, if the nucleus be symmetric, the characteristic
+            numbers are real.
+        </p>
+    </section>
+
+    <!-- Original: § 11·7 -->
+    <section xml:id="ch11-section-development-symmetric">
+        <title>The development of a symmetric nucleus</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "development" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            Let<!-- Original: footnote * (on the heading) --><fn>This investigation is due to Schmidt, the result to Hilbert.</fn> <m>\phi_1(x)</m>, <m>\phi_2(x)</m>, <m>\phi_3(x)</m>, <m>\ldots</m> be a complete set of orthogonal functions
+            satisfying the homogeneous integral equation with symmetric nucleus
+            <md>
+                <mrow>\phi(x) = \lambda \int_a^b K(x, \xi) \phi(\xi)\, d\xi,</mrow>
+            </md>
+            the corresponding characteristic numbers being<!-- Original: footnote † --><fn>These numbers are not all different if there is more than one orthogonal function to each
+            characteristic number.</fn> <m>\lambda_1, \lambda_2, \lambda_3, \ldots</m>.
+        </p>
+
+        <p>
+            Now <em>suppose</em><!-- Original: footnote ‡ --><fn>The supposition is, of course, a matter for verification with any particular equation.</fn> that the series <m>\sum\limits_{n=1}^{\infty} \dfrac{\phi_n(x) \phi_n(y)}{\lambda_n}</m> is uniformly convergent
+            when <m>a \leqslant x \leqslant b</m>, <m>a \leqslant y \leqslant b</m>. <em>Then it will be shewn that</em>
+            <md>
+                <mrow>K(x, y) = \sum_{n=1}^{\infty} \frac{\phi_n(x) \phi_n(y)}{\lambda_n}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            For consider the symmetric nucleus
+            <md>
+                <mrow>H(x, y) = K(x, y) - \sum_{n=1}^{\infty} \frac{\phi_n(x) \phi_n(y)}{\lambda_n}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If this nucleus is not identically zero, it will possess (§ <xref ref="ch11-section-schmidt-theorem" text="custom">11·51</xref>) at least one
+            characteristic number <m>\mu</m>.
+        </p>
+
+        <p>
+            Let <m>\psi(x)</m> be any solution of the equation
+            <md>
+                <mrow>\psi(x) = \mu \int_a^b H(x, \xi) \psi(\xi)\, d\xi,</mrow>
+            </md>
+            which does not vanish identically.
+        </p>
+
+        <p>
+            Multiply by <m>\phi_n(x)</m> and integrate and we get
+            <md>
+                <!-- The ∞ over the sum prints thin, like an x; read as ∞. -->
+                <mrow>\int_a^b \psi(x) \phi_n(x)\, dx = \mu \int_a^b \int_a^b \left\{ K(x, \xi) - \sum_{n=1}^{\infty} \frac{\phi_n(x) \phi_n(\xi)}{\lambda_n} \right\} \psi(\xi) \phi_n(x)\, dx\, d\xi;</mrow>
+            </md>
+            <!-- page 222 (PDF 234) -->
+            since the series converges uniformly, we may integrate term by term and get
+            <md>
+                <mrow>\int_a^b \psi(x) \phi_n(x)\, dx \amp= \frac{\mu}{\lambda_n} \int_a^b \psi(\xi) \phi_n(\xi)\, d\xi - \frac{\mu}{\lambda_n} \int_a^b \phi_n(\xi) \psi(\xi)\, d\xi</mrow>
+                <mrow>\amp= 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore <m>\psi(x)</m> is orthogonal to <m>\phi_1(x)</m>, <m>\phi_2(x)</m>, <m>\ldots</m>; and so taking the
+            equation
+            <md>
+                <mrow>\psi(x) = \mu \int_a^b \left\{ K(x, \xi) - \sum_{n=1}^{\infty} \frac{\phi_n(x) \phi_n(\xi)}{\lambda_n} \right\} \psi(\xi)\, d\xi,</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\psi(x) = \mu \int_a^b K(x, \xi) \psi(\xi)\, d\xi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore <m>\mu</m> is a characteristic number of <m>K(x, y)</m>, and so <m>\psi(x)</m> must be
+            a linear combination of the (finite number of) functions <m>\phi_n(x)</m> corresponding
+            to this number; let
+            <md>
+                <mrow>\psi(x) = \sum_{m} a_m \phi_m(x).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Multiply by <m>\phi_m(x)</m> and integrate; then since <m>\psi(x)</m> is orthogonal to all the
+            functions <m>\phi_n(x)</m>, we see that <m>a_m = 0</m>, so, contrary to hypothesis, <m>\psi(x) \equiv 0</m>.
+        </p>
+
+        <p>
+            The contradiction implies that the nucleus <m>H(x, y)</m> must be identically
+            zero; that is to say, <m>K(x, y)</m> can be expanded in the given series, if it
+            is uniformly convergent.
+        </p>
+
+        <!-- Small type in the original -->
+        <!-- Original: unnumbered Example (of § 11·7) -->
+        <example xml:id="ch11-example-7-1">
+            <p>
+                Shew that, if <m>\lambda_0</m> be a characteristic number, the equation
+                <md>
+                    <mrow>\phi(x) = f(x) + \lambda_0 \int_a^b K(x, \xi) \phi(\xi)\, d\xi</mrow>
+                </md>
+                certainly has no solution unless <m>f(x)</m> is orthogonal to all the characteristic functions
+                corresponding to <m>\lambda_0</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 11·71 -->
+    <section xml:id="ch11-section-solution-series">
+        <title>The solution of Fredholm's equation by a series</title>
+
+        <p>
+            Retaining the notation of § <xref ref="ch11-section-development-symmetric" text="custom">11·7</xref>, consider the integral equation
+            <md>
+                <mrow>\Phi(x) = f(x) + \lambda \int_a^b K(x, \xi) \Phi(\xi)\, d\xi,</mrow>
+            </md>
+            where <m>K(x, \xi)</m> is symmetric.
+        </p>
+
+        <p>
+            If we <em>assume</em> that <m>\Phi(\xi)</m> can be expanded into a uniformly convergent
+            series <m>\sum\limits_{n=1}^{\infty} a_n \phi_n(\xi)</m>, we have
+            <md>
+                <mrow>\sum_{n=1}^{\infty} a_n \phi_n(x) = f(x) + \sum_{n=1}^{\infty} \frac{\lambda}{\lambda_n} a_n \phi_n(x),</mrow>
+            </md>
+            so that <m>f(x)</m> can be expanded in the series
+            <md>
+                <!-- Here and in the next paragraph the ∞ over the sums prints thin, like an x; read as ∞. -->
+                <mrow>\sum_{n=1}^{\infty} a_n \frac{\lambda_n - \lambda}{\lambda_n} \phi_n(x).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence <em>if the function</em> <m>f(x)</m> <em>can be expanded into the convergent series</em>
+            <m>\sum\limits_{n=1}^{\infty} b_n \phi_n(x)</m>, <em>then the series</em> <m>\sum\limits_{n=1}^{\infty} \dfrac{b_n \lambda_n}{\lambda_n - \lambda} \phi_n(x)</m>, <em>if it converges uniformly in
+            the range</em> <m>(a, b)</m>, <em>is the solution of Fredholm's equation</em>.
+        </p>
+        <!-- page 223 (PDF 235) -->
+        <p>
+            To determine the coefficients <m>b_n</m> we observe that <m>\sum\limits_{n=1}^{\infty} b_n \phi_n(x)</m> converges uniformly
+            by § 3·35<!-- XREF: ch3, § 3·35 --><!-- Original: footnote * --><fn>Since the numbers <m>\lambda_n</m> are all real we may arrange them in two sets, one negative the
+            other positive, the members in each set being in order of magnitude; then, when <m>| \lambda_n | \gt \lambda</m>, it is
+            evident that <m>\lambda_n/(\lambda_n - \lambda)</m> is a monotonic sequence in the case of either set.</fn>; then, multiplying by <m>\phi_n(x)</m> and integrating, we get
+            <md>
+                <mrow>b_n = \int_a^b \phi_n(x) f(x)\, dx.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 11·8 -->
+    <!-- Small type in the original (the whole of §§ 11·8 and 11·81) -->
+    <section xml:id="ch11-section-abel-equation">
+        <title>Solution of Abel's integral equation</title>
+
+        <p>
+            This equation is of the form
+            <md>
+                <mrow>f(x) = \int_a^x \frac{u(\xi)}{(x - \xi)^\mu}\, d\xi \qquad (0 \lt \mu \lt 1, \quad a \leqslant x \leqslant b),</mrow>
+            </md>
+            where <m>f'(x)</m> is continuous and <m>f(a) = 0</m>; we proceed to find a continuous solution <m>u(x)</m>.
+        </p>
+
+        <p>
+            Let <m>\phi(x) = \int_a^x u(\xi)\, d\xi</m>, and take the formula<!-- Original: footnote † --><fn>This follows from § 6·24 example 1<!-- XREF: ch6, § 6·24, example 1 -->, by writing <m>(z - x)/(x - \xi)</m> in place of <m>x</m>.</fn>
+            <md>
+                <mrow>\frac{\pi}{\sin(\mu\pi)} = \int_\xi^z \frac{dx}{(z - x)^{1-\mu} (x - \xi)^\mu},</mrow>
+            </md>
+            multiply by <m>u(\xi)</m> and integrate, and we get, on using Dirichlet's formula (§ 4·51 corollary<!-- XREF: ch4, § 4·51, corollary -->),
+            <md>
+                <mrow>\frac{\pi}{\sin(\mu\pi)} \{\phi(z) - \phi(a)\} \amp= \int_a^z d\xi \int_\xi^z \frac{u(\xi)\, dx}{(z - x)^{1-\mu} (x - \xi)^\mu}</mrow>
+                <mrow>\amp= \int_a^z dx \int_a^x \frac{u(\xi)\, d\xi}{(z - x)^{1-\mu} (x - \xi)^\mu}</mrow>
+                <mrow>\amp= \int_a^z \frac{f(x)\, dx}{(z - x)^{1-\mu}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since the original expression has a continuous derivate, so has the final one; therefore the
+            continuous solution, <em>if it exist</em>, can be none other than
+            <md>
+                <mrow>u(z) = \frac{\sin(\mu\pi)}{\pi} \frac{d}{dz} \int_a^z \frac{f(x)\, dx}{(z - x)^{1-\mu}};</mrow>
+            </md>
+            and it can be verified by substitution<!-- Original: footnote ‡ --><fn>For the details we refer to Bôcher's tract.</fn> that this function actually <em>is</em> a solution.
+        </p>
+    </section>
+
+    <!-- Original: § 11·81 -->
+    <section xml:id="ch11-section-schlomilch-equation">
+        <title>Schlömilch's integral equation</title>
+
+        <!-- Original: unnumbered statement in italics, run in at the start of § 11·81 -->
+        <theorem xml:id="ch11-theorem-schlomilch">
+            <statement>
+                <p>
+                    <!-- The footnote mark § is printed on "Schlömilch's" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the statement. -->
+                    Let <m>f(x)</m> have<!-- Original: footnote § (on the heading) --><fn><pubtitle>Zeitschrift für Math.</pubtitle> ii. (1857). The reader will easily see that this is reducible to a case
+                    of Volterra's equation with a discontinuous nucleus.</fn> a continuous differential coefficient when <m>-\pi \leqslant x \leqslant \pi</m>. Then the equation
+                    <md>
+                        <mrow>f(x) = \frac{2}{\pi} \int_0^{\frac{1}{2}\pi} \phi(x \sin\theta)\, d\theta</mrow>
+                    </md>
+                    has one solution with a continuous differential coefficient when <m>-\pi \leqslant x \leqslant \pi</m>, namely
+                    <md>
+                        <mrow>\phi(x) = f(0) + x \int_0^{\frac{1}{2}\pi} f'(x \sin\theta)\, d\theta.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            From § 4·2<!-- XREF: ch4, § 4·2 --> it follows that
+            <md>
+                <mrow>f'(x) = \frac{2}{\pi} \int_0^{\frac{1}{2}\pi} \sin\theta \phi'(x \sin\theta)\, d\theta</mrow>
+            </md>
+            (so that we have <m>\phi(0) = f(0)</m>, <m>\phi'(0) = \frac{1}{2}\pi f'(0)</m>).
+        </p>
+        <!-- page 224 (PDF 236) -->
+        <p>
+            Write <m>x \sin\psi</m> for <m>x</m>, and we have on multiplying by <m>x</m> and integrating
+            <md>
+                <mrow>x \int_0^{\frac{1}{2}\pi} f'(x \sin\psi)\, d\psi = \frac{2x}{\pi} \int_0^{\frac{1}{2}\pi} \left\{ \int_0^{\frac{1}{2}\pi} \sin\theta \phi'(x \sin\theta \sin\psi)\, d\theta \right\} d\psi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Change the order of integration in the repeated integral (§ 4·3<!-- XREF: ch4, § 4·3 -->) and take a new variable <m>\chi</m>
+            in place of <m>\psi</m>, defined by the equation <m>\sin\chi = \sin\theta \sin\psi</m>.
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>x \int_0^{\frac{1}{2}\pi} f'(x \sin\psi)\, d\psi = \frac{2x}{\pi} \int_0^{\frac{1}{2}\pi} \left\{ \int_0^{\theta} \frac{\phi'(x \sin\chi) \cos\chi\, d\chi}{\cos\psi} \right\} d\theta.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Changing the order of integration again (§ 4·51<!-- XREF: ch4, § 4·51 -->),
+            <md>
+                <mrow>x \int_0^{\frac{1}{2}\pi} f'(x \sin\psi)\, d\psi = \frac{2x}{\pi} \int_0^{\frac{1}{2}\pi} \left\{ \int_\chi^{\frac{1}{2}\pi} \frac{\phi'(x \sin\chi) \cos\chi \sin\theta}{\sqrt{\sin^2\theta - \sin^2\chi}}\, d\theta \right\} d\chi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But
+            <md>
+                <mrow>\int_\chi^{\frac{1}{2}\pi} \frac{\sin\theta\, d\theta}{\sqrt{\cos^2\chi - \cos^2\theta}} = \left[ -\arcsin\left(\frac{\cos\theta}{\cos\chi}\right) \right]_\chi^{\frac{1}{2}\pi} = \tfrac{1}{2}\pi,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>x \int_0^{\frac{1}{2}\pi} f'(x \sin\psi)\, d\psi \amp= x \int_0^{\frac{1}{2}\pi} \phi'(x \sin\chi) \cos\chi\, d\chi</mrow>
+                <mrow>\amp= \phi(x) - \phi(0).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since <m>\phi(0) = f(0)</m>, we must have
+            <md>
+                <mrow>\phi(x) = f(0) + x \int_0^{\frac{1}{2}\pi} f'(x \sin\psi)\, d\psi;</mrow>
+            </md>
+            and it can be verified by substitution that this function actually is a solution.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered "References.", page 224 (PDF 236) -->
+    <!-- Small capitals in the authors' names and in the roman numerals are set in ordinary case. -->
+    <references xml:id="ch11-references">
+        <title>References</title>
+
+        <biblio type="raw" xml:id="ch11-biblio-bateman">H. Bateman, <pubtitle>Report to the British Association</pubtitle>, 1910.<!-- Original: footnote * on "Association"; PreTeXt allows no fn in a biblio, so the footnote's text is the entry's note. --><note><p>The reader will find a more complete bibliography in this Report than it is possible to give
+        here.</p></note></biblio>
+        <biblio type="raw" xml:id="ch11-biblio-bocher">M. Bôcher, <pubtitle>Introduction to Integral Equations</pubtitle> (Cambridge Math. Tracts, No. 10).</biblio>
+        <biblio type="raw" xml:id="ch11-biblio-heywood-frechet">H. B. Heywood et M. Fréchet, <pubtitle>L'Équation de Fredholm</pubtitle>.</biblio>
+        <biblio type="raw" xml:id="ch11-biblio-volterra">V. Volterra, <pubtitle>Leçons sur les équations intégrales et les équations intégro-différentielles</pubtitle> (Borel Tracts).</biblio>
+        <biblio type="raw" xml:id="ch11-biblio-lalesco">T. Lalesco, <pubtitle>Introduction à la théorie des équations intégrales</pubtitle>.</biblio>
+        <biblio type="raw" xml:id="ch11-biblio-fredholm">I. Fredholm, <pubtitle>Acta Mathematica</pubtitle>, xxvii. pp. 365<ndash/>390.</biblio>
+        <biblio type="raw" xml:id="ch11-biblio-hilbert">D. Hilbert, <pubtitle>Grundzüge einer allgemeinen Theorie der linearen Integralgleichungen</pubtitle> (Leipzig, 1912).</biblio>
+        <biblio type="raw" xml:id="ch11-biblio-schmidt">E. Schmidt, <pubtitle>Math. Annalen</pubtitle>, lxiii. pp. 433<ndash/>476.</biblio>
+    </references>
+
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 224 (PDF 236) -->
+    <exercises xml:id="ch11-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch11-example-1">
+            <statement>
+                <p>
+                    Shew that if the time of descent of a particle down a smooth curve to its lowest
+                    point is independent of the starting point (the particle starting from rest) the curve is a
+                    cycloid.
+                </p>
+                <p>
+                    (Abel.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 225 (PDF 237) -->
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch11-example-2">
+            <statement>
+                <p>
+                    Shew that, if <m>f(x)</m> is continuous, the solution of
+                    <md>
+                        <mrow>\phi(x) = f(x) + \lambda \int_0^{\infty} \cos(2xs) \phi(s)\, ds</mrow>
+                    </md>
+                    is
+                    <md>
+                        <mrow>\phi(x) = \frac{f(x) + \lambda \displaystyle\int_0^{\infty} f(s) \cos(2xs)\, ds}{1 - \frac{1}{4}\lambda^2\pi},</mrow>
+                    </md>
+                    assuming the legitimacy of a certain change of order of integration.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch11-example-3">
+            <statement>
+                <p>
+                    Shew that the Weber-Hermite functions
+                    <md>
+                        <mrow>D_n(x) = (-)^n e^{\frac{1}{4}x^2} \frac{d^n}{dx^n} (e^{-\frac{1}{2}x^2})</mrow>
+                    </md>
+                    satisfy
+                    <md>
+                        <mrow>\phi(x) = \lambda \int_{-\infty}^{\infty} e^{\frac{1}{2}isx} \phi(s)\, ds</mrow>
+                    </md>
+                    for the characteristic values of <m>\lambda</m>.
+                </p>
+                <p>
+                    (A. Milne.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch11-example-4">
+            <statement>
+                <p>
+                    Shew that periodic solutions (with period <m>2\pi</m>) of the differential equation
+                    <md>
+                        <mrow>\frac{d^2\phi(x)}{dx^2} + (a^2 + k^2 \cos^2 x) \phi(x) = 0</mrow>
+                    </md>
+                    satisfy the integral equation
+                    <md>
+                        <mrow>\phi(x) = \lambda \int_0^{2\pi} e^{k \cos x \cos s} \phi(s)\, ds.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Whittaker; see § 19·21<!-- XREF: ch19, § 19·21 -->.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 5 -->
+        <exercise xml:id="ch11-example-5">
+            <statement>
+                <p>
+                    Shew that the characteristic functions of the equation
+                    <md>
+                        <mrow>\phi(x) = \lambda \int_{-\pi}^{\pi} \left\{ \frac{1}{4}\pi^{-1} (x - y)^2 - \frac{1}{2} | x - y | \right\} \phi(y)\, dy</mrow>
+                    </md>
+                    are
+                    <md>
+                        <mrow>\phi(x) = \cos mx, \quad \sin mx,</mrow>
+                    </md>
+                    where <m>\lambda = m^{-2}</m> and <m>m</m> is any integer.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 6 -->
+        <exercise xml:id="ch11-example-6">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\phi(x) = \int_0^x \xi^{x - \xi} \phi(\xi)\, d\xi</mrow>
+                    </md>
+                    has the discontinuous solution
+                    <md>
+                        <mrow>\phi(x) = kx^{x-1}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Bôcher.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 7 -->
+        <exercise xml:id="ch11-example-7">
+            <statement>
+                <p>
+                    Shew that a solution of the integral equation with a symmetric nucleus
+                    <md>
+                        <mrow>f(x) = \int_a^b K(x, \xi) \phi(\xi)\, d\xi</mrow>
+                    </md>
+                    is
+                    <md>
+                        <mrow>\phi(x) = \sum_{n=1}^{\infty} a_n \lambda_n \phi_n(x),</mrow>
+                    </md>
+                    provided that this series converges uniformly, where <m>\lambda_n</m>, <m>\phi_n(x)</m> are the characteristic
+                    numbers and functions of <m>K(x, \xi)</m> and <m>\sum\limits_{n=1}^{\infty} a_n \phi_n(x)</m> is the expansion of <m>f(x)</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 8 -->
+        <exercise xml:id="ch11-example-8">
+            <statement>
+                <p>
+                    Shew that, if <m>| h | \lt 1</m>, the characteristic functions of the equation
+                    <md>
+                        <mrow>\phi(x) = \frac{\lambda}{2\pi} \int_0^{2\pi} \frac{1 - h^2}{1 - 2h \cos(\xi - x) + h^2} \phi(\xi)\, d\xi</mrow>
+                    </md>
+                    are <m>1</m>, <m>\cos mx</m>, <m>\sin mx</m>, the corresponding characteristic numbers being <m>1</m>, <m>h^m</m>, <m>h^m</m>, where
+                    <m>m</m> takes all positive integral values.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
