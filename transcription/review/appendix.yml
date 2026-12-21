@@ -1,0 +1,81 @@
+entry: appendix
+decisions:
+  - pdf_page: 541
+    where: "§ A·1, “To take two instances”, § 2·7"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Text matches the scan. ch2 is still a stub with no section ids, so an xref cannot be made; the XREF comment is the book's standing practice (also in additions-and-corrections)."
+  - pdf_page: 542
+    where: "§ A·12, Chapter i item, § 1·5"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "ch1 is transcribed and § 1·5 has xml:id ch1-section-argand-diagram; the XREF comment is replaced by <xref ref=\"ch1-section-argand-diagram\" text=\"custom\">§ 1·5</xref>. Printed text unchanged."
+  - pdf_page: 542
+    where: "§ A·12, references to §§ 2·61, 2·31–2·61 (twice), 3·34, 3·5–3·73, 3·341–3·4, 4·13, 2·7–2·82"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Text matches the scan. ch2, ch3, ch4 are stubs without section ids; XREF comments are kept until those chapters exist."
+  - pdf_page: 543
+    where: "§§ A·2, A·21, references to §§ 2·36, 3·34, 3·32, 3·2, 2·53"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Text matches the scan; target chapters (ch2, ch3) are stubs with no ids, so the XREF comments stay."
+  - pdf_page: 545
+    where: "§ A·22, Tannery note, square brackets"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "The page does show “[NOTE. … section.]”. The transcriber left the brackets out on purpose and said so in a comment: the opening bracket comes before the small-capital heading “NOTE.”, which the note element now supplies, so the brackets go with that heading. The bracketed asides in § A·33 and § A·51 are different: they sit inside running text, and those brackets are kept."
+  - pdf_page: 545
+    where: "§§ A·3, A·31, references to §§ 3·63, 3·2"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Text matches the scan; ch3 is a stub, so the XREF comments stay."
+  - pdf_page: 546
+    where: "§§ A·32, A·4, references to § 4·13 example 3 and § 2·36"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Text matches the scan; ch2 and ch4 are stubs, so the XREF comments stay."
+  - pdf_page: 547
+    where: "§ A·42, §§ 20·3, 22·732 note"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Text matches the scan; ch20 and ch22 are stubs, so the XREF comments stay."
+  - pdf_page: 549
+    where: "§ A·51, § 3·63"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Text matches the scan; ch3 is a stub, so the XREF comment stays."
+  - pdf_page: 550
+    where: "§ A·52 § 3·63; § A·521 footnote † “p. 9”"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Text matches the scan. ch3 is a stub. “p. 9” is a page reference and the book has no page anchors; the comment already names its target (ch1 § 1·5), and turning it into an xref is left for a book-wide decision on page references."
+  - pdf_page: 550
+    where: "§ A·521, final “(cf. § 1·5)”"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The XREF comment is replaced by <xref ref=\"ch1-section-argand-diagram\" text=\"custom\">§ 1·5</xref>; printed text unchanged."
+  - pdf_page: 551
+    where: "§ A·6, § 5·7"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Text matches the scan; ch5 is a stub, so the XREF comment stays."
+  - pdf_page: 552
+    where: "§ A·7, “p. 61” and “p. 64”"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Text matches the scan; these are page references into ch4, which is a stub, so the XREF comments stay."
+summary: "Neither reviewer found an error in the text or the mathematics. The two references to § 1·5, the only target already transcribed, are now live xrefs to ch1-section-argand-diagram. The other cross-references stay as XREF comments because their chapters are stubs, and the brackets around the Tannery note stay out, as the transcriber's comment explains."

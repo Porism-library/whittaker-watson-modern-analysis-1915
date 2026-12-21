@@ -124,7 +124,7 @@
             <!-- The original sets these as indented lines with no marks. -->
             <ul marker="">
                 <li><xref ref="ch1" text="custom">Chapter i</xref> (omitting<!-- Original: footnote † --><fn xml:id="appendix-fn-argument">The properties of the argument of a complex number are not required in the text before
-                <xref ref="ch5" text="custom">Chapter v</xref>.</fn> all of § 1·5<!-- XREF: ch1, § 1·5 (The Argand diagram) --> except the first two paragraphs).</li>
+                <xref ref="ch5" text="custom">Chapter v</xref>.</fn> all of <xref ref="ch1-section-argand-diagram" text="custom">§ 1·5</xref> except the first two paragraphs).</li>
                 <li><xref ref="ch2" text="custom">Chapter ii</xref> to the end of § 2·61<!-- XREF: ch2, § 2·61 --> (omitting the examples in §§ 2·31<ndash/>2·61<!-- XREF: ch2, §§ 2·31-2·61 -->).</li>
                 <li><xref ref="ch3" text="custom">Chapter iii</xref> to the end of § 3·34<!-- XREF: ch3, § 3·34 --> and §§ 3·5<ndash/>3·73<!-- XREF: ch3, §§ 3·5-3·73 -->.</li>
                 <li>The Appendix, §§ <xref ref="appendix-section-exponential-function" text="custom">A·2</xref><ndash/><xref ref="appendix-section-logarithms-complex" text="custom">A·6</xref> (omitting §§ <xref ref="appendix-section-differentiation-logarithm" text="custom">A·32</xref>, <xref ref="appendix-section-expansion-logarithm" text="custom">A·33</xref>).</li>
@@ -913,7 +913,7 @@
                 <mrow>z = | z | \,.\, (\cos \theta + i \sin \theta),</mrow>
             </md>
             we must have <m>\theta = \phi + 2n\pi</m>, and <m>\theta</m> is called <em>a value of the argument</em> of <m>z</m>, and is written
-            <m>\arg z</m> (cf. § 1·5<!-- XREF: ch1, § 1·5 (The Argand diagram) -->).
+            <m>\arg z</m> (cf. <xref ref="ch1-section-argand-diagram" text="custom">§ 1·5</xref>).
         </p>
     </section>
 
