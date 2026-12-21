@@ -2,7 +2,3151 @@
 <!-- Original: XV. Legendre functions -->
 <chapter xml:id="ch15" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Legendre functions</title>
-    <p>
-        Not yet transcribed (printed pages 296-330).
-    </p>
+    <!-- page 296 (PDF 308) -->
+    <!-- The book's sections 15·1, 15·11, 15·12, ... are all sections here, numbered by PreTeXt in sequence; every reference to them is an xref carrying the printed label. -->
+
+    <!-- Original: § 15·1 -->
+    <section xml:id="ch15-section-legendre-polynomials">
+        <title>Definition of Legendre polynomials</title>
+
+        <p>
+            Consider the expression <m>(1 - 2zh + h^2)^{-\frac{1}{2}}</m>; when <m>|2zh - h^2| \lt 1</m>, it can be
+            expanded in a series of ascending powers of <m>2zh - h^2</m>. If, in addition,
+            <m>|2zh| + |h|^2 \lt 1</m>, these powers can be multiplied out and the resulting series
+            rearranged in any manner (§ 2·52<!-- XREF: ch2, § 2·52 -->) since the expansion of <m>[1 - \{|2zh| + |h|^2\}]^{-\frac{1}{2}}</m>
+            in powers of <m>|2zh| + |h|^2</m> then converges absolutely. In particular, if we
+            rearrange in powers of <m>h</m>, we get
+            <md>
+                <mrow>(1 - 2zh + h^2)^{-\frac{1}{2}} = P_0(z) + hP_1(z) + h^2 P_2(z) + h^3 P_3(z) + \ldots,</mrow>
+            </md>
+            where
+            <md>
+                <mrow>P_0(z) = 1,\quad P_1(z) = z,\quad P_2(z) = \frac{1}{2}(3z^2 - 1),\quad P_3(z) = \frac{1}{2}(5z^3 - 3z),</mrow>
+                <mrow>P_4(z) = \frac{1}{8}(35z^4 - 30z^2 + 3),\quad P_5(z) = \frac{1}{8}(63z^5 - 70z^3 + 15z),</mrow>
+            </md>
+            and generally
+            <!-- A speck above the P on the page is not a mark of the text. -->
+            <md>
+                <mrow>P_n(z) \amp = \frac{(2n)!}{2^n \,.\, (n!)^2} \left\{z^n - \frac{n(n-1)}{2(2n-1)} z^{n-2} + \frac{n(n-1)(n-2)(n-3)}{2 \,.\, 4 \,.\, (2n-1)(2n-3)} z^{n-4} - \ldots\right\}</mrow>
+                <mrow>\amp = \sum_{r=0}^{m} (-)^r \frac{(2n - 2r)!}{2^n \,.\, r!\,(n-r)!\,(n-2r)!} z^{n-2r},</mrow>
+            </md>
+            where <m>m = \frac{1}{2} n</m> or <m>\frac{1}{2}(n - 1)</m>, whichever is an integer.
+        </p>
+
+        <!-- Small type in the original -->
+        <!-- a / alpha on PDF 308: "If a, b and delta" and "|z| \leqslant a" zoomed at 600 dpi (p308a): closed bowl with stem, Latin a; the relation signs are the slanted \leqslant. -->
+        <p>
+            If <m>a</m>, <m>b</m> and <m>\delta</m> be positive constants, <m>b</m> being so small that <m>2ab + b^2 \leqslant 1 - \delta</m>, the expansion
+            of <m>(1 - 2zh + h^2)^{-\frac{1}{2}}</m> converges uniformly with respect to <m>z</m> and <m>h</m> when <m>|z| \leqslant a</m>, <m>|h| \leqslant b</m>.
+        </p>
+
+        <p>
+            The expressions <m>P_0(z)</m>, <m>P_1(z)</m>, <m>\ldots</m>, which are clearly all polynomials in <m>z</m>,
+            are known as <em>Legendre polynomials</em><!-- Original: footnote * --><fn>Other names are <em>Legendre coefficients</em> and <em>Zonal Harmonics</em>. They were introduced into
+            analysis in 1784 by Legendre, <pubtitle>Mémoires par divers savans</pubtitle>, x. (1785).</fn>, <m>P_n(z)</m> being called the <em>Legendre
+            polynomial of degree <m>n</m></em>.
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            It will appear later (§ <xref ref="ch15-section-legendre-functions" text="custom">15·2</xref>) that these polynomials are particular cases of a more
+            extensive class of functions known as <em>Legendre functions</em>.
+        </p>
+
+        <!-- page 297 (PDF 309) -->
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 15·1) -->
+        <example xml:id="ch15-example-legendre-polynomials-1">
+            <p>
+                By giving <m>z</m> special values in the expression <m>(1 - 2zh + h^2)^{-\frac{1}{2}}</m>, shew that
+                <md>
+                    <mrow>P_n(1) = 1, \qquad P_n(-1) = (-1)^n,</mrow>
+                    <mrow>P_{2n+1}(0) = 0, \quad P_{2n}(0) = (-)^n \frac{1 \,.\, 3 \ldots (2n-1)}{2 \,.\, 4 \ldots (2n)}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 15·1) -->
+        <!-- Relation signs on PDF 309 zoomed at 600 dpi (p309a): the slanted \leqslant. -->
+        <example xml:id="ch15-example-legendre-polynomials-2">
+            <p>
+                From the expansion
+                <md>
+                    <mrow>(1 - 2h \cos\theta + h^2)^{-\frac{1}{2}} \amp = \left(1 + \frac{1}{2} he^{i\theta} + \frac{1 \,.\, 3}{2 \,.\, 4} h^2 e^{2i\theta} + \ldots\right)</mrow>
+                    <mrow>\amp \qquad \times \left(1 + \frac{1}{2} he^{-i\theta} + \frac{1 \,.\, 3}{2 \,.\, 4} h^2 e^{-2i\theta} + \ldots\right),</mrow>
+                </md>
+                shew that
+                <md>
+                    <mrow>P_n(\cos\theta) = \frac{1 \,.\, 3 \ldots (2n-1)}{2 \,.\, 4 \ldots (2n)} \amp \left\{2 \cos n\theta + \frac{1 \,.\, (2n)}{2 \,.\, (2n-1)} 2 \cos(n-2)\theta\right.</mrow>
+                    <mrow>\amp \qquad \left. + \frac{1 \,.\, 3 \,.\, (2n)(2n-2)}{2 \,.\, 4 \,.\, (2n-1)(2n-3)} 2 \cos(n-4)\theta + \ldots\right\}.</mrow>
+                </md>
+                Deduce that, if <m>\theta</m> be a real angle,
+                <md>
+                    <mrow>|P_n(\cos\theta)| \amp \leqslant \frac{1 \,.\, 3 \ldots 2n-1}{2 \,.\, 4 \ldots 2n} \left\{2 + \frac{1 \,.\, (2n)}{2 \,.\, (2n-1)} \,.\, 2 + \frac{1 \,.\, 3 \,.\, (2n)(2n-2)}{2 \,.\, 4 (2n-1)(2n-3)} \,.\, 2 + \ldots\right\}</mrow>
+                    <mrow>\amp = P_n(1),</mrow>
+                </md>
+                so that <m>|P_n(\cos\theta)| \leqslant 1</m>. (Legendre.)
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 15·1) -->
+        <example xml:id="ch15-example-legendre-polynomials-3">
+            <p>
+                Shew that, when <m>z = -\frac{1}{2}</m>,
+                <md>
+                    <mrow>P_n = P_0 P_{2n} - P_1 P_{2n-1} + P_2 P_{2n-2} - \ldots + P_{2n} P_0.</mrow>
+                </md>
+                (Clare, 1905.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 15·11 -->
+    <section xml:id="ch15-section-rodrigues-formula">
+        <title>Rodrigues' formula for the Legendre polynomials</title>
+
+        <p>
+            <!-- The footnote mark * is printed on the heading ("Rodrigues'*"). -->
+            It<!-- Original: footnote * (on the heading) --><fn><pubtitle>Corresp. sur l'école polytechnique</pubtitle>, iii. (1814<ndash/>1816), pp. 361<ndash/>385.</fn> is evident that, when <m>n</m> is an integer,
+            <md>
+                <mrow>\frac{d^n}{dz^n}(z^2 - 1)^n \amp = \frac{d^n}{dz^n} \left\{\sum_{r=0}^{n} (-)^r \frac{n!}{r!\,(n-r)!} z^{2n-2r}\right\}</mrow>
+                <mrow>\amp = \sum_{r=0}^{m} (-)^r \frac{n!}{r!\,(n-r)!} \frac{(2n-2r)!}{(n-2r)!} z^{n-2r},</mrow>
+            </md>
+            where <m>m = \frac{1}{2} n</m> or <m>\frac{1}{2}(n - 1)</m>, the coefficients of negative powers of <m>z</m> vanishing.
+            From the general formula for <m>P_n(z)</m> it follows at once that
+            <md>
+                <mrow>P_n(z) = \frac{1}{2^n \,.\, n!} \frac{d^n}{dz^n}(z^2 - 1)^n;</mrow>
+            </md>
+            this result is known as <em>Rodrigues' formula</em>.
+        </p>
+
+        <!-- Small type in the original (the example) -->
+        <!-- Original: Example (of § 15·11) -->
+        <example xml:id="ch15-example-rodrigues-formula">
+            <p>
+                Shew that <m>P_n(z) = 0</m> has <m>n</m> real roots, all lying between <m>\pm 1</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 15·12 -->
+    <section xml:id="ch15-section-schlafli-integral">
+        <title>Schläfli's integral for <m>P_n(z)</m></title>
+
+        <p>
+            <!-- The footnote mark † is printed on the heading ("Schläfli's†"). -->
+            From<!-- Original: footnote † (on the heading) --><fn>Schläfli, <pubtitle>Ueber die zwei Heine'schen Kugelfunctionen</pubtitle>, Bern, 1881.</fn> the result of § <xref ref="ch15-section-rodrigues-formula" text="custom">15·11</xref> combined with § 5·22<!-- XREF: ch5, § 5·22 -->, it follows at once that
+            <md>
+                <mrow>P_n(z) = \frac{1}{2\pi i} \int_C \frac{(t^2 - 1)^n}{2^n (t - z)^{n+1}} \, dt,</mrow>
+            </md>
+            where <m>C</m> is a contour which encircles the point <m>z</m> once counter-clockwise: this
+            result is called <em>Schläfli's integral formula</em> for the Legendre polynomials.
+        </p>
+    </section>
+
+    <!-- page 298 (PDF 310) -->
+    <!-- Original: § 15·13 -->
+    <section xml:id="ch15-section-differential-equation">
+        <title>Legendre's differential equation</title>
+
+        <p>
+            We shall now prove that the function <m>u = P_n(z)</m> is a solution of the
+            differential equation
+            <md>
+                <mrow>(1 - z^2) \frac{d^2u}{dz^2} - 2z \frac{du}{dz} + n(n+1) u = 0,</mrow>
+            </md>
+            which is called <em>Legendre's differential equation for functions of degree <m>n</m></em>.
+        </p>
+
+        <p>
+            For, substituting Schläfli's integral in the left-hand side, we have,
+            by § 5·22<!-- XREF: ch5, § 5·22 -->,
+            <md>
+                <mrow>(1 - z^2) \amp \frac{d^2 P_n(z)}{dz^2} - 2z \frac{dP_n(z)}{dz} + n(n+1) P_n(z)</mrow>
+                <mrow>\amp = \frac{(n+1)}{2\pi i} \int_C \frac{(t^2 - 1)^n \, dt}{2^n (t - z)^{n+3}} \{-(n+2)(t^2 - 1) + 2(n+1) t (t - z)\}</mrow>
+                <mrow>\amp = \frac{(n+1)}{2\pi i \,.\, 2^n} \int_C \frac{d}{dt} \left\{\frac{(t^2 - 1)^{n+1}}{(t - z)^{n+2}}\right\} dt,</mrow>
+            </md>
+            and this integral is zero, since <m>(t^2 - 1)^{n+1} (t - z)^{-n-2}</m> resumes its original value
+            after describing <m>C</m> when <m>n</m> is an integer. The Legendre polynomial therefore
+            satisfies the differential equation.
+        </p>
+
+        <p>
+            The result just obtained can be written in the form
+            <md>
+                <mrow>\frac{d}{dz} \left\{(1 - z^2) \frac{dP_n(z)}{dz}\right\} + n(n+1) P_n(z) = 0.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            It will be observed that Legendre's equation is a particular case of Riemann's equation,
+            defined by the scheme
+            <md>
+                <mrow>P \begin{Bmatrix} -1 \amp \infty \amp 1 \amp \\ 0 \amp n+1 \amp 0 \amp z \\ 0 \amp -n \amp 0 \amp \end{Bmatrix}.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 15·13) -->
+        <example xml:id="ch15-example-differential-equation-1">
+            <p>
+                Shew that the equation satisfied by <m>\dfrac{d^r P_n(z)}{dz^r}</m> is defined by the scheme
+                <md>
+                    <mrow>P \begin{Bmatrix} -1 \amp \infty \amp 1 \amp \\ -r \amp n+r+1 \amp -r \amp z \\ 0 \amp -n+r \amp 0 \amp \end{Bmatrix}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 15·13) -->
+        <example xml:id="ch15-example-differential-equation-2">
+            <p>
+                If <m>z^2 = \eta</m>, shew that Legendre's differential equation takes the form
+                <md>
+                    <mrow>\frac{d^2y}{d\eta^2} + \left\{\frac{1}{2\eta} - \frac{1}{1 - \eta}\right\} \frac{dy}{d\eta} + \frac{n(n+1) y}{4\eta(1 - \eta)} = 0.</mrow>
+                </md>
+                Shew that this is a hypergeometric equation.
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 15·13) -->
+        <example xml:id="ch15-example-differential-equation-3">
+            <p>
+                Deduce Schläfli's integral for the Legendre functions, as a limiting case of
+                the general hypergeometric integral of § <xref ref="ch14-section-riemann-contour-integral" text="custom">14·6</xref>.
+            </p>
+            <p>
+                [Since Legendre's equation is given by the scheme
+                <md>
+                    <mrow>P \begin{Bmatrix} -1 \amp \infty \amp 1 \amp \\ 0 \amp n+1 \amp 0 \amp z \\ 0 \amp -n \amp 0 \amp \end{Bmatrix},</mrow>
+                </md>
+                <!-- page 299 (PDF 311) -->
+                the integral suggested is
+                <md>
+                    <mrow>\lim_{b \to \infty} \left(1 - \frac{z}{b}\right)^{n+1} \amp \int_C (t+1)^n (t-1)^n \lim_{b \to \infty} \left(1 - \frac{t}{b}\right)^{-n} (t - z)^{-n-1} \, dt</mrow>
+                    <mrow>\amp = \int_C (t^2 - 1)^n (t - z)^{-n-1} \, dt,</mrow>
+                </md>
+                taken round a contour <m>C</m> such that the integrand resumes its initial value after describing
+                it; and this gives Schläfli's integral.]
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 15·14 -->
+    <section xml:id="ch15-section-integral-properties">
+        <title>The integral properties of the Legendre polynomials</title>
+
+        <!-- Relation signs on PDF 311 zoomed at 600 dpi (p311e, p311f): "r \leqslant n" (slanted) in the first line, "r \lt n" in the second. -->
+        <p>
+            We shall now shew that<!-- Original: footnote * --><fn>These two results were given by Legendre in 1784 and 1789.</fn>
+            <md>
+                <mrow>\int_{-1}^{1} P_m(z) P_n(z) \, dz \begin{cases} = 0 \amp (m \neq n), \\ = \dfrac{2}{2n + 1} \amp (m = n). \end{cases}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Let <m>\{u\}_r</m> denote <m>\dfrac{d^r u}{dz^r}</m>; then if <m>r \leqslant n</m>, <m>\{(z^2 - 1)^n\}_r</m> is divisible by <m>(z^2 - 1)^{n-r}</m>;
+            and so, if <m>r \lt n</m>, <m>\{(z^2 - 1)^n\}_r</m> vanishes when <m>z = 1</m> and when <m>z = -1</m>.
+        </p>
+
+        <p>
+            Now, of the two numbers <m>m</m>, <m>n</m>, let <m>m</m> be that one which is equal to or
+            greater than the other.
+        </p>
+
+        <p>
+            Then, integrating by parts continually,
+            <md>
+                <mrow>\int_{-1}^{1} \amp \{(z^2 - 1)^m\}_m \{(z^2 - 1)^n\}_n \, dz</mrow>
+                <mrow>\amp = \Big[\{(z^2 - 1)^m\}_{m-1} \{(z^2 - 1)^n\}_n\Big]_{-1}^{1} - \int_{-1}^{1} \{(z^2 - 1)^m\}_{m-1} \{(z^2 - 1)^n\}_{n+1} \, dz</mrow>
+                <mrow>\amp = \ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots</mrow>
+                <mrow>\amp = (-)^m \int_{-1}^{1} (z^2 - 1)^m \{(z^2 - 1)^n\}_{n+m} \, dz,</mrow>
+            </md>
+            since <m>\{(z^2 - 1)^m\}_{m-1}</m>, <m>\{(z^2 - 1)^m\}_{m-2}</m>, <m>\ldots</m> vanish at both limits.
+        </p>
+
+        <p>
+            Now, when <m>m \gt n</m>, <m>\{(z^2 - 1)^n\}_{m+n} = 0</m>, since differential coefficients of <m>(z^2 - 1)^n</m>
+            of order higher than <m>2n</m> vanish; and so, <em>when <m>m</m> is greater than <m>n</m></em>, it follows
+            from Rodrigues' formula that
+            <md>
+                <mrow>\int_{-1}^{1} P_m(z) P_n(z) \, dz = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            When <m>m = n</m>, we have, by the transformation just obtained,
+            <md>
+                <mrow>\int_{-1}^{1} \{(z^2 - 1)^n\}_n \{(z^2 - 1)^n\}_n \, dz \amp = (-)^n \int_{-1}^{1} (z^2 - 1)^n \frac{d^{2n}}{dz^{2n}} (z^2 - 1)^n \, dz</mrow>
+                <mrow>\amp = (2n)! \int_{-1}^{1} (1 - z^2)^n \, dz</mrow>
+                <mrow>\amp = 2 \,.\, (2n)! \int_0^1 (1 - z^2)^n \, dz</mrow>
+                <mrow>\amp = 2 \,.\, (2n)! \int_0^{\frac{1}{2}\pi} \sin^{2n+1}\theta \, d\theta</mrow>
+                <mrow>\amp = 2 \,.\, (2n)! \frac{2 \,.\, 4 \ldots 2n}{3 \,.\, 5 \ldots (2n + 1)},</mrow>
+            </md>
+            <!-- page 300 (PDF 312) -->
+            where <m>\cos\theta</m> has been written for <m>z</m> in the integral; hence, by Rodrigues'
+            formula,
+            <md>
+                <mrow>\int_{-1}^{1} \{P_n(z)\}^2 \, dz = \frac{2 \,.\, (2n)!}{(2^n \,.\, n!)^2} \frac{(2^n \,.\, n!)^2}{(2n + 1)!} = \frac{2}{2n + 1}.</mrow>
+            </md>
+            We have therefore obtained both the required results.
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            It follows that, in the language of Chapter <xref ref="ch11" text="custom">xi</xref>, the functions <m>(n + \frac{1}{2})^{\frac{1}{2}} P_n(z)</m> are normal
+            orthogonal functions for the range <m>(-1, 1)</m>.
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 15·14) -->
+        <example xml:id="ch15-example-integral-properties-1">
+            <p>
+                Shew that, if <m>x \gt 0</m>,
+                <md>
+                    <mrow>\int_{-1}^{1} (\cosh 2x - z)^{-\frac{1}{2}} P_n(z) \, dz = 2^{-\frac{1}{2}} (n + \tfrac{1}{2})^{-1} e^{-(2n+1)x}.</mrow>
+                </md>
+                (Clare, 1908.)
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 15·14) -->
+        <!-- mu / nu on PDF 312, item (iii): Greek by shape (mu with a descender, nu pointed and with a hooked left stroke), unlike the italic n and m beside them. -->
+        <example xml:id="ch15-example-integral-properties-2">
+            <p>
+                If <m>I = \displaystyle\int_0^1 P_m(z) P_n(z) \, dz</m>, then
+                <md>
+                    <mrow>\text{(i)} \quad \amp I = 1/(2n + 1) \amp \amp (m = n),</mrow>
+                    <mrow>\text{(ii)} \quad \amp I = 0 \amp \amp (m - n \text{ even}),</mrow>
+                    <mrow>\text{(iii)} \quad \amp I = \frac{(-)^{\mu+\nu}}{2^{m+n-1} (n - m)(n + m + 1)} \frac{n!\, m!}{(\nu!)^2 (\mu!)^2} \amp \amp (n = 2\nu + 1,\ m = 2\mu).</mrow>
+                </md>
+                (Clare, 1902.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 15·2 -->
+    <section xml:id="ch15-section-legendre-functions">
+        <title>Legendre functions</title>
+
+        <p>
+            Hitherto we have supposed that the degree <m>n</m> of <m>P_n(z)</m> is a positive
+            integer; in fact, <m>P_n(z)</m> has not been defined except when <m>n</m> is a positive
+            integer. We shall now see how <m>P_n(z)</m> can be defined for values of <m>n</m> which
+            are not necessarily integers.
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            An analogy can be drawn from the theory of the Gamma-function. The expression
+            <m>z!</m> as ordinarily defined (viz. as <m>z(z - 1)(z - 2) \ldots 2 \,.\, 1</m>) has a meaning only for positive
+            integral values of <m>z</m>; but when the Gamma-function has been introduced, <m>z!</m> can be defined
+            to be <m>\Gamma(z + 1)</m>, and so a function <m>z!</m> will exist for values of <m>z</m> which are not integers.
+        </p>
+
+        <p>
+            Referring to § <xref ref="ch15-section-differential-equation" text="custom">15·13</xref>, we see that the differential equation
+            <md>
+                <mrow>(1 - z^2) \frac{d^2u}{dz^2} - 2z \frac{du}{dz} + n(n+1) u = 0</mrow>
+            </md>
+            is satisfied by the expression
+            <md>
+                <mrow>u = \frac{1}{2\pi i} \int_C \frac{(t^2 - 1)^n}{2^n (t - z)^{n+1}} \, dt,</mrow>
+            </md>
+            <em>even when <m>n</m> is not a positive integer</em>, provided that <m>C</m> is a contour such that
+            <m>(t^2 - 1)^{n+1} (t - z)^{-n-2}</m> resumes its original value after describing <m>C</m>.
+        </p>
+
+        <p>
+            Suppose then that <m>n</m> is no longer taken to be a positive integer.
+        </p>
+
+        <p>
+            The function <m>(t^2 - 1)^{n+1} (t - z)^{-n-2}</m> has three singularities, namely the
+            points <m>t = 1</m>, <m>t = -1</m>, <m>t = z</m>; and it is clear that after describing a circuit round
+            the point <m>t = 1</m> counter-clockwise, the function resumes its original value
+            multiplied by <m>e^{2\pi i(n+1)}</m>; while after describing a circuit round the point <m>t = z</m>
+            counter-clockwise, the function resumes its original value multiplied by
+            <!-- page 301 (PDF 313) -->
+            <m>e^{2\pi i(-n-2)}</m>. If therefore <m>C</m> be a contour enclosing the points <m>t = 1</m> and <m>t = z</m>,
+            but not enclosing the point <m>t = -1</m>, then the function <m>(t^2 - 1)^{n+1} (t - z)^{-n-2}</m>
+            will, after describing <m>C</m>, resume its original value. Hence <em>Legendre's differential
+            equation for functions of degree <m>n</m></em>,
+            <md>
+                <mrow>(1 - z^2) \frac{d^2u}{dz^2} - 2z \frac{du}{dz} + n(n+1) u = 0,</mrow>
+            </md>
+            <em>is satisfied by the expression</em>
+            <md>
+                <mrow>u = \frac{1}{2\pi i} \int_A^{(1+, z+)} \frac{(t^2 - 1)^n}{2^n (t - z)^{n+1}} \, dt,</mrow>
+            </md>
+            <em>for all values of <m>n</m></em>; the many-valued functions will be specified precisely
+            by taking <m>A</m> on the real axis on the right of the point <m>t = 1</m> (and on the
+            right of <m>z</m> if <m>z</m> be real), and by taking <m>\arg(t - 1) = \arg(t + 1) = 0</m> and
+            <m>|\arg(t - z)| \lt \pi</m> at <m>A</m>.
+        </p>
+
+        <p>
+            <em>This expression will be denoted by <m>P_n(z)</m>, and will be termed the Legendre
+            function of degree <m>n</m> of the first kind.</em>
+        </p>
+
+        <p>
+            We have thus defined a function <m>P_n(z)</m>, the definition being valid whether
+            <m>n</m> is an integer or not.
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            The function <m>P_n(z)</m> thus defined is not a one-valued function of <m>z</m>; for we might take
+            two contours as shewn in the figure, and the integrals along them would not be the same;
+        </p>
+
+        <!-- Original: unnumbered, uncaptioned figure, page 301 (PDF 313) -->
+        <figure xml:id="ch15-figure-two-contours">
+            <caption/>
+            <image source="ch15-figure-1" width="55%">
+                <description><p>Two closed contours in the t plane, both starting and ending at the point A on the real axis to the right of 1. A segment of the real axis runs from -1 to 1, and the point z lies above it, to the upper left. One contour loops round both z and the point 1 and returns to A; the other also encircles z and 1 but winds differently, crossing the first, so that the two paths cannot be deformed into each other without crossing the segment from -1. Arrows mark the direction of description on each path.</p></description>
+            </image>
+        </figure>
+
+        <!-- Small type in the original -->
+        <p>
+            to make the contour integral unique, make a cut in the <m>t</m> plane from <m>-1</m> to <m>-\infty</m> along the
+            real axis; this involves making a similar cut in the <m>z</m> plane, for if the cut were not made,
+            then, as <m>z</m> varied continuously across the negative part of the real axis, the contour would
+            not vary continuously.
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            It follows, by § 5·31<!-- XREF: ch5, § 5·31 -->, that <m>P_n(z)</m> is analytic throughout the cut plane.
+        </p>
+    </section>
+
+    <!-- Original: § 15·21 -->
+    <section xml:id="ch15-section-recurrence-formulae">
+        <title>The Recurrence Formulae</title>
+
+        <p>
+            We proceed to establish a group of formulae (which are really particular
+            cases of the relations between contiguous Riemann <m>P</m>-functions which were
+            shewn to exist in § <xref ref="ch14-section-contiguous" text="custom">14·7</xref>) connecting Legendre functions of different degrees.
+        </p>
+
+        <p>
+            If <m>C</m> be the contour of § <xref ref="ch15-section-legendre-functions" text="custom">15·2</xref>, we have<!-- Original: footnote * --><fn>We write <m>P_n'(z)</m> for <m>\dfrac{d}{dz} P_n(z)</m>.</fn>
+            <md>
+                <mrow>P_n(z) = \frac{1}{2^{n+1} \pi i} \int_C \frac{(t^2 - 1)^n}{(t - z)^{n+1}} \, dt, \quad P_n'(z) = \frac{n + 1}{2^{n+1} \pi i} \int_C \frac{(t^2 - 1)^n}{(t - z)^{n+2}} \, dt.</mrow>
+            </md>
+        </p>
+
+        <!-- page 302 (PDF 314) -->
+        <p>
+            Now
+            <md>
+                <mrow>\frac{d}{dt} \frac{(t^2 - 1)^{n+1}}{(t - z)^{n+1}} = \frac{2(n+1) t (t^2 - 1)^n}{(t - z)^{n+1}} - \frac{(n+1)(t^2 - 1)^{n+1}}{(t - z)^{n+2}},</mrow>
+            </md>
+            and so integrating
+            <md>
+                <mrow>0 = 2 \int_C \frac{t (t^2 - 1)^n}{(t - z)^{n+1}} \, dt - \int_C \frac{(t^2 - 1)^{n+1}}{(t - z)^{n+2}} \, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore
+            <!-- As printed: the numerator of the last fraction is the digit 2 (zoom p314a: round top like the 2 of 2^{n+1}, not the flat-topped z of (t - z)); the argument requires z. -->
+            <md>
+                <mrow>\frac{1}{2^{n+1} \pi i} \int_C \frac{(t^2 - 1)^n}{(t - z)^n} \, dt = \frac{1}{2^{n+2} \pi i} \int_C \frac{(t^2 - 1)^{n+1}}{(t - z)^{n+2}} \, dt - \frac{2}{2^{n+1} \pi i} \int_C \frac{(t^2 - 1)^n}{(t - z)^{n+1}} \, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Consequently
+            <!-- Original: (A); the dotted leader before the label is not kept. -->
+            <md>
+                <mrow xml:id="ch15-eq-A">P_{n+1}(z) - zP_n(z) = \frac{1}{2^{n+1} \pi i} \int_C \frac{(t^2 - 1)^n}{(t - z)^n} \, dt. \tag{A}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Differentiating<!-- Original: footnote * --><fn>The process of differentiating under the sign of integration is readily justified by § 4·2<!-- XREF: ch4, § 4·2 -->.</fn>, we get
+            <md>
+                <mrow>P'_{n+1}(z) - zP'_n(z) - P_n(z) = nP_n(z),</mrow>
+            </md>
+            and so
+            <!-- Original: (I) -->
+            <md>
+                <mrow xml:id="ch15-eq-I">P'_{n+1}(z) - zP'_n(z) = (n + 1) P_n(z). \tag{I}</mrow>
+            </md>
+            This is the first of the required formulae.
+        </p>
+
+        <p>
+            Next, expanding the equation
+            <md>
+                <mrow>\int_C \frac{d}{dt} \left\{\frac{t (t^2 - 1)^n}{(t - z)^n}\right\} dt = 0,</mrow>
+            </md>
+            we find that
+            <md>
+                <mrow>\int_C \frac{(t^2 - 1)^n}{(t - z)^n} \, dt + 2n \int_C \frac{t^2 (t^2 - 1)^{n-1}}{(t - z)^n} \, dt - n \int_C \frac{t (t^2 - 1)^n}{(t - z)^{n+1}} \, dt = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Writing <m>(t^2 - 1) + 1</m> for <m>t^2</m> and <m>(t - z) + z</m> for <m>t</m> in this equation, we get
+            <md>
+                <mrow>(n + 1) \int_C \frac{(t^2 - 1)^n}{(t - z)^n} \, dt + 2n \int_C \frac{(t^2 - 1)^{n-1}}{(t - z)^n} \, dt - nz \int_C \frac{(t^2 - 1)^n}{(t - z)^{n+1}} \, dt = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Using <xref ref="ch15-eq-A" text="custom">(A)</xref>, we have at once
+            <md>
+                <mrow>(n + 1) \{P_{n+1}(z) - zP_n(z)\} + nP_{n-1}(z) - nzP_n(z) = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            That is to say
+            <!-- Original: (II) -->
+            <md>
+                <mrow xml:id="ch15-eq-II">(n + 1) P_{n+1}(z) - (2n + 1) zP_n(z) + nP_{n-1}(z) = 0, \tag{II}</mrow>
+            </md>
+            a relation<!-- Original: footnote † --><fn>Heine states that this relation is due to Gauss.</fn> connecting three Legendre functions of consecutive degrees. This
+            is the second of the required formulae.
+        </p>
+
+        <p>
+            We can deduce the remaining formulae from <xref ref="ch15-eq-I" text="custom">(I)</xref> and <xref ref="ch15-eq-II" text="custom">(II)</xref> thus:
+        </p>
+
+        <p>
+            Differentiating <xref ref="ch15-eq-II" text="custom">(II)</xref>, we have
+            <md>
+                <mrow>(n + 1) \{P'_{n+1}(z) - zP'_n(z)\} - n \{zP'_n(z) - P'_{n-1}(z)\} - (2n + 1) P_n(z) = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Using <xref ref="ch15-eq-I" text="custom">(I)</xref> to eliminate <m>P'_{n+1}(z)</m>, and then dividing by<!-- Original: footnote ‡ --><fn>If <m>n = 0</m>, we have <m>P_0(z) = 1</m>, <m>P_{-1}(z) = 1</m>, and the result <xref ref="ch15-eq-III" text="custom">(III)</xref> is true but trivial.</fn> <m>n</m>, we get
+            <!-- Original: (III) -->
+            <md>
+                <mrow xml:id="ch15-eq-III">zP'_n(z) - P'_{n-1}(z) = nP_n(z). \tag{III}</mrow>
+            </md>
+        </p>
+
+        <!-- page 303 (PDF 315) -->
+        <p>
+            Adding <xref ref="ch15-eq-I" text="custom">(I)</xref> and <xref ref="ch15-eq-III" text="custom">(III)</xref> we get
+            <!-- Original: (IV) -->
+            <md>
+                <mrow xml:id="ch15-eq-IV">P'_{n+1}(z) - P'_{n-1}(z) = (2n + 1) P_n(z). \tag{IV}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Lastly, writing <m>n - 1</m> for <m>n</m> in <xref ref="ch15-eq-I" text="custom">(I)</xref> and eliminating <m>P'_{n-1}(z)</m> between the
+            equation so obtained and <xref ref="ch15-eq-III" text="custom">(III)</xref>, we have
+            <!-- Original: (V) -->
+            <md>
+                <mrow xml:id="ch15-eq-V">(z^2 - 1) P'_n(z) = nzP_n(z) - nP_{n-1}(z). \tag{V}</mrow>
+            </md>
+        </p>
+
+        <p>
+            The formulae <xref ref="ch15-eq-I" text="custom">(I)</xref><mdash/><xref ref="ch15-eq-V" text="custom">(V)</xref> are called the <em>recurrence formulae</em>.
+        </p>
+
+        <!-- Small type in the original, to the end of the section -->
+        <p>
+            The above proof holds whether <m>n</m> is an integer or not, i.e. it is applicable to the general
+            Legendre functions. Another proof which, however, only applies to the case when <m>n</m> is
+            a positive integer (i.e. is only applicable to the Legendre polynomials) is as follows:
+        </p>
+
+        <p>
+            Write
+            <md>
+                <mrow>V = (1 - 2hz + h^2)^{-\frac{1}{2}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Then, equating coefficients<!-- Original: footnote * --><fn xml:id="ch15-fn-justify">The reader is recommended to justify these processes.</fn> of powers of <m>h</m> in the expansions on each side of the
+            equation
+            <md>
+                <mrow>(1 - 2hz + h^2) \frac{\partial V}{\partial h} = (z - h) V,</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>nP_n(z) - (2n - 1) zP_{n-1}(z) + (n - 1) P_{n-2}(z) = 0,</mrow>
+            </md>
+            which is the formula <xref ref="ch15-eq-II" text="custom">(II)</xref>.
+        </p>
+
+        <p>
+            <!-- The footnote mark * is printed a second time here, after "coefficients", referring to the same footnote. -->
+            Similarly, equating coefficients of powers of <m>h</m> in the expansions on each side of the
+            equation
+            <md>
+                <mrow>h \frac{\partial V}{\partial h} = (z - h) \frac{\partial V}{\partial z},</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>z \frac{dP_n(z)}{dz} - \frac{dP_{n-1}(z)}{dz} = nP_n(z),</mrow>
+            </md>
+            which is the formula <xref ref="ch15-eq-III" text="custom">(III)</xref>. The others can be deduced from these.
+        </p>
+
+        <!-- Original: Example 1 (of § 15·21) -->
+        <example xml:id="ch15-example-recurrence-formulae-1">
+            <p>
+                Shew that, for all values of <m>n</m>,
+                <md>
+                    <mrow>\frac{d}{dz} \{z (P_n^2 + P^2_{n+1}) - 2P_n P_{n+1}\} = (2n + 3) P^2_{n+1} - (2n + 1) P_n^2.</mrow>
+                </md>
+                (Hargreaves.)
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 15·21) -->
+        <example xml:id="ch15-example-recurrence-formulae-2">
+            <p>
+                If
+                <md>
+                    <mrow>M_n(x) = \left[\left(\frac{d}{dz}\right)^n (ze^{xz} \operatorname{cosech} z)\right]_{z=0},</mrow>
+                </md>
+                shew that
+                <md>
+                    <mrow>\frac{dM_n(x)}{dx} = nM_{n-1}(x) \quad \text{and} \quad \int_{-1}^{1} M_n(x) \, dx = 0.</mrow>
+                </md>
+                (Trinity, 1900.)
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 15·21) -->
+        <!-- Relation signs on PDF 315 zoomed at 600 dpi (p315a, p315b): the slanted \leqslant in Example 3 and \geqslant in Example 4. -->
+        <example xml:id="ch15-example-recurrence-formulae-3">
+            <p>
+                Prove that if <m>m</m> and <m>n</m> are integers such that <m>m \leqslant n</m>, both being even
+                or both odd,
+                <md>
+                    <mrow>\int_{-1}^{1} \frac{dP_m}{dx} \frac{dP_n}{dx} \, dx = m(m + 1).</mrow>
+                </md>
+                (Clare, 1898.)
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 15·21) -->
+        <example xml:id="ch15-example-recurrence-formulae-4">
+            <p>
+                Prove that, if <m>m</m>, <m>n</m> are integers and <m>m \geqslant n</m>,
+                <md>
+                    <mrow>\int_{-1}^{1} \frac{d^2 P_m(z)}{dz^2} \frac{d^2 P_n(z)}{dz^2} \, dz \amp = \frac{(n - 1) n (n + 1)(n + 2)}{48} \{3m(m + 1) - n(n + 1) + 6\}</mrow>
+                    <mrow>\amp \qquad \times \{1 + (-)^{n-m}\}.</mrow>
+                </md>
+                (Math. Trip. 1897.)
+            </p>
+        </example>
+    </section>
+
+    <!-- page 304 (PDF 316) -->
+    <!-- Original: § 15·211 -->
+    <section xml:id="ch15-section-polynomial-expansion">
+        <title>The expression of any polynomial as a series of Legendre polynomials</title>
+
+        <p>
+            Let <m>f_n(z)</m> be a polynomial of degree <m>n</m> in <m>z</m>.
+        </p>
+
+        <!-- a / alpha on PDF 316: "a_0, a_1, ... a_n" and "a_0 P_0(z) + a_1 P_1(z)" zoomed at 600 dpi (p316a): closed bowl with a stem, Latin a. -->
+        <p>
+            Then it is always possible to choose <m>a_0</m>, <m>a_1</m>, <m>\ldots</m> <m>a_n</m> so that
+            <md>
+                <mrow>f_n(z) \equiv a_0 P_0(z) + a_1 P_1(z) + \ldots + a_n P_n(z),</mrow>
+            </md>
+            for, on equating coefficients of <m>z^n</m>, <m>z^{n-1}</m>, <m>\ldots</m> on each side, we obtain equations
+            which determine <m>a_n</m>, <m>a_{n-1}</m>, <m>\ldots</m> uniquely in turn, in terms of the coefficients of
+            powers of <m>z</m> in <m>f_n(z)</m>.
+        </p>
+
+        <p>
+            To determine <m>a_0</m>, <m>a_1</m>, <m>\ldots</m> <m>a_n</m> in the most simple manner, multiply the
+            identity by <m>P_r(z)</m>, and integrate. Then, by § <xref ref="ch15-section-integral-properties" text="custom">15·14</xref>,
+            <md>
+                <mrow>\int_{-1}^{1} f_n(z) P_r(z) \, dz = \frac{2a_r}{2r + 1},</mrow>
+            </md>
+            when <m>r = 0, 1, 2, \ldots n</m>; when <m>r \gt n</m>, the integral on the left vanishes.
+        </p>
+
+        <!-- Small type in the original (the example) -->
+        <!-- Original: Example 1 (of § 15·211) -->
+        <example xml:id="ch15-example-polynomial-expansion-1">
+            <p>
+                Given <m>z^n = a_0 P_0(z) + a_1 P_1(z) + \ldots + a_n P_n(z)</m>, to determine <m>a_0</m>, <m>a_1</m>, <m>\ldots</m> <m>a_n</m>.
+            </p>
+            <p>
+                [Equate coefficients of <m>z^n</m> on both sides; this gives
+                <md>
+                    <mrow>a_n = \frac{2^n \,.\, (n!)^2}{(2n)!}.</mrow>
+                </md>
+            </p>
+            <p>
+                Let <m>I_{n, m} = \displaystyle\int_{-1}^{1} z^n P_m(z) \, dz</m>, so that, by the result just given,
+                <md>
+                    <mrow>I_{m, m} = \frac{2^{m+1} (m!)^2}{(2m + 1)!}.</mrow>
+                </md>
+            </p>
+            <p>
+                Now when <m>n - m</m> is odd, <m>I_{n, m}</m> is the integral of an odd function with limits <m>\pm 1</m>, and so
+                vanishes; and <m>I_{n, m}</m> also vanishes when <m>n - m</m> is negative and even.
+            </p>
+            <p>
+                To evaluate <m>I_{n, m}</m> when <m>n - m</m> is a positive even integer, we have from Legendre's
+                equation
+                <md>
+                    <mrow>m(m + 1) \int_{-1}^{1} z^n P_m(z) \, dz \amp = -\int_{-1}^{1} z^n \frac{d}{dz} \{(1 - z^2) P_m'(z)\} \, dz</mrow>
+                    <mrow>\amp = -\Big[z^n (1 - z^2) P_m'(z)\Big]_{-1}^{1} + n \int_{-1}^{1} z^{n-1} (1 - z^2) P_m'(z) \, dz</mrow>
+                    <mrow>\amp = n \Big[z^{n-1} (1 - z^2) P_m(z)\Big]_{-1}^{1} - n \int_{-1}^{1} \{(n - 1) z^{n-2} - (n + 1) z^n\} P_m(z) \, dz,</mrow>
+                </md>
+                on integrating by parts twice; and so
+                <md>
+                    <mrow>m(m + 1) I_{n, m} = n(n + 1) I_{n, m} - n(n - 1) I_{n-2, m}.</mrow>
+                </md>
+            </p>
+            <p>
+                Therefore
+                <md>
+                    <mrow>I_{n, m} \amp = \frac{n(n - 1)}{(n - m)(n + m + 1)} I_{n-2, m}</mrow>
+                    <mrow>\amp = \frac{n(n - 1) \ldots (m + 1)}{(n - m)(n - 2 - m) \ldots 2 \,.\, (n + m + 1)(n + m - 1) \ldots (2m + 3)} I_{m, m},</mrow>
+                </md>
+                by carrying on the process of reduction.
+            </p>
+            <!-- page 305 (PDF 317) -->
+            <!-- a / alpha on PDF 317: "a_m = 0" and "a_m = (2m+1) ..." zoomed at 600 dpi (p317d): closed bowl with a stem, Latin a. -->
+            <p>
+                Consequently
+                <md>
+                    <mrow>I_{n, m} = \frac{2^{m+1} \,.\, n!\,(\frac{1}{2}n + \frac{1}{2}m)!}{(\frac{1}{2}n - \frac{1}{2}m)!\,(n + m + 1)!},</mrow>
+                </md>
+                and so
+                <md>
+                    <mrow>\amp a_m = 0, \text{ when } n - m \text{ is odd or negative,}</mrow>
+                    <mrow>\amp a_m = \frac{(2m + 1) 2^m n!\,(\frac{1}{2}n + \frac{1}{2}m)!}{(\frac{1}{2}n - \frac{1}{2}m)!\,(n + m + 1)!} \text{ when } n - m \text{ is even and positive.]}</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 15·211) -->
+        <example xml:id="ch15-example-polynomial-expansion-2">
+            <p>
+                Express <m>\cos n\theta</m> as a series of Legendre polynomials of <m>\cos\theta</m> when <m>n</m> is an
+                integer.
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 15·211) -->
+        <example xml:id="ch15-example-polynomial-expansion-3">
+            <p>
+                Evaluate the integrals
+                <md>
+                    <mrow>\int_{-1}^{1} zP_n(z) P_{n+1}(z) \, dz, \quad \int_{-1}^{1} z^2 P_n(z) P_{n+1}(z) \, dz.</mrow>
+                </md>
+                (St John's, 1899.)
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 15·211) -->
+        <example xml:id="ch15-example-polynomial-expansion-4">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\int_{-1}^{1} (1 - z^2) \{P_n'(z)\}^2 \, dz = \frac{2n(n + 1)}{2n + 1}.</mrow>
+                </md>
+                (Trinity, 1894.)
+            </p>
+        </example>
+
+        <!-- Original: Example 5 (of § 15·211) -->
+        <example xml:id="ch15-example-polynomial-expansion-5">
+            <p>
+                Shew that
+                <md>
+                    <mrow>nP_n(\cos\theta) = \sum_{r=1}^{n} \cos r\theta P_{n-r}(\cos\theta).</mrow>
+                </md>
+                (St John's, 1898.)
+            </p>
+        </example>
+
+        <!-- Original: Example 6 (of § 15·211) -->
+        <!-- Relation sign on PDF 317 zoomed at 600 dpi (p317e): "m \lt n". -->
+        <example xml:id="ch15-example-polynomial-expansion-6">
+            <p>
+                If <m>u_n = \displaystyle\int_{-1}^{1} (1 - z^2)^n P_{2m}(z) \, dz</m>, where <m>m \lt n</m>, shew that
+                <md>
+                    <mrow>(n - m)(2n + 2m + 1) u_n = 2n^2 u_{n-1}.</mrow>
+                </md>
+                (Trinity, 1895.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 15·22 -->
+    <section xml:id="ch15-section-murphy-expression">
+        <title>Murphy's expression of <m>P_n(z)</m> as a hypergeometric function</title>
+
+        <!-- Relation signs on PDF 317 zoomed at 600 dpi (p317a, p317b, p317c): "0 \lt \delta \lt 1"; "|1 - z| \leqslant 2(1 - \delta)" and "\leqslant (2 - 2\delta)/(2 - \delta) \lt 1" with the slanted sign. -->
+        <p>
+            <!-- The footnote mark * is printed on the heading ("expression*"). -->
+            Since<!-- Original: footnote * (on the heading) --><fn><pubtitle>Electricity</pubtitle> (1833). Murphy's result was obtained only for the Legendre polynomials.</fn> (§ <xref ref="ch15-section-differential-equation" text="custom">15·13</xref>) Legendre's equation is a particular case of Riemann's
+            equation, it is to be expected that a formula can be obtained giving <m>P_n(z)</m> in
+            terms of hypergeometric functions. To determine this formula, take the
+            integral of § <xref ref="ch15-section-legendre-functions" text="custom">15·2</xref> for the Legendre function and suppose that <m>|1 - z| \lt 2</m>; to
+            fix the contour <m>C</m>, let <m>\delta</m> be any constant such that <m>0 \lt \delta \lt 1</m>, and suppose that
+            <m>z</m> is such that <m>|1 - z| \leqslant 2(1 - \delta)</m>; and then take <m>C</m> to be the circle<!-- Original: footnote † --><fn>This circle contains the points <m>t = 1</m>, <m>t = z</m>.</fn>
+            <md>
+                <mrow>|1 - t| = 2 - \delta.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since <m>\left|\dfrac{1 - z}{1 - t}\right| \leqslant \dfrac{2 - 2\delta}{2 - \delta} \lt 1</m>, we may expand <m>(t - z)^{-n-1}</m> into the uniformly
+            convergent series<!-- Original: footnote ‡ --><fn>The series terminates if <m>n</m> be a negative integer.</fn>
+            <md>
+                <mrow>(t - z)^{-n-1} = (t - 1)^{-n-1} \left\{1 + (n + 1) \frac{z - 1}{t - 1} + \frac{(n + 1)(n + 2)}{2!} \left(\frac{z - 1}{t - 1}\right)^2 + \ldots\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Substituting this result in Schläfli's integral, and integrating term-by-term
+            (§ 4·7<!-- XREF: ch4, § 4·7 -->), we get
+            <md>
+                <mrow>P_n(z) \amp = \sum_{r=0}^{\infty} \frac{(z - 1)^r}{2^{n+1} \pi i} \frac{(n + 1)(n + 2) \ldots (n + r)}{r!} \int_A^{(1+, z+)} \frac{(t^2 - 1)^n}{(t - 1)^{n+1+r}} \, dt</mrow>
+                <mrow>\amp = \sum_{r=0}^{\infty} \frac{(z - 1)^r \,.\, (n + 1)(n + 2) \ldots (n + r)}{2^n \,.\, (r!)^2} \left[\frac{d^r}{dt^r} (t + 1)^n\right]_{t=1},</mrow>
+            </md>
+            <!-- page 306 (PDF 318) -->
+            by § 5·22<!-- XREF: ch5, § 5·22 -->. Since <m>\arg(t + 1) = 0</m> when <m>t = 1</m>, we get
+            <md>
+                <mrow>\left[\frac{d^r}{dt^r} (t + 1)^n\right]_{t=1} = 2^{n-r} n(n - 1) \ldots (n - r + 1),</mrow>
+            </md>
+            and so, when <m>|1 - z| \leqslant 2(1 - \delta) \lt 2</m>, we have
+            <!-- Relation signs on PDF 318 zoomed at 600 dpi (p318a): the slanted \leqslant, then \lt. -->
+            <md>
+                <mrow>P_n(z) \amp = \sum_{r=0}^{\infty} \frac{(n + 1)(n + 2) \ldots (n + r) \,.\, (-n)(1 - n) \ldots (r - 1 - n)}{(r!)^2} \left(\frac{1}{2} - \frac{1}{2} z\right)^r</mrow>
+                <mrow>\amp = F\left(n + 1, -n; 1; \frac{1}{2} - \frac{1}{2} z\right).</mrow>
+            </md>
+        </p>
+
+        <p>
+            This is the required expression; it supplies a reason (§ <xref ref="ch14-section-connexion" text="custom">14·53</xref>) why the cut
+            from <m>-1</m> to <m>-\infty</m> could not be avoided in § <xref ref="ch15-section-legendre-functions" text="custom">15·2</xref>.
+        </p>
+
+        <!-- Small type in the original, to the end of the section -->
+        <!-- Original: unnumbered Corollary (of § 15·22) -->
+        <corollary xml:id="ch15-corollary-murphy-expression">
+            <statement>
+                <p>
+                    From this result, it is obvious that, for all values of <m>n</m>,
+                    <md>
+                        <mrow>P_n(z) = P_{-n-1}(z).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: unnumbered Note (of § 15·22) -->
+        <note xml:id="ch15-note-murphy-expression">
+            <p>
+                When <m>n</m> is a positive integer, the result gives the Legendre polynomial as
+                a polynomial in <m>1 - z</m> with simple coefficients.
+            </p>
+        </note>
+
+        <!-- Original: Example 1 (of § 15·22) -->
+        <example xml:id="ch15-example-murphy-expression-1">
+            <p>
+                Shew that, if <m>m</m> be a positive integer,
+                <md>
+                    <mrow>\left\{\frac{d^{m+1} P_{m+n}(\mu)}{d\mu^{m+1}}\right\}_{\mu=1} = \frac{\Gamma(2m + n + 2)}{2^{m+1} (m + 1)!\, \Gamma(n)}.</mrow>
+                </md>
+                (Trinity, 1907.)
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 15·22) -->
+        <example xml:id="ch15-example-murphy-expression-2">
+            <p>
+                Shew that the Legendre polynomial <m>P_n(\cos\theta)</m> is equal to
+                <md>
+                    <mrow>(-)^n F(n + 1, -n; 1; \cos^2 \tfrac{1}{2}\theta),</mrow>
+                </md>
+                and to
+                <md>
+                    <mrow>\cos^n \tfrac{1}{2}\theta \, F(-n, -n; 1; \tan^2 \tfrac{1}{2}\theta).</mrow>
+                </md>
+                (Murphy.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 15·23 -->
+    <section xml:id="ch15-section-laplace-integrals">
+        <title>Laplace's integrals for <m>P_n(z)</m></title>
+
+        <p>
+            <!-- The footnote mark * is printed on the heading ("integrals*"). -->
+            We<!-- Original: footnote * (on the heading) --><fn><pubtitle>Mécanique Céleste</pubtitle>, Livre xi. Chap. 2. For the contour employed in this section, and
+            for some others introduced later in the chapter, we are indebted to Mr J. Hodgkinson.</fn> shall next shew that, for all values of <m>n</m> and for certain values of <m>z</m>,
+            the Legendre function <m>P_n(z)</m> can be represented by the integral (called
+            <em>Laplace's first integral</em>)
+            <md>
+                <mrow>\frac{1}{\pi} \int_0^{\pi} \{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n \, d\phi.</mrow>
+            </md>
+        </p>
+
+        <!-- The "a" of "applicable" is damaged on the page (it looks like a d); read as "applicable". -->
+        <p xml:id="ch15-laplace-proof-A">
+            (A) <em>Proof applicable only to the Legendre polynomials.</em>
+        </p>
+
+        <p>
+            When <m>n</m> is a positive integer, we have, by § <xref ref="ch15-section-schlafli-integral" text="custom">15·12</xref>,
+            <md>
+                <mrow>P_n(z) = \frac{1}{2^{n+1} \pi i} \int_C \frac{(t^2 - 1)^n}{(t - z)^{n+1}} \, dt,</mrow>
+            </md>
+            where <m>C</m> is any contour which encircles the point <m>z</m> counter-clockwise.
+            Take <m>C</m> to be the circle with centre <m>z</m> and radius <m>|z^2 - 1|^{\frac{1}{2}}</m>. so that, on <m>C</m>,
+            <!-- As printed: a full stop after the radius, before "so that" (zoom p318b). -->
+            <m>t = z + (z^2 - 1)^{\frac{1}{2}} e^{i\phi}</m>, where <m>\phi</m> may be taken to increase from <m>-\pi</m> to <m>\pi</m>.
+        </p>
+
+        <!-- page 307 (PDF 319) -->
+        <p>
+            Making the substitution, we have, for <em>all</em> values of <m>z</m>,
+            <md>
+                <mrow>P_n(z) \amp = \frac{1}{2^{n+1} \pi i} \int_{-\pi}^{\pi} \left(\frac{\{z - 1 + (z^2 - 1)^{\frac{1}{2}} e^{i\phi}\} \{z + 1 + (z^2 - 1)^{\frac{1}{2}} e^{i\phi}\}}{(z^2 - 1)^{\frac{1}{2}} e^{i\phi}}\right)^n i \, d\phi</mrow>
+                <mrow>\amp = \frac{1}{2\pi} \int_{-\pi}^{\pi} \{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n \, d\phi</mrow>
+                <mrow>\amp = \frac{1}{\pi} \int_0^{\pi} \{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n \, d\phi,</mrow>
+            </md>
+            since the integrand is an even function of <m>\phi</m>. The choice of the branch of
+            the two-valued function <m>(z^2 - 1)^{\frac{1}{2}}</m> is obviously a matter of indifference.
+        </p>
+
+        <p xml:id="ch15-laplace-proof-B">
+            (B) <em>Proof applicable to the Legendre functions, where <m>n</m> is unrestricted.</em>
+        </p>
+
+        <p>
+            Make the same substitution as in <xref ref="ch15-laplace-proof-A" text="custom">(A)</xref> in Schläfli's integral defining
+            <m>P_n(z)</m>; it is, however, necessary in addition to verify that <m>t = 1</m> is inside the
+            contour and <m>t = -1</m> outside it, and it is also necessary that we should specify
+            the branch of <m>\{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n</m>, which is now a many-valued function of <m>\phi</m>.
+        </p>
+
+        <!-- Relation signs on PDF 319 zoomed at 600 dpi (p319a, p319b): "|z - 1| \lt |z + 1|", "R(z) \gt 0", "|\arg z| \lt \frac{1}{2}\pi". -->
+        <p>
+            The conditions that <m>t = 1</m>, <m>t = -1</m> should be inside and outside <m>C</m> respectively
+            are that the distances of <m>z</m> from these points should be less and
+            greater than <m>|z^2 - 1|^{\frac{1}{2}}</m>. These conditions are both satisfied if <m>|z - 1| \lt |z + 1|</m>,
+            which gives <m>R(z) \gt 0</m>, and so (giving <m>\arg z</m> its principal value) <em>we must have
+            <m>|\arg z| \lt \frac{1}{2}\pi</m></em>.
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>P_n(z) = \frac{1}{2\pi} \int_{-\pi}^{\pi} \{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n \, d\phi,</mrow>
+            </md>
+            where the value of <m>\arg\{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}</m> is specified by the fact that it
+            [being equal to <m>\arg(t^2 - 1) - \arg(t - z)</m>] is numerically less than <m>\pi</m> when <m>t</m> is
+            on the real axis and on the right of <m>z</m> (see § <xref ref="ch15-section-legendre-functions" text="custom">15·2</xref>).
+        </p>
+
+        <!-- Small type in the original, to "And so we get e^{2nk\pi i} = 1." -->
+        <p>
+            Now as <m>\phi</m> increases from <m>-\pi</m> to <m>\pi</m>, <m>z + (z^2 - 1)^{\frac{1}{2}} \cos\phi</m> describes a straight line in the
+            Argand diagram going from <m>z - (z^2 - 1)^{\frac{1}{2}}</m> to <m>z + (z^2 - 1)^{\frac{1}{2}}</m> and back again; and since this line
+            does not pass through the origin<!-- Original: footnote * --><fn>It only does so if <m>z</m> is a pure imaginary; and such values of <m>z</m> have been excluded.</fn>, <m>\arg\{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}</m> does not change by so much as
+            <m>\pi</m> on the range of integration.
+        </p>
+
+        <p>
+            Now suppose that the branch of <m>\{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n</m> which has to be taken is such that
+            it reduces to <m>z^n e^{n \,.\, 2k\pi i}</m> (where <m>k</m> is an integer) when <m>\phi = \frac{1}{2}\pi</m>.
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>P_n(z) = \frac{e^{2nk\pi i}}{2\pi} \int_{-\pi}^{\pi} \{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n \, d\phi,</mrow>
+            </md>
+            where now that branch of the many-valued function is taken which is equal to <m>z^n</m> when
+            <m>\phi = \frac{1}{2}\pi</m>.
+        </p>
+
+        <p>
+            Now make <m>z \to 1</m> by a path which avoids the zeros of <m>P_n(z)</m>; since <m>P_n(z)</m> and the
+            integral are analytic functions of <m>z</m> when <m>|\arg z| \lt \frac{1}{2}\pi</m>, <m>k</m> does not change as <m>z</m> describes the
+            path. And so we get <m>e^{2nk\pi i} = 1</m>.
+        </p>
+
+        <!-- page 308 (PDF 320) -->
+        <!-- Relation signs on PDF 320 zoomed at 600 dpi (p320a): "|\arg z| \lt \frac{1}{2}\pi". -->
+        <p>
+            Therefore, when <m>|\arg z| \lt \frac{1}{2}\pi</m> and <m>n</m> is unrestricted,
+            <md>
+                <mrow>P_n(z) = \frac{1}{2\pi} \int_{-\pi}^{\pi} \{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n \, d\phi,</mrow>
+            </md>
+            where <m>\arg\{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}</m> is to be taken equal to <m>\arg z</m> when <m>\phi = \frac{1}{2}\pi</m>.
+        </p>
+
+        <p>
+            This expression for <m>P_n(z)</m>, which may, again, obviously be written
+            <md>
+                <mrow>\frac{1}{\pi} \int_0^{\pi} \{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n \, d\phi,</mrow>
+            </md>
+            is known as Laplace's first integral for <m>P_n(z)</m>.
+        </p>
+
+        <!-- Small type in the original, to the end of the section -->
+        <!-- Original: unnumbered Corollary (of § 15·23) -->
+        <corollary xml:id="ch15-corollary-laplace-integrals">
+            <statement>
+                <p>
+                    From § <xref ref="ch15-section-murphy-expression" text="custom">15·22</xref> <xref ref="ch15-corollary-murphy-expression" text="custom">corollary</xref>, it is evident that, when <m>|\arg z| \lt \frac{1}{2}\pi</m>,
+                    <md>
+                        <mrow>P_n(z) = \frac{1}{\pi} \int_0^{\pi} \frac{d\phi}{\{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^{n+1}},</mrow>
+                    </md>
+                    a result, due to Jacobi (<pubtitle>Crelle</pubtitle>, xxvi.), known as <em>Laplace's second integral</em> for <m>P_n(z)</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Example 1 (of § 15·23) -->
+        <example xml:id="ch15-example-laplace-integrals-1">
+            <p>
+                Obtain Laplace's first integral for the Legendre polynomials by considering
+                <md>
+                    <mrow>\sum_{n=0}^{\infty} h^n \int_0^{\pi} \{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n \, d\phi,</mrow>
+                </md>
+                and using § 6·21<!-- XREF: ch6, § 6·21 --> example 1<!-- XREF: ch6, § 6·21, example 1 -->.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 15·23) -->
+        <example xml:id="ch15-example-laplace-integrals-2">
+            <p>
+                Shew, by direct differentiation, that Laplace's integral is a solution of
+                Legendre's equation.
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 15·23) -->
+        <example xml:id="ch15-example-laplace-integrals-3">
+            <p>
+                If <m>s \lt 1</m>, <m>|h| \lt 1</m> and
+                <md>
+                    <mrow>(1 - 2h \cos\theta + h^2)^{-s} = \sum_{n=0}^{\infty} b_n \cos n\theta,</mrow>
+                </md>
+                shew that
+                <md>
+                    <mrow>b_n = \frac{2 \sin s\pi}{\pi} \int_0^1 \frac{h^n x^{n+s-1}}{(1 - x)^s (1 - xh^2)^s} \, dx.</mrow>
+                </md>
+                (Binet.)
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 15·23) -->
+        <example xml:id="ch15-example-laplace-integrals-4">
+            <p>
+                When <m>z \gt 1</m>, deduce Laplace's second integral from his first integral by
+                the substitution
+                <md>
+                    <mrow>\{z - (z^2 - 1)^{\frac{1}{2}} \cos\theta\} \{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\} = 1.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 5 (of § 15·23) -->
+        <example xml:id="ch15-example-laplace-integrals-5">
+            <p>
+                By expanding in powers of <m>\cos\phi</m>, shew that for a certain range of
+                values of <m>z</m>,
+                <md>
+                    <mrow>\frac{1}{\pi} \int_0^{\pi} \{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n \, d\phi = z^n F(-\tfrac{1}{2}n, \tfrac{1}{2} - \tfrac{1}{2}n; 1; 1 - z^{-2}).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 6 (of § 15·23) -->
+        <example xml:id="ch15-example-laplace-integrals-6">
+            <p>
+                Shew that Legendre's equation is defined by the scheme
+                <md>
+                    <mrow>P \begin{Bmatrix} 0 \amp \infty \amp 1 \amp \\ -\frac{1}{2}n \amp \frac{1}{2} + \frac{1}{2}n \amp 0 \amp \xi \\ \frac{1}{2} + \frac{1}{2}n \amp -\frac{1}{2}n \amp 0 \amp \end{Bmatrix},</mrow>
+                </md>
+                where <m>z = \frac{1}{2}(\xi^{\frac{1}{2}} + \xi^{-\frac{1}{2}})</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 15·231 -->
+    <section xml:id="ch15-section-mehler-dirichlet">
+        <title>The Mehler-Dirichlet integral for <m>P_n(z)</m></title>
+
+        <!-- Small type in the original (the whole of § 15·231) -->
+        <p>
+            <!-- The footnote mark * is printed on the heading ("integral*"). -->
+            Another<!-- Original: footnote * (on the heading) --><fn>Dirichlet, <pubtitle>Crelle</pubtitle>, Bd. xvii. (1837), p. 35; Mehler, <pubtitle>Math. Ann.</pubtitle> Bd. v. (1872), p. 141.</fn> expression for the Legendre function as a definite integral may be obtained in
+            the following way:
+        </p>
+
+        <!-- page 309 (PDF 321) -->
+        <p>
+            For all values of <m>n</m>, we have by the preceding theorem
+            <md>
+                <mrow>P_n(z) = \frac{1}{\pi} \int_0^{\pi} \{z + \cos\phi\, (z^2 - 1)^{\frac{1}{2}}\}^n \, d\phi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In this integral, replace the variable <m>\phi</m> by a new variable <m>h</m>, defined by the equation
+            <md>
+                <mrow>h = z + (z^2 - 1)^{\frac{1}{2}} \cos\phi,</mrow>
+            </md>
+            and we get
+            <md>
+                <mrow>P_n(z) = \frac{i}{\pi} \int_{z - (z^2 - 1)^{\frac{1}{2}}}^{z + (z^2 - 1)^{\frac{1}{2}}} h^n (1 - 2hz + h^2)^{-\frac{1}{2}} \, dh;</mrow>
+            </md>
+            the path of integration is a straight line, <m>\arg h</m> is determined by the fact that <m>h = z</m> when
+            <m>\phi = \frac{1}{2}\pi</m>, and <m>(1 - 2hz + h^2)^{-\frac{1}{2}} = -i(z^2 - 1)^{\frac{1}{2}} \sin\phi</m>.
+        </p>
+
+        <p>
+            Now let <m>z = \cos\theta</m>; then
+            <md>
+                <mrow>P_n(\cos\theta) = \frac{i}{\pi} \int_{e^{-i\theta}}^{e^{i\theta}} h^n (1 - 2hz + h^2)^{-\frac{1}{2}} \, dh.</mrow>
+            </md>
+        </p>
+
+        <!-- Relation signs on PDF 321 zoomed at 600 dpi (p321a): "-\frac{1}{2}\pi \lt \theta \lt \frac{1}{2}\pi". -->
+        <p>
+            Now (<m>\theta</m> being restricted so that <m>-\frac{1}{2}\pi \lt \theta \lt \frac{1}{2}\pi</m> when <m>n</m> is not a positive integer) the
+            path of integration may be deformed<!-- Original: footnote * --><fn>If <m>\theta</m> be complex and <m>R(\cos\theta) \gt 0</m> the deformation of the contour presents slightly greater
+            difficulties. The reader will easily modify the analysis given to cover this case.</fn> into that arc of the circle <m>|h| = 1</m> which passes
+            through <m>h = 1</m>, and joins the points <m>h = e^{-i\theta}</m>, <m>h = e^{i\theta}</m>, since the integrand is analytic throughout
+            the region between this arc and its chord<!-- Original: footnote † --><fn>The integrand is not analytic at the ends of the arc but behaves like <m>(h - e^{\pm i\theta})^{-\frac{1}{2}}</m> near
+            them; but if the region be indented (§ 6·23<!-- XREF: ch6, § 6·23 -->) at <m>e^{\pm i\theta}</m> and the radii of the indentations be made to
+            tend to zero, we see that the deformation is legitimate.</fn>.
+        </p>
+
+        <p>
+            Writing <m>h = e^{i\phi}</m> we get
+            <md>
+                <mrow>P_n(\cos\theta) = \frac{1}{\pi} \int_{-\theta}^{\theta} \frac{e^{(n + \frac{1}{2}) i\phi}}{(2 \cos\phi - 2 \cos\theta)^{\frac{1}{2}}} \, d\phi,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>P_n(\cos\theta) = \frac{2}{\pi} \int_0^{\theta} \frac{\cos(n + \frac{1}{2})\phi}{\{2(\cos\phi - \cos\theta)\}^{\frac{1}{2}}} \, d\phi;</mrow>
+            </md>
+            it is easy to see that the positive value of the square root is to be taken.
+        </p>
+
+        <p>
+            This is known as <em>Mehler's simplified form of Dirichlet's integral</em>. The result is valid for
+            all values of <m>n</m>.
+        </p>
+
+        <!-- Original: Example 1 (of § 15·231) -->
+        <example xml:id="ch15-example-mehler-dirichlet-1">
+            <p>
+                Prove that, when <m>n</m> is a positive integer,
+                <md>
+                    <mrow>P_n(\cos\theta) = \frac{2}{\pi} \int_{\theta}^{\pi} \frac{\sin(n + \frac{1}{2})\phi \, d\phi}{\{2(\cos\theta - \cos\phi)\}^{\frac{1}{2}}}.</mrow>
+                </md>
+                (Write <m>\pi - \theta</m> for <m>\theta</m> and <m>\pi - \phi</m> for <m>\phi</m> in the result just obtained.)
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 15·231) -->
+        <example xml:id="ch15-example-mehler-dirichlet-2">
+            <p>
+                Prove that
+                <md>
+                    <mrow>P_n(\cos\theta) = \frac{1}{2\pi i} \int \frac{h^n}{(h^2 - 2h \cos\theta + 1)^{\frac{1}{2}}} \, dh,</mrow>
+                </md>
+                the integral being taken along a closed path which encircles the two points <m>h = e^{\pm i\theta}</m>, and
+                a suitable meaning being assigned to the radical.
+            </p>
+            <!-- page 310 (PDF 322) -->
+            <p>
+                Hence (or otherwise) prove that, if <m>\theta</m> lie between <m>\frac{1}{6}\pi</m> and <m>\frac{5}{6}\pi</m>,
+                <md>
+                    <mrow>P_n(\cos\theta) = \frac{4}{\pi} \frac{2 \,.\, 4 \ldots 2n}{3 \,.\, 5 \ldots (2n + 1)} \left\{\begin{array}{l} \dfrac{\cos(n\theta + \phi)}{(2 \sin\theta)^{\frac{1}{2}}} + \dfrac{1^2}{2(2n + 3)} \dfrac{\cos(n\theta + 3\phi)}{(2 \sin\theta)^{\frac{3}{2}}} \\[2ex] + \dfrac{1^2 \,.\, 3^2}{2 \,.\, 4 \,.\, (2n + 3)(2n + 5)} \dfrac{\cos(n\theta + 5\phi)}{(2 \sin\theta)^{\frac{5}{2}}} \\[2ex] + \ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots \end{array}\right\},</mrow>
+                </md>
+                where <m>\phi</m> denotes <m>\frac{1}{2}\theta - \frac{1}{4}\pi</m>.
+            </p>
+            <p>
+                Shew also that the first few terms of the series give an approximate value of <m>P_n(\cos\theta)</m>
+                for all values of <m>\theta</m> between <m>0</m> and <m>\pi</m> which are not nearly equal to either <m>0</m> or <m>\pi</m>. And explain
+                how this theorem may be used to approximate to the roots of the equation <m>P_n(\cos\theta) = 0</m>.
+                (Math. Trip. 1895.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 15·3 -->
+    <section xml:id="ch15-section-second-kind">
+        <title>Legendre functions of the second kind</title>
+
+        <p>
+            We have hitherto considered only one solution of Legendre's equation,
+            namely <m>P_n(z)</m>. We proceed to find a second solution.
+        </p>
+
+        <p>
+            We have seen (§ <xref ref="ch15-section-legendre-functions" text="custom">15·2</xref>) that Legendre's equation is satisfied by
+            <md>
+                <mrow>\int (t^2 - 1)^n (t - z)^{-n-1} \, dt,</mrow>
+            </md>
+            taken round any contour such that the integrand returns to its initial value
+            after describing it. Let <m>D</m> be a figure-of-eight contour formed in the following
+            way: let <m>z</m> be not a real number between <m>\pm 1</m>; draw an ellipse in the <m>t</m>-plane
+            with the points <m>\pm 1</m> as foci, the ellipse being so small that the point <m>t = z</m> is
+            outside. Let <m>A</m> be the end of the major axis of the ellipse on the right
+            of <m>t = 1</m>.
+        </p>
+
+        <p>
+            Let the contour <m>D</m> start from <m>A</m> and describe the circuits <m>(1-, -1+)</m>,
+            returning to <m>A</m> (cf. § <xref ref="ch12-section-pochhammer" text="custom">12·43</xref>), and lying wholly inside the ellipse.
+        </p>
+
+        <!-- Relation sign on PDF 322 zoomed at 600 dpi (p322a): the slanted \leqslant in "|arg z| \leqslant \pi". -->
+        <!-- As printed (zoom p322b): a closing bar after arg(z - t), "|arg(z - t)| \to arg z"; the opening bar is printed too. -->
+        <p>
+            Let <m>|\arg z| \leqslant \pi</m> and let <m>|\arg(z - t)| \to \arg z</m> as <m>t \to 0</m> on the contour. Let
+            <m>\arg(t + 1) = \arg(t - 1) = 0</m> at <m>A</m>.
+        </p>
+
+        <p>
+            Then a solution of Legendre's equation valid in the plane (cut along the
+            real axis from <m>1</m> to <m>-\infty</m>) is
+            <md>
+                <mrow>Q_n(z) = \frac{1}{4i \sin n\pi} \int_D \frac{(t^2 - 1)^n}{2^n (z - t)^{n+1}} \, dt,</mrow>
+            </md>
+            if <m>n</m> is not an integer.
+        </p>
+
+        <p>
+            When <m>R(n + 1) \gt 0</m>, we may deform the path of integration as in § <xref ref="ch12-section-pochhammer" text="custom">12·43</xref>,
+            and get
+            <md>
+                <mrow>Q_n(z) = \frac{1}{2^{n+1}} \int_{-1}^{1} (1 - t^2)^n (z - t)^{-n-1} \, dt</mrow>
+            </md>
+            (where <m>\arg(1 - t) = \arg(1 + t) = 0</m>); this will be taken as the definition of
+            <m>Q_n(z)</m> when <m>n</m> is a positive integer or zero. When <m>n</m> is a negative integer
+            (<m>= -m - 1</m>) Legendre's differential equation for functions of degree <m>n</m> is
+            identical with that for functions of degree <m>m</m>, and accordingly we shall take
+            the two fundamental solutions to be <m>P_m(z)</m>, <m>Q_m(z)</m>.
+        </p>
+
+        <p>
+            <em><m>Q_n(z)</m> is called the Legendre function of degree <m>n</m> of the second kind.</em>
+        </p>
+    </section>
+
+    <!-- page 311 (PDF 323) -->
+    <!-- Original: § 15·31 -->
+    <section xml:id="ch15-section-q-power-series">
+        <title>Expansion of <m>Q_n(z)</m> as a power-series</title>
+
+        <p>
+            We now proceed to express the Legendre function of the second kind as
+            a power-series in <m>z^{-1}</m>.
+        </p>
+
+        <p>
+            We have, when the real part of <m>n + 1</m> is positive,
+            <md>
+                <mrow>Q_n(z) = \frac{1}{2^{n+1}} \int_{-1}^{1} (1 - t^2)^n (z - t)^{-n-1} \, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Suppose that <m>|z| \gt 1</m>. Then the integrand can be expanded in a series
+            uniformly convergent with regard to <m>t</m>, so that
+            <md>
+                <mrow>Q_n(z) \amp = \frac{1}{2^{n+1} z^{n+1}} \int_{-1}^{1} (1 - t^2)^n \left(1 - \frac{t}{z}\right)^{-n-1} dt</mrow>
+                <mrow>\amp = \frac{1}{2^{n+1} z^{n+1}} \int_{-1}^{1} (1 - t^2)^n \left\{1 + \sum_{r=1}^{\infty} \left(\frac{t}{z}\right)^r \frac{(n + 1)(n + 2) \ldots (n + r)}{r!}\right\} dt</mrow>
+                <mrow>\amp = \frac{1}{2^n z^{n+1}} \left[\int_0^1 (1 - t^2)^n \, dt + \sum_{s=1}^{\infty} \frac{(n + 1) \ldots (n + 2s)}{2s!\, z^{2s}} \int_0^1 (1 - t^2)^n t^{2s} \, dt\right],</mrow>
+            </md>
+            where <m>r = 2s</m>, the integrals arising from odd values of <m>r</m> vanishing.
+        </p>
+
+        <p>
+            Writing <m>t^2 = u</m>, we get, without difficulty, from § <xref ref="ch12-section-beta-gamma" text="custom">12·41</xref>,
+            <md>
+                <mrow>Q_n(z) = \frac{\pi^{\frac{1}{2}} \Gamma(n + 1)}{2^{n+1} \Gamma(n + \frac{3}{2})} \frac{1}{z^{n+1}} F\left(\frac{1}{2} n + \frac{1}{2}, \frac{1}{2} n + 1; n + \frac{3}{2}; z^{-2}\right).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The proof given above applies only when the real part of <m>(n + 1)</m> is positive
+            (see § 4·5<!-- XREF: ch4, § 4·5 -->); but a similar process can be applied to the integral
+            <md>
+                <mrow>Q_n(z) = \frac{1}{4i \sin n\pi} \int_D \frac{1}{2^n} (t^2 - 1)^n (z - t)^{-n-1} \, dt,</mrow>
+            </md>
+            the coefficients being evaluated by writing <m>\displaystyle\int_D (t^2 - 1)^n t^r \, dt</m> in the form
+            <md>
+                <mrow>e^{n\pi i} \int_0^{(1-)} (1 - t^2)^n t^r \, dt + e^{n\pi i} \int_0^{(-1+)} (1 - t^2)^n t^r \, dt;</mrow>
+            </md>
+            and then, writing <m>t^2 = u</m> and using § <xref ref="ch12-section-pochhammer" text="custom">12·43</xref>, the same result is reached, so
+            that the formula
+            <md>
+                <mrow>Q_n(z) = \frac{\pi^{\frac{1}{2}}}{2^{n+1}} \frac{\Gamma(n + 1)}{\Gamma(n + \frac{3}{2})} \frac{1}{z^{n+1}} F\left(\frac{1}{2} n + \frac{1}{2}, \frac{1}{2} n + 1; n + \frac{3}{2}; \frac{1}{z^2}\right)</mrow>
+            </md>
+            is true for unrestricted values of <m>n</m> (negative integer values excepted) and for
+            all values<!-- Original: footnote * --><fn xml:id="ch15-fn-arg-z">When <m>n</m> is a positive integer it is unnecessary to restrict the value of <m>\arg z</m>.</fn> of <m>z</m>, such that <m>|z| \gt 1</m>, <m>|\arg z| \lt \pi</m>.
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 15·31) -->
+        <example xml:id="ch15-example-q-power-series-1">
+            <p>
+                Shew that, when <m>n</m> is a positive integer,
+                <!-- The variable of integration is faint on the page (zoom p323c); it is read as v, as in the hint that follows. -->
+                <md>
+                    <mrow>Q_n(z) = \frac{(-2)^n n!}{2n!} \frac{d^n}{dz^n} \left\{(z^2 - 1)^n \int_z^{\infty} (v^2 - 1)^{-n-1} \, dv\right\}.</mrow>
+                </md>
+            </p>
+            <!-- page 312 (PDF 324) -->
+            <p>
+                [It is easily verified that Legendre's equation can be derived from the equation
+                <md>
+                    <mrow>(1 - z^2) \frac{d^2w}{dz^2} + 2(n - 1) z \frac{dw}{dz} + 2nw = 0,</mrow>
+                </md>
+                by differentiating <m>n</m> times and writing <m>u = \dfrac{d^n w}{dz^n}</m>.
+            </p>
+            <p>
+                Two independent solutions of this equation are found to be
+                <md>
+                    <mrow>(z^2 - 1)^n \text{ and } (z^2 - 1)^n \int_z^{\infty} (v^2 - 1)^{-n-1} \, dv.</mrow>
+                </md>
+            </p>
+            <p>
+                It follows that
+                <md>
+                    <mrow>\frac{d^n}{dz^n} \left\{(z^2 - 1)^n \int_z^{\infty} (v^2 - 1)^{-n-1} \, dv\right\}</mrow>
+                </md>
+                is a solution of Legendre's equation. As this expression, when expanded in ascending
+                powers of <m>z^{-1}</m>, commences with a term in <m>z^{-n-1}</m>, it must be a constant multiple<!-- Original: footnote * --><fn><m>P_n(z)</m> contains <em>positive</em> powers of <m>z</m> when <m>n</m> is an integer.</fn> of <m>Q_n(z)</m>;
+                and on comparing the coefficient of <m>z^{-n-1}</m> in this expression with the coefficient of <m>z^{-n-1}</m> in
+                the expansion of <m>Q_n(z)</m>, as found above, we obtain the required result.]
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 15·31) -->
+        <example xml:id="ch15-example-q-power-series-2">
+            <p>
+                Shew that, when <m>n</m> is a positive integer, the Legendre function of the
+                second kind can be expressed by the formula
+                <md>
+                    <mrow>Q_n(z) = 2^n n! \int_z^{\infty} \int_v^{\infty} \int_v^{\infty} \ldots \int_v^{\infty} (v^2 - 1)^{-n-1} (dv)^{n+1}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 15·31) -->
+        <example xml:id="ch15-example-q-power-series-3">
+            <p>
+                Shew that, when <m>n</m> is a positive integer,
+                <md>
+                    <mrow>Q_n(z) = \sum_{t=0}^{n} \frac{2^n \,.\, n!}{t!\,(n - t)!} (-z)^{n-t} \int_z^{\infty} v^t (v^2 - 1)^{-n-1} \, dv.</mrow>
+                </md>
+            </p>
+            <p>
+                [This result can be obtained by applying the general integration-theorem
+                <md>
+                    <mrow>\int_z^{\infty} \int_v^{\infty} \int_v^{\infty} \ldots \int_v^{\infty} f(v) \, (dv)^{n+1} = \sum_{t=0}^{n} \frac{(-z)^{n-t}}{t!\,(n - t)!} \int_z^{\infty} v^t f(v) \, dv</mrow>
+                </md>
+                to the preceding result.]
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 15·32 -->
+    <section xml:id="ch15-section-q-recurrence">
+        <title>The recurrence-formulae for <m>Q_n(z)</m></title>
+
+        <!-- Small type in the original (the whole of § 15·32) -->
+        <p>
+            The functions <m>P_n(z)</m> and <m>Q_n(z)</m> have been defined by means of integrals of precisely the
+            same form, namely
+            <md>
+                <mrow>\int (t^2 - 1)^n (t - z)^{-n-1} \, dt,</mrow>
+            </md>
+            taken round different contours.
+        </p>
+
+        <p>
+            It follows that the general proof of the recurrence-formulae for <m>P_n(z)</m>, given in § <xref ref="ch15-section-recurrence-formulae" text="custom">15·21</xref>,
+            is equally applicable to the function <m>Q_n(z)</m>; and hence that <em>the Legendre function of the
+            second kind satisfies the recurrence-formulae</em>
+            <md>
+                <mrow>\amp Q'_{n+1}(z) - zQ'_n(z) = (n + 1) Q_n(z),</mrow>
+                <mrow>\amp (n + 1) Q_{n+1}(z) - (2n + 1) zQ_n(z) + nQ_{n-1}(z) = 0,</mrow>
+                <mrow>\amp zQ'_n(z) - Q'_{n-1}(z) = nQ_n(z),</mrow>
+                <mrow>\amp Q'_{n+1}(z) - Q'_{n-1}(z) = (2n + 1) Q_n(z),</mrow>
+                <mrow>\amp (z^2 - 1) Q'_n(z) = nzQ_n(z) - nQ_{n-1}(z).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Example 1 (of § 15·32) -->
+        <example xml:id="ch15-example-q-recurrence-1">
+            <p>
+                Shew that
+                <md>
+                    <mrow>Q_0(z) = \frac{1}{2} \log \frac{z + 1}{z - 1}, \quad Q_1(z) = \frac{1}{2} z \log \frac{z + 1}{z - 1} - 1,</mrow>
+                </md>
+                and deduce that
+                <md>
+                    <mrow>Q_2(z) \amp = \frac{1}{2} P_2(z) \log \frac{z + 1}{z - 1} - \frac{3}{2} z,</mrow>
+                    <mrow>Q_3(z) \amp = \frac{1}{2} P_3(z) \log \frac{z + 1}{z - 1} - \frac{5}{2} z^2 + \frac{2}{3}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- page 313 (PDF 325) -->
+        <!-- Original: Example 2 (of § 15·32) -->
+        <example xml:id="ch15-example-q-recurrence-2">
+            <p>
+                <!-- The footnote is printed as two paragraphs; it is one paragraph here, since fn holds no p. -->
+                Shew by the recurrence-formulae that, when <m>n</m> is a positive integer<!-- Original: footnote * --><fn xml:id="ch15-fn-q-cut">If <m>-1 \lt z \lt 1</m>, it is apparent from these formulae that <m>Q_n(z + 0i) - Q_n(z - 0i) = -\pi i P_n(z)</m>.
+                It is convenient to <em>define</em> <m>Q_n(z)</m> for such values of <m>z</m> to be <m>\frac{1}{2} Q_n(z + 0i) + \frac{1}{2} Q_n(z - 0i)</m>. The
+                reader will observe that this function satisfies Legendre's equation for real values of <m>z</m>.</fn>,
+                <md>
+                    <mrow>\frac{1}{2} P_n(z) \log \frac{z + 1}{z - 1} - Q_n(z) = f_{n-1}(z),</mrow>
+                </md>
+                where <m>f_{n-1}(z)</m> consists of the positive (and zero) powers of <m>z</m> in the expansion of
+                <m>\dfrac{1}{2} P_n(z) \log \dfrac{z + 1}{z - 1}</m> in descending powers of <m>z</m>.
+            </p>
+            <p>
+                [This example shews the nature of the singularities of <m>Q_n(z)</m> at <m>\pm 1</m>, when <m>n</m> is an integer,
+                which make the cut from <m>-1</m> to <m>+1</m> necessary. For the connexion of the result with
+                the theory of continued fractions, see Gauss, <pubtitle>Werke</pubtitle>, iii. pp. 165<ndash/>206, and Frobenius,
+                <pubtitle>Crelle</pubtitle>, lxxiii. p. 16.]
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 15·33 -->
+    <section xml:id="ch15-section-q-laplacian-integral">
+        <title>The Laplacian integral for Legendre functions of the second kind</title>
+
+        <p>
+            <!-- The footnote mark † is printed on the heading ("integral†"). -->
+            It<!-- Original: footnote † (on the heading) --><fn>This formula was first given by Heine; see his <pubtitle>Kugelfunktionen</pubtitle>, p. 147.</fn> will now be proved that, when <m>R(n + 1) \gt 0</m>,
+            <md>
+                <mrow>Q_n(z) = \int_0^{\infty} \{z + (z^2 - 1)^{\frac{1}{2}} \cosh\theta\}^{-n-1} \, d\theta,</mrow>
+            </md>
+            where <m>\arg\{z + (z^2 - 1)^{\frac{1}{2}} \cosh\theta\}</m> has its principal value when <m>\theta = 0</m>, if <m>n</m> be not
+            an integer.
+        </p>
+
+        <p>
+            First suppose that <m>z \gt 1</m>. In the integral of § <xref ref="ch15-section-second-kind" text="custom">15·3</xref>, viz.
+            <md>
+                <mrow>Q_n(z) = \frac{1}{2^{n+1}} \int_{-1}^{1} (1 - t^2)^n (z - t)^{-n-1} \, dt,</mrow>
+            </md>
+            write
+            <md>
+                <mrow>t = \frac{e^{\theta} (z + 1)^{\frac{1}{2}} - (z - 1)^{\frac{1}{2}}}{e^{\theta} (z + 1)^{\frac{1}{2}} + (z - 1)^{\frac{1}{2}}},</mrow>
+            </md>
+            so that the range <m>(-1, 1)</m> of real values of <m>t</m> corresponds to the range <m>(-\infty, \infty)</m>
+            of real values of <m>\theta</m>. It then follows (as in § <xref ref="ch15-section-laplace-integrals" text="custom">15·23</xref> <xref ref="ch15-laplace-proof-A" text="custom">A</xref>) by straightforward
+            substitution that
+            <md>
+                <mrow>Q_n(z) \amp = \frac{1}{2} \int_{-\infty}^{\infty} \{z + (z^2 - 1)^{\frac{1}{2}} \cosh\theta\}^{-n-1} \, d\theta</mrow>
+                <mrow>\amp = \int_0^{\infty} \{z + (z^2 - 1)^{\frac{1}{2}} \cosh\theta\}^{-n-1} \, d\theta,</mrow>
+            </md>
+            since the integrand is an even function of <m>\theta</m>.
+        </p>
+
+        <!-- Small type in the original, to the end of the section -->
+        <p>
+            To prove the result for values of <m>z</m> not comprised in the range of real values greater
+            than 1, we observe that the branch points of the integrand, <em>qua</em> function of <m>z</m>, are at the
+            points <m>\pm 1</m> and at points where <m>z + (z^2 - 1)^{\frac{1}{2}} \cosh\theta</m> vanishes; the latter are the points at
+            which <m>z = \pm \tanh\theta</m>.
+        </p>
+
+        <p>
+            Hence <m>Q_n(z)</m> and <m>\displaystyle\int_0^{\infty} \{z + (z^2 - 1)^{\frac{1}{2}} \cosh\theta\}^{-n-1} \, d\theta</m> are both analytic<!-- Original: footnote ‡ --><fn>It is easy to shew that the integral has a unique derivate in the cut plane.</fn> at all points of the
+            plane when cut along the line joining the points <m>z = \pm 1</m>.
+        </p>
+
+        <!-- page 314 (PDF 326) -->
+        <p>
+            By the theory of analytic continuation the equation proved for positive values of <m>z - 1</m>
+            persists for all values of <m>z</m> in the cut plane, provided that <m>\arg\{z + (z^2 - 1)^{\frac{1}{2}} \cosh\theta\}</m> is given
+            a suitable value, namely that one which reduces to zero when <m>z - 1</m> is positive.
+        </p>
+
+        <p>
+            The integrand is one-valued in the cut plane [and so is <m>Q_n(z)</m>] when <m>n</m> is a positive
+            integer: but <m>\arg\{z + (z^2 - 1)^{\frac{1}{2}} \cosh\theta\}</m> increases by <m>2\pi</m> as <m>\arg z</m> does so, and therefore if <m>n</m> be
+            not a positive integer, a further cut has to be made from <m>z = -1</m> to <m>z = -\infty</m>.
+        </p>
+
+        <p>
+            These cuts give the necessary limitations on the value of <m>z</m>; and the cut when <m>n</m> is not
+            an integer ensures that <m>\arg\{z + (z^2 - 1)^{\frac{1}{2}}\} = 2 \arg\{(z + 1)^{\frac{1}{2}} + (z - 1)^{\frac{1}{2}}\}</m> has its principal value.
+            <!-- A speck after the closing brace, before "has", is not a mark of the text. -->
+        </p>
+
+        <!-- Original: Example 1 (of § 15·33) -->
+        <example xml:id="ch15-example-q-laplacian-integral-1">
+            <p>
+                Obtain this result for complex values of <m>z</m> by taking the path of
+                integration to be a certain circular arc before making the substitution
+                <md>
+                    <mrow>t = \frac{e^{\theta} (z + 1)^{\frac{1}{2}} - (z - 1)^{\frac{1}{2}}}{e^{\theta} (z + 1)^{\frac{1}{2}} + (z - 1)^{\frac{1}{2}}},</mrow>
+                </md>
+                where <m>\theta</m> is real.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 15·33) -->
+        <!-- a / alpha on PDF 326: "coth a = z" and the upper limit zoomed at 600 dpi (p326a): closed bowl with a stem, Latin a. -->
+        <example xml:id="ch15-example-q-laplacian-integral-2">
+            <p>
+                Shew that, if <m>z \gt 1</m> and <m>\coth a = z</m>,
+                <md>
+                    <mrow>Q_n(z) = \int_0^a \{z - (z^2 - 1)^{\frac{1}{2}} \cosh u\}^n \, du,</mrow>
+                </md>
+                where <m>\arg\{z - (z^2 - 1)^{\frac{1}{2}} \cosh u\} = 0</m>. (Trinity, 1893.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 15·34 -->
+    <section xml:id="ch15-section-neumann-formula">
+        <title>Neumann's formula for <m>Q_n(z)</m>, when <m>n</m> is an integer</title>
+
+        <!-- Small type in the original (the whole of § 15·34) -->
+        <p>
+            <!-- The footnote mark * is printed on the heading ("Neumann's*"). -->
+            When<!-- Original: footnote * (on the heading) --><fn>F. Neumann, <pubtitle>Crelle</pubtitle>, Bd. xxxvii. p. 24.</fn> <m>n</m> is a positive integer, and <m>z</m> is not a real number between <m>1</m> and <m>-1</m>, the
+            function <m>Q_n(z)</m> is expressed in terms of the Legendre function of the first kind by the
+            relation
+            <md>
+                <mrow>Q_n(z) = \frac{1}{2} \int_{-1}^{1} P_n(y) \frac{dy}{z - y},</mrow>
+            </md>
+            which we shall now establish.
+        </p>
+
+        <p>
+            When <m>|z| \gt 1</m> we can expand the integrand in the uniformly convergent series
+            <md>
+                <mrow>P_n(y) \sum_{m=0}^{\infty} \frac{y^m}{z^{m+1}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Consequently
+            <md>
+                <mrow>\frac{1}{2} \int_{-1}^{1} P_n(y) \frac{dy}{z - y} = \frac{1}{2} \sum_{m=0}^{\infty} z^{-m-1} \int_{-1}^{1} y^m P_n(y) \, dy.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The integrals for which <m>m - n</m> is odd or negative vanish (§ <xref ref="ch15-section-polynomial-expansion" text="custom">15·211</xref>); and so
+            <md>
+                <mrow>\frac{1}{2} \int_{-1}^{1} P_n(y) \frac{dy}{z - y} \amp = \frac{1}{2} \sum_{m=0}^{\infty} z^{-n-2m-1} \int_{-1}^{1} y^{n+2m} P_n(y) \, dy</mrow>
+                <mrow>\amp = \frac{1}{2} \sum_{m=0}^{\infty} z^{-n-2m-1} \frac{2^{n+1} (n + 2m)!\,(n + m)!}{m!\,(2n + 2m + 1)!}</mrow>
+                <mrow>\amp = \frac{2^n (n!)^2}{(2n + 1)!} z^{-n-1} F(\tfrac{1}{2}n + \tfrac{1}{2}, \tfrac{1}{2}n + 1; n + \tfrac{3}{2}; z^{-2})</mrow>
+                <mrow>\amp = Q_n(z),</mrow>
+            </md>
+            by § <xref ref="ch15-section-q-power-series" text="custom">15·31</xref>. The theorem is thus established for the case in which <m>|z| \gt 1</m>. Since each
+            side of the equation
+            <md>
+                <mrow>Q_n(z) = \frac{1}{2} \int_{-1}^{1} P_n(y) \frac{dy}{z - y}</mrow>
+            </md>
+            represents an analytic function, even when <m>|z|</m> is not greater than unity, provided that <m>z</m> is
+            not a real number between <m>-1</m> and <m>+1</m>, it follows that, with this exception, the result is
+            true (§ 5·5<!-- XREF: ch5, § 5·5 -->) for all values of <m>z</m>.
+        </p>
+
+        <!-- page 315 (PDF 327) -->
+        <!-- Original: Example 1 (of § 15·34) -->
+        <!-- Relation signs on PDF 327 zoomed at 600 dpi (p327h): the slanted \leqslant, three times. -->
+        <example xml:id="ch15-example-neumann-formula-1">
+            <p>
+                Shew that, when <m>-1 \leqslant R(z) \leqslant 1</m>, <m>|Q_n(z)| \leqslant |I(z)|^{-1}</m>; and that for other
+                values of <m>z</m>, <m>|Q_n(z)|</m> does not exceed the larger of <m>|z - 1|^{-1}</m>, <m>|z + 1|^{-1}</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 15·34) -->
+        <example xml:id="ch15-example-neumann-formula-2">
+            <p>
+                Shew that, when <m>n</m> is a positive integer, <m>Q_n(z)</m> is the coefficient of <m>h^n</m> in
+                the expansion of <m>(1 - 2hz + h^2)^{-\frac{1}{2}} \operatorname{arc\,cosh} \left\{\dfrac{h - z}{(z^2 - 1)^{\frac{1}{2}}}\right\}</m>.
+            </p>
+            <p>
+                [For, when <m>|h|</m> is sufficiently small,
+                <md>
+                    <mrow>\sum_{n=0}^{\infty} h^n Q_n(z) \amp = \sum_{n=0}^{\infty} \frac{h^n}{2} \int_{-1}^{1} \frac{P_n(y) \, dy}{z - y} = \frac{1}{2} \int_{-1}^{1} \frac{(1 - 2hy + h^2)^{-\frac{1}{2}} \, dy}{(z - y)}</mrow>
+                    <mrow>\amp = (1 - 2hz + h^2)^{-\frac{1}{2}} \operatorname{arc\,cosh} \left\{\frac{h - z}{(z^2 - 1)^{\frac{1}{2}}}\right\}.</mrow>
+                </md>
+                This result has been investigated by Heine, <pubtitle>Kugelfunktionen</pubtitle>, i. p. 134, and Laurent,
+                <pubtitle>Liouville's Journal</pubtitle>, (3) i. p. 373.]
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 15·4 -->
+    <section xml:id="ch15-section-heine-development">
+        <title>Heine's development of <m>(t - z)^{-1}</m> as a series of Legendre polynomials in <m>z</m></title>
+
+        <p>
+            <!-- The footnote mark * is printed on the heading ("Heine's*"). -->
+            We<!-- Original: footnote * (on the heading) --><fn><pubtitle>Crelle</pubtitle>, Bd. xlii. p. 72.</fn> shall now obtain an expansion which will serve as the basis of
+            a general class of expansions involving Legendre polynomials.
+        </p>
+
+        <p>
+            The reader will readily prove by induction from the recurrence-formulae
+            <md>
+                <mrow>(2m + 1) tQ_m(t) - (m + 1) Q_{m+1}(t) - mQ_{m-1}(t) = 0,</mrow>
+                <mrow>(2m + 1) zP_m(z) - (m + 1) P_{m+1}(z) - mP_{m-1}(z) = 0,</mrow>
+            </md>
+            that
+            <md>
+                <mrow>\frac{1}{t - z} = \sum_{m=0}^{n} (2m + 1) P_m(z) Q_m(t) + \frac{n + 1}{t - z} \{P_{n+1}(z) Q_n(t) - P_n(z) Q_{n+1}(t)\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Using Laplace's integrals, we have
+            <md>
+                <mrow>P_{n+1}(z) \amp Q_n(t) - P_n(z) Q_{n+1}(t)</mrow>
+                <mrow>\amp = \frac{1}{\pi} \int_0^{\pi} \int_0^{\infty} \frac{\{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n}{\{t + (t^2 - 1)^{\frac{1}{2}} \cosh u\}^{n+1}}</mrow>
+                <mrow>\amp \qquad \times [z + (z^2 - 1)^{\frac{1}{2}} \cos\phi - \{t + (t^2 - 1)^{\frac{1}{2}} \cosh u\}^{-1}] \, d\phi \, du</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now consider
+            <md>
+                <mrow>\left|\frac{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi}{t + (t^2 - 1)^{\frac{1}{2}} \cosh u}\right|.</mrow>
+            </md>
+        </p>
+
+        <!-- a / alpha on PDF 327 and 328, zoomed at 600 dpi (p327a-g, p328a-c): two shapes are printed. The ellipse through z has a thin letter with a stem, Latin a ("cosh a", "cosh(a + i\theta)", "exp(2a)"); the ellipse through t has a heavier, rounder letter with a tail, alpha ("cosh \alpha", "exp \alpha", "n(a - \alpha)", "a \lt \alpha", "\alpha remaining constant"). Relation signs: the slanted \leqslant and \geqslant. -->
+        <p>
+            Let <m>\cosh a</m>, <m>\cosh\alpha</m> be the semi-major axes of the ellipses with foci <m>\pm 1</m> which pass
+            through <m>z</m> and <m>t</m> respectively. Let <m>\theta</m> be the eccentric angle of <m>z</m>; then
+            <md>
+                <mrow>z \amp = \cosh(a + i\theta),</mrow>
+                <mrow>|z \pm (z^2 - 1)^{\frac{1}{2}} \cos\phi| \amp = |\cosh(a + i\theta) \pm \sinh(a + i\theta) \cos\phi|</mrow>
+                <mrow>\amp = \{\cosh^2 a - \sin^2\theta + (\cosh^2 a - \cos^2\theta) \cos^2\phi \pm 4 \sinh a \cosh a \cos\phi\}^{\frac{1}{2}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This is a maximum for real values of <m>\phi</m> when <m>\cos\phi = \mp 1</m>; and hence
+            <md>
+                <mrow>|z \pm (z^2 - 1)^{\frac{1}{2}} \cos\phi|^2 \leqslant 2 \cosh^2 a - 1 + 2 \cosh a (\cosh^2 a - 1)^{\frac{1}{2}} = \exp(2a).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Similarly
+            <md>
+                <mrow>|t + (t^2 - 1)^{\frac{1}{2}} \cosh u| \geqslant \exp\alpha.</mrow>
+            </md>
+        </p>
+
+        <!-- page 316 (PDF 328) -->
+        <p>
+            Therefore
+            <md>
+                <mrow>|P_{n+1}(z) Q_n(t) - P_n(z) Q_{n+1}(t)| \leqslant \pi^{-1} \exp\{n(a - \alpha)\} \int_0^{\pi} \int_0^{\infty} V \, d\phi \, du,</mrow>
+            </md>
+            where
+            <md>
+                <mrow>|V| = \left|\frac{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi}{t + (t^2 - 1)^{\frac{1}{2}} \cosh u}\right| + |\{t + (t^2 - 1)^{\frac{1}{2}} \cosh u\}|^{-2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore <m>|P_{n+1}(z) Q_n(t) - P_n(z) Q_{n+1}(t)| \to 0</m>, as <m>n \to \infty</m>, provided <m>a \lt \alpha</m>.
+        </p>
+
+        <p>
+            And further, if <m>t</m> varies, <m>\alpha</m> remaining constant, it is easy to see that
+            the upper bound of <m>\displaystyle\int_0^{\pi} \int_0^{\infty} V \, d\phi \, du</m> is independent of <m>t</m>, and so
+            <md>
+                <mrow>P_{n+1}(z) Q_n(t) - P_n(z) Q_{n+1}(t)</mrow>
+            </md>
+            tends to zero uniformly with regard to <m>t</m>.
+        </p>
+
+        <p>
+            Hence <em>if the point <m>z</m> is in the interior of the ellipse which passes through
+            the point <m>t</m> and has the points <m>\pm 1</m> for its foci, then the expansion</em>
+            <md>
+                <mrow>\frac{1}{t - z} = \sum_{n=0}^{\infty} (2n + 1) P_n(z) Q_n(t)</mrow>
+            </md>
+            <em>is valid; and if <m>t</m> be a variable point on an ellipse with foci <m>\pm 1</m> such that <m>z</m> is
+            a fixed point inside it, the expansion converges uniformly with regard to <m>t</m>.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 15·41 -->
+    <section xml:id="ch15-section-neumann-expansion">
+        <title>Neumann's expansion of an arbitrary function in a series of Legendre polynomials</title>
+
+        <p>
+            <!-- The footnote mark * is printed on the heading ("Neumann's*"). -->
+            We<!-- Original: footnote * (on the heading) --><fn>K. Neumann, <pubtitle>Ueber die Entwickelung einer Funktion nach den Kugelfunktionen</pubtitle> (Halle,
+            1862). See also Thomé, <pubtitle>Crelle</pubtitle>, Bd. lxvi. p. 337. Neumann also gives an expansion, in Legendre
+            functions of both kinds, valid in the annulus bounded by two ellipses.</fn> proceed now to discuss the expansion of a function in a series of
+            Legendre polynomials. The expansion is of special interest, as it stands next
+            in simplicity to Taylor's series, among expansions in series of polynomials.
+        </p>
+
+        <p>
+            Let <m>f(z)</m> be any function which is analytic inside and on an ellipse <m>C</m>,
+            whose foci are the points <m>z = \pm 1</m>. We shall shew that
+            <md>
+                <mrow>f(z) = a_0 P_0(z) + a_1 P_1(z) + a_2 P_2(z) + a_3 P_3(z) + \ldots,</mrow>
+            </md>
+            where <m>a_0</m>, <m>a_1</m>, <m>a_2 \ldots</m> are independent of <m>z</m>, this expansion being valid for all
+            points <m>z</m> in the interior of the ellipse <m>C</m>.
+        </p>
+
+        <p>
+            Let <m>t</m> be any point on the circumference of the ellipse.
+        </p>
+
+        <p>
+            Then, since <m>\displaystyle\sum_{n=0}^{\infty} (2n + 1) P_n(z) Q_n(t)</m> converges uniformly with regard to <m>t</m>
+            <md>
+                <mrow>f(z) \amp = \frac{1}{2\pi i} \int_C \frac{f(t) \, dt}{t - z} = \frac{1}{2\pi i} \sum_{n=0}^{\infty} \int_C (2n + 1) P_n(z) Q_n(t) f(t) \, dt,</mrow>
+                <mrow>\amp = \sum_{n=0}^{\infty} a_n P_n(z),</mrow>
+            </md>
+            where
+            <md>
+                <mrow>a_n = \frac{2n + 1}{2\pi i} \int_C f(t) Q_n(t) \, dt.</mrow>
+            </md>
+            <!-- page 317 (PDF 329) -->
+            This is the required expansion; since <m>\displaystyle\sum_{n=0}^{\infty} (2n + 1) P_n(z) Q_n(t)</m> may be proved<!-- Original: footnote * --><fn>The proof is similar to the proof in § <xref ref="ch15-section-heine-development" text="custom">15·4</xref> that that convergence is uniform with regard
+            to <m>t</m>.</fn>
+            to converge uniformly with regard to <m>z</m> when <m>z</m> lies in any domain <m>C'</m> lying
+            wholly inside <m>C</m>, the expansion converges uniformly throughout <m>C'</m>.
+        </p>
+
+        <!-- a / alpha on PDF 329: "Another form for a_n" zoomed at 600 dpi (p329e): the thin letter with a stem, Latin a, as on PDF 327-328. -->
+        <p>
+            Another form for <m>a_n</m> can therefore be obtained by integrating, as in
+            § <xref ref="ch15-section-polynomial-expansion" text="custom">15·211</xref>, so that
+            <md>
+                <mrow>a_n = \left(n + \frac{1}{2}\right) \int_{-1}^{1} f(x) P_n(x) \, dx.</mrow>
+            </md>
+            A form of this equation which is frequently useful is
+            <md>
+                <mrow>a_n = \frac{n + \frac{1}{2}}{2^n \,.\, n!} \int_{-1}^{1} f^{(n)}(x) \,.\, (1 - x^2)^n \, dx,</mrow>
+            </md>
+            which is obtained by substituting for <m>P_n(x)</m> from Rodrigues' formula and
+            integrating by parts.
+        </p>
+
+        <!-- Small type in the original, to the end of the section -->
+        <!-- Relation signs on PDF 329 zoomed at 600 dpi (p329b, p329c, p329d): the slanted \leqslant twice in "(-1 \leqslant x \leqslant 1)", the slanted \geqslant in "\rho (\geqslant 1)", and "y \gt x \gt 1". -->
+        <p>
+            When <m>f(x)</m> is a function of a real variable <m>x</m> in the range <m>(-1 \leqslant x \leqslant 1)</m>, <m>f(x)</m> can be
+            expanded in a series of Legendre polynomials valid in this range and has limited total
+            fluctuation in the range <m>(-1, 1)</m>.
+        </p>
+
+        <p>
+            This theorem bears the same relation to Neumann's expansion as Fourier's theorem
+            bears to the expansion of § 9·11<!-- XREF: ch9, § 9·11 -->.
+        </p>
+
+        <p>
+            For a proof of a more general form of the theorem, the reader is referred to memoirs
+            by Hobson<!-- Original: footnote † --><fn><pubtitle>Proc. London Math. Soc.</pubtitle> Vol. vi. (1908), pp. 388<ndash/>395; Vol. vii. (1909), pp. 24<ndash/>39.</fn> and Burkhardt<!-- Original: footnote ‡ --><fn><pubtitle>München. Sitzungsberichte</pubtitle>, Bd. xxxix. (1909), No. 10.</fn>.
+        </p>
+
+        <!-- Original: Example 1 (of § 15·41) -->
+        <example xml:id="ch15-example-neumann-expansion-1">
+            <p>
+                Shew that, if <m>\rho</m> (<m>\geqslant 1</m>) be the radius of convergence of the series <m>\sum c_n z^n</m>, then
+                <m>\sum c_n P_n(z)</m> converges inside an ellipse whose semiaxes are <m>\frac{1}{2}(\rho + \rho^{-1})</m>, <m>\frac{1}{2}(\rho - \rho^{-1})</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 15·41) -->
+        <example xml:id="ch15-example-neumann-expansion-2">
+            <p>
+                If
+                <md>
+                    <mrow>z = \left(\frac{y - 1}{y + 1}\right)^{\frac{1}{2}}, \quad k^2 = \frac{(x - 1)(y + 1)}{(x + 1)(y - 1)}, \text{ where } y \gt x \gt 1,</mrow>
+                </md>
+                prove that
+                <md>
+                    <mrow>\int_z^1 \frac{dz}{\{(1 - z^2)(1 - k^2 z^2)\}^{\frac{1}{2}}} = \{(x + 1)(y - 1)\}^{\frac{1}{2}} \sum_{n=0}^{\infty} P_n(x) Q_n(y).</mrow>
+                </md>
+            </p>
+            <p>
+                [Substitute Laplace's integrals on the right, integrate with regard to <m>\phi</m> and then
+                take a new variable <m>t</m> defined by the equation
+                <md>
+                    <mrow>\frac{(y + 1)^{\frac{1}{2}} + (y - 1)^{\frac{1}{2}} \cosh\theta}{(y - 1)^{\frac{1}{2}} + (y + 1)^{\frac{1}{2}} \cosh\theta} = t.]</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 15·41) -->
+        <example xml:id="ch15-example-neumann-expansion-3">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\frac{1}{2(y - x)} \log \frac{(x + 1)(y - 1)}{(x - 1)(y + 1)} = \sum_{n=0}^{\infty} (2n + 1) Q_n(x) Q_n(y).</mrow>
+                </md>
+                (Frobenius.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 15·5 -->
+    <section xml:id="ch15-section-ferrers-associated">
+        <title>Ferrers' associated Legendre functions <m>P_n^m(z)</m> and <m>Q_n^m(z)</m></title>
+
+        <p>
+            We shall now introduce a more extended class of Legendre functions.
+        </p>
+
+        <p>
+            If <m>m</m> be a positive integer and <m>-1 \lt z \lt 1</m>, <m>n</m> being unrestricted<!-- Original: footnote § --><fn>See <xref ref="ch15-fn-arg-z" text="custom">p. 311, footnote</xref>. Ferrers writes <m>T_n^m(z)</m> for <m>P_n^m(z)</m>.</fn>, the
+            functions
+            <md>
+                <mrow>P_n^m(z) = (1 - z^2)^{\frac{1}{2}m} \frac{d^m P_n(z)}{dz^m}, \quad Q_n^m(z) = (1 - z^2)^{\frac{1}{2}m} \frac{d^m Q_n(z)}{dz^m}</mrow>
+            </md>
+            <!-- page 318 (PDF 330) -->
+            will be called Ferrers' associated Legendre functions of degree <m>n</m> and order <m>m</m>
+            of the first and second kinds respectively.
+        </p>
+
+        <p>
+            It may be shewn that these functions satisfy a differential equation
+            analogous to Legendre's equation.
+        </p>
+
+        <p>
+            For, differentiate Legendre's equation
+            <md>
+                <mrow>(1 - z^2) \frac{d^2y}{dz^2} - 2z \frac{dy}{dz} + n(n + 1) y = 0</mrow>
+            </md>
+            <m>m</m> times and write <m>v</m> for <m>\dfrac{d^m y}{dz^m}</m>. We obtain the equation
+            <md>
+                <mrow>(1 - z^2) \frac{d^2v}{dz^2} - 2z (m + 1) \frac{dv}{dz} + (n - m)(n + m + 1) v = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Write <m>w = (1 - z^2)^{\frac{1}{2}m} v</m>, and we get
+            <md>
+                <mrow>(1 - z^2) \frac{d^2w}{dz^2} - 2z \frac{dw}{dz} + \left\{n(n + 1) - \frac{m^2}{1 - z^2}\right\} w = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This is the differential equation satisfied by <m>P_n^m(z)</m> and <m>Q_n^m(z)</m>.
+        </p>
+
+        <!-- Small type in the original, to the end of the section -->
+        <p>
+            From the definitions given above, several expressions for the associated Legendre
+            functions may be obtained.
+        </p>
+
+        <p>
+            Thus, from Schläfli's formula we have
+            <md>
+                <mrow>P_n^m(z) = \frac{(n + 1)(n + 2) \ldots (n + m)}{2^{n+1} \pi i} (1 - z^2)^{\frac{1}{2}m} \int_A^{(1+, z+)} (t^2 - 1)^n (t - z)^{-n-m-1} \, dt,</mrow>
+            </md>
+            where the contour does not enclose the point <m>t = -1</m>.
+        </p>
+
+        <p>
+            Further, when <m>n</m> is a positive integer, we have, by Rodrigues' formula,
+            <md>
+                <mrow>P_n^m(z) = \frac{(1 - z^2)^{\frac{1}{2}m}}{2^n n!} \frac{d^{n+m} (z^2 - 1)^n}{dz^{n+m}}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Example (of § 15·5) -->
+        <example xml:id="ch15-example-ferrers-associated">
+            <p>
+                Shew that Legendre's associated equation is defined by the scheme
+                <md>
+                    <mrow>P \begin{Bmatrix} 0 \amp \infty \amp 1 \amp \\ \frac{1}{2}m \amp n + 1 \amp \frac{1}{2}m \amp \frac{1}{2} - \frac{1}{2}z \\ -\frac{1}{2}m \amp -n \amp -\frac{1}{2}m \amp \end{Bmatrix}.</mrow>
+                </md>
+                (Olbricht.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 15·51 -->
+    <section xml:id="ch15-section-associated-integral-properties">
+        <title>The integral properties of the associated Legendre functions</title>
+
+        <p>
+            The generalisation of the theorem of § <xref ref="ch15-section-integral-properties" text="custom">15·14</xref> is the following:
+        </p>
+
+        <!-- Relation signs on PDF 330 zoomed at 600 dpi (p330a, p330b): "n \gt m, r \gt m" and "r \neq n". -->
+        <p>
+            When <m>n</m>, <m>r</m>, <m>m</m> are positive integers and <m>n \gt m</m>, <m>r \gt m</m>, then
+            <md>
+                <mrow>\left.\begin{aligned} \int_{-1}^{1} P_n^m(z) P_r^m(z) \, dz \amp = 0 \amp \amp (r \neq n) \\ \amp = \frac{2}{2n + 1} \frac{(n + m)!}{(n - m)!} \amp \amp (r = n) \end{aligned}\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            To obtain the first result, multiply the differential equations for <m>P_n^m(z)</m>,
+            <m>P_r^m(z)</m> by <m>P_r^m(z)</m>, <m>P_n^m(z)</m> respectively and subtract; this gives
+            <md>
+                <mrow>\frac{d}{dz} \amp \left[(1 - z^2) \left\{P_r^m(z) \frac{dP_n^m(z)}{dz} - P_n^m(z) \frac{dP_r^m(z)}{dz}\right\}\right]</mrow>
+                <mrow>\amp \qquad + (n - r)(n + r + 1) P_r^m(z) P_n^m(z) = 0.</mrow>
+            </md>
+        </p>
+
+        <!-- page 319 (PDF 331) -->
+        <p>
+            On integrating between the limits <m>-1</m>, <m>+1</m>, the result follows when <m>n</m>
+            and <m>r</m> are unequal, since the expression in square brackets vanishes at each
+            limit.
+        </p>
+
+        <p>
+            To obtain the second result, we observe that
+            <md>
+                <mrow>P_n^{m+1}(z) = (1 - z^2)^{\frac{1}{2}} \frac{dP_n^m(z)}{dz} + mz (1 - z^2)^{-\frac{1}{2}} P_n^m(z);</mrow>
+            </md>
+            squaring and integrating, we get
+            <md>
+                <mrow>\int_{-1}^{1} \{P_n^{m+1}(z)\}^2 \, dz \amp = \int_{-1}^{1} \left[(1 - z^2) \left\{\frac{dP_n^m(z)}{dz}\right\}^2 + 2mz P_n^m(z) \frac{dP_n^m(z)}{dz}\right.</mrow>
+                <mrow>\amp \qquad \left. + \frac{m^2 z^2}{1 - z^2} \{P_n^m(z)\}^2\right] dz</mrow>
+                <mrow>\amp = -\int_{-1}^{1} P_n^m(z) \frac{d}{dz} \left\{(1 - z^2) \frac{dP_n^m(z)}{dz}\right\} dz - m \int_{-1}^{1} \{P_n^m(z)\}^2 \, dz</mrow>
+                <mrow>\amp \qquad + \int_{-1}^{1} \frac{m^2 z^2}{1 - z^2} \{P_n^m(z)\}^2 \, dz,</mrow>
+            </md>
+            on integrating the first two terms in the first line on the right by parts.
+            If now we use the differential equation for <m>P_n^m(z)</m> to simplify the first
+            integral in the second line, we at once get
+            <md>
+                <mrow>\int_{-1}^{1} \{P_n^{m+1}(z)\}^2 \, dz = (n - m)(n + m + 1) \int_{-1}^{1} \{P_n^m(z)\}^2 \, dz.</mrow>
+            </md>
+        </p>
+
+        <p>
+            By repeated applications of this result we get
+            <md>
+                <mrow>\int_{-1}^{1} \{P_n^m(z)\}^2 \, dz \amp = (n - m + 1)(n - m + 2) \ldots n</mrow>
+                <mrow>\amp \qquad \times (n + m)(n + m - 1) \ldots (n + 1) \int_{-1}^{1} \{P_n(z)\}^2 \, dz,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\int_{-1}^{1} \{P_n^m(z)\}^2 \, dz = \frac{2}{2n + 1} \frac{(n + m)!}{(n - m)!}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 15·6 -->
+    <section xml:id="ch15-section-hobson-definition">
+        <title>Hobson's definition of the associated Legendre functions</title>
+
+        <p>
+            So far it has been taken for granted that the function <m>(1 - z^2)^{\frac{1}{2}m}</m> which
+            occurs in Ferrers' definition of the associated functions is purely real; and
+            since, in the more elementary physical applications of Legendre functions, it
+            usually happens that <m>-1 \lt z \lt 1</m>, no complications arise. But as we wish
+            to consider the associated functions as functions of a complex variable, it is
+            undesirable to introduce an additional cut in the <m>z</m>-plane by giving <m>\arg(1 - z)</m>
+            its principal value.
+        </p>
+
+        <p>
+            <em>Accordingly, in future, when <m>z</m> is not a real number such that <m>-1 \lt z \lt 1</m>,
+            we shall follow Hobson in defining the associated functions by the equations</em>
+            <md>
+                <mrow>P_n^m(z) = (z^2 - 1)^{\frac{1}{2}m} \frac{d^m P_n(z)}{dz^m}, \quad Q_n^m(z) = (z^2 - 1)^{\frac{1}{2}m} \frac{d^m Q_n(z)}{dz^m},</mrow>
+            </md>
+            where <m>m</m> is a positive integer, <m>n</m> is unrestricted and <m>\arg z</m>, <m>\arg(z + 1)</m>, <m>\arg(z - 1)</m>
+            have their principal values.
+        </p>
+
+        <!-- page 320 (PDF 332) -->
+        <!-- Small type in the original, to the end of the section -->
+        <p>
+            When <m>m</m> is unrestricted, <m>P_n^m(z)</m> is defined by Hobson to be
+            <md>
+                <mrow>\frac{1}{\Gamma(1 - m)} \left(\frac{z + 1}{z - 1}\right)^{\frac{m}{2}} F(-n, n + 1; 1 - m; \tfrac{1}{2} - \tfrac{1}{2}z);</mrow>
+            </md>
+            and Barnes has given a definition of <m>Q_n^m(z)</m> from which the formula
+            <md>
+                <mrow>Q_n^m(z) \amp = \frac{\sin(n + m)\pi}{\sin n\pi} \frac{\Gamma(n + m + 1) \Gamma(\frac{1}{2})}{2^{n+1} \Gamma(n + \frac{3}{2})} \frac{(z^2 - 1)^{\frac{1}{2}m}}{z^{n+m+1}}</mrow>
+                <mrow>\amp \qquad \times F(\tfrac{1}{2}n + \tfrac{1}{2}m + 1, \tfrac{1}{2}n + \tfrac{1}{2}m + \tfrac{1}{2}; n + \tfrac{3}{2}; z^{-2})</mrow>
+            </md>
+            may be obtained.
+        </p>
+
+        <p>
+            Throughout this work we shall take <m>m</m> to be a positive integer.
+        </p>
+    </section>
+
+    <!-- Original: § 15·61 -->
+    <section xml:id="ch15-section-associated-laplace">
+        <title>Expression of <m>P_n^m(z)</m> as an integral of Laplace's type</title>
+
+        <p>
+            If we make the necessary modification in the Schläfli integral of § <xref ref="ch15-section-ferrers-associated" text="custom">15·5</xref>,
+            in accordance with the definition of § <xref ref="ch15-section-hobson-definition" text="custom">15·6</xref>, we have
+            <md>
+                <mrow>P_n^m(z) = \frac{(n + 1)(n + 2) \ldots (n + m)}{2^n \pi i} (z^2 - 1)^{\frac{1}{2}m} \int_A^{(1+, z+)} (t^2 - 1)^n (t - z)^{-n-m-1} \, dt.</mrow>
+            </md>
+        </p>
+
+        <!-- a / alpha on PDF 332, zoomed at 600 and 1200 dpi (p332a-d): in the text, "where \alpha is the value of \phi" and "|arg(z^2 - 1)^{1/2} + \alpha|" print the rounded alpha with a tail; both limits of the integral print the thin letter with a stem, Latin a. Kept as printed (notes). -->
+        <p>
+            Write <m>t = z + (z^2 - 1)^{\frac{1}{2}} e^{i\phi}</m>, as in § <xref ref="ch15-section-laplace-integrals" text="custom">15·23</xref>; then
+            <md>
+                <mrow>P_n^m(z) = \frac{(n + 1)(n + 2) \ldots (n + m)}{2\pi} (z^2 - 1)^{\frac{1}{2}m} \int_a^{2\pi + a} \frac{\{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n}{\{(z^2 - 1)^{\frac{1}{2}} e^{i\phi}\}^m} \, d\phi,</mrow>
+            </md>
+            where <m>\alpha</m> is the value of <m>\phi</m> when <m>t</m> is at <m>A</m>, so that
+            <md>
+                <mrow>|\arg(z^2 - 1)^{\frac{1}{2}} + \alpha| \lt \pi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, as in § <xref ref="ch15-section-laplace-integrals" text="custom">15·23</xref>, the integrand is a one-valued periodic function of the
+            real variable <m>\phi</m> with period <m>2\pi</m>, and so
+            <md>
+                <mrow>P_n^m(z) = \frac{(n + 1)(n + 2) \ldots (n + m)}{2\pi} \int_{-\pi}^{\pi} \{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n e^{-mi\phi} \, d\phi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since <m>\{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n</m> is an even function of <m>\phi</m>, we get, on dividing
+            the range of integration into the parts <m>(-\pi, 0)</m> and <m>(0, \pi)</m>,
+            <md>
+                <mrow>P_n^m(z) = \frac{(n + 1)(n + 2) \ldots (n + m)}{\pi} \int_0^{\pi} \{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n \cos m\phi \, d\phi.</mrow>
+            </md>
+            The ranges of validity of this formula, which is due to Heine, (according as
+            <m>n</m> is or is not an integer) are precisely those of the formula of § <xref ref="ch15-section-laplace-integrals" text="custom">15·23</xref>.
+        </p>
+
+        <!-- Original: Example (of § 15·61) -->
+        <example xml:id="ch15-example-associated-laplace">
+            <p>
+                Shew that, if <m>|\arg z| \lt \frac{1}{2}\pi</m>,
+                <md>
+                    <mrow>P_n^m(z) = (-)^m \frac{n(n - 1) \ldots (n - m + 1)}{\pi} \int_0^{\pi} \frac{\cos m\phi \, d\phi}{\{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^{n+1}},</mrow>
+                </md>
+                where the many-valued functions are specified as in § <xref ref="ch15-section-laplace-integrals" text="custom">15·23</xref>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 15·7 -->
+    <section xml:id="ch15-section-addition-theorem">
+        <title>The addition theorem for the Legendre polynomials</title>
+
+        <!-- Small type in the original (the whole of § 15·7) -->
+        <p>
+            <!-- The footnote mark * is printed on the heading ("polynomials*"). -->
+            Let<!-- Original: footnote * (on the heading) --><fn>Legendre, <pubtitle>Calc. Int.</pubtitle> t. ii. pp. 262<ndash/>269. An investigation of the theorem based on physical
+            reasoning will be given subsequently (§ 18·4<!-- XREF: ch18, § 18·4 -->).</fn> <m>z = xx' - (x^2 - 1)^{\frac{1}{2}} (x'^2 - 1)^{\frac{1}{2}} \cos\omega</m>, where <m>x</m>, <m>x'</m>, <m>\omega</m> are unrestricted complex numbers.
+            <!-- page 321 (PDF 333) -->
+            Then we shall shew that
+            <md>
+                <mrow>P_n(z) = P_n(x) P_n(x') + 2 \sum_{m=1}^{n} (-)^m \frac{(n - m)!}{(n + m)!} P_n^m(x) P_n^m(x') \cos m\omega.</mrow>
+            </md>
+        </p>
+
+        <p>
+            First let <m>R(x') \gt 0</m>, so that <m>\left|\dfrac{x + (x^2 - 1)^{\frac{1}{2}} \cos(\omega - \phi)}{x' + (x'^2 - 1)^{\frac{1}{2}} \cos\phi}\right|</m> is a bounded function of <m>\phi</m> in the
+            range <m>0 \lt \phi \lt 2\pi</m>. If <m>M</m> be its upper bound and if <m>|h| \lt M^{-1}</m>, then
+            <md>
+                <mrow>\sum_{n=0}^{\infty} h^n \frac{\{x + (x^2 - 1)^{\frac{1}{2}} \cos(\omega - \phi)\}^n}{\{x' + (x'^2 - 1)^{\frac{1}{2}} \cos\phi\}^{n+1}}</mrow>
+            </md>
+            converges uniformly with regard to <m>\phi</m>, and so (§ 4·7<!-- XREF: ch4, § 4·7 -->)
+            <md>
+                <mrow>\sum_{n=0}^{\infty} h^n \int_{-\pi}^{\pi} \frac{\{x + (x^2 - 1)^{\frac{1}{2}} \cos(\omega - \phi)\}^n}{\{x' + (x'^2 - 1)^{\frac{1}{2}} \cos\phi\}^{n+1}} \, d\phi \amp = \int_{-\pi}^{\pi} \sum_{n=0}^{\infty} \frac{h^n \{x + (x^2 - 1)^{\frac{1}{2}} \cos(\omega - \phi)\}^n}{\{x' + (x'^2 - 1)^{\frac{1}{2}} \cos\phi\}^{n+1}} \, d\phi</mrow>
+                <mrow>\amp = \int_{-\pi}^{\pi} \frac{d\phi}{x' + (x'^2 - 1)^{\frac{1}{2}} \cos\phi - h \{x + (x^2 - 1)^{\frac{1}{2}} \cos(\omega - \phi)\}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, by a slight modification of example 1 of § 6·21<!-- XREF: ch6, § 6·21, example 1 -->, it follows that
+            <md>
+                <mrow>\int_{-\pi}^{\pi} \frac{d\phi}{A + B \cos\phi + C \sin\phi} = \frac{2\pi}{(A^2 - B^2 - C^2)^{\frac{1}{2}}},</mrow>
+            </md>
+            where that value of the radical is taken which makes
+            <md>
+                <mrow>|A - (A^2 - B^2 - C^2)^{\frac{1}{2}}| \lt |(B^2 + C^2)^{\frac{1}{2}}|.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>\int_{-\pi}^{\pi} \amp \frac{d\phi}{x' + (x'^2 - 1)^{\frac{1}{2}} \cos\phi - h \{x + (x^2 - 1)^{\frac{1}{2}} \cos(\omega - \phi)\}}</mrow>
+                <mrow>\amp = \frac{2\pi}{[(x' - hx)^2 - \{(x'^2 - 1)^{\frac{1}{2}} - h (x^2 - 1)^{\frac{1}{2}} \cos\omega\}^2 - \{h (x^2 - 1)^{\frac{1}{2}} \sin\omega\}^2]^{\frac{1}{2}}}</mrow>
+                <mrow>\amp = \frac{2\pi}{(1 - 2hz + h^2)^{\frac{1}{2}}};</mrow>
+            </md>
+            and when <m>h \to 0</m>, this expression has to tend to <m>2\pi P_0(x')</m> by § <xref ref="ch15-section-laplace-integrals" text="custom">15·23</xref>. Expanding in powers
+            of <m>h</m> and equating coefficients, we get
+            <md>
+                <mrow>P_n(z) = \frac{1}{2\pi} \int_{-\pi}^{\pi} \frac{\{x + (x^2 - 1)^{\frac{1}{2}} \cos(\omega - \phi)\}^n}{\{x' + (x'^2 - 1)^{\frac{1}{2}} \cos\phi\}^{n+1}} \, d\phi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now <m>P_n(z)</m> is a polynomial of degree <m>n</m> in <m>\cos\omega</m>, and can consequently be expressed in
+            the form <m>\frac{1}{2} A_0 + \displaystyle\sum_{m=1}^{n} A_m \cos m\omega</m>, where the coefficients <m>A_0</m>, <m>A_1 \ldots A_n</m> are independent of <m>\omega</m>;
+            to determine them, we use Fourier's rule (§ 9·12<!-- XREF: ch9, § 9·12 -->), and we get
+            <!-- In the last line the inner lower limit is printed as pi with no minus sign (zoom p333c), and the exponent of the denominator is a worn sign read as + (zoom p333b: a dash with a faint upright stroke). -->
+            <md>
+                <mrow>A_m \amp = \frac{1}{\pi} \int_{-\pi}^{\pi} P_n(z) \cos m\omega \, d\omega</mrow>
+                <mrow>\amp = \frac{1}{2\pi^2} \int_{-\pi}^{\pi} \left[\int_{-\pi}^{\pi} \frac{\{x + (x^2 - 1)^{\frac{1}{2}} \cos(\omega - \phi)\}^n \cos m\omega}{\{x' + (x'^2 - 1)^{\frac{1}{2}} \cos\phi\}^{n+1}} \, d\phi\right] d\omega</mrow>
+                <mrow>\amp = \frac{1}{2\pi^2} \int_{-\pi}^{\pi} \left[\int_{-\pi}^{\pi} \frac{\{x + (x^2 - 1)^{\frac{1}{2}} \cos(\omega - \phi)\}^n \cos m\omega}{\{x' + (x'^2 - 1)^{\frac{1}{2}} \cos\phi\}^{n+1}} \, d\omega\right] d\phi</mrow>
+                <mrow>\amp = \frac{1}{2\pi^2} \int_{-\pi}^{\pi} \left[\int_{\pi}^{\pi} \frac{\{x + (x^2 - 1)^{\frac{1}{2}} \cos\psi\}^n \cos m(\phi + \psi)}{\{x' + (x'^2 - 1)^{\frac{1}{2}} \cos\phi\}^{n+1}} \, d\psi\right] d\phi,</mrow>
+            </md>
+            on changing the order of integration, writing <m>\omega = \phi + \psi</m> and changing the limits for <m>\psi</m>
+            from <m>\pm\pi - \phi</m> to <m>\pm\pi</m>.
+        </p>
+
+        <!-- page 322 (PDF 334) -->
+        <p>
+            Now <m>\displaystyle\int_{-\pi}^{\pi} \{x + (x^2 - 1)^{\frac{1}{2}} \cos\psi\}^n \sin m\psi \, d\psi = 0</m>, since the integrand is an odd function;
+            and so, by § <xref ref="ch15-section-associated-laplace" text="custom">15·61</xref>,
+            <md>
+                <mrow>A_m \amp = \frac{n!}{\pi (n + m)!} \int_{-\pi}^{\pi} \frac{\cos m\phi \,.\, P_n^m(x)}{\{x' + (x'^2 - 1)^{\frac{1}{2}} \cos\phi\}^{n+1}} \, d\phi</mrow>
+                <mrow>\amp = 2 (-)^m \frac{(n - m)!}{(n + m)!} P_n^m(x) P_n^m(x').</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore, when <m>|\arg z'| \lt \frac{1}{2}\pi</m>,
+            <md>
+                <mrow>P_n(z) = P_n(x) P_n(x') + 2 \sum_{m=1}^{n} (-)^m \frac{(n - m)!}{(n + m)!} P_n^m(x) P_n^m(x') \cos m\omega.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But this is a mere algebraical identity in <m>x</m>, <m>x'</m> and <m>\cos\omega</m> (since <m>n</m> is a positive integer)
+            and so is true independently of the sign of <m>R(x')</m>.
+        </p>
+
+        <p>
+            The result stated has therefore been proved.
+        </p>
+
+        <p>
+            The corresponding theorem with Ferrers' definition is
+            <!-- A speck between P_n^m and (x) in the last term is not a mark of the text. -->
+            <md>
+                <mrow>P_n\{xx' + (1 - x^2)^{\frac{1}{2}} (1 - x'^2)^{\frac{1}{2}} \cos\omega\} = P_n(x) P_n(x') + 2 \sum_{m=1}^{n} \frac{(n - m)!}{(n + m)!} P_n^m(x) P_n^m(x') \cos m\omega.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 15·71 -->
+    <section xml:id="ch15-section-addition-theorem-functions">
+        <title>The addition theorem for the Legendre functions</title>
+
+        <!-- Small type in the original (the whole of § 15·71) -->
+        <p>
+            Let <m>x</m>, <m>x'</m> be two constants, real or complex, whose arguments are numerically less than
+            <m>\frac{1}{2}\pi</m>; and let <m>(x \pm 1)^{\frac{1}{2}}</m>, <m>(x' \pm 1)^{\frac{1}{2}}</m> be given their principal values; let <m>\omega</m> be real and let
+            <md>
+                <mrow>z = xx' - (x^2 - 1)^{\frac{1}{2}} (x'^2 - 1)^{\frac{1}{2}} \cos\omega.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>Then we shall shew that, if <m>|\arg z| \lt \frac{1}{2}\pi</m> for all values of the real variable <m>\omega</m>, and <m>n</m> be
+            not a positive integer,</em>
+            <md>
+                <mrow>P_n(z) = P_n(x) P_n(x') + 2 \sum_{m=1}^{\infty} (-)^m \frac{\Gamma(n - m + 1)}{\Gamma(n + m + 1)} P_n^m(x) P_n^m(x') \cos m\omega.</mrow>
+            </md>
+        </p>
+
+        <!-- a / alpha on PDF 334, zoomed at 400 dpi (p334a, p334b): "cosh a, cosh a'", "a + i\beta", "cosh(a \pm a')" print a letter with a stem, read as Latin a; beta is the Greek letter. -->
+        <p>
+            Let <m>\cosh a</m>, <m>\cosh a'</m> be the semi-major axes of the ellipses with foci <m>\pm 1</m> passing through
+            <m>x</m>, <m>x'</m> respectively. Let <m>\beta</m>, <m>\beta'</m> be the eccentric angles of <m>x</m>, <m>x'</m> on these ellipses so that
+            <md>
+                <mrow>-\tfrac{1}{2}\pi \lt \beta \lt \tfrac{1}{2}\pi, \quad -\tfrac{1}{2}\pi \lt \beta' \lt \tfrac{1}{2}\pi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Let <m>a + i\beta = \xi</m>, <m>a' + i\beta' = \xi'</m>, so that <m>x = \cosh\xi</m>, <m>x' = \cosh\xi'</m>.
+        </p>
+
+        <p>
+            Now as <m>\omega</m> passes through all real values, <m>R(z)</m> oscillates between
+            <md>
+                <mrow>R(xx') \pm R(x^2 - 1)^{\frac{1}{2}} (x'^2 - 1)^{\frac{1}{2}} = \cosh(a \pm a') \cos(\beta \pm \beta'),</mrow>
+            </md>
+            so that <em>it is necessary that <m>\beta \pm \beta'</m> be acute angles positive or negative</em>.
+        </p>
+
+        <p>
+            Now take Schläfli's integral
+            <md>
+                <mrow>P_n(z) = \frac{1}{2^{n+1} \pi i} \int_A^{(1+, z+)} \frac{(t^2 - 1)^n}{(t - z)^{n+1}} \, dt,</mrow>
+            </md>
+            and write
+            <md>
+                <mrow>t = \frac{e^{i\phi} \{e^{-i\omega} \sinh\xi \cosh\frac{1}{2}\xi' - \cosh\xi \sinh\frac{1}{2}\xi'\} + \cosh\xi \cosh\frac{1}{2}\xi' - e^{i\omega} \sinh\xi \sinh\frac{1}{2}\xi'}{\cosh\frac{1}{2}\xi' + e^{i\phi} \sinh\frac{1}{2}\xi'}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The path of <m>t</m>, as <m>\phi</m> increases from <m>-\pi</m> to <m>\pi</m>, may be shewn to be a circle; and the
+            reader will verify that
+            <md>
+                <mrow>t - 1 \amp = \frac{2 \{e^{i(\phi - \omega)} \cosh\frac{1}{2}\xi + \sinh\frac{1}{2}\xi\} \{\sinh\frac{1}{2}\xi \cosh\frac{1}{2}\xi' - e^{i\omega} \cosh\frac{1}{2}\xi \sinh\frac{1}{2}\xi'\}}{\cosh\frac{1}{2}\xi' + e^{i\phi} \sinh\frac{1}{2}\xi'},</mrow>
+                <mrow>t + 1 \amp = \frac{2 \{e^{i(\phi - \omega)} \sinh\frac{1}{2}\xi + \cosh\frac{1}{2}\xi\} \{\cosh\frac{1}{2}\xi \cosh\frac{1}{2}\xi' - e^{i\omega} \sinh\frac{1}{2}\xi \sinh\frac{1}{2}\xi'\}}{\cosh\frac{1}{2}\xi' + e^{i\phi} \sinh\frac{1}{2}\xi'},</mrow>
+                <mrow>t - z \amp = \frac{\{e^{i\phi} \cosh\frac{1}{2}\xi' + \sinh\frac{1}{2}\xi'\} \{e^{i\omega} \sinh\xi \sinh^2\frac{1}{2}\xi' + e^{-i\omega} \sinh\xi \cosh^2\frac{1}{2}\xi' - \cosh\xi \sinh\xi'\}}{\cosh\frac{1}{2}\xi' + e^{i\phi} \sinh\frac{1}{2}\xi'}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 323 (PDF 335) -->
+        <p>
+            Since<!-- Original: footnote * --><fn>This follows from the fact that <m>\cos\beta' \gt 0</m>.<!-- The relation sign is faint and broken on the page (zoom p335f); read as \gt. --></fn> <m>|\cosh\frac{1}{2}\xi'| \gt |\sinh\frac{1}{2}\xi'|</m>, the argument of the denominators does not change when
+            <m>\phi</m> increases by <m>2\pi</m>; for similar reasons, the arguments of the first and third numerators
+            increase by <m>2\pi</m>, and the argument of the second does not change; therefore the circle
+            contains the points <m>t = 1</m>, <m>t = z</m>, and not <m>t = -1</m>, so it is a possible contour.
+        </p>
+
+        <p>
+            Making these substitutions it is readily found that
+            <md>
+                <mrow>P_n(z) = \frac{1}{2\pi} \int_{-\pi}^{\pi} \frac{\{x + (x^2 - 1)^{\frac{1}{2}} \cos(\omega - \phi)\}^n}{\{x' + (x'^2 - 1)^{\frac{1}{2}} \cos\phi\}^{n+1}} \, d\phi,</mrow>
+            </md>
+            and the rest of the work follows the course of § <xref ref="ch15-section-addition-theorem" text="custom">15·7</xref> except that the general form of
+            Fourier's theorem has to be employed.
+        </p>
+
+        <!-- Original: Example (of § 15·71) -->
+        <!-- Relation sign on PDF 335 zoomed at 600 dpi (p335c): the slanted \geqslant in "R(x') \geqslant 0". -->
+        <example xml:id="ch15-example-addition-theorem-functions">
+            <p>
+                Shew that, if <m>n</m> be a positive integer,
+                <md>
+                    <mrow>Q_n\{xx' + (x^2 - 1)^{\frac{1}{2}} (x'^2 - 1)^{\frac{1}{2}} \cos\omega\} = Q_n(x) P_n(x') + 2 \sum_{m=1}^{\infty} Q_n^m(x) P_n^{-m}(x') \cos m\omega,</mrow>
+                </md>
+                when <m>\omega</m> is real, <m>R(x') \geqslant 0</m>, and <m>|(x' - 1)(x + 1)| \lt |(x - 1)(x' + 1)|</m>.
+                (Heine, <pubtitle>Kugelfunktionen</pubtitle>; K. Neumann, <pubtitle>Leipzig. Abh.</pubtitle> 1886.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 15·8 -->
+    <section xml:id="ch15-section-gegenbauer-function">
+        <title>The function <m>C_n^{\nu}(z)</m></title>
+
+        <!-- Small type in the original (the whole of § 15·8) -->
+        <!-- nu on PDF 335 zoomed at 600 dpi (p335d): "n and \nu" prints the Greek nu, pointed at the foot with a hooked left stroke, unlike the italic v of the chapter (convention to add: \nu in Gegenbauer's C_n^\nu). -->
+        <p>
+            <!-- The footnote mark † is printed on the heading ("function†"). -->
+            A<!-- Original: footnote † (on the heading) --><fn>This function has been studied by Gegenbauer, <pubtitle>Wien. Sitzungsberichte</pubtitle>, Bde. lxx. lxxv.
+            xcvii, cii.</fn> function connected with the associated Legendre function <m>P_n^m(z)</m> is the function
+            <m>C_n^{\nu}(z)</m>, which for integral values of <m>n</m> is defined to be the coefficient of <m>h^n</m> in the expansion
+            of <m>(1 - 2hz + h^2)^{-\nu}</m> in ascending powers of <m>h</m>.
+        </p>
+
+        <p>
+            It is easily seen that <m>C_n^{\nu}(z)</m> satisfies the differential equation
+            <md>
+                <mrow>\frac{d^2y}{dz^2} + \frac{(2\nu + 1) z}{z^2 - 1} \frac{dy}{dz} - \frac{n(n + 2\nu)}{z^2 - 1} y = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            For all values of <m>n</m> and <m>\nu</m>, it may be shewn that we can define a function, satisfying
+            this equation, by a contour integral of the form
+            <md>
+                <mrow>(1 - z^2)^{\frac{1}{2} - \nu} \int_C \frac{(1 - t^2)^{n + \nu - \frac{1}{2}}}{(t - z)^{n+1}} \, dt,</mrow>
+            </md>
+            where <m>C</m> is the contour of § <xref ref="ch15-section-legendre-functions" text="custom">15·2</xref>; this corresponds to Schläfli's integral.
+        </p>
+
+        <p>
+            The reader will easily prove the following results:
+        </p>
+
+        <p>
+            (I) When <m>n</m> is an integer
+            <md>
+                <mrow>C_n^{\nu}(z) = \frac{(-2)^n \nu (\nu + 1) \ldots (\nu + n - 1)}{n!\,(2n + 2\nu - 1)(2n + 2\nu - 2) \ldots (n + 2\nu)} (1 - z^2)^{\frac{1}{2} - \nu} \frac{d^n}{dz^n} \{(1 - z^2)^{n + \nu - \frac{1}{2}}\};</mrow>
+            </md>
+            since <m>P_n(z) = C_n^{\frac{1}{2}}(z)</m>, Rodrigues' formula is a particular case of this result.
+        </p>
+
+        <p>
+            (II) When <m>r</m> is an integer,
+            <md>
+                <mrow>C_{n-r}^{r + \frac{1}{2}}(z) = \frac{1}{(2r - 1)(2r - 3) \ldots 3 \,.\, 1} \frac{d^r}{dz^r} P_n(z),</mrow>
+            </md>
+            whence
+            <!-- As printed (zooms p335a, p335g): the exponent of (z^2 - 1) is printed "\frac{1}{2}r", with a blank gap before it and no visible minus sign; the relation P_n^r = (z^2 - 1)^{r/2} d^r P_n / dz^r requires -\frac{1}{2}r (notes). -->
+            <md>
+                <mrow>C_{n-r}^{r + \frac{1}{2}}(z) = \frac{(z^2 - 1)^{\frac{1}{2}r}}{(2r - 1)(2r - 3) \ldots 3 \,.\, 1} P_n^r(z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The last equation gives the connexion between the functions <m>C_n^{\nu}(z)</m> and <m>P_n^r(z)</m>.
+        </p>
+
+        <!-- page 324 (PDF 336) -->
+        <p>
+            (III) Modifications of the recurrence-formulae for <m>P_n(z)</m> are the following:
+            <md>
+                <mrow>zC_{n-1}^{\nu+1}(z) - C_{n-2}^{\nu+1}(z) - \frac{n}{2\nu} C_n^{\nu}(z) = 0,</mrow>
+                <mrow>\frac{dC_n^{\nu}(z)}{dz} = 2\nu C_{n-1}^{\nu+1}(z),</mrow>
+                <mrow>C_n^{\nu+1}(z) - zC_{n-1}^{\nu+1}(z) = \frac{n + 2\nu}{2\nu} C_n^{\nu}(z),</mrow>
+                <mrow>nC_n^{\nu}(z) = (n - 1 + 2\nu) zC_{n-1}^{\nu}(z) - 2\nu (1 - z^2) C_{n-2}^{\nu-1}(z).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: unnumbered "References.", page 324 (PDF 336) -->
+    <!-- Small capitals in the authors' names are not kept. -->
+    <references xml:id="ch15-references">
+        <title>References</title>
+        <biblio type="raw" xml:id="ch15-biblio-legendre">A. M. Legendre, <pubtitle>Calcul Intégral</pubtitle>, t. ii.</biblio>
+        <biblio type="raw" xml:id="ch15-biblio-heine">H. E. Heine, <pubtitle>Handbuch der Kugelfunktionen</pubtitle> (Berlin, 1878).<!-- Original: footnote * on "Heine*". A biblio admits no fn, so the footnote is a note of the entry. --><note><p>Before studying the Legendre function <m>P_n(z)</m> in this treatise, the reader should consult
+        Hobson's memoir, as some of Heine's work is incorrect.</p></note></biblio>
+        <biblio type="raw" xml:id="ch15-biblio-ferrers">N. M. Ferrers, <pubtitle>Spherical Harmonics</pubtitle> (1877).</biblio>
+        <biblio type="raw" xml:id="ch15-biblio-todhunter">I. Todhunter, <pubtitle>Functions of Laplace, Lamé and Bessel</pubtitle> (1875).</biblio>
+        <biblio type="raw" xml:id="ch15-biblio-schlafli">L. Schläfli, <pubtitle>Ueber die zwei Heine'schen Kugelfunktionen</pubtitle> (Bern, 1881).</biblio>
+        <biblio type="raw" xml:id="ch15-biblio-hobson">E. W. Hobson, <pubtitle>Phil. Trans. of the Royal Society</pubtitle>, Vol. 187 A, pp. 443<ndash/>531.</biblio>
+        <biblio type="raw" xml:id="ch15-biblio-barnes">E. W. Barnes, <pubtitle>Quarterly Journal</pubtitle>, Vol. xxxix. pp. 97<ndash/>204.</biblio>
+        <biblio type="raw" xml:id="ch15-biblio-olbricht">R. Olbricht, <pubtitle>Studien ueber die Kugel- und Cylinder-funktionen</pubtitle> (Halle, 1887).</biblio>
+    </references>
+
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 324 (PDF 336) -->
+    <exercises xml:id="ch15-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch15-example-1">
+            <statement>
+                <p>
+                    <!-- The footnote mark † is printed on the heading ("Examples†"); the note is hung on the first word of Example 1. -->
+                    Prove<!-- Original: footnote † (on the heading) --><fn>The functions involved in examples <xref first="ch15-example-1" last="ch15-example-30" text="custom">1<ndash/>30</xref> are Legendre <em>polynomials</em>.</fn> that when <m>n</m> is a positive integer,
+                    <md>
+                        <mrow>P_n(z) = \sum_{0}^{n} \frac{(n + p)!\,(-)^p}{(n - p)!\,p!\,p!\,2^{p+1}} \{(1 - z)^p + (-)^n (1 + z)^p\}.</mrow>
+                    </md>
+                    (Math. Trip. 1898.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch15-example-2">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\int_{-1}^{1} z (1 - z^2) \frac{dP_n}{dz} \frac{dP_m}{dz} \, dz</mrow>
+                    </md>
+                    is zero unless <m>m - n = \pm 1</m>, and determine its value in these cases.
+                    (Math. Trip. 1896.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch15-example-3">
+            <statement>
+                <p>
+                    Shew (by induction or otherwise) that when <m>n</m> is a positive integer,
+                    <md>
+                        <mrow>(2n + 1) \int_z^1 P_n^2(z) \, dz = 1 - zP_n^2 - 2z (P_1^2 + P_2^2 + \ldots + P^2_{n-1}) + 2 (P_1 P_2 + P_2 P_3 + \ldots + P_{n-1} P_n).</mrow>
+                    </md>
+                    (Math. Trip. 1899.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch15-example-4">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>zP_n'(z) = nP_n(z) + (2n - 3) P_{n-2}(z) + (2n - 7) P_{n-4}(z) + \ldots.</mrow>
+                    </md>
+                    (Clare, 1906.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 5 -->
+        <exercise xml:id="ch15-example-5">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>z^2 P_n''(z) = n(n - 1) P_n(z) + \sum_{r=1}^{p} (2n - 4r + 1) \{r (2n - 2r + 1) - 2\} P_{n-2r}(z),</mrow>
+                    </md>
+                    where <m>p = \frac{1}{2}n</m> or <m>\frac{1}{2}(n - 1)</m>. (Math. Trip. 1904.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 325 (PDF 337) -->
+        <!-- Original: Example 6 -->
+        <exercise xml:id="ch15-example-6">
+            <statement>
+                <p>
+                    Shew that the Legendre polynomial satisfies the relation
+                    <md>
+                        <mrow>(z^2 - 1)^2 \frac{d^2 P_n}{dz^2} = n(n - 1)(n + 1)(n + 2) \int_1^z dz \int_1^z P_n(z) \, dz.</mrow>
+                    </md>
+                    (Trin. Coll. Dublin.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 7 -->
+        <exercise xml:id="ch15-example-7">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\int_0^1 z^2 P_{n+1}(z) P_{n-1}(z) \, dz = \frac{n(n + 1)}{(2n - 1)(2n + 1)(2n + 3)}.</mrow>
+                    </md>
+                    (Peterhouse, 1905.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 8 -->
+        <exercise xml:id="ch15-example-8">
+            <statement>
+                <p>
+                    <!-- Three primes on P_m, as printed (zoom p337a). -->
+                    Shew that the values of <m>\displaystyle\int_{-1}^{1} (1 - z^2)^2 P_m'''(z) P_n'(z) \, dz</m> are as follows:
+                </p>
+                <p>
+                    (i) <m>8n(n + 1)</m> when <m>m - n</m> is positive and even,
+                </p>
+                <p>
+                    (ii) <m>-2n(n^2 - 1)(n - 2)/(2n + 1)</m> when <m>m = n</m>,
+                </p>
+                <p>
+                    (iii) <m>0</m> for other values of <m>m</m> and <m>n</m>. (Peterhouse, 1907.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 9 -->
+        <exercise xml:id="ch15-example-9">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\sin^n\theta P_n(\sin\theta) = \sum_{r=0}^{n} (-)^r \frac{n!}{r!\,(n - r)!} \cos^r\theta P_r(\cos\theta).</mrow>
+                    </md>
+                    (Math. Trip. 1907.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 10 -->
+        <exercise xml:id="ch15-example-10">
+            <statement>
+                <p>
+                    Shew, by evaluating <m>\displaystyle\int_0^{\pi} P_n(\cos\theta) \, d\theta</m> (§ <xref ref="ch15-section-legendre-polynomials" text="custom">15·1</xref> <xref ref="ch15-example-legendre-polynomials-2" text="custom">example 2</xref>), and then integrating by
+                    parts, that <m>\displaystyle\int_{-1}^{1} P_n(\mu) \operatorname{arc\,sin} \mu \,.\, d\mu</m> is zero when <m>n</m> is even and is equal to <m>\pi \left\{\dfrac{1 \,.\, 3 \ldots (n - 2)}{2 \,.\, 4 \ldots (n + 1)}\right\}^2</m>
+                    when <m>n</m> is odd. (Clare, 1903.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 11 -->
+        <!-- Relation sign on PDF 337 zoomed at 600 dpi (p337b): the slanted \leqslant. -->
+        <exercise xml:id="ch15-example-11">
+            <statement>
+                <p>
+                    If <m>m</m> and <m>n</m> be positive integers, and <m>m \leqslant n</m>, shew by induction that
+                    <md>
+                        <mrow>P_m(z) P_n(z) = \sum_{r=0}^{m} \frac{A_{m-r} A_r A_{n-r}}{A_{n+m-r}} \left(\frac{2n + 2m - 4r + 1}{2n + 2m - 2r + 1}\right) P_{n+m-2r}(z),</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>A_m = \frac{1 \,.\, 3 \,.\, 5 \ldots (2m - 1)}{m!}.</mrow>
+                    </md>
+                    (Adams, <pubtitle>Proc. Royal Soc.</pubtitle> xxvii.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 12 -->
+        <exercise xml:id="ch15-example-12">
+            <statement>
+                <p>
+                    By expanding in ascending powers of <m>u</m> shew that
+                    <md>
+                        <mrow>P_n(z) = \frac{(-)^n}{n!} \frac{d^n}{dz^n} (u^2 + z^2)^{-\frac{1}{2}},</mrow>
+                    </md>
+                    where <m>u^2</m> is to be replaced by <m>(1 - z^2)</m> after the differentiation has been performed.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 13 -->
+        <exercise xml:id="ch15-example-13">
+            <statement>
+                <p>
+                    Shew that <m>P_n(z)</m> can be expressed as a constant multiple of a determinant in
+                    which all elements parallel to the auxiliary diagonal are equal (i.e. all elements are equal
+                    for which the sum of the row-index and column-index is the same); the determinant
+                    containing <m>n</m> rows, and its elements being
+                    <md>
+                        <mrow>z, \quad -\frac{1}{3}, \quad \frac{1}{3} z, \quad -\frac{1}{5}, \quad \frac{1}{5} z, \ldots \frac{1}{2n - 1} z.</mrow>
+                    </md>
+                    (Heun, <pubtitle>Gött. Nach.</pubtitle> 1881.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 14 -->
+        <exercise xml:id="ch15-example-14">
+            <statement>
+                <p>
+                    Shew that, if the path of integration passes above <m>t = 1</m>,
+                    <md>
+                        <mrow>P_n(z) = \frac{2}{\pi i} \int_0^{\infty} \frac{\{z (1 - t^2) - 2t (1 - z^2)^{\frac{1}{2}}\}^n}{(1 - t^2)^{n+1}} \, dt.</mrow>
+                    </md>
+                    (Silva.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 15 -->
+        <exercise xml:id="ch15-example-15">
+            <statement>
+                <p>
+                    By writing <m>\cot\theta' = \cot\theta - h \operatorname{cosec}\theta</m> and expanding <m>\sin\theta'</m> in powers of <m>h</m> by Taylor's
+                    theorem, shew that
+                    <md>
+                        <mrow>P_n(\cos\theta) = \frac{(-)^n}{n!} \operatorname{cosec}^{n+1}\theta \frac{d^n (\sin\theta)}{d (\cot\theta)^n}.</mrow>
+                    </md>
+                    (Math. Trip. 1893.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 326 (PDF 338) -->
+        <!-- Original: Example 16 -->
+        <exercise xml:id="ch15-example-16">
+            <statement>
+                <p>
+                    By considering <m>\displaystyle\sum_{n=0}^{\infty} h^n P_n(z)</m>, shew that
+                    <md>
+                        <mrow>P_n(z) = \frac{1}{n!\,\sqrt{\pi}} \int_{-\infty}^{\infty} e^{-(1 - z^2) t^2} \left(-\frac{d}{dz}\right)^n e^{-z^2 t^2} \, dt.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 17 -->
+        <!-- a / alpha on PDF 338 zoomed at 600 dpi (p338a, p338b): a heavier letter with a closed bowl and a stem, read as Latin a, like "cosh a" on PDF 334. -->
+        <exercise xml:id="ch15-example-17">
+            <statement>
+                <p>
+                    The equation of a nearly spherical surface of revolution is
+                    <md>
+                        <mrow>r = 1 + a \{P_1(\cos\theta) + P_3(\cos\theta) + \ldots + P_{2n-1}(\cos\theta)\},</mrow>
+                    </md>
+                    where <m>a</m> is small; shew that if <m>a^2</m> be neglected the radius of curvature of the meridian is
+                    <md>
+                        <mrow>1 + a \sum_{m=0}^{n-1} \{n (4m + 3) - (m + 1)(8m + 3)\} P_{2m+1}(\cos\theta).</mrow>
+                    </md>
+                    (Math. Trip. 1894.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 18 -->
+        <!-- a / alpha on PDF 338 zoomed at 600 dpi (p338c): "r = a{1 + \epsilon P_n}" prints the thin letter with a stem, Latin a; epsilon is the lunate form. -->
+        <exercise xml:id="ch15-example-18">
+            <statement>
+                <p>
+                    The equation of a nearly spherical surface of revolution is
+                    <md>
+                        <mrow>r = a \{1 + \epsilon P_n(\cos\theta)\},</mrow>
+                    </md>
+                    where <m>\epsilon</m> is small.
+                </p>
+                <p>
+                    Shew that if <m>\epsilon^3</m> be neglected, its area is
+                    <md>
+                        <mrow>4\pi a^2 \left\{1 + \tfrac{1}{2} \epsilon^2 \frac{n^2 + n + 2}{2n + 1}\right\}.</mrow>
+                    </md>
+                    (Trinity, 1894.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 19 -->
+        <!-- a / alpha on PDF 338 zoomed at 600 dpi (p338e, p338f): a_n is the thin letter with a stem, Latin a. -->
+        <exercise xml:id="ch15-example-19">
+            <statement>
+                <p>
+                    Shew that, if <m>k</m> is an integer and
+                    <md>
+                        <mrow>(1 - 2hz + h^2)^{-\frac{1}{2}k} = \sum_{n=0}^{\infty} a_n P_n(z),</mrow>
+                    </md>
+                    then
+                    <md>
+                        <mrow>a_n = \frac{h^n}{(1 - h^2)^{k-2}} \frac{2^{\frac{1}{2}(k-3)} (2n + 1)}{1 \,.\, 3 \,.\, 5 \ldots (k - 2)} \left(h^2 \frac{\partial}{\partial x} + \frac{\partial}{\partial y}\right)^{\frac{1}{2}(k-3)} \times x^{-\frac{1}{2}(2n-k+4)} y^{\frac{1}{2}(2n+k-2)},</mrow>
+                    </md>
+                    where <m>x</m> and <m>y</m> are to be replaced by unity after the differentiations have been performed.
+                    (Routh, <pubtitle>Proc. London Math. Soc.</pubtitle> xxvi.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 20 -->
+        <exercise xml:id="ch15-example-20">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\int_{-1}^{1} \frac{1}{z - x} \{P_n(x) P_{n-1}(z) - P_{n-1}(x) P_n(z)\} \, dx = -\frac{2}{n},</mrow>
+                        <mrow>\sum_{n=1}^{\infty} \frac{1}{2n + 1} \frac{d}{dz} \left[P_n(z) \left(\frac{1}{n} P_{n-1}(z) + \frac{1}{n + 1} P_{n+1}(z)\right)\right] = -1.</mrow>
+                    </md>
+                    (Catalan.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 21 -->
+        <exercise xml:id="ch15-example-21">
+            <statement>
+                <p>
+                    Let <m>x^2 + y^2 + z^2 = r^2</m>, <m>z = \mu r</m>, the numbers involved being real, so that <m>-1 \lt \mu \lt 1</m>.
+                    Shew that
+                    <md>
+                        <mrow>P_n(\mu) = \frac{(-)^n r^{n+1}}{n!} \frac{\partial^n}{\partial z^n} \left(\frac{1}{r}\right),</mrow>
+                    </md>
+                    where <m>r</m> is to be treated as a function of the independent variables <m>x</m>, <m>y</m>, <m>z</m> in performing
+                    the differentiations.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 22 -->
+        <exercise xml:id="ch15-example-22">
+            <statement>
+                <p>
+                    With the notation of the preceding example (cf. <xref ref="ch15-fn-q-cut" text="custom">p. 313, footnote *</xref>), shew that
+                    <md>
+                        <mrow>Q_n(\mu) \amp = \frac{(-)^n r^{n+1}}{n!} \frac{\partial^n}{\partial z^n} \left\{\frac{1}{2r} \log\left(\frac{r - z}{r + z}\right)\right\},</mrow>
+                        <mrow>(n + 1) P_n(\mu) + \mu P_n'(\mu) \amp = \frac{(-)^n r^{n+3}}{n!} \frac{\partial^n}{\partial z^n} \left(\frac{1}{r^3}\right).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 23 -->
+        <exercise xml:id="ch15-example-23">
+            <statement>
+                <p>
+                    Shew that, if <m>|h|</m> and <m>|z|</m> are sufficiently small,
+                    <md>
+                        <mrow>\frac{1 - h^2}{(1 - 2hz + h^2)^{\frac{3}{2}}} = \sum_{n=0}^{\infty} (2n + 1) h^n P_n(z).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 327 (PDF 339) -->
+        <!-- Original: Example 24 -->
+        <exercise xml:id="ch15-example-24">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>P_{n+1}(z) Q_{n-1}(z) - P_{n-1}(z) Q_{n+1}(z) = \frac{2n + 1}{n(n + 1)} z.</mrow>
+                    </md>
+                    (Math. Trip. 1894.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 25 -->
+        <exercise xml:id="ch15-example-25">
+            <statement>
+                <p>
+                    If the arbitrary function <m>f(x)</m> can be expanded in the series
+                    <md>
+                        <mrow>f(x) = \sum_{n=0}^{\infty} a_n P_n(x),</mrow>
+                    </md>
+                    converging uniformly in a domain which includes the point <m>x = 1</m>, shew that the expansion
+                    of the integral of this function is
+                    <md>
+                        <mrow>\int_1^x f(x) \, dx = -a_0 - \frac{1}{3} a_1 + \sum_{n=1}^{\infty} \left(\frac{a_{n-1}}{2n - 1} - \frac{a_{n+1}}{2n + 3}\right) P_n(x).</mrow>
+                    </md>
+                    (Bauer.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 26 -->
+        <exercise xml:id="ch15-example-26">
+            <statement>
+                <p>
+                    Determine the coefficients in Neumann's expansion of <m>e^{az}</m> in a series of Legendre
+                    polynomials. (Bauer.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 27 -->
+        <exercise xml:id="ch15-example-27">
+            <statement>
+                <p>
+                    Deduce from <xref ref="ch15-example-25" text="custom">example 25</xref> that
+                    <md>
+                        <mrow>\operatorname{arc\,sin} z = \frac{\pi}{2} \sum_{0}^{\infty} \left\{\frac{1 \,.\, 3 \,.\, 5 \ldots (2n - 1)}{2 \,.\, 4 \,.\, 6 \ldots 2n}\right\}^2 \{P_{2n+1}(z) - P_{2n-1}(z)\}.</mrow>
+                    </md>
+                    (Catalan.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 28 -->
+        <exercise xml:id="ch15-example-28">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>Q_n(z) = \frac{1}{2} \log\left(\frac{z + 1}{z - 1}\right) \,.\, P_n(z) \amp - \left\{P_{n-1}(z) P_0(z) + \frac{1}{2} P_{n-2}(z) P_1(z)\right.</mrow>
+                        <mrow>\amp \qquad \left. + \frac{1}{3} P_{n-3}(z) P_2(z) + \ldots + \frac{1}{n} P_0(z) P_{n-1}(z)\right\}.</mrow>
+                    </md>
+                    (Schläfli, Hermite.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 29 -->
+        <exercise xml:id="ch15-example-29">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>Q_n(z) = \frac{1}{2^n n!} \frac{d^n}{dz^n} \left\{(z^2 - 1)^n \log \frac{z + 1}{z - 1}\right\} - \frac{1}{2} P_n(z) \log \frac{z + 1}{z - 1}.</mrow>
+                    </md>
+                    Prove also that
+                    <md>
+                        <mrow>Q_n(z) = \frac{1}{2} P_n(z) \log \frac{z + 1}{z - 1} - f_{n-1}(z),</mrow>
+                    </md>
+                    where<!-- Original: footnote * --><fn>The first of these expressions for <m>f_{n-1}(z)</m> was given by Christoffel, <pubtitle>Crelle</pubtitle>, lv.</fn>
+                    <md>
+                        <mrow>f_{n-1}(z) \amp = \frac{2n - 1}{1 \,.\, n} P_{n-1}(z) + \frac{2n - 5}{3(n - 1)} P_{n-3}(z) + \frac{2n - 9}{5(n - 2)} P_{n-5}(z) + \ldots</mrow>
+                        <mrow>\amp = -\left\{k_n + (k_n - 1) \frac{n(n + 1)}{1^2} \left(\frac{z - 1}{2}\right) + \left(k_n - 1 - \frac{1}{2}\right) \frac{n(n - 1)(n + 1)(n + 2)}{1^2 2^2} \left(\frac{z - 1}{2}\right)^2\right.</mrow>
+                        <mrow>\amp \qquad \left. + \left(k_n - 1 - \frac{1}{2} - \frac{1}{3}\right) \frac{n(n - 1)(n - 2)(n + 1)(n + 2)(n + 3)}{1^2 2^2 3^2} \left(\frac{z - 1}{2}\right)^3 + \ldots\right\},</mrow>
+                    </md>
+                    where <m>k_n = 1 + \dfrac{1}{2} + \dfrac{1}{3} + \ldots + \dfrac{1}{n}</m>. (Math. Trip. 1898.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 30 -->
+        <exercise xml:id="ch15-example-30">
+            <statement>
+                <p>
+                    Shew that the complete solution of Legendre's differential equation is
+                    <md>
+                        <mrow>y = AP_n(z) + BP_n(z) \int_z^{\infty} \frac{dt}{(t^2 - 1) \{P_n(t)\}^2},</mrow>
+                    </md>
+                    the path of integration being the straight line which when produced backwards passes
+                    through the point <m>t = 0</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 328 (PDF 340) -->
+        <!-- Original: Example 31 -->
+        <!-- a / alpha on PDF 340 zoomed at 600 dpi (p340a, p340b): the exponent and the letter in B_m are Latin a (closed bowl with a stem). -->
+        <exercise xml:id="ch15-example-31">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\{z + (z^2 - 1)^{\frac{1}{2}}\}^a = \sum_{m=0}^{\infty} B_m Q_{2m-a-1}(z),</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>B_m = -\frac{a (a - 2m + \frac{1}{2})}{2\pi} \frac{\Gamma(m - \frac{1}{2}) \Gamma(m - a - \frac{1}{2})}{m!\,\Gamma(m - a + 1)}.</mrow>
+                    </md>
+                    (Schläfli.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 32 -->
+        <exercise xml:id="ch15-example-32">
+            <statement>
+                <p>
+                    Shew that, when <m>R(n + 1) \gt 0</m>,
+                    <md>
+                        <mrow>Q_n(z) = \int_{z + (z^2 - 1)^{\frac{1}{2}}}^{\infty} \frac{h^{-n-1}}{(1 - 2hz + h^2)^{\frac{1}{2}}} \, dh,</mrow>
+                    </md>
+                    and
+                    <md>
+                        <mrow>Q_n(z) = \int_0^{z - (z^2 - 1)^{\frac{1}{2}}} \frac{h^n}{(1 - 2hz + h^2)^{\frac{1}{2}}} \, dh.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 33 -->
+        <exercise xml:id="ch15-example-33">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>Q_n^m(z) = e^{m\pi i} \frac{\Gamma(n + 1)}{\Gamma(n - m + 1)} \int_0^{\infty} \frac{\cosh mu}{\{z + (z^2 - 1)^{\frac{1}{2}} \cosh u\}^{n+1}} \, du,</mrow>
+                    </md>
+                    where the real part of <m>(n + 1)</m> is greater than <m>m</m>. (Hobson.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 34 -->
+        <exercise xml:id="ch15-example-34">
+            <statement>
+                <p>
+                    Obtain the expansion of <m>P_n(z)</m> when <m>|\arg z| \lt \pi</m> as a series of powers of <m>1/z</m>, when
+                    <m>n</m> is not an integer, namely
+                    <md>
+                        <mrow>P_n(z) \amp = \frac{\tan n\pi}{\pi} \{Q_n(z) - Q_{-n-1}(z)\}</mrow>
+                        <mrow>\amp = \frac{2^n \Gamma(n + \frac{1}{2})}{\Gamma(n + 1) \Gamma(\frac{1}{2})} z^n F\left(\frac{1 - n}{2}, -\frac{n}{2}, \frac{1}{2} - n, \frac{1}{z^2}\right)</mrow>
+                        <mrow>\amp \qquad + \frac{2^{-n-1} \Gamma(-n - \frac{1}{2})}{\Gamma(-n) \Gamma(\frac{1}{2})} z^{-n-1} F\left(\frac{n}{2} + 1, \frac{n + 1}{2}, n + \frac{3}{2}, \frac{1}{z^2}\right).</mrow>
+                    </md>
+                </p>
+                <p>
+                    [This is most easily obtained by the method of § <xref ref="ch14-section-continuation" text="custom">14·51</xref>.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 35 -->
+        <exercise xml:id="ch15-example-35">
+            <statement>
+                <p>
+                    Shew that the differential equation for the associated Legendre function <m>P_n^m(z)</m>
+                    is defined by the schemes<!-- Original: footnote * --><fn>See also § <xref ref="ch15-section-ferrers-associated" text="custom">15·5</xref> <xref ref="ch15-example-ferrers-associated" text="custom">example</xref>.</fn>
+                    <md>
+                        <mrow>P \begin{Bmatrix} 0 \amp \infty \amp 1 \amp \\ -\frac{1}{2}n \amp m \amp -\frac{1}{2}n \amp \dfrac{z + (z^2 - 1)^{\frac{1}{2}}}{z - (z^2 - 1)^{\frac{1}{2}}} \\ \frac{1}{2}n + \frac{1}{2} \amp -m \amp \frac{1}{2}n + \frac{1}{2} \amp \end{Bmatrix}, \quad P \begin{Bmatrix} 0 \amp \infty \amp 1 \amp \\ -\frac{1}{2}n \amp \frac{1}{2}m \amp 0 \amp \dfrac{1}{1 - z^2} \\ \frac{1}{2}n + \frac{1}{2} \amp -\frac{1}{2}m \amp \frac{1}{2} \amp \end{Bmatrix}.</mrow>
+                    </md>
+                    (Olbricht.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 36 -->
+        <exercise xml:id="ch15-example-36">
+            <statement>
+                <p>
+                    Shew that the differential equation for <m>C_n^{\nu}(z)</m> is defined by the scheme
+                    <md>
+                        <mrow>P \begin{Bmatrix} -1 \amp \infty \amp 1 \amp \\ \frac{1}{2} - \nu \amp n + 2\nu \amp \frac{1}{2} - \nu \amp z \\ 0 \amp -n \amp 0 \amp \end{Bmatrix}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 37 -->
+        <exercise xml:id="ch15-example-37">
+            <statement>
+                <p>
+                    Prove that, if
+                    <md>
+                        <mrow>y_s = \frac{(2n + 1)(2n + 3) \ldots (2n + 2s - 1)}{n (n^2 - 1)(n^2 - 4) \ldots \{n^2 - (s - 1)^2\} (n + s)} (z^2 - 1)^s \frac{d^s P_n}{dz^s},</mrow>
+                    </md>
+                    then
+                    <md>
+                        <mrow>y_2 \amp = P_{n+2} - \frac{2(2n + 1)}{2n - 1} P_n + \frac{2n + 3}{2n - 1} P_{n-2},</mrow>
+                        <mrow>y_3 \amp = P_{n+3} - \frac{3(2n + 3)}{2n - 1} P_{n+1} + \frac{3(2n + 5)}{2n - 3} P_{n-1} - \frac{(2n + 3)(2n + 5)}{(2n - 1)(2n - 3)} P_{n-3},</mrow>
+                    </md>
+                    and find the general formula. (Math. Trip. 1896.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 329 (PDF 341) -->
+        <!-- Original: Example 38 -->
+        <exercise xml:id="ch15-example-38">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>P_n^m(\cos\theta) = \frac{2}{\sqrt{\pi}} \frac{\Gamma(n + m + 1)}{\Gamma(n + \frac{3}{2})} \amp \left[\frac{\cos\{(n + \frac{1}{2})\theta - \frac{1}{4}\pi + \frac{1}{2}m\pi\}}{(2 \sin\theta)^{\frac{1}{2}}} + \frac{1^2 - 4m^2}{2(2n + 3)} \frac{\cos\{(n + \frac{3}{2})\theta - \frac{3}{4}\pi + \frac{1}{2}m\pi\}}{(2 \sin\theta)^{\frac{3}{2}}}\right.</mrow>
+                        <mrow>\amp \qquad \left. + \frac{(1^2 - 4m^2)(3^2 - 4m^2)}{2 \,.\, 4 \,.\, (2n + 3)(2n + 5)} \frac{\cos\{(n + \frac{5}{2})\theta - \frac{5}{4}\pi + \frac{1}{2}m\pi\}}{(2 \sin\theta)^{\frac{5}{2}}} + \ldots\right],</mrow>
+                    </md>
+                    obtaining the ranges of values of <m>m</m>, <m>n</m> and <m>\theta</m> for which it is valid.
+                    (Math. Trip. 1901.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 39 -->
+        <exercise xml:id="ch15-example-39">
+            <statement>
+                <p>
+                    Shew that the values of <m>n</m>, for which <m>P_n^{-m}(\cos\theta)</m> vanishes, decrease as <m>\theta</m> increases
+                    from <m>0</m> to <m>\pi</m> when <m>m</m> is positive; and that the number of real zeros of <m>P_n^{-m}(\cos\theta)</m> for
+                    values of <m>\theta</m> between <m>-\pi</m> and <m>\pi</m> is the greatest integer less than <m>n - m + 1</m>.
+                    (Macdonald, <pubtitle>Proc. London Math. Soc.</pubtitle> xxxi, xxxiv.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 40 -->
+        <exercise xml:id="ch15-example-40">
+            <statement>
+                <p>
+                    Obtain the formula
+                    <md>
+                        <mrow>\frac{1}{2\pi} \int_0^{2\pi} [1 - 2h \{\cos\omega \cos\phi + \sin\omega \sin\phi \cos(\theta' - \theta)\} + h^2]^{-\frac{1}{2}} \, d\theta = \sum_{n=0}^{\infty} h^n P_n(\cos\omega) P_n(\cos\phi).</mrow>
+                    </md>
+                    (Legendre.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 41 -->
+        <!-- Relation sign on PDF 341 zoomed at 600 dpi (p341a): the slanted \geqslant in "(x \geqslant 0)". -->
+        <exercise xml:id="ch15-example-41">
+            <statement>
+                <p>
+                    If <m>f(x) = x^2</m> (<m>x \geqslant 0</m>) and <m>f(x) = -x^2</m> (<m>x \lt 0</m>), shew that, if <m>f(x)</m> can be expanded
+                    into a uniformly convergent series of Legendre polynomials in the range <m>(-1, 1)</m>, the
+                    expansion is
+                    <md>
+                        <mrow>f(x) = \frac{3}{4} P_1(x) - \sum_{r=1}^{\infty} (-)^r \frac{1 \,.\, 3 \ldots (2r - 3)}{4 \,.\, 6 \,.\, 8 \ldots 2r} \frac{4r + 3}{2r + 4} P_{2r+1}(x).</mrow>
+                    </md>
+                    (Trinity, 1893.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 42 -->
+        <exercise xml:id="ch15-example-42">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>\frac{1}{(1 - 2hz + h^2)^{\nu}} = \sum_{n=0}^{\infty} h^n C_n^{\nu}(z),</mrow>
+                    </md>
+                    shew that
+                    <md>
+                        <mrow>C_n^{\nu} \amp \{xx_1 - (x^2 - 1)^{\frac{1}{2}} (x_1^2 - 1)^{\frac{1}{2}} \cos\phi\}</mrow>
+                        <mrow>\amp = \frac{\Gamma(2\nu - 1)}{\{\Gamma(\nu)\}^2} \sum_{\lambda=0}^{\lambda=n} (-)^{\lambda} \frac{4^{\lambda} \Gamma(n - \lambda + 1) \{\Gamma(\nu + \lambda)\}^2}{\Gamma(n + 2\nu + \lambda)}</mrow>
+                        <mrow>\amp \qquad \times (x^2 - 1)^{\frac{1}{2}\lambda} (x_1^2 - 1)^{\frac{1}{2}\lambda} C_{n-\lambda}^{\nu+\lambda}(x) C_{n-\lambda}^{\nu+\lambda}(x_1) C_{\lambda}^{\frac{1}{2}(2\nu-1)}(\cos\phi).</mrow>
+                    </md>
+                    (Gegenbauer.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 43 -->
+        <exercise xml:id="ch15-example-43">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>\sigma_n(z) = \int_0^{e_1} (t^3 - 3tz + 1)^{-\frac{1}{2}} t^n \, dt,</mrow>
+                    </md>
+                    where <m>e_1</m> is the least root of <m>t^3 - 3tz + 1 = 0</m>, shew that
+                    <md>
+                        <mrow>(2n + 1) \sigma_{n+1} - 3(2n - 1) z\sigma_{n-1} + 2(n - 1) \sigma_{n-2} = 0,</mrow>
+                    </md>
+                    and
+                    <md>
+                        <mrow>4(4z^3 - 1) \sigma_n''' + 144z^2 \sigma_n'' - z (12n^2 - 24n - 291) \sigma_n' - (n - 3)(2n - 7)(2n + 5) \sigma_n = 0,</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>\sigma_n''' = \frac{d^3 \sigma_n(z)}{dz^3}, \text{ etc.}</mrow>
+                    </md>
+                    (Pincherle.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 44 -->
+        <exercise xml:id="ch15-example-44">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>(h^3 - 3hz + 1)^{-\frac{1}{2}} = \sum_{n=0}^{\infty} R_n(z) h^n,</mrow>
+                    </md>
+                    shew that
+                    <md>
+                        <mrow>2(n + 1) R_{n+1} - 3(2n + 1) zR_n + (2n - 1) R_{n-2} = 0,</mrow>
+                        <mrow>nR_n + R'_{n-2} - zR_n' = 0,</mrow>
+                    </md>
+                    and
+                    <md>
+                        <mrow>4(4z^3 - 1) R_n''' + 96z^2 R_n'' - z (12n^2 + 24n - 91) R_n' - n (2n + 3)(2n + 9) R_n = 0,</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>R_n''' = \frac{d^3 R_n}{dz^3}, \text{ etc.}</mrow>
+                    </md>
+                    (Pincherle.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 330 (PDF 342) -->
+        <!-- Original: Example 45 -->
+        <exercise xml:id="ch15-example-45">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>A_n(x) = \frac{1}{2^n n!\,(x - 1)} \frac{d^n}{dx^n} \{(x^2 - 1)^n (x - 1)\},</mrow>
+                    </md>
+                    obtain the recurrence formula
+                    <md>
+                        <mrow>(n + 1)(2n - 1) A_n(x) - \{(4n^2 - 1) x + 1\} A_{n-1}(x) + (n - 1)(2n + 1) A_{n-2}(x) = 0.</mrow>
+                    </md>
+                    (Schendel.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 46 -->
+        <!-- Relation signs on PDF 342 zoomed at 600 dpi (p342a): the slanted \leqslant twice. -->
+        <exercise xml:id="ch15-example-46">
+            <statement>
+                <p>
+                    If <m>n</m> is not negative and <m>m</m> is a positive integer, shew that the equation
+                    <md>
+                        <mrow>(x^2 - 1) \frac{d^2y}{dx^2} + (2n + 2) x \frac{dy}{dx} = m (m + 2n + 1) y</mrow>
+                    </md>
+                    has the two solutions
+                    <md>
+                        <mrow>K_m(x) = (x^2 - 1)^{-n} \frac{d^m}{dx^m} (x^2 - 1)^{m+n}, \quad L_m(x) = (x^2 - 1)^{-n} \int_{-1}^{1} \frac{(t^2 - 1)^n}{x - t} K_m(t) \, dt,</mrow>
+                    </md>
+                    when <m>x</m> is not a real number such that <m>-1 \leqslant x \leqslant 1</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 47 -->
+        <exercise xml:id="ch15-example-47">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\{1 - hx - (1 - 2hx + h^2)^{\frac{1}{2}}\}^m = m (x^2 - 1)^m \sum_{n=m}^{\infty} \frac{h^{n+m}}{(n + m)!} \frac{1}{n} \frac{d^{n+m}}{dx^{n+m}} \left(\frac{x^2 - 1}{2}\right)^n.</mrow>
+                    </md>
+                    (Clare, 1901.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 48 -->
+        <!-- a / alpha on PDF 342 zoomed at 600 dpi (p342d): the subscript of F_{a, n} is the thin letter with a stem, Latin a. -->
+        <exercise xml:id="ch15-example-48">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>F_{a, n}(x) = \sum_{m=0}^{\infty} \frac{(m + a)^n}{m!} x^m,</mrow>
+                    </md>
+                    shew that
+                    <md>
+                        <mrow>F_{a, n}(x) = \left\{\frac{d^n}{dt^n} (e^{at + xe^t})\right\}_{t=0} = e^x P_n(x, a),</mrow>
+                    </md>
+                    where <m>P_n(x, a)</m> is a polynomial of degree <m>n</m> in <m>x</m>; and deduce that
+                    <md>
+                        <mrow>P_{n+1}(x, a) = (x + a) P_n(x, a) + x \frac{d}{dx} P_n(x, a).</mrow>
+                    </md>
+                    (Trinity, 1905.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 49 -->
+        <exercise xml:id="ch15-example-49">
+            <statement>
+                <p>
+                    If <m>F_n(x)</m> be the coefficient of <m>z^n</m> in the expansion of
+                    <md>
+                        <mrow>\frac{2hz}{e^{hz} - e^{-hz}} e^{xz}</mrow>
+                    </md>
+                    in ascending powers of <m>z</m>, so that
+                    <md>
+                        <mrow>F_0(x) = 1, \quad F_1(x) = x, \quad F_2(x) = \frac{3x^2 - h^2}{6}, \text{ etc.},</mrow>
+                    </md>
+                    shew that
+                </p>
+                <p>
+                    (1) <m>F_n(x)</m> is a homogeneous polynomial of degree <m>n</m> in <m>x</m> and <m>h</m>,
+                </p>
+                <!-- Relation signs in (2) and (3) read as the slanted \geqslant, as in the close-up of PDF 342. -->
+                <p>
+                    (2) <m>\dfrac{dF_n(x)}{dx} = F_{n-1}(x)</m> (<m>n \geqslant 1</m>),
+                </p>
+                <p>
+                    (3) <m>\displaystyle\int_{-h}^{h} F_n(x) \, dx = 0</m> (<m>n \geqslant 1</m>),
+                </p>
+                <!-- a / alpha in (4): read as Latin a (thin letter with a stem, as in the close-up). -->
+                <p>
+                    (4) If <m>y = a_0 F_0(x) + a_1 F_1(x) + a_2 F_2(x) + \ldots</m>, where <m>a_0</m>, <m>a_1</m>, <m>a_2</m>, <m>\ldots</m> are real constants
+                    then the mean value of <m>\dfrac{d^r y}{dx^r}</m> in the interval from <m>x = -h</m> to <m>x = +h</m> is <m>a_r</m>. (Léauté.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 50 -->
+        <exercise xml:id="ch15-example-50">
+            <statement>
+                <p>
+                    If <m>F_n(x)</m> be defined as in the preceding example, shew that, when <m>-h \lt x \lt h</m>,
+                    <md>
+                        <mrow>F_{2m}(x) \amp = (-)^m 2 \frac{h^{2m}}{\pi^{2m}} \left(\cos\frac{\pi x}{h} - \frac{1}{2^{2m}} \cos\frac{2\pi x}{h} + \frac{1}{3^{2m}} \cos\frac{3\pi x}{h} + \ldots\right),</mrow>
+                        <mrow>F_{2m+1}(x) \amp = (-)^m 2 \frac{h^{2m+1}}{\pi^{2m+1}} \left(\sin\frac{\pi x}{h} - \frac{1}{2^{2m+1}} \sin\frac{2\pi x}{h} + \frac{1}{3^{2m+1}} \sin\frac{3\pi x}{h} + \ldots\right).</mrow>
+                    </md>
+                    (Appell.)
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
