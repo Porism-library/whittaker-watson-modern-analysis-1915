@@ -81,7 +81,7 @@
 
         <p>
             Bessel coefficients were introduced in 1824 by Bessel in his <pubtitle>Untersuchung des Theils der
-            planetarischen Störungen welcher aus der Bewegung der Sonne entsteht</pubtitle> (<pubtitle>Berlin. Abh.</pubtitle> 1824);
+            planetarischen Störungen welcheraus der Bewegung der Sonne entsteht</pubtitle><!-- "welcheraus" is printed as one word (zoom p362title), kept as printed. --> (<pubtitle>Berlin. Abh.</pubtitle> 1824);
             special cases of Bessel coefficients had, however, been previously considered by D. Bernoulli
             in 1732, and by Euler.
         </p>
@@ -359,7 +359,7 @@
             and so
             <!-- Original: (A); the dotted leader before each label (A) to (D) is not kept. -->
             <md>
-                <mrow xml:id="ch17-eq-recurrence-A">J_{n-1}(z) + J_{n+1}(z) = \frac{2n}{z} J_n(z) \tag{A}</mrow>
+                <mrow xml:id="ch17-eq-recurrence-A">J_{n-1}(z) + J_{n+1}(z) = \frac{2n}{z} J_n(z). \tag{A}</mrow>
             </md>
         </p>
 
@@ -374,7 +374,7 @@
             and consequently, if dashes denote differentiations with regard to <m>z</m>,
             <!-- Original: (B) -->
             <md>
-                <mrow xml:id="ch17-eq-recurrence-B">J_n'(z) = \frac{n}{z} J_n(z) - J_{n+1}(z) \tag{B}</mrow>
+                <mrow xml:id="ch17-eq-recurrence-B">J_n'(z) = \frac{n}{z} J_n(z) - J_{n+1}(z). \tag{B}</mrow>
             </md>
         </p>
 
@@ -382,12 +382,12 @@
             From <xref ref="ch17-eq-recurrence-A" text="custom">(A)</xref> and <xref ref="ch17-eq-recurrence-B" text="custom">(B)</xref> it is easy to derive the other recurrence formulae
             <!-- Original: (C) -->
             <md>
-                <mrow xml:id="ch17-eq-recurrence-C">J_n'(z) = \frac{1}{2} \{J_{n-1}(z) - J_{n+1}(z)\} \tag{C}</mrow>
+                <mrow xml:id="ch17-eq-recurrence-C">J_n'(z) = \frac{1}{2} \{J_{n-1}(z) - J_{n+1}(z)\}, \tag{C}</mrow>
             </md>
             and
             <!-- Original: (D) -->
             <md>
-                <mrow xml:id="ch17-eq-recurrence-D">J_n'(z) = J_{n-1}(z) - \frac{n}{z} J_n(z) \tag{D}</mrow>
+                <mrow xml:id="ch17-eq-recurrence-D">J_n'(z) = J_{n-1}(z) - \frac{n}{z} J_n(z). \tag{D}</mrow>
             </md>
         </p>
 
@@ -611,7 +611,7 @@
             We shall now shew that<!-- Original: footnote * --><fn>This result is due to Schläfli, <pubtitle>Math. Ann.</pubtitle> iii.</fn>, for general values of <m>n</m>,
             <!-- Original: (A); the dotted leader before the label is not kept. -->
             <md>
-                <mrow xml:id="ch17-eq-schlafli-A">J_n(z) = \frac{1}{\pi} \int_0^{\pi} \cos(n\theta - z\sin\theta) \, d\theta - \frac{\sin n\pi}{\pi} \int_0^{\infty} e^{-n\theta - z\sinh\theta} \, d\theta \tag{A}</mrow>
+                <mrow xml:id="ch17-eq-schlafli-A">J_n(z) = \frac{1}{\pi} \int_0^{\pi} \cos(n\theta - z\sin\theta) \, d\theta - \frac{\sin n\pi}{\pi} \int_0^{\infty} e^{-n\theta - z\sinh\theta} \, d\theta, \tag{A}</mrow>
             </md>
             when <m>R(z) \gt 0</m>. This obviously reduces to the result of § <xref ref="ch17-section-bessel-integral" text="custom">17·23</xref> when <m>n</m> is
             an integer.
@@ -679,7 +679,7 @@
             When <m>|\arg z|</m> lies between <m>\frac{1}{2}\pi</m> and <m>\pi</m>, since <m>J_n(z) = e^{\pm n\pi i} J_n(-z)</m>, we have
             <!-- Original: (B); the dotted leader before the label is not kept. -->
             <md>
-                <mrow xml:id="ch17-eq-schlafli-B">J_n(z) = \frac{e^{\pm n\pi i}}{\pi} \left\{\int_0^{\pi} \cos(n\theta + z\sin\theta) \, d\theta - \sin n\pi \int_0^{\infty} e^{-n\theta + z\sinh\theta} \, d\theta\right\} \tag{B}</mrow>
+                <mrow xml:id="ch17-eq-schlafli-B">J_n(z) = \frac{e^{\pm n\pi i}}{\pi} \left\{\int_0^{\pi} \cos(n\theta + z\sin\theta) \, d\theta - \sin n\pi \int_0^{\infty} e^{-n\theta + z\sinh\theta} \, d\theta\right\}, \tag{B}</mrow>
             </md>
             the upper or lower sign being taken as <m>\arg z \gt \frac{1}{2}\pi</m> or <m>\lt -\frac{1}{2}\pi</m>.
         </p>
@@ -1048,7 +1048,7 @@
                 <mrow>J_n(z) = \frac{z^{-\frac{1}{2}}}{2^{2n + \frac{1}{2}} e^{\frac{1}{2}(n + \frac{1}{2})\pi i} \Gamma(n + 1)} M_{0, n}(2iz),</mrow>
             </md>
             <!-- The modulus bars round arg z are not visible on the page (zoom p373e), broken type; they are kept, as the same condition |arg z| < pi follows on PDF 374. -->
-            where it is supposed that <m>|\arg z| \lt \pi</m>, <m>-\frac{1}{2}\pi \lt \arg(2iz) \lt \frac{3}{2}\pi</m>.
+            where it is supposed that <m>|\arg z| \lt \pi</m>,<!-- The modulus bars round "arg z" have not printed (zoom p373arg): the gaps for them are there, with a speck at the left one. --> <m>-\frac{1}{2}\pi \lt \arg(2iz) \lt \frac{3}{2}\pi</m>.
         </p>
 
         <!-- page 362 (PDF 374) -->
@@ -1958,7 +1958,7 @@
                 <p>
                     Shew that
                     <md>
-                        <mrow>J_{\mu}(z) J_{\nu}(z) = \sum_{n=0}^{\infty} \frac{(-)^n \Gamma(\mu + \nu + 2n + 1) \left(\frac{1}{2}z\right)^{\mu + \nu + 2n}}{n\,!\, \Gamma(\mu + n + 1) \Gamma(\nu + n + 1) \Gamma(\mu + \nu + n + 1)}</mrow>
+                        <mrow>J_{\mu}(z) \,.\, J_{\nu}(z) =\sum_{n=0}^{\infty} \frac{(-)^n \Gamma(\mu + \nu + 2n + 1) \left(\frac{1}{2}z\right)^{\mu + \nu + 2n}}{n\,!\, \Gamma(\mu + n + 1) \Gamma(\nu + n + 1) \Gamma(\mu + \nu + n + 1)}</mrow>
                     </md>
                     for all values of <m>\mu</m> and <m>\nu</m>. (Schönholzer.)
                 </p>
@@ -2262,13 +2262,11 @@
                 <p>
                     Shew that
                     <md>
-                        <mrow>\int_0^{\infty} x^{-1} J_0(xt) \sin x \, dx \amp = \tfrac{1}{2}\pi \amp \amp 0 \lt t \lt 1</mrow>
-                        <mrow>\amp = \mathrm{arc\ cosec}\, t \amp \amp t \gt 1</mrow>
+                        <mrow>\left.\begin{aligned} \int_0^{\infty} x^{-1} J_0(xt) \sin x \, dx \amp = \tfrac{1}{2}\pi \amp \amp 0 \lt t \lt 1 \\ \amp = \mathrm{arc\ cosec}\, t \amp \amp t \gt 1 \end{aligned}\right\}</mrow>
                     </md>
                     and that
                     <md>
-                        <mrow>\int_0^{\infty} x^{-1} J_1(xt) \sin x \, dx \amp = t^{-1} \{1 - (1 - t^2)^{\frac{1}{2}}\} \amp \amp 0 \lt t \lt 1</mrow>
-                        <mrow>\amp = t^{-1} \amp \amp t \gt 1.</mrow>
+                        <mrow>\left.\begin{aligned} \int_0^{\infty} x^{-1} J_1(xt) \sin x \, dx \amp = t^{-1} \{1 - (1 - t^2)^{\frac{1}{2}}\} \amp \amp 0 \lt t \lt 1 \\ \amp = t^{-1} \amp \amp t \gt 1 \end{aligned}\right\}.</mrow>
                     </md>
                     (Weber.)
                 </p>

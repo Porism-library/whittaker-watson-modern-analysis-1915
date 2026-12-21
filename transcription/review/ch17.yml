@@ -1,0 +1,87 @@
+entry: ch17
+decisions:
+  - pdf_page: 362
+    where: "§ 17·1, first sum for negative n, exponent (½z)^{2r−m}"
+    reviewers: [codex]
+    severity: meaning
+    verdict: question
+    note: "The last character of the exponent is struck through in pencil with a reader's 'm' above it (zoom p362exp, p362exp2 at the largest size); the printed glyph underneath cannot be read. The transcription already supplies m, which n = −m forces, and carries an UNREADABLE comment. A person with a clean copy must decide whether the print has m (keep) or a misprint such as n (keep m and note the misprint in the comment)."
+  - pdf_page: 362
+    where: "§ 17·1, Bessel's 1824 title"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints 'welcheraus' as one word (zoom p362title); kept as printed, with a comment."
+  - pdf_page: 363
+    where: "§ 17·11, Example 1, 'with regard to z and with regard to t'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "The faint letter after the first 'with regard to' (zoom p363u, p363strip) has two upright strokes, like the faint subscript n/u in the display above, not like the z of ½z. The sense needs z, which the transcription keeps (unchanged). A person must decide from a cleaner copy whether the print has z or a misprinted u/n; if a misprint, add a comment saying so."
+  - pdf_page: 365
+    where: "§ 17·21, recurrence formula (A)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints '(A).' (zoom p365A); the full stop now ends the equation before the tag, as in the other entries."
+  - pdf_page: 366
+    where: "§ 17·21, recurrence formulae (B), (C), (D)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints '(B).', '(C),', '(D).' (zoom p366tags); the punctuation is added before each tag."
+  - pdf_page: 368
+    where: "§ 17·231, Schläfli's formula (A)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints '...(A),' (zoom p368A); comma added before the tag."
+  - pdf_page: 369
+    where: "§ 17·231, contour figure"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt needs a figure to hold an image here. An empty caption with an 'Original: unlabelled figure' comment is the book's practice (ch12, ch15), and the comment is already there."
+  - pdf_page: 369
+    where: "§ 17·231, display (B)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints '......(B),' (zoom p369B); comma added before the tag."
+  - pdf_page: 373
+    where: "§ 17·5, 'where it is supposed that |arg z| < π'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The bars did not print, but the gaps for them are there, with a speck at the left one (zoom p373arg), and the same condition appears as |arg z| < π on the following pages. Kept |arg z|; added a comment saying what the page shows."
+  - pdf_page: 374
+    where: "every \\sim in the entry (asymptotic expansions)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    note: "The sign is a plain tilde ∼ between J_n(z) and the expansion (zoom p374sim): the asymptotic sign. Nothing in the book could be confused with it, and ch16 writes it as \\sim too."
+  - pdf_page: 384
+    where: "Miscellaneous Examples 7 and 9, the order ν"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "At 300 dpi (zoom p384ex9) the letter in J_ν, J_{−ν} (Ex. 7) and beside μ in Ex. 9 is the Greek ν, unlike the Latin v of Ex. 5. The transcription writes \\nu (unchanged). conventions.md says to ask a reviewer when ν is met: a person should confirm \\nu and add a ν rule to conventions.md."
+  - pdf_page: 384
+    where: "Miscellaneous Example 9, left side J_μ(z) . J_ν(z)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "A product dot stands between the two factors (zoom p384dot); written \\,.\\, as elsewhere in the book."
+  - pdf_page: 385
+    where: "Miscellaneous Example 12, continued fraction"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page does set each minus after its fraction bar (zoom p385cf). The transcription uses the standard LaTeX linear form a/(b −) for this notation, with a comment. Moving the minus outside \\frac would make the expression read as an ordinary difference of fractions."
+  - pdf_page: 387
+    where: "Miscellaneous Example 27, both two-row displays"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Each pair of rows has a tall right brace after the conditions, and the full stop follows the second brace (zoom p387ex27). Each pair is now one mrow, \\left.\\begin{aligned}…\\end{aligned}\\right\\}, as in ch15."
+summary: "Seven pages fixed: printed punctuation after the tags (A)–(D), Schläfli's (A) and (B); 'welcheraus' kept as printed; a comment on the unprinted bars of |arg z| on PDF 373; the product dot in Ex. 9; the braces in Ex. 27. Three questions are left: the pencil-struck exponent on PDF 362, the faint z/u on PDF 363, and a conventions ruling on ν (PDF 384)."
