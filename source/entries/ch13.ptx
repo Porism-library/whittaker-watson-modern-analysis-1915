@@ -2,7 +2,1194 @@
 <!-- Original: XIII. The Zeta function of Riemann -->
 <chapter xml:id="ch13" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The Zeta function of Riemann</title>
-    <p>
-        Not yet transcribed (printed pages 259-274).
-    </p>
+    <!-- page 259 (PDF 271) -->
+    <!-- The book's sections 13·1, 13·11, 13·12, ... are all sections here, numbered by PreTeXt in sequence; every reference to them is an xref carrying the printed label. -->
+
+    <!-- Original: § 13·1 -->
+    <section xml:id="ch13-section-definition">
+        <title>Definition of the Zeta-function</title>
+
+        <p>
+            Let <m>s = \sigma + it</m> where <m>\sigma</m> and <m>t</m> are real<!-- Original: footnote * --><fn>The letters <m>\sigma</m>, <m>t</m> will be used in this sense throughout the chapter.</fn>; then if <m>\delta \gt 0</m>, the series
+            <md>
+                <mrow>\zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n^s}</mrow>
+            </md>
+            is a uniformly convergent series of analytic functions (§§ 2·33, 3·34<!-- XREF: ch2, § 2·33; ch3, § 3·34 -->) in any
+            domain in which <m>\sigma \geqslant 1 + \delta</m>; and consequently the series is an analytic function
+            of <m>s</m> in such a domain. The function is called the <em>Zeta-function</em>; although
+            it was known to Euler<!-- Original: footnote † --><fn><pubtitle>Commentationes Acad. Sci. Imp. Petropolitanae</pubtitle>, Vol. ix. (1737), pp. 160<ndash/>188.</fn>, its most remarkable properties were not discovered
+            before Riemann<!-- Original: footnote ‡ --><fn><pubtitle>Ges. Werke</pubtitle> (1876), pp. 136<ndash/>144.</fn> who discussed it in his memoir on prime numbers; it has
+            since proved to be of fundamental importance, not only in the Theory of
+            Prime Numbers, but also in the higher theory of the Gamma-function and
+            allied functions.
+        </p>
+    </section>
+
+    <!-- Original: § 13·11 -->
+    <section xml:id="ch13-section-generalised">
+        <title>The generalised Zeta-function</title>
+
+        <p>
+            <!-- The footnote mark § is printed on the heading ("Zeta-function§"). -->
+            Many<!-- Original: footnote § (on the heading) --><fn>The introduction of this function appears to be due to Hurwitz, <pubtitle>Zeitschrift für Math. und
+            Phys.</pubtitle> xxvii. (1882).</fn> of the properties possessed by the Zeta-function are particular cases
+            of properties possessed by a more general function defined, when <m>\sigma \geqslant 1 + \delta</m>,
+            by the equation
+            <md>
+                <mrow>\zeta(s, a) = \sum_{n=0}^{\infty} \frac{1}{(a + n)^s},</mrow>
+            </md>
+            where <m>a</m> is a constant. For simplicity, we shall suppose<!-- Original: footnote ‖ --><fn>When <m>a</m> has this range of values, the properties of the function are, in general, much
+            simpler than the corresponding properties for other values of <m>a</m>. The results of § <xref ref="ch13-section-special-values" text="custom">13·14</xref> are true
+            for all values of <m>a</m> (negative integer values excepted); and the results of §§ <xref ref="ch13-section-infinite-integral" text="custom">13·12</xref>, <xref ref="ch13-section-contour-integral" text="custom">13·13</xref>, <xref ref="ch13-section-hermite-formula" text="custom">13·2</xref> are
+            true when <m>R(a) \gt 0</m>.</fn> that <m>0 \lt a \leqslant 1</m>, and
+            then we take <m>\arg(a + n) = 0</m>. It is evident that <m>\zeta(s, 1) = \zeta(s)</m>.
+        </p>
+    </section>
+
+    <!-- page 260 (PDF 272) -->
+    <!-- Original: § 13·12 -->
+    <section xml:id="ch13-section-infinite-integral">
+        <title>The expression of <m>\zeta(s, a)</m> as an infinite integral</title>
+
+        <p>
+            Since <m>(a + n)^{-s} \Gamma(s) = \int_0^{\infty} x^{s-1} e^{-(n+a)x}\, dx</m>, when <m>\arg x = 0</m> and <m>\sigma \gt 0</m> (and
+            <em>a fortiori</em> when <m>\sigma \geqslant 1 + \delta</m>), we have, when <m>\sigma \geqslant 1 + \delta</m>,
+            <md>
+                <mrow>\Gamma(s) \zeta(s, a) \amp = \lim_{N \to \infty} \sum_{n=0}^{N} \int_0^{\infty} x^{s-1} e^{-(n+a)x}\, dx</mrow>
+                <mrow>\amp = \lim_{N \to \infty} \left\{\int_0^{\infty} \frac{x^{s-1} e^{-ax}}{1 - e^{-x}}\, dx - \int_0^{\infty} \frac{x^{s-1}}{1 - e^{-x}} e^{-(N+1+a)x}\, dx\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, when <m>x \geqslant 0</m>, <m>e^x \geqslant 1 + x</m>, and so the modulus of the second of these
+            integrals does not exceed
+            <md>
+                <mrow>\int_0^{\infty} x^{\sigma-2} e^{-(N+a)x}\, dx = (N + a)^{1-\sigma} \Gamma(\sigma - 1),</mrow>
+            </md>
+            which (when <m>\sigma \geqslant 1 + \delta</m>) tends to <m>0</m> as <m>N \to \infty</m>.
+        </p>
+
+        <p>
+            Hence, when <m>\sigma \geqslant 1 + \delta</m> and <m>\arg x = 0</m>,
+            <md>
+                <mrow>\zeta(s, a) = \frac{1}{\Gamma(s)} \int_0^{\infty} \frac{x^{s-1} e^{-ax}}{1 - e^{-x}}\, dx;</mrow>
+            </md>
+            this formula corresponds in some respects to Euler's integral for the Gamma-function.
+        </p>
+    </section>
+
+    <!-- Original: § 13·13 -->
+    <section xml:id="ch13-section-contour-integral">
+        <title>The expression of <m>\zeta(s, a)</m> as a contour integral</title>
+
+        <p>
+            <!-- The footnote mark * is printed on the heading ("expression*"). -->
+            When<!-- Original: footnote * (on the heading) --><fn>Given by Riemann for the ordinary Zeta-function.</fn> <m>\sigma \geqslant 1 + \delta</m>, consider
+            <md>
+                <mrow>\int_{\infty}^{(0+)} \frac{(-z)^{s-1} e^{-az}}{1 - e^{-z}}\, dz,</mrow>
+            </md>
+            the contour of integration being of Hankel's type (§ <xref ref="ch12-section-hankel" text="custom">12·22</xref>) and not containing
+            the points <m>\pm 2n\pi i\ (n = 1, 2, 3, \ldots)</m> which are poles of the integrand; it is
+            supposed (as in § <xref ref="ch12-section-hankel" text="custom">12·22</xref>) that <m>|\arg(-z)| \leqslant \pi</m>.
+        </p>
+
+        <p>
+            It is legitimate to modify the contour, precisely as in § <xref ref="ch12-section-hankel" text="custom">12·22</xref>, when<!-- Original: footnote † --><fn>If <m>\sigma \leqslant 1</m>, the integral taken along any straight line up to the origin does not converge.</fn>
+            <m>\sigma \geqslant 1 + \delta</m>; and we get
+            <md>
+                <mrow>\int_{\infty}^{(0+)} \frac{(-z)^{s-1} e^{-az}}{1 - e^{-z}}\, dz = \left\{e^{\pi i(s-1)} - e^{-\pi i(s-1)}\right\} \int_0^{\infty} \frac{x^{s-1} e^{-ax}}{1 - e^{-x}}\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>\zeta(s, a) = -\frac{\Gamma(1 - s)}{2\pi i} \int_{\infty}^{(0+)} \frac{(-z)^{s-1} e^{-az}}{1 - e^{-z}}\, dz.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now this last integral is a one-valued analytic function of <m>s</m> for <em>all</em> values
+            of <m>s</m>. Hence the only possible singularities of <m>\zeta(s, a)</m> are at the singularities
+            of <m>\Gamma(1 - s)</m>, i.e. at the points <m>1, 2, 3, \ldots</m> and, with the exception of these
+            points, the integral affords a representation of <m>\zeta(s, a)</m> valid over the whole
+            <!-- page 261 (PDF 273) -->
+            plane. The result obtained corresponds to Hankel's integral for the Gamma-function.
+            Also, we have seen that <m>\zeta(s, a)</m> is analytic when <m>\sigma \geqslant 1 + \delta</m>, and
+            so the only singularity of <m>\zeta(s, a)</m> is at the point <m>s = 1</m>. Writing <m>s = 1</m> in the
+            integral, we get
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_{\infty}^{(0+)} \frac{e^{-az}}{1 - e^{-z}}\, dz</mrow>
+            </md>
+            which is the residue at <m>z = 0</m> of the integrand, and this residue is 1.
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>\lim_{s \to 1} \frac{\zeta(s, a)}{\Gamma(1 - s)} = -1.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since <m>\Gamma(1 - s)</m> has a single pole at <m>s = 1</m> with residue <m>-1</m>, it follows that
+            the only singularity of <m>\zeta(s, a)</m> is a simple pole with residue <m>+1</m> at <m>s = 1</m>.
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 13·13) -->
+        <example xml:id="ch13-example-contour-integral-1">
+            <p>
+                Shew that, when <m>R(s) \gt 0</m>,
+                <md>
+                    <mrow>(1 - 2^{1-s}) \zeta(s) \amp = \frac{1}{1^s} - \frac{1}{2^s} + \frac{1}{3^s} - \frac{1}{4^s} + \ldots</mrow>
+                    <mrow>\amp = \frac{1}{\Gamma(s)} \int_0^{\infty} \frac{x^{s-1}}{e^x + 1}\, dx.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 13·13) -->
+        <example xml:id="ch13-example-contour-integral-2">
+            <p>
+                Shew that, when <m>R(s) \gt 1</m>,
+                <md>
+                    <mrow>(2^s - 1) \zeta(s) \amp = \zeta(s, \tfrac{1}{2})</mrow>
+                    <mrow>\amp = \frac{2^s}{\Gamma(s)} \int_0^{\infty} \frac{x^{s-1} e^x}{e^{2x} - 1}\, dx.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 13·13) -->
+        <example xml:id="ch13-example-contour-integral-3">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\zeta(s) = -\frac{2^{1-s} \Gamma(1 - s)}{2\pi i (2^{1-s} - 1)} \int_{\infty}^{(0+)} \frac{(-z)^{s-1}}{e^z + 1}\, dz,</mrow>
+                </md>
+                where the contour does not include any of the points <m>\pm \pi i, \pm 3\pi i, \pm 5\pi i, \ldots</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 13·14 -->
+    <section xml:id="ch13-section-special-values">
+        <title>Values of <m>\zeta(s, a)</m> for special values of <m>s</m></title>
+
+        <p>
+            In the special case when <m>s</m> is an integer (positive or negative), <m>\dfrac{(-z)^{s-1} e^{-az}}{1 - e^{-z}}</m>
+            is a one-valued function of <m>z</m>. We may consequently apply Cauchy's theorem,
+            so that <m>\dfrac{1}{2\pi i} \displaystyle\int_{\infty}^{(0+)} \dfrac{(-z)^{s-1} e^{-az}}{1 - e^{-z}}\, dz</m> is the residue of the integrand at <m>z = 0</m>, that
+            is to say, it is the coefficient of <m>z^{-s}</m> in <m>\dfrac{(-)^{s-1} e^{-az}}{1 - e^{-z}}</m>.
+        </p>
+
+        <p>
+            To obtain this coefficient we differentiate the expansion (§ 7·2<!-- XREF: ch7, § 7·2 -->)
+            <md>
+                <mrow>-z \frac{e^{-az} - 1}{e^{-z} - 1} = \sum_{n=1}^{\infty} \frac{(-)^n \phi_n(a) z^n}{n!}</mrow>
+            </md>
+            term-by-term with regard to <m>a</m>, where <m>\phi_n(a)</m> denotes the Bernoullian polynomial.
+        </p>
+
+        <!-- Small type in the original (this paragraph) -->
+        <p>
+            (This is obviously legitimate, by § 4·7<!-- XREF: ch4, § 4·7 -->, when <m>|z| \lt 2\pi</m>, since <m>\dfrac{z^2 e^{-az}}{e^{-z} - 1}</m> can be expanded
+            into a power series in <m>z</m> uniformly convergent with respect to <m>a</m>.)
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>\frac{z^2 e^{-az}}{e^{-z} - 1} = \sum_{n=1}^{\infty} \frac{(-)^n \phi_n'(a) z^n}{n!}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 262 (PDF 274) -->
+        <p>
+            <em>Therefore if <m>s</m> is zero or a negative integer <m>(= -m)</m>, we have</em>
+            <md>
+                <mrow>\zeta(-m, a) = -\phi'_{m+2}(a)/\{(m + 1)(m + 2)\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In the special case when <m>a = 1</m>, if <m>s = -m</m>, then <m>\zeta(s)</m> is the coefficient
+            of <m>z^{1-s}</m> in the expansion of <m>\dfrac{(-)^s . m!\, z}{e^z - 1}</m>.
+        </p>
+
+        <p>
+            Hence, by § 7·2<!-- XREF: ch7, § 7·2 -->,
+            <md>
+                <mrow>\zeta(-2m) = 0, \quad \zeta(1 - 2m) = (-)^m B_m/(2m) \qquad (m = 1, 2, 3, \ldots),</mrow>
+                <mrow>\zeta(0) = -\tfrac{1}{2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>These equations give the value of <m>\zeta(s)</m> when <m>s</m> is a negative integer or zero.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 13·15 -->
+    <section xml:id="ch13-section-hurwitz-formula">
+        <title>The formula of Hurwitz for <m>\zeta(s, a)</m> when <m>\sigma \lt 0</m></title>
+
+        <p>
+            <!-- The footnote mark * is printed on the heading ("formula*"). -->
+            Consider<!-- Original: footnote * (on the heading) --><fn><pubtitle>Zeitschrift für Math. und Phys.</pubtitle> xxvii. (1882), p. 95.</fn> <m>-\dfrac{1}{2\pi i} \displaystyle\int_C \dfrac{(-z)^{s-1} e^{-az}}{1 - e^{-z}}\, dz</m> taken round a contour <m>C</m> consisting of
+            a (large) circle of radius <m>(2N + 1)\pi</m>, (<m>N</m> an integer), starting at the point
+            <m>(2N + 1)\pi</m> and encircling the origin in the positive direction, <m>\arg(-z)</m> being
+            zero at <m>z = -(2N + 1)\pi</m>.
+        </p>
+
+        <p>
+            In the region between <m>C</m> and the contour <m>(2N\pi + \pi; 0+)</m>, of which the
+            contour of § <xref ref="ch13-section-contour-integral" text="custom">13·13</xref> is the limiting form, <m>(-z)^{s-1} e^{-az} (1 - e^{-z})^{-1}</m> is analytic and
+            one-valued except at the simple poles <m>\pm 2\pi i, \pm 4\pi i, \ldots, \pm 2N\pi i</m>.
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_C \frac{(-z)^{s-1} e^{-az}}{1 - e^{-z}}\, dz - \frac{1}{2\pi i} \int_{(2N+1)\pi}^{(0+)} \frac{(-z)^{s-1} e^{-az}}{1 - e^{-z}}\, dz = \sum_{n=1}^{N} (R_n + R_n'),</mrow>
+            </md>
+            where <m>R_n</m>, <m>R_n'</m> are the residues of the integrand at <m>2n\pi i</m>, <m>-2n\pi i</m> respectively.
+            Where <m>-z = 2n\pi e^{-\frac{1}{2}\pi i}</m>, the residue is
+            <md>
+                <mrow>(2n\pi)^{s-1} e^{-\frac{1}{2}\pi i(s-1)} e^{-2an\pi i},</mrow>
+            </md>
+            and hence
+            <md>
+                <mrow>R_n + R_n' = (2n\pi)^{s-1} 2 \sin\left(\frac{1}{2} s\pi + 2\pi an\right).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>-\amp\frac{1}{2\pi i} \int_{(2N+1)\pi}^{(0+)} \frac{(-z)^{s-1} e^{-az}}{1 - e^{-z}}\, dz</mrow>
+                <mrow>\amp = \frac{2 \sin \frac{1}{2} s\pi}{(2\pi)^{1-s}} \sum_{n=1}^{N} \frac{\cos(2\pi an)}{n^{1-s}} + \frac{2 \cos \frac{1}{2} s\pi}{(2\pi)^{1-s}} \sum_{n=1}^{N} \frac{\sin(2\pi an)}{n^{1-s}}</mrow>
+                <mrow>\amp \quad + \frac{1}{2\pi i} \int_C \frac{(-z)^{s-1} e^{-az}}{1 - e^{-z}}\, dz.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, since <m>0 \lt a \leqslant 1</m>, it is easy to see that we can find a number <m>K</m>
+            independent of <m>N</m> such that <m>|e^{-az} (1 - e^{-z})^{-1}| \lt K</m> when <m>z</m> is on <m>C</m>.
+            <!-- The opening modulus bar is faint on the page; the closing bar is a short stroke. -->
+        </p>
+
+        <!-- page 263 (PDF 275) -->
+        <p>
+            Hence
+            <md>
+                <mrow>\left|\frac{1}{2\pi i} \int_C \frac{(-z)^{s-1} e^{-az}}{1 - e^{-z}}\, dz\right| \amp \lt \frac{1}{2\pi} K \int_{-\pi}^{\pi} |\{(2N + 1)\pi\}^s e^{si\theta}|\, d\theta</mrow>
+                <mrow>\amp \lt K \{(2N + 1)\pi\}^{\sigma} e^{\pi |s|}</mrow>
+                <mrow>\amp \to 0 \text{ as } N \to \infty \text{ if } \sigma \lt 0.</mrow><!-- The page shows a speck after "as" (OCR reads a comma); taken as a blemish. -->
+            </md>
+        </p>
+
+        <p>
+            Making <m>N \to \infty</m>, we obtain the result of Hurwitz that, if <m>\sigma \lt 0</m>,
+            <md>
+                <mrow>\zeta(s, a) = \frac{2\Gamma(1 - s)}{(2\pi)^{1-s}} \left\{\sin\left(\frac{1}{2} s\pi\right) \sum_{n=1}^{\infty} \frac{\cos(2\pi an)}{n^{1-s}} + \cos\left(\frac{1}{2} s\pi\right) \sum_{n=1}^{\infty} \frac{\sin(2\pi an)}{n^{1-s}}\right\},</mrow>
+            </md>
+            each of these series being convergent.
+        </p>
+    </section>
+
+    <!-- Original: § 13·151 -->
+    <section xml:id="ch13-section-riemann-relation">
+        <title>Riemann's relation between <m>\zeta(s)</m> and <m>\zeta(1 - s)</m></title>
+
+        <p>
+            If we write <m>a = 1</m> in the formula of Hurwitz given in § <xref ref="ch13-section-hurwitz-formula" text="custom">13·15</xref>, and employ
+            § <xref ref="ch12-section-circular-functions" text="custom">12·14</xref>, we get the remarkable result, due to Riemann, that
+            <md>
+                <mrow>2^{1-s} \Gamma(s) \zeta(s) \cos\left(\frac{1}{2} s\pi\right) = \pi^s \zeta(1 - s).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since both sides of this equation are analytic functions of <m>s</m>, save for isolated
+            values of <m>s</m> at which they have poles, this equation, proved when <m>\sigma \lt 0</m>,
+            persists (by § 5·5<!-- XREF: ch5, § 5·5 -->) for all values of <m>s</m> save those isolated values.
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 13·151) -->
+        <example xml:id="ch13-example-riemann-relation-1">
+            <p>
+                If <m>m</m> be a positive integer, shew that
+                <md>
+                    <mrow>\zeta(2m) = 2^{2m-1} \pi^{2m} B_m/(2m)!.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 13·151) -->
+        <example xml:id="ch13-example-riemann-relation-2">
+            <p>
+                Shew that <m>\Gamma(\frac{1}{2} s) \pi^{-\frac{1}{2} s} \zeta(s)</m> is unaltered by replacing <m>s</m> by <m>1 - s</m>.
+                (Riemann.)
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 13·151) -->
+        <example xml:id="ch13-example-riemann-relation-3">
+            <p>
+                Deduce from Riemann's relation that the zeros of <m>\zeta(s)</m> at <m>-2, -4, -6, \ldots</m>
+                are zeros of the first order.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 13·2 -->
+    <section xml:id="ch13-section-hermite-formula">
+        <title>Hermite's formula for <m>\zeta(s, a)</m></title>
+
+        <p>
+            <!-- The footnote mark * is printed on the heading ("Hermite's*"). -->
+            Let<!-- Original: footnote * (on the heading) --><fn><pubtitle>Annali di Matematica</pubtitle>, ser. iii. t. v. (1901).</fn> us apply the result of example 7 of Chapter vii (p. 145)<!-- XREF: ch7, Miscellaneous Example 7, page 145 (PDF 157) --> to the
+            function <m>\phi(z) = (a + z)^{-s}</m>, where <m>\arg(a + z)</m> has its principal value.
+        </p>
+
+        <p>
+            Define the function <m>q(x, y)</m> by the equation
+            <md>
+                <mrow>q(x, y) \amp = \frac{1}{2i} \{(a + x + iy)^{-s} - (a + x - iy)^{-s}\}</mrow>
+                <mrow>\amp = -\{(a + x)^2 + y^2\}^{-\frac{1}{2}s} \sin\left\{s \operatorname{arc\,tan} \frac{y}{x + a}\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since<!-- Original: footnote † --><fn>If <m>\xi \gt 0</m>, <m>\operatorname{arc\,tan} \xi = \displaystyle\int_0^{\xi} \frac{dt}{1 + t^2} \lt \int_0^{\infty} \frac{dt}{1 + t^2}</m>; and <m>\operatorname{arc\,tan} \xi \lt \displaystyle\int_0^{\xi} dt</m>.<!-- The upper limit of the second integral is a small worn sign that looks like x; read as the book's small infinity, which the sense requires. --></fn> <m>\left|\operatorname{arc\,tan} \dfrac{y}{x + a}\right|</m> does not exceed the smaller of <m>\frac{1}{2}\pi</m> and <m>\dfrac{|y|}{x + a}</m>, we
+            have
+            <md>
+                <mrow>|q(x, y)| \leqslant \{(a + x)^2 + y^2\}^{\frac{1}{2} - \frac{1}{2}\sigma} |y^{-1}| \sinh\left\{\frac{1}{2} \pi |s|\right\},</mrow>
+                <mrow>|q(x, y)| \leqslant \{(a + x)^2 + y^2\}^{-\frac{1}{2}\sigma} \left|\left\{\sinh \frac{y\, |s|}{x + a}\right\}\right|.</mrow>
+            </md>
+            <!-- The modulus bars in both lines are faint on the page; in the second line the outer bars round the braces are short strokes set low. -->
+        </p>
+
+        <!-- page 264 (PDF 276) -->
+        <p>
+            Using the first result when <m>|y| \gt a</m> and the second when <m>|y| \lt a</m> it is
+            evident that, if <m>\sigma \gt 0</m>, <m>\displaystyle\int_0^{\infty} q(x, y) (e^{2\pi y} - 1)^{-1}\, dy</m> is convergent when <m>x \geqslant 0</m> and
+            tends to <m>0</m> as <m>x \to \infty</m>; also <m>\displaystyle\int_0^{\infty} (a + x)^{-s}\, dx</m> converges if <m>\sigma \gt 1</m>.
+        </p>
+
+        <p>
+            Hence, if <m>\sigma \gt 1</m>, it is legitimate to make <m>x_2 \to \infty</m> in the result contained in
+            the example cited; and we have
+            <md>
+                <mrow>\zeta(s, a) = \frac{1}{2} a^{-s} + \int_0^{\infty} (a + x)^{-s}\, dx + 2 \int_0^{\infty} (a^2 + y^2)^{-\frac{1}{2}s} \left\{\sin\left(s \operatorname{arc\,tan} \frac{y}{a}\right)\right\} \frac{dy}{e^{2\pi y} - 1}.</mrow>
+            </md>
+            So
+            <md>
+                <mrow>\zeta(s, a) = \frac{1}{2} a^{-s} + \frac{a^{1-s}}{s - 1} + 2 \int_0^{\infty} (a^2 + y^2)^{-\frac{1}{2}s} \left\{\sin\left(s \operatorname{arc\,tan} \frac{y}{a}\right)\right\} \frac{dy}{e^{2\pi y} - 1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This is Hermite's formula<!-- Original: footnote * --><fn>The corresponding formula when <m>a = 1</m> had been previously given by Jensen.</fn>; using the results that, if <m>y \geqslant 0</m>,
+            <md>
+                <mrow>\operatorname{arc\,tan} y/a \leqslant y/a \quad \left(y \lt \frac{1}{2} a\pi\right), \qquad \operatorname{arc\,tan} y/a \lt \frac{1}{2} \pi \quad \left(y \gt \frac{1}{2} a\pi\right),</mrow>
+            </md>
+            we see that the integral involved in the formula converges for all values of <m>s</m>.
+            Further, the integral defines an analytic function of <m>s</m> for all values of <m>s</m>.
+        </p>
+
+        <!-- Small type in the original (from here to "the first integral converges uniformly") -->
+        <p>
+            To prove this, it is sufficient (§ 5·31<!-- XREF: ch5, § 5·31 -->) to shew that the integral obtained by differentiating
+            under the sign of integration converges uniformly; that is to say we have to prove that
+            <md>
+                <mrow>\amp \int_0^{\infty} \left[-\tfrac{1}{2} \log(a^2 + y^2) (a^2 + y^2)^{-\frac{1}{2}s} \sin\left(s \operatorname{arc\,tan} \frac{y}{a}\right)\right] \frac{dy}{e^{2\pi y} - 1}</mrow>
+                <mrow>\amp \qquad + \int_0^{\infty} \left[(a^2 + y^2)^{-\frac{1}{2}s} \operatorname{arc\,tan} \frac{y}{a} \cos\left(s \operatorname{arc\,tan} \frac{y}{a}\right)\right] \frac{dy}{e^{2\pi y} - 1}</mrow>
+            </md>
+            converges uniformly with respect to <m>s</m> in any domain of values of <m>s</m>. Now when <m>|s| \leqslant \Delta</m>,
+            where <m>\Delta</m> is any positive number, we have
+            <md>
+                <mrow>\left|(a^2 + y^2)^{-\frac{1}{2}s} \operatorname{arc\,tan} \frac{y}{a} \cos\left(s \operatorname{arc\,tan} \frac{y}{a}\right)\right| \lt (a^2 + y^2)^{\frac{1}{2}\Delta} \frac{y}{a} \cosh(\tfrac{1}{2}\pi\Delta);</mrow>
+            </md>
+            since
+            <md>
+                <mrow>\frac{\Delta}{a} \int_0^{\infty} (a^2 + y^2)^{\frac{1}{2}\Delta} \frac{y\, dy}{e^{2\pi y} - 1}</mrow>
+            </md>
+            <!-- The upper limit of this integral is a small worn sign that looks like x; read as the book's small infinity, which the sense requires. -->
+            converges, the second integral converges uniformly by § 4·431 (I)<!-- XREF: ch4, § 4·431 (I) -->.
+        </p>
+
+        <p>
+            By dividing the path of integration of the first integral into two parts <m>(0, \frac{1}{2}\pi a)</m>,
+            <m>(\frac{1}{2}\pi a, \infty)</m> and using the results
+            <md>
+                <mrow>\left|\sin\left(s \operatorname{arc\,tan} \frac{y}{a}\right)\right| \lt \sinh \frac{\Delta y}{a}, \quad \left|\sin\left(s \operatorname{arc\,tan} \frac{y}{a}\right)\right| \lt \sinh \tfrac{1}{2}\pi\Delta</mrow>
+            </md>
+            in the respective parts, we can similarly shew that the first integral converges uniformly.
+        </p>
+
+        <p>
+            Consequently Hermite's formula is valid (§ 5·5<!-- XREF: ch5, § 5·5 -->) for all values of <m>s</m>, and
+            it is legitimate to differentiate under the sign of integration, and the
+            differentiated integral is a continuous function of <m>s</m>.
+        </p>
+    </section>
+
+    <!-- page 265 (PDF 277) -->
+    <!-- Original: § 13·21 -->
+    <section xml:id="ch13-section-hermite-deductions">
+        <title>Deductions from Hermite's formula</title>
+
+        <p>
+            Writing <m>s = 0</m> in Hermite's formula, we see that
+            <md>
+                <mrow>\zeta(0, a) = \frac{1}{2} - a.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Making <m>s \to 1</m>, from the uniformity of convergence of the integral involved
+            in Hermite's formula we see that
+            <md>
+                <mrow>\lim_{s \to 1} \left\{\zeta(s, a) - \frac{1}{s - 1}\right\} = \lim_{s \to 1} \frac{a^{1-s} - 1}{s - 1} + \frac{1}{2a} + 2 \int_0^{\infty} \frac{y\, dy}{(a^2 + y^2)(e^{2\pi y} - 1)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence, by the <xref ref="ch12-example-binet-second" text="custom">example</xref> of § <xref ref="ch12-section-binet-second" text="custom">12·32</xref>, we have
+            <md>
+                <mrow>\lim_{s \to 1} \left\{\zeta(s, a) - \frac{1}{s - 1}\right\} = -\frac{\Gamma'(a)}{\Gamma(a)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Further, differentiating<!-- Original: footnote * --><fn>This was justified in § <xref ref="ch13-section-hermite-formula" text="custom">13·2</xref>.</fn> the formula for <m>\zeta(s, a)</m> and then making <m>s \to 0</m>,
+            we get
+            <md>
+                <mrow>\left\{\frac{d}{ds} \zeta(s, a)\right\}_{s=0} \amp = \lim_{s \to 0} \left[-\frac{1}{2} a^{-s} \log a - \frac{a^{1-s} \log a}{s - 1} - \frac{a^{1-s}}{(s - 1)^2}\right.</mrow>
+                <mrow>\amp \qquad + 2 \int_0^{\infty} \left\{-\frac{1}{2} \log(a^2 + y^2) . (a^2 + y^2)^{-\frac{1}{2}s} \sin\left(s \operatorname{arc\,tan} \frac{y}{a}\right)\right.</mrow>
+                <mrow>\amp \qquad \left.\left. + (a^2 + y^2)^{-\frac{1}{2}s} \operatorname{arc\,tan} \frac{y}{a} \cos\left(s \operatorname{arc\,tan} \frac{y}{a}\right)\right\} \frac{dy}{e^{2\pi y} - 1}\right]</mrow>
+                <mrow>\amp = \left(a - \frac{1}{2}\right) \log a - a + 2 \int_0^{\infty} \frac{\operatorname{arc\,tan}(y/a)}{e^{2\pi y} - 1}\, dy.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence, by § <xref ref="ch12-section-binet-second" text="custom">12·32</xref>,
+            <md>
+                <mrow>\left\{\frac{d}{ds} \zeta(s, a)\right\}_{s=0} = \log \Gamma(a) - \frac{1}{2} \log(2\pi).</mrow>
+            </md>
+        </p>
+
+        <p>
+            These results had previously been obtained in a different manner by
+            Lerch<!-- Original: footnote † --><fn>The formula for <m>\zeta(s, a)</m> from which Lerch derived these results is given in a memoir
+            published by the Academy of Sciences of Prague. A summary of his memoir is contained in
+            the <pubtitle>Jahrbuch der Math.</pubtitle> 1893<ndash/>1894, p. 484.</fn>.
+        </p>
+
+        <!-- Original: unnumbered Corollary (of § 13·21) -->
+        <corollary xml:id="ch13-corollary-hermite-deductions">
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\lim_{s \to 1} \left\{\zeta(s) - \frac{1}{s - 1}\right\} = \gamma, \quad \zeta'(0) = -\frac{1}{2} \log 2\pi.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 13·3 -->
+    <section xml:id="ch13-section-euler-product">
+        <title>Euler's product for <m>\zeta(s)</m></title>
+
+        <p>
+            Let <m>\sigma \geqslant 1 + \delta</m>; and let <m>2, 3, 5, \ldots p \ldots</m> be the prime numbers in order.
+            Then, subtracting the series for <m>2^{-s} \zeta(s)</m> from the series for <m>\zeta(s)</m>, we get
+            <md>
+                <mrow>\zeta(s) . (1 - 2^{-s}) = \frac{1}{1^s} + \frac{1}{3^s} + \frac{1}{5^s} + \frac{1}{7^s} + \ldots,</mrow>
+            </md>
+            <!-- page 266 (PDF 278) -->
+            all the terms of <m>\sum n^{-s}</m> for which <m>n</m> is a multiple of 2 being omitted; then in
+            like manner
+            <md>
+                <mrow>\zeta(s) . (1 - 2^{-s}) (1 - 3^{-s}) = \frac{1}{1^s} + \frac{1}{5^s} + \frac{1}{7^s} + \ldots,</mrow>
+            </md>
+            all the terms for which <m>n</m> is a multiple of 2 or 3 being omitted; and so on;
+            so that
+            <md>
+                <mrow>\zeta(s) . (1 - 2^{-s}) (1 - 3^{-s}) \ldots (1 - p^{-s}) = 1 + \sum{}^{\prime} n^{-s},</mrow>
+            </md>
+            the <m>{}^{\prime}</m> denoting that only those values of <m>n</m> (greater than <m>p</m>) which are prime
+            to <m>2, 3, \ldots p</m> occur in the summation.
+        </p>
+
+        <p>
+            Now<!-- Original: footnote * --><fn>The first term of <m>\sum{}^{\prime}</m> starts with the prime next greater than <m>p</m>.</fn>
+            <md>
+                <mrow>\left|\sum{}^{\prime} n^{-s}\right| \leqslant \sum{}^{\prime} n^{-1-\delta} \leqslant \sum_{n=p+1}^{\infty} n^{-1-\delta} \to 0 \text{ as } p \to \infty.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>Therefore if <m>\sigma \geqslant 1 + \delta</m>, the product <m>\zeta(s) \prod\limits_p (1 - p^{-s})</m> converges to 1, where
+            the number <m>p</m> assumes the prime values <m>2, 3, 5, \ldots</m> only.</em>
+        </p>
+
+        <p>
+            But the product <m>\prod\limits_p (1 - p^{-s})</m> converges when <m>\sigma \geqslant 1 + \delta</m>, for it consists of
+            some of the factors of the absolutely convergent product <m>\prod\limits_{n=2}^{\infty} (1 - n^{-s})</m>.
+        </p>
+
+        <p>
+            Consequently we infer that <m>\zeta(s)</m> <em>has no zeros at which <m>\sigma \geqslant 1 + \delta</m></em>; for if
+            it had any such zeros, <m>\prod\limits_p (1 - p^{-s})</m> would not converge at them.
+        </p>
+
+        <p>
+            Therefore, if <m>\sigma \geqslant 1 + \delta</m>,
+            <md>
+                <mrow>\prod_p \left(1 - \frac{1}{p^s}\right) = \frac{1}{\zeta(s)}.</mrow>
+            </md>
+            This is Euler's result.
+        </p>
+    </section>
+
+    <!-- Original: § 13·31 -->
+    <section xml:id="ch13-section-riemann-hypothesis">
+        <title>Riemann's hypothesis concerning the zeros of <m>\zeta(s)</m></title>
+
+        <p>
+            It has just been proved that <m>\zeta(s)</m> has no zeros at which <m>\sigma \gt 1</m>.
+        </p>
+
+        <p>
+            From the formula (§ <xref ref="ch13-section-riemann-relation" text="custom">13·151</xref>)
+            <md>
+                <mrow>\zeta(s) = 2^{s-1} \{\Gamma(s)\}^{-1} \sec\left(\frac{1}{2} s\pi\right) \zeta(1 - s)</mrow>
+            </md>
+            it is now apparent that the only zeros of <m>\zeta(s)</m> for which <m>\sigma \lt 0</m> are the zeros
+            of <m>\{\Gamma(s)\}^{-1} \sec\left(\dfrac{1}{2} s\pi\right)</m>, i.e. the points <m>s = -2, -4, \ldots</m>.
+        </p>
+
+        <p>
+            <em>Hence all the zeros of <m>\zeta(s)</m> except those at <m>-2, -4, \ldots</m> lie in that strip of
+            the domain of the complex variable <m>s</m> which is defined by <m>0 \leqslant \sigma \leqslant 1</m>.</em>
+        </p>
+
+        <p>
+            It was conjectured by Riemann, but it has not yet been proved, that all
+            the zeros of <m>\zeta(s)</m> in this strip lie on the line <m>\sigma = \dfrac{1}{2}</m>; while it has quite recently
+            been proved by Hardy<!-- Original: footnote † --><fn><pubtitle>Comptes Rendus</pubtitle>, t. clviii. (1914), p. 1012.</fn> that an infinity of zeros of <m>\zeta(s)</m> actually lie on <m>\sigma = \dfrac{1}{2}</m>.
+            It is highly probable that Riemann's conjecture is correct, and the proof of
+            it would have far-reaching consequences in the theory of Prime Numbers.
+        </p>
+    </section>
+
+    <!-- page 267 (PDF 279) -->
+    <!-- Original: § 13·4 -->
+    <section xml:id="ch13-section-riemann-integral">
+        <title>Riemann's integral for <m>\zeta(s)</m></title>
+
+        <p>
+            It is easy to see that, if <m>\sigma \gt 0</m>,
+            <md>
+                <mrow>n^{-s} \Gamma\left(\frac{1}{2} s\right) \pi^{-\frac{1}{2}s} = \int_0^{\infty} e^{-n^2 \pi x} x^{\frac{1}{2}s - 1}\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence, when <m>\sigma \gt 0</m>,
+            <md>
+                <mrow>\zeta(s) \Gamma\left(\frac{1}{2} s\right) \pi^{-\frac{1}{2}s} = \lim_{N \to \infty} \int_0^{\infty} \sum_{n=1}^{N} e^{-n^2 \pi x} x^{\frac{1}{2}s - 1}\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, if <m>\varpi(x) = \sum\limits_{n=1}^{\infty} e^{-n^2 \pi x}</m>, since, by example 17 of Chapter vi (p. 124)<!-- XREF: ch6, Miscellaneous Example 17, page 124 (PDF 136) -->,
+            <m>1 + 2\varpi(x) = x^{-\frac{1}{2}} \{1 + 2\varpi(1/x)\}</m>, we have <m>\lim\limits_{x \to 0} x^{\frac{1}{2}} \varpi(x) = 1</m>; and hence
+            <!-- A reader has pencilled "/2" after the printed 1 (making 1/2); the pencil mark is not transcribed. -->
+            <m>\displaystyle\int_0^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, dx</m> converges when <m>\sigma \gt 1</m>.
+        </p>
+
+        <p>
+            <em>Consequently, if <m>\sigma \gt 2</m>,</em>
+            <md>
+                <mrow>\zeta(s) \Gamma\left(\frac{1}{2} s\right) \pi^{-\frac{1}{2}s} = \lim_{N \to \infty} \left[\int_0^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, ds - \int_0^{\infty} \sum_{n=N+1}^{\infty} e^{-n^2 \pi x} x^{\frac{1}{2}s - 1}\, dx\right].</mrow>
+            </md>
+            <!-- "ds" (not dx) in the first integral, as printed. -->
+        </p>
+
+        <p>
+            Now, as in § <xref ref="ch13-section-infinite-integral" text="custom">13·12</xref>, the modulus of the last integral does not exceed
+            <md>
+                <mrow>\int_0^{\infty} \left\{\sum_{n=N+1}^{\infty} e^{-n(N+1)\pi x}\right\} x^{\frac{1}{2}\sigma - 1}\, dx \amp = \int_0^{\infty} \frac{e^{-(N+1)^2 \pi x} x^{\frac{1}{2}\sigma - 1}}{1 - e^{-(N+1)\pi x}}\, dx</mrow>
+                <mrow>\amp \lt \{\pi(N + 1)\}^{-1} \int_0^{\infty} e^{-(N^2 + 2N)\pi x} x^{\frac{1}{2}\sigma - 2}\, dx</mrow>
+                <mrow>\amp = \{\pi(N + 1)\}^{-1} \{(N^2 + 2N)\pi\}^{1 - \frac{1}{2}\sigma} \Gamma\left(\frac{1}{2} \sigma - 1\right)</mrow>
+                <mrow>\amp \to 0 \text{ as } N \to \infty, \text{ since } \sigma \gt 2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence, when <m>\sigma \gt 2</m>,
+            <md>
+                <mrow>\zeta(s) \Gamma\left(\frac{1}{2} s\right) \pi^{-\frac{1}{2}s} \amp = \int_0^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, ds</mrow>
+                <mrow>\amp = \int_0^1 \left\{-\frac{1}{2} + \frac{1}{2} x^{-\frac{1}{2}} + x^{-\frac{1}{2}} \varpi(1/x)\right\} x^{\frac{1}{2}s - 1}\, dx + \int_1^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, dx</mrow>
+                <mrow>\amp = -\frac{1}{s} + \frac{1}{s - 1} + \int_{\infty}^1 x^{\frac{1}{2}} \varpi(x) x^{-\frac{1}{2}s + 1} \left(-\frac{1}{x^2}\right) dx + \int_1^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, dx.</mrow>
+            </md>
+            <!-- "ds" (not dx) at the end of the first line, as printed. -->
+        </p>
+
+        <p>
+            Consequently
+            <md>
+                <mrow>\zeta(s) \Gamma\left(\frac{1}{2} s\right) \pi^{-\frac{1}{2}s} - \frac{1}{s(s - 1)} = \int_1^{\infty} (x^{\frac{1}{2}(1-s)} + x^{\frac{1}{2}s}) x^{-1} \varpi(x)\, dx.</mrow>
+            </md>
+            <!-- The upper limit is a small worn sign that looks like x; read as the book's small infinity, which the sense requires. -->
+        </p>
+
+        <p>
+            Now the integral on the right represents an analytic function of <m>s</m> for <em>all</em>
+            values of <m>s</m>, by § 5·32<!-- XREF: ch5, § 5·32 -->, since on the path of integration
+            <md>
+                <mrow>\varpi(x) \lt e^{-\pi x} \sum_{n=0}^{\infty} e^{-m\pi x} \lt e^{-\pi x} (1 - e^{-\pi})^{-1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Consequently, by § 5·5<!-- XREF: ch5, § 5·5 -->, the above equation, proved when <m>\sigma \gt 2</m>, persists for
+            all values of <m>s</m>.
+        </p>
+
+        <!-- page 268 (PDF 280) -->
+        <p>
+            If now we put
+            <md>
+                <mrow>s = \frac{1}{2} + it, \quad \frac{1}{2} s(s - 1) \zeta(s) \Gamma\left(\frac{1}{2} s\right) \pi^{-\frac{1}{2}s} = \xi(t),</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\xi(t) = \frac{1}{2} - \left(t^2 + \frac{1}{4}\right) \int_1^{\infty} x^{-\frac{3}{4}} \varpi(x) \cos\left(\frac{1}{2} t \log x\right) dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since
+            <md>
+                <mrow>\int_1^{\infty} x^{-\frac{3}{4}} \varpi(x) \left\{\frac{1}{2} \log x\right\}^n \cos\left(\frac{1}{2} t \log x + \frac{1}{2} n\pi\right) dx</mrow>
+            </md>
+            satisfies the test of § 4·44 corollary<!-- XREF: ch4, Corollary of § 4·44 -->, we may differentiate any number of times
+            under the sign of integration, and then put <m>t = 0</m>. Hence, by Taylor's
+            theorem, we have for all values<!-- Original: footnote * --><fn>In this particular piece of analysis it is convenient to regard <m>t</m> as a complex variable,
+            defined by the equation <m>s = \frac{1}{2} + it</m>; and then <m>\xi(t)</m> is an integral function of <m>t</m>.</fn> of <m>t</m>
+            <md>
+                <mrow>\xi(t) = \sum_{n=0}^{\infty} a_{2n} t^{2n};</mrow>
+            </md>
+            by considering the last integral <m>a_{2n}</m> is obviously real.
+        </p>
+
+        <p>
+            This result is fundamental in Riemann's researches.
+        </p>
+    </section>
+
+    <!-- Original: § 13·5 -->
+    <!-- Small type in the original (the whole of §§ 13·5 and 13·51) -->
+    <section xml:id="ch13-section-inequalities-positive">
+        <title>Inequalities satisfied by <m>\zeta(s, a)</m> when <m>\sigma \gt 0</m></title>
+
+        <p>
+            We shall now investigate the behaviour of <m>\zeta(s, a)</m> as <m>t \to \pm\infty</m>, for given values of <m>\sigma</m>.
+        </p>
+
+        <p>
+            When <m>\sigma \gt 1</m>, it is easy to see that, if <m>N</m> be any integer,
+            <md>
+                <mrow>\zeta(s, a) = \sum_{n=0}^{N} (a + n)^{-s} - \frac{1}{(1 - s)(N + a)^{s-1}} - \sum_{n=N}^{\infty} f_n(s)</mrow>
+            </md>
+            where
+            <md>
+                <mrow>f_n(s) \amp = \frac{1}{1 - s} \left\{\frac{1}{(n + 1 + a)^{s-1}} - \frac{1}{(n + a)^{s-1}}\right\} - \frac{1}{(n + 1 + a)^s}</mrow>
+                <mrow>\amp = s \int_n^{n+1} \frac{u - n}{(u + a)^{s+1}}\, du.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, when <m>\sigma \gt 0</m>,
+            <md>
+                <mrow>|f_n(s)| \amp \leqslant |s| \int_n^{n+1} \frac{u - n}{(u + a)^{\sigma+1}}\, du</mrow>
+                <mrow>\amp \lt |s| \int_n^{n+1} \frac{du}{(n + a)^{\sigma+1}}</mrow>
+                <mrow>\amp = |s| (n + a)^{-\sigma-1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore the series <m>\sum\limits_{n=N}^{\infty} f_n(s)</m> is a uniformly convergent series of analytic functions
+            when <m>\sigma \gt 0</m>; so that <m>\sum\limits_{n=N}^{\infty} f_n(s)</m> is an analytic function when <m>\sigma \gt 0</m>; and consequently, by
+            § 5·5<!-- XREF: ch5, § 5·5 -->, the function <m>\zeta(s, a)</m> may be defined when <m>\sigma \gt 0</m> by the series
+            <md>
+                <mrow>\zeta(s, a) = \sum_{n=0}^{N} (a + n)^{-s} - \frac{1}{(1 - s)(N + a)^{s-1}} - \sum_{n=N}^{\infty} f_n(s).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now let <m>[t]</m> be the greatest integer in <m>|t|</m>; and take <m>N = [t]</m>. Then
+            <md>
+                <mrow>|\zeta(s, a)| \amp \leqslant \sum_{n=0}^{[t]} |(a + n)^{-s}| + |\{(1 - s)^{-1} ([t] + a)^{1-s}\}| + \sum_{n=[t]}^{\infty} |s| (n + a)^{-\sigma-1}</mrow>
+                <mrow>\amp \lt \sum_{n=0}^{[t]} (a + n)^{-\sigma} + |t|^{-1} ([t] + a)^{1-\sigma} + |s| \sum_{n=[t]}^{\infty} (n + a)^{-\sigma-1}.</mrow>
+            </md>
+            <!-- Several modulus bars in this display (round (a+n)^{-s}, round t) are faint on the page. -->
+        </p>
+
+        <!-- page 269 (PDF 281) -->
+        <p>
+            Using the Maclaurin-Cauchy sum formula (§ 4·43<!-- XREF: ch4, § 4·43 -->), we get
+            <md>
+                <mrow>|\zeta(s, a)| \lt a^{-\sigma} + \int_0^{[t]} (a + x)^{-\sigma}\, dx + |t|^{-1} ([t] + a)^{1-\sigma} + |s| \int_{[t]-1}^{\infty} (x + a)^{-\sigma-1}\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now when <m>\delta \leqslant \sigma \leqslant 1 - \delta</m> where <m>\delta \gt 0</m>, we have
+            <md>
+                <mrow>|\zeta(s, a)| \lt a^{-\sigma} + (1 - \sigma)^{-1} \{(a + [t])^{1-\sigma} - a^{1-\sigma}\} + |t|^{-1} ([t] + a)^{1-\sigma} + |s| \sigma^{-1} ([t] - 1 + a)^{-\sigma}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>Hence <m>\zeta(s, a) = O(|t|^{1-\sigma})</m>, the constant implied in the symbol <m>O</m> being independent of <m>s</m>.</em>
+        </p>
+
+        <p>
+            <em>But, when <m>1 - \delta \leqslant \sigma \leqslant 1 + \delta</m>, we have</em>
+            <md>
+                <mrow>|\zeta(s, a)| \amp = O(|t|^{1-\sigma}) + \int_0^{[t]} (a + x)^{-\sigma}\, dx</mrow>
+                <mrow>\amp \lt O(|t|^{1-\sigma}) + \{a^{1-\sigma} + (a + t)^{1-\sigma}\} \int_0^{[t]} (a + x)^{-1}\, dx,</mrow>
+            </md>
+            since <m>(a + x)^{-\sigma} \leqslant a^{1-\sigma} (a + x)^{-1}</m> when <m>\sigma \geqslant 1</m>, and <m>(a + x)^{-\sigma} \leqslant (a + [t])^{1-\sigma} (a + x)^{-1}</m> when
+            <m>\sigma \leqslant 1</m>, <em>and so</em>
+            <md>
+                <mrow>\zeta(s, a) = O\{|t|^{1-\sigma} \log |t|\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            When <m>\sigma \geqslant 1 + \delta</m>,
+            <md>
+                <mrow>|\zeta(s, a)| \leqslant a^{-\sigma} + \sum_{n=1}^{\infty} (a + n)^{-1-\delta} = O(1).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 13·51 -->
+    <section xml:id="ch13-section-inequalities-negative">
+        <title>Inequalities satisfied by <m>\zeta(s, a)</m> when <m>\sigma \leqslant 0</m></title>
+
+        <p>
+            We next obtain inequalities of a similar nature when <m>\sigma \leqslant \delta</m>. In the case of the
+            function <m>\zeta(s)</m> we use Riemann's relation
+            <md>
+                <mrow>\zeta(s) = 2^s \pi^{s-1} \Gamma(1 - s) \zeta(1 - s) \sin(\tfrac{1}{2} s\pi).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now when <m>\sigma \lt 1 - \delta</m>, we have, by § <xref ref="ch12-section-stirling" text="custom">12·33</xref>,
+            <md>
+                <mrow>\Gamma(1 - s) = O\{e^{(\frac{1}{2} - s) \log(1 - s) - (1 - s)}\}</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\zeta(s) = O[\exp\{\tfrac{1}{2}\pi |t| + (\tfrac{1}{2} - \sigma - it) \log |1 - s| + i \operatorname{arc\,tan} t/(1 - \sigma)\}] \zeta(1 - s).</mrow>
+            </md>
+            Since <m>\operatorname{arc\,tan} t/(1 - \sigma) = \pm \frac{1}{2}\pi + O(t^{-1})</m>, according as <m>t</m> is positive or negative, we see, from
+            the results already obtained for <m>\zeta(s, a)</m>, that
+            <md>
+                <mrow>\zeta(s) = O\{|t|^{\frac{1}{2} - \sigma}\} \zeta(1 - s).</mrow>
+            </md>
+        </p>
+
+        <p>
+            In the case of the function <m>\zeta(s, a)</m>, we have to use the formula of Hurwitz (§ <xref ref="ch13-section-hurwitz-formula" text="custom">13·15</xref>)
+            to obtain the generalisation of this result; we have, when <m>\sigma \lt 0</m>,
+            <md>
+                <mrow>\zeta(s, a) = -i (2\pi)^{s-1} \Gamma(1 - s) [e^{\frac{1}{2}s\pi i} \zeta_a(1 - s) - e^{-\frac{1}{2}s\pi i} \zeta_{-a}(1 - s)]</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\zeta_a(1 - s) = \sum_{n=1}^{\infty} \frac{e^{2n\pi ia}}{n^{1-s}}.</mrow>
+            </md>
+            <!-- The upper limit of this sum is a small worn sign that looks like x; read as the book's small infinity. -->
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>(1 - e^{2\pi ia}) \zeta_a(1 - s) \amp = e^{2\pi ia} + \sum_{n=2}^{N} e^{2n\pi ia} [n^{s-1} - (n - 1)^{s-1}]</mrow>
+                <mrow>\amp \quad + (s - 1) \sum_{n=N+1}^{\infty} e^{2n\pi ia} \int_{n-1}^{n} u^{s-2}\, du;</mrow>
+            </md>
+            since the series on the right is a uniformly convergent series of analytic functions
+            whenever <m>\sigma \leqslant 1 - \delta</m>, this equation gives the continuation of <m>\zeta_a(1 - s)</m> over the range
+            <m>0 \leqslant \sigma \leqslant 1 - \delta</m>; so that, whenever <m>\sigma \leqslant 1 - \delta</m>, we have
+            <md>
+                <mrow>|\sin \pi a\, \zeta_a(1 - s)| \leqslant 1 + \sum_{n=2}^{\infty} \{n^{\sigma-1} + (n - 1)^{\sigma-1}\} + |s - 1| \sum_{n=N+1}^{\infty} \int_{n-1}^{n} u^{\sigma-2}\, du.</mrow>
+            </md>
+        </p>
+
+        <!-- page 270 (PDF 282) -->
+        <p>
+            Taking <m>N = [t]</m>, we obtain, as in § <xref ref="ch13-section-inequalities-positive" text="custom">13·5</xref>,
+            <md>
+                <mrow>\zeta_a(1 - s) \amp = O(|t|^{\sigma}) \amp\amp (\delta \leqslant \sigma \leqslant 1 - \delta)</mrow>
+                <mrow>\amp = O(|t|^{\sigma} \log |t|) \amp\amp (-\delta \leqslant \sigma \lt \delta).</mrow>
+            </md>
+            And obviously
+            <md>
+                <mrow>\zeta_a(1 - s) = O(1) \qquad (\sigma \lt -\delta).</mrow>
+            </md>
+            Consequently, whether <m>a</m> is unity or not, we have the results
+            <!-- The letter a in "whether a is unity" is rounder than the a's of the displays, and at 600 dpi may be α; the sense requires the constant a (PDF 282). -->
+            <md>
+                <mrow>\zeta(s, a) \amp = O(|t|^{\frac{1}{2} - \sigma}) \amp\amp (\sigma \leqslant \delta)</mrow>
+                <mrow>\amp = O(|t|^{\frac{1}{2}}) \amp\amp (\delta \leqslant \sigma \leqslant 1 - \delta)</mrow>
+                <mrow>\amp = O(|t|^{\frac{1}{2}} \log |t|) \amp\amp (-\delta \leqslant \sigma \leqslant \delta).</mrow>
+            </md>
+        </p>
+
+        <p>
+            We may combine these results and those of § <xref ref="ch13-section-inequalities-positive" text="custom">13·5</xref>, into the single formula
+            <md>
+                <mrow>\zeta(s, a) = O(|t|^{\tau(\sigma)} \log |t|)</mrow>
+            </md>
+            where<!-- Original: footnote * --><fn>It can be proved that <m>\tau(\sigma)</m> may be taken to be <m>\frac{1}{2}(1 - \sigma)</m> when <m>0 \leqslant \sigma \leqslant 1</m>. See Landau, <pubtitle>Primzahlen</pubtitle>, § 237.</fn>
+            <md>
+                <mrow>\tau(\sigma) = \tfrac{1}{2} - \sigma, \ (\sigma \leqslant 0); \quad \tau(\sigma) = \tfrac{1}{2}, \ (0 \leqslant \sigma \leqslant \tfrac{1}{2}); \quad \tau(\sigma) = 1 - \sigma, \ (\tfrac{1}{2} \leqslant \sigma \leqslant 1); \quad \tau(\sigma) = 0, \ (\sigma \geqslant 1);</mrow>
+            </md>
+            and the <m>\log |t|</m> may be suppressed except when <m>-\delta \leqslant \sigma \leqslant \delta</m> or when <m>1 - \delta \leqslant \sigma \leqslant 1 + \delta</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 13·6 -->
+    <section xml:id="ch13-section-asymptotic-expansion">
+        <title>The asymptotic expansion of <m>\log \Gamma(z + a)</m></title>
+
+        <p>
+            From § <xref ref="ch12-section-weierstrassian-product" text="custom">12·1</xref> <xref ref="ch12-example-weierstrass-3" text="custom">example 3</xref>, it follows that
+            <md>
+                <mrow>\left(1 + \frac{z}{a}\right) \prod_{n=1}^{\infty} \left\{\left(1 + \frac{z}{a + n}\right) e^{-z/n}\right\} = \frac{e^{-\gamma z} \Gamma(a)}{\Gamma(z + a)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, the principal values of the logarithms being taken,
+            <md>
+                <mrow>\log \prod_{n=1}^{\infty} \left\{\left(1 + \frac{z}{a + n}\right) e^{-z/n}\right\} \amp = \sum_{n=1}^{\infty} \left[\left(\frac{-az}{n(a + n)}\right) + \sum_{m=2}^{\infty} \frac{(-)^{m-1}}{m} \frac{z^m}{(a + n)^m}\right]</mrow>
+                <mrow>\amp \qquad + \sum_{m=1}^{\infty} \frac{(-)^{m-1}}{m} \frac{z^m}{a^m}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If <m>|z| \lt a</m>, the double series is absolutely convergent since
+            <md>
+                <mrow>\sum_{n=1}^{\infty} \left[\frac{a |z|}{n(a + n)} - \log\left(1 - \frac{|z|}{a + n}\right) + \frac{|z|}{a + n}\right]</mrow>
+            </md>
+            converges.
+        </p>
+
+        <p>
+            Consequently
+            <md>
+                <mrow>\log \frac{e^{-\gamma z} \Gamma(a)}{\Gamma(z + a)} = \frac{z}{a} - \sum_{n=1}^{\infty} \frac{az}{n(a + n)} + \sum_{m=2}^{\infty} \frac{(-)^{m-1}}{m} z^m \zeta(m, a).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now consider <m>\dfrac{-1}{2\pi i} \displaystyle\int_C \dfrac{\pi z^s}{s \sin \pi s} \zeta(s, a)\, ds</m>, the contour of integration being
+            similar to that of § <xref ref="ch12-section-hankel" text="custom">12·22</xref> enclosing the points <m>s = 2, 3, 4, \ldots</m> but not the
+            points <m>1, 0, -1, -2, \ldots</m>; the residue of the integrand at <m>s = m\ (m \geqslant 2)</m> is
+            <m>\dfrac{(-)^m}{m} z^m \zeta(m, a)</m>; and since, as <m>\sigma \to \infty</m> (where <m>s = \sigma + it</m>), <m>\zeta(s, a) = O(1)</m>, the
+            integral converges if <m>|z| \lt 1</m>.
+        </p>
+
+        <!-- page 271 (PDF 283) -->
+        <p>
+            Consequently
+            <md>
+                <mrow>\log \frac{e^{-\gamma z} \Gamma(a)}{\Gamma(z + a)} = \frac{z}{a} - \sum_{n=1}^{\infty} \frac{az}{n(a + n)} - \frac{1}{2\pi i} \int_C \frac{\pi z^s}{s \sin \pi s} \zeta(s, a)\, ds.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>\log \frac{\Gamma(a)}{\Gamma(z + a)} = -z \frac{\Gamma'(a)}{\Gamma(a)} - \frac{1}{2\pi i} \int_C \frac{\pi z^s}{s \sin \pi s} \zeta(s, a)\, ds.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now let <m>D</m> be a semi-circle of (large) radius <m>N</m> with centre at <m>s = \frac{3}{2}</m>, the
+            semi-circle lying on the right of the line <m>\sigma = \frac{3}{2}</m>. On this semi-circle
+            <m>\zeta(s, a) = O(1)</m>, <m>|z^s| = |z|^{\sigma} e^{-t \arg z}</m>, and so the integrand is<!-- Original: footnote * --><fn>The constants implied in the symbol <m>O</m> are independent of <m>s</m> and <m>z</m> throughout.</fn> <m>O\{|z|^{\sigma} e^{-\pi |t| - t \arg z}\}</m>.
+            Hence if <m>|z| \lt 1</m> and <m>-\pi + \delta \leqslant \arg z \leqslant \pi - \delta</m>, where <m>\delta</m> is positive, the integrand
+            is <m>O(|z|^{\sigma} e^{-\delta |t|})</m>, and hence
+            <md>
+                <mrow>\int_D \frac{\pi z^s}{s \sin \pi s} \zeta(s, a)\, ds \to 0</mrow>
+            </md>
+            as <m>N \to \infty</m>. It follows at once that, if <m>|\arg z| \leqslant \pi - \delta</m> and <m>|z| \lt 1</m>,
+            <md>
+                <mrow>\log \frac{\Gamma(a)}{\Gamma(z + a)} = -z \frac{\Gamma'(a)}{\Gamma(a)} + \frac{1}{2\pi i} \int_{\frac{3}{2} - \infty i}^{\frac{3}{2} + \infty i} \frac{\pi z^s}{s \sin \pi s} \zeta(s, a)\, ds.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But this integral defines an analytic function of <m>z</m> for all values of <m>|z|</m> if
+            <md>
+                <mrow>|\arg z| \leqslant \pi - \delta.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence, by § 5·5<!-- XREF: ch5, § 5·5 -->, the above equation, proved when <m>|z| \lt 1</m>, persists for all
+            values of <m>|z|</m> when <m>|\arg z| \leqslant \pi - \delta</m>.
+        </p>
+
+        <p>
+            Now consider <m>\displaystyle\int_{-n-\frac{1}{2} \pm Ri}^{\frac{3}{2} \pm Ri} \dfrac{\pi z^s}{s \sin \pi s} \zeta(s, a)\, ds</m>, where <m>n</m> is a fixed integer and
+            <m>R</m> is going to tend to infinity. By § <xref ref="ch13-section-inequalities-negative" text="custom">13·51</xref>, the integrand is <m>O\{z^{\sigma} e^{-\delta R} R^{\tau(\sigma)}\}</m>
+            where <m>-n - \dfrac{1}{2} \leqslant \sigma \leqslant \dfrac{3}{2}</m>; and hence if the upper signs be taken, or if the lower
+            signs be taken, the integral tends to zero as <m>R \to \infty</m>.
+        </p>
+
+        <p>
+            Therefore, by Cauchy's theorem,
+            <md>
+                <mrow>\log \frac{\Gamma(a)}{\Gamma(z + a)} = -z \frac{\Gamma'(a)}{\Gamma(a)} + \frac{1}{2\pi i} \int_{-n-\frac{1}{2} - \infty i}^{-n-\frac{1}{2} + \infty i} \frac{\pi z^s}{s \sin \pi s} \zeta(s, a)\, ds + \sum_{m=-1}^{n} R_m,</mrow>
+            </md>
+            where <m>R_m</m> is the residue of the integrand at <m>s = -m</m>.
+        </p>
+
+        <p>
+            Now, on the new path of integration
+            <md>
+                <mrow>\left|\frac{\pi z^s}{s \sin \pi s} \zeta(s, a)\right| \lt K z^{-n-\frac{1}{2}} e^{-\delta |t| \tau(-n-\frac{1}{2})} |t|,</mrow>
+            </md>
+            <!-- As printed: tau(-n-1/2) is set level with the exponent of e, and |t| follows on the line (the next page has e^{-delta|t|} |t|^{tau(-n-1/2)}). -->
+            where <m>K</m> is independent of <m>z</m> and <m>t</m>, and <m>\tau(\sigma)</m> is the function defined in
+            § <xref ref="ch13-section-inequalities-negative" text="custom">13·51</xref>.
+        </p>
+
+        <!-- page 272 (PDF 284) -->
+        <p>
+            Consequently, since <m>\displaystyle\int_{-\infty}^{\infty} e^{-\delta |t|} |t|^{\tau(-n-\frac{1}{2})}\, dt</m> converges, we have
+            <md>
+                <mrow>\log \frac{\Gamma(a)}{\Gamma(z + a)} = -z \frac{\Gamma'(a)}{\Gamma(a)} + \sum_{m=-1}^{n} R_m + O(z^{-n-\frac{1}{2}}),</mrow>
+            </md>
+            when <m>|z|</m> is large.
+        </p>
+
+        <p>
+            Now, when <m>m</m> is a positive integer, <m>R_m = \dfrac{(-)^m z^{-m} \zeta(-m, a)}{-m}</m>, and so
+            by § <xref ref="ch13-section-special-values" text="custom">13·14</xref>, <m>R_m = \dfrac{(-)^m z^{-m} \phi'_{m+2}(a)}{m(m + 1)(m + 2)}</m>, where <m>\phi_m'(a)</m> denotes the derivate of
+            Bernoulli's polynomial.
+        </p>
+
+        <p>
+            Also <m>R_0</m> is the residue at <m>s = 0</m> of
+            <md>
+                <mrow>\frac{1}{s} \left(1 + \frac{\pi^2 s^2}{6} + \ldots\right) (1 + s \log z + \ldots) \left\{\frac{1}{2} - a + s\zeta'(0, a) + \ldots\right\},</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>R_0 \amp = \left(\frac{1}{2} - a\right) \log z + \zeta'(0, a)</mrow>
+                <mrow>\amp = \left(\frac{1}{2} - a\right) \log z + \log \Gamma(a) - \frac{1}{2} \log(2\pi),</mrow>
+            </md>
+            by § <xref ref="ch13-section-hermite-deductions" text="custom">13·21</xref>.
+        </p>
+
+        <p>
+            And, using § <xref ref="ch13-section-hermite-deductions" text="custom">13·21</xref>, <m>R_{-1}</m> is the residue<!-- Original: footnote * --><fn>Writing <m>s = S + 1</m>.</fn> at <m>S = 0</m> of
+            <md>
+                <mrow>-\frac{1}{S} (1 - S + S^2 - \ldots) \left(1 + \frac{\pi^2 S^2}{6} + \ldots\right) z (1 + S \log z + \ldots) \left(\frac{1}{S} - \frac{\Gamma'(a)}{\Gamma(a)} + \ldots\right).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>R_{-1} = -z \log z + z \frac{\Gamma'(a)}{\Gamma(a)} + z.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Consequently, finally, if <m>|\arg z| \leqslant \pi - \delta</m> and <m>|z|</m> is large,
+            <md>
+                <mrow>\log \Gamma(z + a) \amp = \left(z + a - \frac{1}{2}\right) \log z - z + \frac{1}{2} \log(2\pi)</mrow>
+                <mrow>\amp \qquad + \sum_{m=1}^{n} \frac{(-)^{m-1} \phi'_{m+2}(a)}{m(m + 1)(m + 2) z^m} + O(z^{-n-\frac{1}{2}}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            In the special case when <m>a = 1</m>, this reduces to the formula found
+            previously in § <xref ref="ch12-section-stirling" text="custom">12·33</xref> for a more restricted range of values of <m>\arg z</m>.
+        </p>
+
+        <p>
+            The asymptotic expansion just obtained is valid when <m>a</m> is not restricted
+            by the inequality <m>0 \lt a \leqslant 1</m>; but the investigation of it involves the rather
+            more elaborate methods which are necessary for obtaining inequalities satisfied
+            by <m>\zeta(s, a)</m> when <m>a</m> does not satisfy the inequality <m>0 \lt a \leqslant 1</m>. But if, in the
+            formula just obtained, we write <m>a = 1</m> and then put <m>z + a</m> for <m>z</m>, it is easily
+            seen that, when <m>|\arg(z + a)| \leqslant \pi - \delta</m>, we have
+            <md>
+                <mrow>\log \Gamma(z + a + 1) = \left(z + a + \frac{1}{2}\right) \log(z + a) - z - a + \frac{1}{2} \log(2\pi) + o(1);</mrow>
+            </md>
+            <!-- page 273 (PDF 285) -->
+            subtracting <m>\log(z + a)</m> from each side, we easily see that when both
+            <md>
+                <mrow>|\arg(z + a)| \leqslant \pi - \delta \text{ and } |\arg z| \leqslant \pi - \delta,</mrow>
+            </md>
+            we have the asymptotic formula
+            <md>
+                <mrow>\log \Gamma(z + a) = \left(z + a - \frac{1}{2}\right) \log z - z + \frac{1}{2} \log(2\pi) + o(1),</mrow>
+            </md>
+            where the expression which is <m>o(1)</m> tends to zero as <m>|z| \to \infty</m>.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered "References.", page 273 (PDF 285) -->
+    <!-- Small capitals in the authors' names are not kept. -->
+    <references xml:id="ch13-references">
+        <title>References</title>
+        <biblio type="raw" xml:id="ch13-biblio-riemann">G. F. B. Riemann, <pubtitle>Ges. Werke</pubtitle>, pp. 145<ndash/>155.</biblio>
+        <biblio type="raw" xml:id="ch13-biblio-landau">E. G. H. Landau, <pubtitle>Handbuch der Primzahlen</pubtitle>.</biblio>
+        <biblio type="raw" xml:id="ch13-biblio-lindelof">E. L. Lindelöf, <pubtitle>Le Calcul des Résidus</pubtitle>, Chap. iv.</biblio>
+        <biblio type="raw" xml:id="ch13-biblio-barnes">E. W. Barnes, <pubtitle>Messenger of Mathematics</pubtitle>, Vol. xxix. (1899), pp. 64<ndash/>128.</biblio>
+    </references>
+
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 273 (PDF 285) -->
+    <exercises xml:id="ch13-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch13-example-1">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>(2^s - 1) \zeta(s) = \frac{2^{s-1} s}{s - 1} + 2 \int_0^{\infty} (\tfrac{1}{4} + y^2)^{-\frac{1}{2}s} \sin(\operatorname{arc\,tan} 2y) \frac{dy}{e^{2\pi y} - 1}.</mrow>
+                    </md>
+                    <!-- As printed: "sin (arc tan 2y)", with no s before arc tan (compare Hermite's formula, § 13·2). -->
+                    (Jensen.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch13-example-2">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\zeta(s) = \frac{2^{s-1}}{s - 1} - 2^s \int_0^{\infty} (1 + y^2)^{-\frac{1}{2}s} \sin(\operatorname{arc\,tan} y) \frac{dy}{e^{\pi y} + 1}.</mrow>
+                    </md>
+                    <!-- As printed: "sin (arc tan y)", with no s before arc tan. -->
+                    (Jensen.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch13-example-3">
+            <statement>
+                <p>
+                    Discuss the asymptotic expansion of <m>\log G(z + a)</m>, (Chapter xii, <xref ref="ch12-example-48" text="custom">example 48</xref>) by
+                    aid of the generalised Zeta-function. (Barnes.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch13-example-4">
+            <statement>
+                <p>
+                    Shew that, if <m>\sigma \gt 1</m>,
+                    <md>
+                        <mrow>\log \zeta(s) = \sum_p \sum_{m=1}^{\infty} \frac{1}{m p^{ms}},</mrow>
+                    </md>
+                    the summation extending over the prime numbers <m>p = 2, 3, 5, \ldots</m>. (Dirichlet.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 5 -->
+        <exercise xml:id="ch13-example-5">
+            <statement>
+                <p>
+                    Shew that, if <m>\sigma \gt 1</m>,
+                    <md>
+                        <mrow>-\frac{\zeta'(s)}{\zeta(s)} = \sum_{n=1}^{\infty} \frac{\Lambda(n)}{n^s},</mrow>
+                    </md>
+                    where <m>\Lambda(n) = 0</m> when <m>n</m> is not a power of a prime, and <m>\Lambda(n) = \log p</m> when <m>n</m> is a power of a
+                    prime <m>p</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 6 -->
+        <exercise xml:id="ch13-example-6">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\int_0^{\infty} \frac{e^{-x^2}\, dx}{\left(1 + \dfrac{w^2}{4x^2}\right)^{\frac{s}{2}}} = \frac{\pi^{\frac{1}{2}}}{\Gamma(\frac{1}{2}s)} \int_0^{\infty} e^{-x^2 - wx} x^{s-1}\, dx.</mrow>
+                    </md>
+                    (Lerch, <pubtitle>Kraków Rozprawy</pubtitle><!-- Original: footnote * --><fn>See the <pubtitle>Jahrbuch über die Fortschritte der Math.</pubtitle> 1893<ndash/>1894, p. 482.</fn>, ii.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 274 (PDF 286) -->
+        <!-- Original: Example 7 -->
+        <exercise xml:id="ch13-example-7">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>\phi(s, x) = \sum_{n=1}^{\infty} \frac{x^n}{n^s},</mrow>
+                    </md>
+                    where <m>|x| \lt 1</m>, and the real part of <m>s</m> is positive, shew that
+                    <md>
+                        <mrow>\phi(s, x) = \frac{1}{\Gamma(s)} \int_0^{\infty} \frac{x z^{s-1}\, dz}{e^z - x}</mrow>
+                    </md>
+                    and, if <m>s \lt 1</m>,
+                    <md>
+                        <mrow>\lim_{x \to 1} (1 - x)^{1-s} \phi(s, x) = \Gamma(1 - s).</mrow>
+                    </md>
+                    (Appell, <pubtitle>Comptes Rendus</pubtitle>, lxxxvii.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 8 -->
+        <exercise xml:id="ch13-example-8">
+            <statement>
+                <p>
+                    If <m>x</m>, <m>a</m>, and <m>s</m> be real, and <m>0 \lt a \lt 1</m>, and <m>s \gt 1</m>, and if
+                    <md>
+                        <mrow>\phi(x, a, s) = \sum_{n=0}^{\infty} \frac{e^{2n\pi ix}}{(a + n)^s},</mrow>
+                    </md>
+                    shew that
+                    <md>
+                        <mrow>\phi(x, a, s) = \frac{1}{\Gamma(s)} \int_0^{\infty} \frac{e^{-az} z^{s-1}\, dz}{1 - e^{2\pi ix - z}}</mrow>
+                    </md>
+                    and
+                    <md>
+                        <mrow>\phi(x, a, 1 - s) = \frac{\Gamma(s)}{(2\pi)^s} \left\{\begin{array}{l} e^{\pi i(\frac{1}{2}s - 2ax)} \phi(-a, x, s) \\ + e^{\pi i\{-\frac{1}{2}s + 2a(1 - x)\}} \phi(a, 1 - x, s) \end{array}\right\}.</mrow>
+                    </md>
+                    (Lerch, <pubtitle>Acta Mathematica</pubtitle>, xi.)
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>

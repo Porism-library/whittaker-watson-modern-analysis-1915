@@ -1,0 +1,28 @@
+entry: ch13
+decisions:
+  - pdf_page: 272
+    pdf_pages: [272, 275, 277, 281, 282, 284, 285]
+    where: "Every reference into Chapter XII: § 12·22 (three times on PDF 272, once on 282), § 12·14 (275), example of § 12·32 and § 12·32 (277), § 12·33 (281, 284), § 12·1 example 3 (282), Chapter xii example 48 (285)"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Chapter XII is transcribed (not a placeholder) and has every target id, so the XREF comments were replaced by xrefs with the printed labels as custom text (ch12-section-hankel, -circular-functions, -binet-second, ch12-example-binet-second, -stirling, -weierstrassian-product, ch12-example-weierstrass-3, ch12-example-48); the printed words are unchanged."
+  - pdf_page: 275
+    where: "§ 13·15, last line of the bound: '→ 0 as N → ∞ if σ < 0'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "At zoom the mark after 'as' is a small low speck, not a printed comma, and a comma there makes no sense; kept 'as N → ∞' and added a comment recording the speck."
+  - pdf_page: 278
+    where: "§ 13·3, 'Therefore if σ ⩾ 1 + δ …' after the display introduced by 'Now*'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The scan starts 'Therefore if' as a new indented paragraph; split the p after the display."
+  - pdf_page: 282
+    where: "§ 13·6, end of the logarithm-of-product expansion"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The transcription already ends the second line with '\\frac{z^m}{a^m}.', the full stop present."
+summary: "The Chapter XII references became xrefs, since that chapter is transcribed, and a missing paragraph break on PDF 278 was restored. The reported comma on PDF 275 (a speck) and the missing full stop on PDF 282 (already present) were rejected."
