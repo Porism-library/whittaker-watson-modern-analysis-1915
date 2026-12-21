@@ -10,7 +10,7 @@
         <title>The confluence of two singularities of Riemann's equation</title>
 
         <p>
-            We have seen (§ 10·8<!-- XREF: ch10, § 10·8 -->) that the linear differential equation with two
+            We have seen (§ <xref ref="ch10-section-two-singularities" text="custom">10·8</xref>) that the linear differential equation with two
             regular singularities only can be integrated in terms of elementary functions;
             while the solution of the linear differential equation with three regular
             singularities is substantially the topic of Chapter <xref ref="ch14" text="custom">xiv</xref>. As the next type
@@ -95,8 +95,8 @@
             <md>
                 <mrow>\frac{(-)^n}{n\,!} F\left(\frac{1}{2} + m - k,\, -n;\ 2m + 1;\ 1\right) = \frac{(-)^n}{n\,!} \frac{\Gamma(2m + 1) \Gamma(m + \frac{1}{2} + k + n)}{\Gamma(m + \frac{1}{2} + k) \Gamma(2m + 1 + n)},</mrow>
             </md>
-            by § 14·11<!-- XREF: ch14, § 14·11 -->, and this is the coefficient of <m>z^n</m> on the right<!-- Original: footnote § --><fn>The result is still true when <m>m + \frac{1}{2} + k</m> is a negative integer, by a slight modification of the
-            analysis of § 14·11<!-- XREF: ch14, § 14·11 -->.</fn>; we have thus
+            by § <xref ref="ch14-section-value-at-unity" text="custom">14·11</xref>, and this is the coefficient of <m>z^n</m> on the right<!-- Original: footnote § --><fn>The result is still true when <m>m + \frac{1}{2} + k</m> is a negative integer, by a slight modification of the
+            analysis of § <xref ref="ch14-section-value-at-unity" text="custom">14·11</xref>.</fn>; we have thus
             obtained the required result.
         </p>
 
@@ -126,11 +126,11 @@
                 <mrow>\amp \frac{(\frac{1}{2} + m)(\frac{3}{2} + m) \ldots (n - m + \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} F(-n,\, -2m - n;\ -n + \tfrac{1}{2} - m;\ \tfrac{1}{2})</mrow>
                 <mrow>\amp \qquad = \frac{(\frac{1}{2} + m)(\frac{3}{2} + m) \ldots (n - m + \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} F(-\tfrac{1}{2}n,\, -m - \tfrac{1}{2}n;\ -n + \tfrac{1}{2} - m;\ 1),</mrow>
             </md>
-            by Kummer's relation<!-- Original: footnote * --><fn>See Chapter <xref ref="ch14" text="custom">xiv</xref>, examples 12 and 13, p. 292<!-- XREF: page 292 (PDF 304), ch14 Miscellaneous Examples 12 and 13 -->.</fn>
+            by Kummer's relation<!-- Original: footnote * --><fn>See Chapter <xref ref="ch14" text="custom">xiv</xref>, examples <xref ref="ch14-example-12" text="custom">12</xref> and <xref ref="ch14-example-13" text="custom">13</xref>, p. 292.</fn>
             <md>
                 <mrow>F(2a,\, 2\beta;\ a + \beta + \tfrac{1}{2};\ x) = F\{a,\, \beta;\ a + \beta + \tfrac{1}{2};\ 4x(1 - x)\},</mrow>
             </md>
-            valid when <m>0 \leqslant x \leqslant \frac{1}{2}</m>; and so the coefficient of <m>z^{n + m + \frac{1}{2}}</m> (by § 14·11<!-- XREF: ch14, § 14·11 -->) is
+            valid when <m>0 \leqslant x \leqslant \frac{1}{2}</m>; and so the coefficient of <m>z^{n + m + \frac{1}{2}}</m> (by § <xref ref="ch14-section-value-at-unity" text="custom">14·11</xref>) is
             <md>
                 <mrow>\amp \frac{(\frac{1}{2} + m)(\frac{3}{2} + m) \ldots (n - m + \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} \frac{\Gamma(-n + \frac{1}{2} - m) \Gamma(\frac{1}{2})}{\Gamma(\frac{1}{2} - m - \frac{1}{2}n) \Gamma(\frac{1}{2} - \frac{1}{2}n)}</mrow>
                 <mrow>\amp \qquad = \frac{\Gamma(\frac{1}{2} - m) \Gamma(\frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n) \Gamma(\frac{1}{2} - m - \frac{1}{2}n) \Gamma(\frac{1}{2} - \frac{1}{2}n)},</mrow>
@@ -156,8 +156,8 @@
         </p>
 
         <p>
-            The integral obtained by confluence from that of § 14·6<!-- XREF: ch14, § 14·6 -->, when multiplied
-            by a constant multiple of <m>e^{\frac{1}{2}z}</m>, is<!-- Original: footnote ‡ --><fn>A suitable contour has been chosen and the variable <m>t</m> of § 14·6<!-- XREF: ch14, § 14·6 --> replaced by <m>-t</m>.</fn>
+            The integral obtained by confluence from that of § <xref ref="ch14-section-riemann-contour-integral" text="custom">14·6</xref>, when multiplied
+            by a constant multiple of <m>e^{\frac{1}{2}z}</m>, is<!-- Original: footnote ‡ --><fn>A suitable contour has been chosen and the variable <m>t</m> of § <xref ref="ch14-section-riemann-contour-integral" text="custom">14·6</xref> replaced by <m>-t</m>.</fn>
             <!-- The lower limit of the integral is worn on the page and looks like an italic x (zoom p345h); read as infinity, as in the same integral on PDF 346. -->
             <md>
                 <mrow>\amp W_{k, m}(z)</mrow>
@@ -205,7 +205,7 @@
                 <mrow>R\left(k - \frac{1}{2} - m\right) \leqslant 0</mrow>
             </md>
             <em>and <m>k - \frac{1}{2} - m</m> is not an integer</em>, we may transform the contour integral into
-            an infinite integral, after the manner of § 12·22<!-- XREF: ch12, § 12·22 -->; and so, when
+            an infinite integral, after the manner of § <xref ref="ch12-section-hankel" text="custom">12·22</xref>; and so, when
             <md>
                 <mrow>R\left(k - \frac{1}{2} - m\right) \leqslant 0,</mrow>
             </md>
@@ -370,7 +370,7 @@
 
         <p>
             Substituting this in the formula of § <xref ref="ch16-section-definition-w" text="custom">16·12</xref>, and integrating term-by-term,
-            it follows from the result of § 12·22<!-- XREF: ch12, § 12·22 --> that
+            it follows from the result of § <xref ref="ch12-section-hankel" text="custom">12·22</xref> that
             <md>
                 <mrow>W_{k, m}(z) = e^{-\frac{1}{2}z} z^k \amp \left\{1 + \frac{m^2 - (k - \frac{1}{2})^2}{1\,!\,z} + \frac{\{m^2 - (k - \frac{1}{2})^2\}\{m^2 - (k - \frac{3}{2})^2\}}{2\,!\,z^2} + \ldots\right.</mrow>
                 <mrow>\amp \quad + \frac{\{m^2 - (k - \frac{1}{2})^2\}\{m^2 - (k - \frac{3}{2})^2\} \ldots \{m^2 - (k - n + \frac{1}{2})^2\}}{n\,!\,z^n}</mrow>
@@ -386,6 +386,7 @@
             <md>
                 <mrow>\left.\begin{array}{ll} 1 \leqslant |(1 + t/z)| \leqslant 1 + t \amp \qquad R(z) \geqslant 0 \\ |(1 + t/z)| \geqslant \sin\alpha \amp \qquad R(z) \leqslant 0 \end{array}\right\},</mrow>
             </md>
+            <!-- In the bound on R_n below, the left modulus bar round the coefficient lambda(lambda - 1) ... (lambda - n)/n! is faint and the right bar cannot be seen (zoom p348rn2), broken type as elsewhere on the page; both bars are kept, as the same bound on PDF 349 prints them. -->
             and so<!-- Original: footnote * --><fn>It is supposed that <m>\lambda</m> is real; the inequality has to be slightly modified for complex values
             of <m>\lambda</m>.</fn>
             <md>
@@ -474,7 +475,7 @@
 
         <!-- Relation signs on PDF 350 zoomed (p350a, p350b): the slanted \leqslant in "|arg z| <= 3/2 pi - alpha"; alpha Greek; xi has three stacked curls. -->
         <p>
-            It is easily verified, by § 13·6<!-- XREF: ch13, § 13·6 -->, that, as <m>s \to \infty</m> on the contour,
+            It is easily verified, by § <xref ref="ch13-section-asymptotic-expansion" text="custom">13·6</xref>, that, as <m>s \to \infty</m> on the contour,
             <md>
                 <mrow>\Gamma(s) \Gamma\left(-s - k - m + \frac{1}{2}\right) \Gamma\left(-s - k + m + \frac{1}{2}\right) = O(e^{-\frac{3}{2}\pi |s|} |s|^{-2k - \frac{1}{2}}),</mrow>
             </md>
@@ -615,7 +616,7 @@
                 <mrow>\frac{\pi^2 \Gamma(s)}{\Gamma(s + k + m + \frac{1}{2}) \Gamma(s + k - m + \frac{1}{2}) \cos(s + k + m)\pi \cos(s + k - m)\pi},</mrow>
             </md>
             <!-- Relation sign in "R(s) >= 0" zoomed (p352a): the slanted \geqslant. -->
-            we see, by § 13·6<!-- XREF: ch13, § 13·6 -->, that, when <m>R(s) \geqslant 0</m>, we have, as <m>|s| \to \infty</m>,
+            we see, by § <xref ref="ch13-section-asymptotic-expansion" text="custom">13·6</xref>, that, when <m>R(s) \geqslant 0</m>, we have, as <m>|s| \to \infty</m>,
             <md>
                 <mrow>F(s) = O\left[\exp\left\{\left(-s - \frac{1}{2} - 2k\right) \log s + s\right\}\right] \sec(s + k + m)\pi \sec(s + k - m)\pi.</mrow>
             </md>
@@ -634,7 +635,7 @@
                 <mrow>W_{k, m}(z) = -\frac{e^{-\frac{1}{2}z} z^k \,.\, (\Sigma R')}{\Gamma(-k - m + \frac{1}{2}) \Gamma(-k + m + \frac{1}{2})},</mrow>
             </md>
             where <m>\Sigma R'</m> denotes the sum of the residues of <m>F(s)</m> at its poles on the
-            right of the contour (cf. § 14·5<!-- XREF: ch14, § 14·5 -->) which occurs in equation <xref ref="ch16-eq-C" text="custom">(C)</xref> of § <xref ref="ch16-section-barnes-integrals" text="custom">16·4</xref>.
+            right of the contour (cf. § <xref ref="ch14-section-barnes-integrals" text="custom">14·5</xref>) which occurs in equation <xref ref="ch16-eq-C" text="custom">(C)</xref> of § <xref ref="ch16-section-barnes-integrals" text="custom">16·4</xref>.
         </p>
 
         <p>
@@ -806,6 +807,7 @@
     <section xml:id="ch16-section-weber-general-asymptotic">
         <title>The general asymptotic expansion of <m>D_n(z)</m></title>
 
+        <!-- In "|arg z| < 3/4 pi" the right modulus bar cannot be seen (a gap after z), broken type as in other bars of this chapter; it is supplied. -->
         <p>
             So far the asymptotic expansion of <m>D_n(z)</m> for large values of <m>z</m> has only
             been given (§ <xref ref="ch16-section-parabolic-cylinder" text="custom">16·5</xref>) in the sector <m>|\arg z| \lt \frac{3}{4} \pi</m>. To obtain its form for values
@@ -898,7 +900,7 @@
         <p>
             Both sides of these equations being analytic functions of <m>n</m>, the equations are true for
             all values of <m>n</m>; and therefore
-            <!-- UNREADABLE: PDF page 355, the sign of the exponent of the second 2 in the value of a: the page shows a blank space before 1/2 n (zoom p355h); the minus sign is supplied, as the result 2i Gamma(-n) sin n pi requires. -->
+            <!-- The exponent of the second 2 in the value of a shows a blank space before 1/2 n and no minus sign (zoom p355max4), broken type; the minus sign is supplied, as E_n(0) above and the result 2i Gamma(-n) sin n pi (by the duplication formula) require. -->
             <md>
                 <mrow>b \amp = 0, \quad a = \frac{\Gamma(\frac{1}{2} - \frac{1}{2}n)}{\Gamma(\frac{1}{2}) 2^{\frac{1}{2}n}} 2^{-\frac{1}{2}n} i \sin(n\pi) \Gamma(-\tfrac{1}{2}n)</mrow>
                 <mrow>\amp = 2i \Gamma(-n) \sin n\pi.</mrow>
@@ -1010,7 +1012,7 @@
                 <mrow>\amp = n\,! \int_{-\infty}^{\infty} e^{-\frac{1}{2}z^2} \, dz</mrow>
                 <mrow>\amp = (2\pi)^{\frac{1}{2}} n\,!,</mrow>
             </md>
-            by § 12·14<!-- XREF: ch12, § 12·14 --> corollary 1 and § 12·2<!-- XREF: ch12, § 12·2 -->.
+            by § <xref ref="ch12-section-circular-functions" text="custom">12·14</xref> <xref ref="ch12-corollary-circular-1" text="custom">corollary 1</xref> and § <xref ref="ch12-section-euler-integral" text="custom">12·2</xref>.
         </p>
 
         <!-- a / alpha on PDF 357: "a_0 D_0(z) + a_1 D_1(z) + ... + a_n D_n(z)" zoomed at 600 dpi (p357b): closed bowls with a stem, Latin a. -->
@@ -1156,6 +1158,7 @@
                     <md>
                         <mrow>T_m^n(z) = \frac{z^n}{n\,!\,(m + n)\,!\,0\,!} - \frac{z^{n-1}}{(n - 1)\,!\,(m + n - 1)\,!\,1\,!} + \frac{z^{n-2}}{(n - 2)\,!\,(m + n - 2)\,!\,2\,!} - \ldots,</mrow>
                     </md>
+                    <!-- In the first denominator the opening parenthesis of (m + n) cannot be seen (zoom p358ex8b), broken type; it is supplied, as the closing one is printed and the later terms have both. -->
                     where <m>n</m> is an integer, may be expressed in the form
                     <md>
                         <mrow>T_m^n(z) = \frac{1}{n\,!\,(m + n)\,!} z^{-\frac{1}{2}(m + 1)} e^{\frac{1}{2}z} W_{n + \frac{1}{2}m + \frac{1}{2}, \frac{1}{2}m}(z).</mrow>
@@ -1202,7 +1205,7 @@
                 <p>
                     Shew that, if <m>|\arg z| \lt \frac{1}{4}\pi</m>, and <m>|\arg(1 + t)| \leqslant \pi</m>,
                     <md>
-                        <mrow>D_n(z) = \frac{\Gamma(\frac{1}{2}n + 1)}{2^{-\frac{1}{2}(n - 1)} \pi i} \int_{-\infty}^{(-1+)} e^{\frac{1}{2}z^2 t} (1 + t)^{-\frac{1}{2}n - 1} (1 - t)^{\frac{1}{2}(n - 1)} \, dt.</mrow>
+                        <mrow>D_n(z) = \frac{\Gamma(\frac{1}{2}n + 1)}{2^{-\frac{1}{2}(n - 1)} \pi i} \int_{-\infty}^{(-1+)} e^{\frac{1}{4}z^2 t} (1 + t)^{-\frac{1}{2}n - 1} (1 - t)^{\frac{1}{2}(n - 1)} \, dt.</mrow>
                     </md>
                     (Whittaker.)
                 </p>
