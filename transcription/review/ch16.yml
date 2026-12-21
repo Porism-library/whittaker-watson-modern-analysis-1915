@@ -1,0 +1,102 @@
+entry: ch16
+decisions:
+  - pdf_page: 343
+    where: "§ 16·1, opening sentence, § 10·8"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Chapter X is transcribed; the XREF comment is replaced by an xref to ch10-section-two-singularities (§ 10·8), printed label kept."
+  - pdf_page: 344
+    pdf_pages: [344, 345]
+    where: "§ 16·11 (I), text and footnote §; § 16·11 (II), '(by § 14·11)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "All three references to § 14·11 now xref ch14-section-value-at-unity."
+  - pdf_page: 345
+    where: "§ 16·11 (II), footnote * on Kummer's relation"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "'examples 12 and 13' now xref ch14-example-12 and ch14-example-13 (Kummer's relation and its corollary); 'p. 292' kept as printed."
+  - pdf_page: 345
+    where: "§ 16·12, text and footnote ‡, § 14·6"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Both references to § 14·6 now xref ch14-section-riemann-contour-integral."
+  - pdf_page: 346
+    pdf_pages: [346, 348]
+    where: "§ 16·12 'after the manner of § 12·22'; § 16·3 'from the result of § 12·22'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Both references to § 12·22 now xref ch12-section-hankel."
+  - pdf_page: 346
+    where: "§ 16·12, example, (a + b/z + c/z²) u = 0"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The transcription already has the u: '\\left(a + \\frac{b}{z} + \\frac{c}{z^2}\\right) u = 0'."
+  - pdf_page: 348
+    where: "§ 16·3, second line of the bracketed inequalities, |(1 + t/z)| ⩾ sin α"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    note: "No bars can be seen on that line (zoom p348ineq3), but the bars on this page are broken throughout (|arg z|, |z| on the line above) and a complex number ⩾ sin α makes no sense; the bars are supplied and a comment saying what the page shows is already in the file."
+  - pdf_page: 348
+    where: "§ 16·3, bound on |R_n| after 'and so', modulus of the coefficient"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Left bar faint, right bar not visible (zoom p348rn2), broken type; both bars kept, as the same bound on PDF 349 prints them. Added a comment saying what the page shows."
+  - pdf_page: 349
+    where: "every \\sim in the entry (W_{k,m}(z) ~ ..., PDF 349; D_n(z) ~ ..., PDF 354)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    note: "The page prints the swung dash of an asymptotic expansion ('the asymptotic expansion ... is given by the formula W ~ ...'); \\sim is its only reading, and no other sign in the conventions resembles it."
+  - pdf_page: 350
+    pdf_pages: [350, 352]
+    where: "§ 16·4 'by § 13·6'; § 16·41 'by § 13·6'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Both references to § 13·6 now xref ch13-section-asymptotic-expansion."
+  - pdf_page: 352
+    where: "§ 16·41, '(cf. § 14·5)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Now xrefs ch14-section-barnes-integrals."
+  - pdf_page: 354
+    where: "§ 16·52, opening paragraph, |arg z| < ¾π"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The right bar cannot be seen (a gap after z), broken type like the other bars in the chapter; the bar is kept and a comment saying what the page shows was added."
+  - pdf_page: 355
+    where: "§ 16·6, value of a, exponent of the second 2"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "At full zoom (p355max4) there is a gap and no minus sign. The minus is required: E_n(0) two lines above has 2^{-½n}, and with the duplication formula only -½n gives 2iΓ(-n) sin nπ. Sign kept; the UNREADABLE comment is reworded as a settled comment."
+  - pdf_page: 357
+    where: "§ 16·7, 'by § 12·14 corollary 1 and § 12·2'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Now xrefs ch12-section-circular-functions, ch12-corollary-circular-1 and ch12-section-euler-integral."
+  - pdf_page: 358
+    where: "Miscellaneous Example 8, first denominator, (m + n)!"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The opening parenthesis cannot be seen (zoom p358ex8b), broken type; kept, as the closing one is printed and the later terms have both. Added a comment saying what the page shows."
+  - pdf_page: 359
+    where: "Miscellaneous Example 11, exponent of e in the integral"
+    reviewers: [codex]
+    severity: meaning
+    verdict: fixed
+    note: "The page prints e^{¼z²t} (zoom p359ex11: its denominator is a 4, unlike the 2 in -½n beside it); ½ corrected to ¼."
+summary: "One real error in the mathematics was fixed: Example 11 has e^{¼z²t}, not ½. References to the transcribed chapters X, XII, XIII and XIV are now xrefs. Marks missing because of broken type (modulus bars, a parenthesis, a minus sign) are kept from the sense, with comments saying what the page shows. The other findings were rejected, and no questions remain."
