@@ -1,0 +1,39 @@
+entry: ch10
+decisions:
+  - pdf_page: 205
+    where: "§ 10·31, first formal series w_1(z)"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "An upper limit is printed above the Σ: a broken ∞ that looks like a small x (the second series has a clean ∞). Now \\sum_{n=1}^{\\infty}; the wrong 'As printed: no upper limit' comment is replaced by one describing the broken sign."
+  - pdf_page: 209
+    where: "§ 10·6, quadratic for μ: μ² + μ{…}"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "At 300 dpi the short stroke sits well clear above the +, thinner and lighter than the type, like the other stray marks on this page (e.g. above the page number). The sign is +: footnote ‡ on the same page gives μ₁ + μ₂ + Σ(α_r + β_r) = 3, which needs +, and the indicial equation at ∞ gives + too."
+  - pdf_page: 210
+    where: "§ 10·6, table row (VI), footnote † on 'Stokes'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt allows no fn in a table cell. The footnote is hung after the table on the nearest text, and the existing comment already records that the mark is printed on 'Stokes' in row (VI)."
+  - pdf_page: 216
+    where: "Miscellaneous Example 7, last line: 'by taking a = 1'"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    note: "At zoom the letter has the upright right-hand stem of the italic a, the same as in (2a + 1) and n + 2a above, with no crossed tails; a is also the equation's parameter. \\alpha changed to a and the wrong 'shape of alpha' comment removed."
+  - pdf_page: 216
+    where: "Miscellaneous Example 11, last line: 'where a may have any constant value'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    note: "The letter matches the italic a of cos²a and sin²a in the display just above, which is the constant meant. \\alpha changed to a and the wrong comment removed."
+  - pdf_page: 216
+    where: "Miscellaneous Example 9, display and case (iii): ν"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "At zoom the letter is the Greek ν, in the same face as the μ beside it and unlike the pointed italic v, so \\nu stays. Added a comment recording this first ν, which conventions.md (u / υ, v / ν) asks to have reviewed; a reviewer has now confirmed it."
+summary: "Four of the reviewers' findings were real and are fixed: the dropped ∞ upper limit on PDF 205, two places on PDF 216 where the printed italic a had been written as α, and the unflagged first Greek ν on PDF 216, which now has a comment. The ∓ on PDF 209 (a stray mark) and the moved Stokes footnote on PDF 210 (PreTeXt allows no footnote in a table cell) are rejected."
