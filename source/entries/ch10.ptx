@@ -410,8 +410,8 @@
         <p>
             We have thus obtained two formal series
             <md>
-                <!-- As printed: the first sum has no upper limit. -->
-                <mrow>w_1(z) \amp= (z - c)^{\rho_1} \left[1 + \sum_{n=1} a_n (z - c)^n\right],</mrow>
+                <!-- The upper limit of the first sum is a broken infinity sign on the page, looking like a small x. -->
+                <mrow>w_1(z) \amp= (z - c)^{\rho_1} \left[1 + \sum_{n=1}^{\infty} a_n (z - c)^n\right],</mrow>
                 <mrow>w_2(z) \amp= (z - c)^{\rho_2} \left[1 + \sum_{n=1}^{\infty} a_n' (z - c)^n\right].</mrow>
             </md>
         </p>
@@ -1270,8 +1270,7 @@
                     <md>
                         <mrow>(1 + \zeta^2)^2 \frac{d^2u}{d\zeta^2} + n(n + 2) u = 0</mrow>
                     </md>
-                    <!-- The letter in "taking ... = 1" is printed with the shape of alpha (a round bowl, no upright stem), unlike the italic a of the displays above; transcribed as printed. -->
-                    may be obtained from it by taking <m>\alpha = 1</m> and changing the independent variable.
+                    may be obtained from it by taking <m>a = 1</m> and changing the independent variable.
                 </p>
                 <p>
                     (Halm.)
@@ -1301,6 +1300,7 @@
                 <p>
                     Discuss the solutions of the equation
                     <md>
+                        <!-- The letter printed beside mu here and in case (iii) is the Greek nu, in the same Greek face as mu and unlike the pointed italic v; first nu met in the book (conventions, u / v / nu). -->
                         <mrow>\frac{d^2u}{dz^2} + \frac{2\mu}{z} \frac{du}{dz} - 2z \frac{du}{dz} + 2(\nu - \mu) u = 0</mrow>
                     </md>
                     valid near <m>z = 0</m> and those valid near <m>z = \infty</m>.
@@ -1351,8 +1351,7 @@
                         <mrow>\frac{d^3u}{dz^3} + \left\{\frac{2}{z} + \frac{2}{z - 1}\right\} \frac{d^2u}{dz^2} - \left\{\frac{1}{z^2} - \frac{3}{z(z - 1)} + \frac{1}{(z - 1)^2}\right\} \frac{du}{dz} \amp</mrow>
                         <mrow>+ \left\{\frac{1}{z^3} - \frac{3 \cos^2 a}{z^2 (z - 1)} - \frac{3 \sin^2 a}{z(z - 1)^2} + \frac{1}{(z - 1)^3}\right\} u \amp= 0,</mrow>
                     </md>
-                    <!-- The letter in "where ... may have" is printed with the shape of alpha (a round bowl, no upright stem), unlike the italic a of cos^2 a and sin^2 a in the display; transcribed as printed. -->
-                    where <m>\alpha</m> may have any constant value.
+                    where <m>a</m> may have any constant value.
                 </p>
                 <p>
                     (Math. Trip. 1912.)
