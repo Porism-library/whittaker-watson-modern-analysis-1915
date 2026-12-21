@@ -2,7 +2,2698 @@
 <!-- Original: XVII. Bessel functions -->
 <chapter xml:id="ch17" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Bessel functions</title>
-    <p>
-        Not yet transcribed (printed pages 349-378).
-    </p>
+    <!-- page 349 (PDF 361) -->
+    <!-- The book's sections 17·1, 17·11, 17·12, 17·2, ... are all sections here, numbered by PreTeXt in sequence; every reference to them is an xref carrying the printed label. -->
+    <!-- This library copy carries a reader's pencil marks (two exponents on PDF 362 and others noted where they occur); they are not transcribed. -->
+
+    <!-- Original: § 17·1 -->
+    <section xml:id="ch17-section-bessel-coefficients">
+        <title>The Bessel coefficients</title>
+
+        <p>
+            In this chapter we shall consider a class of functions known as <em>Bessel
+            functions</em> which have many analogies with the Legendre functions of
+            Chapter <xref ref="ch15" text="custom">xv</xref>. Just as the Legendre functions proved to be particular
+            forms of the hypergeometric function with three regular singularities, so
+            the Bessel functions are particular forms of the confluent hypergeometric
+            function with one regular and one irregular singularity. As in the case of
+            the Legendre functions, we first introduce<!-- Original: footnote * --><fn>This procedure is due to Schlömilch, <pubtitle>Zeitschrift für Math.</pubtitle> ii. (1857).</fn> a certain set of the Bessel functions
+            as coefficients in an expansion.
+        </p>
+
+        <p>
+            For all values of <m>z</m> and <m>t</m> (<m>t = 0</m> excepted), the function
+            <md>
+                <mrow>e^{\frac{1}{2} z \left(t - \frac{1}{t}\right)}</mrow>
+            </md>
+            can be expanded by Laurent's theorem in a series of positive and negative
+            powers of <m>t</m>. If the coefficient of <m>t^n</m>, where <m>n</m> is any integer positive or
+            negative, be denoted by <m>J_n(z)</m>, it follows, from § 5·6<!-- XREF: ch5, § 5·6 -->, that
+            <md>
+                <mrow>J_n(z) = \frac{1}{2\pi i} \int^{(0+)} u^{-n-1} e^{\frac{1}{2} z \left(u - \frac{1}{u}\right)} \, du.</mrow>
+            </md>
+        </p>
+
+        <p>
+            To express <m>J_n(z)</m> as a power series in <m>z</m>, write <m>u = 2t/z</m>; then
+            <md>
+                <mrow>J_n(z) = \frac{1}{2\pi i} \left(\frac{1}{2} z\right)^n \int^{(0+)} t^{-n-1} \exp\left\{t - \frac{z^2}{4t}\right\} dt;</mrow>
+            </md>
+            since the contour is any one which encircles the origin once counter-clockwise,
+            we may take it to be the circle <m>|t| = 1</m>; as the integrand can be expanded
+            in a series of powers of <m>z</m> uniformly convergent on this contour, it follows
+            from § 4·7<!-- XREF: ch4, § 4·7 --> that
+            <md>
+                <mrow>J_n(z) = \frac{1}{2\pi i} \sum_{r=0}^{\infty} \frac{(-)^r}{r\,!} \left(\frac{1}{2} z\right)^{n+2r} \int^{(0+)} t^{-n-r-1} e^t \, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now the residue of the integrand at <m>t = 0</m> is <m>\{(n + r)\,!\}^{-1}</m> by § 6·1<!-- XREF: ch6, § 6·1 -->, when
+            <m>n + r</m> is a positive integer or zero; when <m>n + r</m> is a negative integer the
+            residue is zero.
+            <!-- page 350 (PDF 362) -->
+            Therefore, if <m>n</m> is a positive integer or zero,
+            <!-- As printed, the exponent of (1/2 z) in the first sum is n alone; a reader has added "+2r" in pencil (zooms p362a, p362e). The print is kept. -->
+            <md>
+                <mrow>J_n(z) \amp = \sum_{r=0}^{\infty} \frac{(-)^r \left(\frac{1}{2} z\right)^{n}}{r\,!\,(n + r)\,!}</mrow>
+                <mrow>\amp = \frac{z^n}{2^n n\,!} \left\{1 - \frac{z^2}{2^2 \,.\, 1\,(n + 1)} + \frac{z^4}{2^4 \,.\, 1 \,.\, 2\,(n + 1)(n + 2)} - \ldots\right\};</mrow>
+            </md>
+            whereas, when <m>n</m> is a negative integer equal to <m>-m</m>,
+            <!-- UNREADABLE: PDF page 362, the last character of the exponent 2r - ? in the first sum is struck through in pencil and overwritten by a reader's "m" (zooms p362b, p362e, p362f); the printed glyph cannot be read. "m" is supplied, as n = -m forces it (n + 2r = 2r - m). -->
+            <md>
+                <mrow>J_n(z) = \sum_{r=m}^{\infty} \frac{(-)^r \left(\frac{1}{2} z\right)^{2r - m}}{r\,!\,(r - m)\,!} = \sum_{s=0}^{\infty} \frac{(-)^{m+s} \left(\frac{1}{2} z\right)^{m+2s}}{(m + s)\,!\,s\,!},</mrow>
+            </md>
+            and so <m>J_n(z) = (-)^m J_m(z)</m>.
+        </p>
+
+        <p>
+            The function <m>J_n(z)</m>, which has now been defined for all integral values
+            of <m>n</m>, positive and negative, is called the <em>Bessel coefficient</em> of order <m>n</m>; the
+            series defining it converges for all values of <m>z</m>.
+        </p>
+
+        <!-- Small type in the original (the remarks and the examples of § 17·1) -->
+        <p>
+            We shall see later (§ <xref ref="ch17-section-general-order" text="custom">17·2</xref>) that Bessel coefficients are a particular case of a class of
+            functions known as <em>Bessel functions</em>.
+        </p>
+
+        <p>
+            Bessel coefficients were introduced in 1824 by Bessel in his <pubtitle>Untersuchung des Theils der
+            planetarischen Störungen welcheraus der Bewegung der Sonne entsteht</pubtitle><!-- "welcheraus" is printed as one word (zoom p362title), kept as printed. --> (<pubtitle>Berlin. Abh.</pubtitle> 1824);
+            special cases of Bessel coefficients had, however, been previously considered by D. Bernoulli
+            in 1732, and by Euler.
+        </p>
+
+        <p>
+            In reading some of the earlier papers on the subject, it should be remembered that the
+            notation has changed, what was formerly written <m>J_n(z)</m> being now written <m>J_n(2z)</m>.
+        </p>
+
+        <!-- a / alpha on PDF 362: "(1 - 2a theta - theta^2)^2", "e^{az}" and "(u - u^{-1}) - a = t" zoomed at 1000 dpi (p362g, p362h, p362i): a bowl with a right-hand stem and foot, Latin a, used for the same constant throughout the example. -->
+        <!-- Original: Example 1 (of § 17·1) -->
+        <example xml:id="ch17-example-bessel-coefficients-1">
+            <p>
+                Prove that if
+                <md>
+                    <mrow>\frac{2b(1 + \theta^2)}{(1 - 2a\theta - \theta^2)^2 + 4b^2\theta^2} = A_1 + A_2\theta + A_3\theta^2 + \ldots,</mrow>
+                </md>
+                then
+                <md>
+                    <mrow>e^{az} \sin bz = A_1 J_1(z) + A_2 J_2(z) + A_3 J_3(z) + \ldots.</mrow>
+                </md>
+                (Math. Trip. 1896.)
+            </p>
+
+            <p>
+                [For, if the contour <m>D</m> in the <m>u</m>-plane be a circle with centre <m>u = 0</m> and radius large
+                enough to include the zeros of the denominator, we have
+                <md>
+                    <mrow>e^{\frac{1}{2} z \left(u - \frac{1}{u}\right)} \frac{2b\left(\frac{1}{u^2} + \frac{1}{u^4}\right)}{\left(1 - \frac{2a}{u} - \frac{1}{u^2}\right)^2 + \frac{4b^2}{u^2}} = \sum_{n=1}^{\infty} e^{\frac{1}{2} z \left(u - \frac{1}{u}\right)} A_n u^{-n-1},</mrow>
+                </md>
+                the series on the right converging uniformly on the contour; and so, using § 4·7<!-- XREF: ch4, § 4·7 --> and
+                replacing the integrals by Bessel coefficients, we have
+                <md>
+                    <mrow>\amp \frac{1}{2\pi i} \int_D e^{\frac{1}{2} z \left(u - \frac{1}{u}\right)} \frac{2b\left(\frac{1}{u^2} + \frac{1}{u^4}\right)}{\left(1 - \frac{2a}{u} - \frac{1}{u^2}\right)^2 + \frac{4b^2}{u^2}} \, du = \frac{1}{2\pi i} \int_D e^{\frac{1}{2} z \left(u - \frac{1}{u}\right)} \left(\frac{A_1}{u^2} + \frac{A_2}{u^3} + \frac{A_3}{u^4} + \ldots\right) du</mrow>
+                    <mrow>\amp \qquad = A_1 J_1(z) + A_2 J_2(z) + A_3 J_3(z) + \ldots.</mrow>
+                </md>
+                In the integral on the left write <m>\frac{1}{2}(u - u^{-1}) - a = t</m>, so that as <m>u</m> describes a circle of
+                radius <m>e^{\beta}</m>, <m>t</m> describes an ellipse with semiaxes <m>\cosh \beta</m> and <m>\sinh \beta</m> with foci at <m>-a \pm i</m>; then
+                we have
+                <md>
+                    <mrow>\sum_{n=1}^{\infty} A_n J_n(z) = \frac{1}{2\pi i} \int \frac{e^{z(t + a)} \, b \, dt}{t^2 + b^2},</mrow>
+                </md>
+                the contour being the ellipse just specified, which contains the zeros of <m>t^2 + b^2</m>. Evaluating
+                the integral by § 6·1<!-- XREF: ch6, § 6·1 -->, we have the required result.]
+            </p>
+        </example>
+
+        <!-- page 351 (PDF 363) -->
+        <!-- Original: Example 2 (of § 17·1) -->
+        <example xml:id="ch17-example-bessel-coefficients-2">
+            <p>
+                Shew that, when <m>n</m> is an integer,
+                <md>
+                    <mrow>J_n(y + z) = \sum_{m=-\infty}^{\infty} J_m(y) J_{n-m}(z).</mrow>
+                </md>
+                (K. Neumann and Schläfli.)
+            </p>
+
+            <p>
+                [Consider the expansion of each side of the equation
+                <md>
+                    <mrow>\exp\left\{\frac{1}{2}(y + z)\left(t - \frac{1}{t}\right)\right\} = \exp\left\{\frac{1}{2} y\left(t - \frac{1}{t}\right)\right\} \,.\, \exp\left\{\frac{1}{2} z\left(t - \frac{1}{t}\right)\right\}.]</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 17·1) -->
+        <example xml:id="ch17-example-bessel-coefficients-3">
+            <p>
+                Shew that
+                <md>
+                    <mrow>e^{iz\cos\phi} = J_0(z) + 2i \cos\phi \, J_1(z) + 2i^2 \cos 2\phi \, J_2(z) + \ldots.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 17·1) -->
+        <example xml:id="ch17-example-bessel-coefficients-4">
+            <p>
+                Shew that if <m>r^2 = x^2 + y^2</m>
+                <md>
+                    <mrow>J_0(r) = J_0(x) J_0(y) - 2J_2(x) J_2(y) + 2J_4(x) J_4(y) - \ldots.</mrow>
+                </md>
+                (K. Neumann and Lommel.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 17·11 -->
+    <section xml:id="ch17-section-differential-equation">
+        <title>Bessel's differential equation</title>
+
+        <p>
+            We have seen that, when <m>n</m> is an integer, the Bessel coefficient of order <m>n</m>
+            is given by the formula
+            <md>
+                <mrow>J_n(z) = \frac{1}{2\pi i} \left(\frac{1}{2} z\right)^n \int^{(0+)} t^{-n-1} \exp\left(t - \frac{z^2}{4t}\right) dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            From this formula we shall now shew that <m>J_n(z)</m> is a solution of the
+            linear differential equation
+            <md>
+                <mrow>\frac{d^2 y}{dz^2} + \frac{1}{z} \frac{dy}{dz} + \left(1 - \frac{n^2}{z^2}\right) y = 0,</mrow>
+            </md>
+            which is called Bessel's equation for functions of order <m>n</m>.
+        </p>
+
+        <p>
+            For we find on performing the differentiations (§ 4·2<!-- XREF: ch4, § 4·2 -->) that
+            <md>
+                <mrow>\amp \frac{d^2 J_n(z)}{dz^2} + \frac{1}{z} \frac{dJ_n(z)}{dz} + \left(1 - \frac{n^2}{z^2}\right) J_n(z)</mrow>
+                <mrow>\amp \qquad = \frac{1}{2\pi i} \left(\frac{1}{2} z\right)^n \int^{(0+)} t^{-n-1} \left\{1 - \frac{n + 1}{t} + \frac{z^2}{4t^2}\right\} \exp\left(t - \frac{z^2}{4t}\right) dt</mrow>
+                <mrow>\amp \qquad = -\frac{1}{2\pi i} \left(\frac{1}{2} z\right)^n \int^{(0+)} \frac{d}{dt} \left\{t^{-n-1} \exp\left(t - \frac{z^2}{4t}\right)\right\} dt</mrow>
+                <mrow>\amp \qquad = 0,</mrow>
+            </md>
+            since <m>t^{-n-1} \exp(t - z^2/4t)</m> is one-valued. <em>Thus we have proved that</em>
+            <md>
+                <mrow>\frac{d^2 J_n(z)}{dz^2} + \frac{1}{z} \frac{dJ_n(z)}{dz} + \left(1 - \frac{n^2}{z^2}\right) J_n(z) = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The reader will observe that <m>z = 0</m> is a regular point and <m>z = \infty</m> an
+            irregular point, all other points being ordinary points of this equation.
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 17·11) -->
+        <example xml:id="ch17-example-differential-equation-1">
+            <p>
+                By differentiating the expansion
+                <md>
+                    <mrow>e^{\frac{1}{2} z \left(t - \frac{1}{t}\right)} = \sum_{n=-\infty}^{\infty} t^n J_n(z)</mrow>
+                </md>
+                with regard to <m>z</m> and with regard to <m>t</m>, shew that the Bessel coefficients satisfy Bessel's
+                equation. (St John's, 1899.)
+            </p>
+        </example>
+
+        <!-- page 352 (PDF 364) -->
+        <!-- Original: Example 2 (of § 17·11) -->
+        <example xml:id="ch17-example-differential-equation-2">
+            <p>
+                The function <m>P_n^m\left(1 - \dfrac{z^2}{2n^2}\right)</m> satisfies the equation defined by the scheme
+                <md>
+                    <mrow>P \begin{Bmatrix} 4n^2 \amp \infty \amp 0 \amp \\ \frac{1}{2} m \amp n + 1 \amp \frac{1}{2} m \amp z^2 \\ -\frac{1}{2} m \amp -n \amp -\frac{1}{2} m \amp \end{Bmatrix};</mrow>
+                </md>
+                shew that <m>J_m(z)</m> satisfies the confluent form of this equation obtained by making <m>n \to \infty</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 17·12 -->
+    <section xml:id="ch17-section-connexion-w">
+        <title>The connexion between <m>J_n(z)</m> and <m>W_{k, m}</m> functions</title>
+
+        <p>
+            The reader will verify without difficulty that, if in Bessel's equation we
+            write <m>y = z^{-\frac{1}{2}} v</m> and then write <m>z = x/2i</m>, we get
+            <md>
+                <mrow>\frac{d^2 v}{dx^2} + \left(-\frac{1}{4} + \frac{\frac{1}{4} - n^2}{x^2}\right) v = 0,</mrow>
+            </md>
+            which is the equation satisfied by <m>W_{0, m}(x)</m>; it follows that
+            <md>
+                <mrow>J_n(z) = A z^{-\frac{1}{2}} M_{0, n}(2iz) + B z^{-\frac{1}{2}} M_{0, -n}(2iz).</mrow>
+            </md>
+            Comparing the coefficients of <m>z^{\pm n}</m> on each side we see that
+            <md>
+                <mrow>J_n(z) = \frac{z^{-\frac{1}{2}}}{2^{2n + \frac{1}{2}} i^{n + \frac{1}{2}} \Gamma(n + 1)} M_{0, n}(2iz),</mrow>
+            </md>
+            except in the critical cases when <m>2n</m> is a negative integer; when <m>n</m> is half of
+            a negative odd integer, the result follows from Kummer's second formula
+            (§ <xref ref="ch16-section-kummer-formulae" text="custom">16·11</xref>).
+        </p>
+    </section>
+
+    <!-- Original: § 17·2 -->
+    <section xml:id="ch17-section-general-order">
+        <title>The solution of Bessel's equation when <m>n</m> is not necessarily an integer</title>
+
+        <p>
+            We now proceed, after the manner of § <xref ref="ch15-section-legendre-functions" text="custom">15·2</xref>, to extend the definition of
+            <m>J_n(z)</m> to the case when <m>n</m> is any number, real or complex. It appears by
+            methods similar to those of § <xref ref="ch17-section-differential-equation" text="custom">17·11</xref> that, for all values of <m>n</m>, the equation
+            <md>
+                <mrow>\frac{d^2 y}{dz^2} + \frac{1}{z} \frac{dy}{dz} + \left(1 - \frac{n^2}{z^2}\right) y = 0</mrow>
+            </md>
+            is satisfied by an integral of the form
+            <md>
+                <mrow>y = z^n \int_C t^{-n-1} \exp\left(t - \frac{z^2}{4t}\right) dt</mrow>
+            </md>
+            provided that <m>t^{-n-1} \exp(t - z^2/4t)</m> resumes its initial value after describing <m>C</m>
+            and that differentiations under the sign of integration are justified.
+        </p>
+
+        <p>
+            Accordingly, we define <m>J_n(z)</m> by the equation
+            <md>
+                <mrow>J_n(z) = \frac{z^n}{2^{n+1} \pi i} \int_{-\infty}^{(0+)} t^{-n-1} \exp\left(t - \frac{z^2}{4t}\right) dt,</mrow>
+            </md>
+            <!-- Relation sign zoomed (p364a): the slanted \leqslant. -->
+            the expression being rendered precise by giving <m>\arg z</m> its principal value and
+            taking <m>|\arg t| \leqslant \pi</m> on the contour.
+        </p>
+
+        <!-- page 353 (PDF 365) -->
+        <p>
+            To express this integral as a power series, we observe that it is an
+            analytic function of <m>z</m>; and we may obtain the coefficients in the Taylor's
+            series in powers of <m>z</m> by differentiating under the sign of integration (§§ 5·32<!-- XREF: ch5, § 5·32 -->
+            and 4·44<!-- XREF: ch4, § 4·44 -->). Hence we deduce that
+            <md>
+                <mrow>J_n(z) \amp = \frac{z^n}{2^{n+1} \pi i} \sum_{r=0}^{\infty} \frac{(-)^r z^{2r}}{2^{2r} r\,!} \int_{-\infty}^{(0+)} e^t t^{-n-r-1} \, dt</mrow>
+                <mrow>\amp = \sum_{r=0}^{\infty} \frac{(-)^r z^{n+2r}}{2^{n+2r} r\,!\, \Gamma(n + r + 1)},</mrow>
+            </md>
+            by § <xref ref="ch12-section-hankel" text="custom">12·22</xref>. This is the expansion in question.
+        </p>
+
+        <p>
+            <em>Accordingly, for general values of <m>n</m>, we define the</em> Bessel function <m>J_n(z)</m>
+            <em>by the equations</em>
+            <md>
+                <mrow>J_n(z) \amp = \frac{1}{2\pi i} \left(\frac{1}{2} z\right)^n \int_{-\infty}^{(0+)} t^{-n-1} \exp\left(t - \frac{z^2}{4t}\right) dt</mrow>
+                <mrow>\amp = \sum_{r=0}^{\infty} \frac{(-)^r z^{n+2r}}{2^{n+2r} r\,!\, \Gamma(n + r + 1)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This function reduces to a Bessel coefficient when <m>n</m> is an integer; it is
+            sometimes called a Bessel function <em>of the first kind</em>.
+        </p>
+
+        <!-- a / alpha on PDF 365: "alpha J_n(z) + beta J_{-n}(z)" and "where alpha and beta" zoomed (p365a): a round open bowl with crossed tails and no stem, Greek alpha. -->
+        <p>
+            The reader will observe that since Bessel's equation is unaltered by
+            writing <m>-n</m> for <m>n</m>, fundamental solutions are <m>J_n(z)</m>, <m>J_{-n}(z)</m>, except when
+            <m>n</m> is an integer, in which case the solutions are not independent. With this
+            exception <em>the general solution of Bessel's equation is</em>
+            <md>
+                <mrow>\alpha J_n(z) + \beta J_{-n}(z),</mrow>
+            </md>
+            <em>where <m>\alpha</m> and <m>\beta</m> are arbitrary constants.</em>
+        </p>
+
+        <p>
+            A second solution of Bessel's equation when <m>n</m> is an integer will be given
+            later (§ <xref ref="ch17-section-second-solution" text="custom">17·6</xref>).
+        </p>
+    </section>
+
+    <!-- Original: § 17·21 -->
+    <section xml:id="ch17-section-recurrence">
+        <title>The recurrence formulae for the Bessel functions</title>
+
+        <p>
+            As the Bessel function satisfies a confluent form of the hypergeometric
+            equation, it is to be expected that recurrence formulae will exist, corresponding
+            to the relations between contiguous hypergeometric functions indicated in
+            § <xref ref="ch14-section-contiguous" text="custom">14·7</xref>.
+        </p>
+
+        <p>
+            To establish these relations for general values of <m>n</m>, real or complex, we
+            have recourse to the result of § <xref ref="ch17-section-general-order" text="custom">17·2</xref>. On writing the equation
+            <md>
+                <mrow>0 = \int_{-\infty}^{(0+)} \frac{d}{dt} \left\{t^{-n} \exp\left(t - \frac{z^2}{4t}\right)\right\} dt</mrow>
+            </md>
+            at length, we have
+            <md>
+                <mrow>0 \amp = \int_{-\infty}^{(0+)} \left(t^{-n} + \frac{1}{4} z^2 t^{-n-2} - nt^{-n-1}\right) \exp\left(t - \frac{z^2}{4t}\right) dt</mrow>
+                <mrow>\amp = 2\pi i \left\{(2z^{-1})^{n-1} J_{n-1}(z) + \frac{1}{4} z^2 (2z^{-1})^{n+1} J_{n+1}(z) - n (2z^{-1})^n J_n(z)\right\},</mrow>
+            </md>
+            and so
+            <!-- Original: (A); the dotted leader before each label (A) to (D) is not kept. -->
+            <md>
+                <mrow xml:id="ch17-eq-recurrence-A">J_{n-1}(z) + J_{n+1}(z) = \frac{2n}{z} J_n(z). \tag{A}</mrow>
+            </md>
+        </p>
+
+        <!-- page 354 (PDF 366) -->
+        <p>
+            Next we have, by § 4·44<!-- XREF: ch4, § 4·44 -->,
+            <md>
+                <mrow>\frac{d}{dz} \{z^{-n} J_n(z)\} \amp = \frac{1}{2^{n+1} \pi i} \frac{d}{dz} \int_{-\infty}^{(0+)} t^{-n-1} \exp\left(t - \frac{z^2}{4t}\right) dt</mrow>
+                <mrow>\amp = -\frac{z}{2^{n+2} \pi i} \int_{-\infty}^{(0+)} t^{-n-2} \exp\left(t - \frac{z^2}{4t}\right) dt</mrow>
+                <mrow>\amp = -z^{-n} J_{n+1}(z),</mrow>
+            </md>
+            and consequently, if dashes denote differentiations with regard to <m>z</m>,
+            <!-- Original: (B) -->
+            <md>
+                <mrow xml:id="ch17-eq-recurrence-B">J_n'(z) = \frac{n}{z} J_n(z) - J_{n+1}(z). \tag{B}</mrow>
+            </md>
+        </p>
+
+        <p>
+            From <xref ref="ch17-eq-recurrence-A" text="custom">(A)</xref> and <xref ref="ch17-eq-recurrence-B" text="custom">(B)</xref> it is easy to derive the other recurrence formulae
+            <!-- Original: (C) -->
+            <md>
+                <mrow xml:id="ch17-eq-recurrence-C">J_n'(z) = \frac{1}{2} \{J_{n-1}(z) - J_{n+1}(z)\}, \tag{C}</mrow>
+            </md>
+            and
+            <!-- Original: (D) -->
+            <md>
+                <mrow xml:id="ch17-eq-recurrence-D">J_n'(z) = J_{n-1}(z) - \frac{n}{z} J_n(z). \tag{D}</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 17·21) -->
+        <example xml:id="ch17-example-recurrence-1">
+            <p>
+                Obtain these results from the power series for <m>J_n(z)</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 17·21) -->
+        <example xml:id="ch17-example-recurrence-2">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\frac{d}{dz} \{z^n J_n(z)\} = z^n J_{n-1}(z).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 17·21) -->
+        <example xml:id="ch17-example-recurrence-3">
+            <p>
+                Shew that
+                <md>
+                    <mrow>J_0'(z) = -J_1(z).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 17·21) -->
+        <example xml:id="ch17-example-recurrence-4">
+            <p>
+                Shew that
+                <md>
+                    <mrow>16 J_n^{\mathrm{iv}}(z) = J_{n-4}(z) - 4J_{n-2}(z) + 6J_n(z) - 4J_{n+2}(z) + J_{n+4}(z).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 5 (of § 17·21) -->
+        <example xml:id="ch17-example-recurrence-5">
+            <p>
+                Shew that
+                <md>
+                    <mrow>J_2(z) - J_0(z) = 2J_0''(z).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 6 (of § 17·21) -->
+        <example xml:id="ch17-example-recurrence-6">
+            <p>
+                Shew that
+                <md>
+                    <mrow>J_2(z) = J_0''(z) - z^{-1} J_0'(z).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 17·211 -->
+    <section xml:id="ch17-section-orders-differ-integer">
+        <title>Relation between two Bessel functions whose orders differ by an integer</title>
+
+        <p>
+            From the last article can be deduced an equation connecting any two
+            Bessel functions whose orders differ by an integer, namely
+            <md>
+                <mrow>z^{-n-r} J_{n+r}(z) = (-)^r \frac{d^r}{(z\,dz)^r} \{z^{-n} J_n(z)\},</mrow>
+            </md>
+            where <m>n</m> is unrestricted and <m>r</m> is any positive integer. This result follows at
+            once by induction from formula <xref ref="ch17-eq-recurrence-B" text="custom">(B)</xref>, when it is written in the form
+            <md>
+                <mrow>z^{-n-1} J_{n+1}(z) = -\frac{d}{z\,dz} \{z^{-n} J_n(z)\}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 17·22 -->
+    <section xml:id="ch17-section-zeros">
+        <title>The zeros of Bessel functions whose order <m>n</m> is real</title>
+
+        <p>
+            The relations of § <xref ref="ch17-section-recurrence" text="custom">17·21</xref> enable us to deduce the interesting theorem that
+            <em>between any two consecutive real zeros of <m>z^{-n} J_n(z)</m>, there lies one and only one
+            zero</em><!-- Original: footnote * --><fn>Proofs of this theorem have been given by Bôcher, <pubtitle>Bull. American Math. Soc.</pubtitle> iv. (1897),
+            p. 206; Gegenbauer, <pubtitle>Monatshefte für Math.</pubtitle> viii. (1897); and Porter, <pubtitle>Bull. American Math.
+            Soc.</pubtitle> iv. (1898), p. 274.</fn> <em>of <m>z^{-n} J_{n+1}(z)</m>.</em>
+        </p>
+
+        <!-- page 355 (PDF 367) -->
+        <p>
+            For, from relation <xref ref="ch17-eq-recurrence-B" text="custom">(B)</xref> when written in the form
+            <md>
+                <mrow>z^{-n} J_{n+1}(z) = \frac{d}{dz} \{z^{-n} J_n(z)\},</mrow>
+            </md>
+            it follows from Rolle's theorem<!-- Original: footnote * --><fn>This is proved in Burnside and Panton's <pubtitle>Theory of Equations</pubtitle> (i. p. 157) for polynomials.
+            It may be deduced for any functions with continuous differential coefficients by using the First
+            Mean Value Theorem (§ 4·14<!-- XREF: ch4, § 4·14 -->).</fn> that between each consecutive pair of zeros
+            of <m>z^{-n} J_n(z)</m> there is at least one zero of <m>z^{-n} J_{n+1}(z)</m>.
+        </p>
+
+        <p>
+            Similarly, from relation <xref ref="ch17-eq-recurrence-D" text="custom">(D)</xref> when written in the form
+            <md>
+                <mrow>z^{n+1} J_n(z) = \frac{d}{dz} \{z^{n+1} J_{n+1}(z)\},</mrow>
+            </md>
+            it follows that between each consecutive pair of zeros of <m>z^{n+1} J_{n+1}(z)</m> there is
+            at least one zero of <m>z^{n+1} J_n(z)</m>.
+        </p>
+
+        <p>
+            Further <m>z^{-n} J_n(z)</m> and <m>\dfrac{d}{dz} \{z^{-n} J_n(z)\}</m> have no common zeros; for the
+            former function satisfies the equation
+            <md>
+                <mrow>z \frac{d^2 y}{dz^2} + (1 - 2n) \frac{dy}{dz} + zy = 0,</mrow>
+            </md>
+            and it is easily verified by induction on differentiating this equation that if
+            both <m>y</m> and <m>\dfrac{dy}{dz}</m> vanish for any value of <m>z</m>, all differential coefficients of <m>y</m> vanish,
+            and <m>y</m> is zero by § 5·4<!-- XREF: ch5, § 5·4 -->.
+        </p>
+
+        <p>
+            The theorem required is now obvious except for the numerically smallest
+            zeros <m>\pm \xi</m> of <m>z^{-n} J_n(z)</m>, since (except for <m>z = 0</m>), <m>z^{-n} J_n(z)</m> and <m>z^{n+1} J_n(z)</m> have the
+            same zeros. But <m>z = 0</m> is a zero of <m>z^{-n} J_{n+1}(z)</m>, and if there were any other
+            positive zero of <m>z^{-n} J_{n+1}(z)</m>, say <m>\xi_1</m>, which was less than <m>\xi</m>, then <m>z^{n+1} J_n(z)</m>
+            would have a zero between <m>0</m> and <m>\xi_1</m>, which contradicts the hypothesis that
+            there were no zeros of <m>z^{n+1} J_n(z)</m> between <m>0</m> and <m>\xi</m>.
+        </p>
+
+        <p>
+            The theorem is therefore proved.
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            [See also § <xref ref="ch17-section-hankel-contour" text="custom">17·3</xref> examples <xref ref="ch17-example-hankel-contour-3" text="custom">3</xref> and <xref ref="ch17-example-hankel-contour-4" text="custom">4</xref>, and example <xref ref="ch17-example-19" text="custom">19</xref> at the end of the chapter.]
+        </p>
+    </section>
+
+    <!-- Original: § 17·23 -->
+    <section xml:id="ch17-section-bessel-integral">
+        <title>Bessel's integral for the Bessel coefficients</title>
+
+        <p>
+            We shall next obtain an integral first given by Bessel in the particular
+            case of the Bessel functions for which <m>n</m> is a positive integer; in some respects
+            the result resembles Laplace's integrals given in § <xref ref="ch15-section-laplace-integrals" text="custom">15·23</xref> and § <xref ref="ch15-section-q-laplacian-integral" text="custom">15·33</xref> for the
+            Legendre functions.
+        </p>
+
+        <p>
+            In the integral of § <xref ref="ch17-section-bessel-coefficients" text="custom">17·1</xref>, viz.
+            <md>
+                <mrow>J_n(z) = \frac{1}{2\pi i} \int^{(0+)} u^{-n-1} e^{\frac{1}{2} z \left(u - \frac{1}{u}\right)} \, du,</mrow>
+            </md>
+            take the contour to be the circle <m>|u| = 1</m> and write <m>u = e^{i\theta}</m>, so that
+            <md>
+                <mrow>J_n(z) = \frac{1}{2\pi} \int_{-\pi}^{\pi} e^{-ni\theta + iz\sin\theta} \, d\theta.</mrow>
+            </md>
+        </p>
+
+        <!-- page 356 (PDF 368) -->
+        <p>
+            Bisect the range of integration and in the former part write <m>-\theta</m> for <m>\theta</m>;
+            we get
+            <md>
+                <mrow>J_n(z) = \frac{1}{2\pi} \int_0^{\pi} e^{ni\theta - iz\sin\theta} \, d\theta + \frac{1}{2\pi} \int_0^{\pi} e^{-ni\theta + iz\sin\theta} \, d\theta,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>J_n(z) = \frac{1}{\pi} \int_0^{\pi} \cos(n\theta - z\sin\theta) \, d\theta,</mrow>
+            </md>
+            which is the formula in question.
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Relation sign in Example 1 zoomed (p368a): the slanted \leqslant. -->
+        <!-- Original: Example 1 (of § 17·23) -->
+        <example xml:id="ch17-example-bessel-integral-1">
+            <p>
+                Shew that, when <m>z</m> is real and <m>n</m> is an integer,
+                <md>
+                    <mrow>|J_n(z)| \leqslant 1.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 17·23) -->
+        <example xml:id="ch17-example-bessel-integral-2">
+            <p>
+                Shew that, for all values of <m>n</m> (real or complex), the integral
+                <md>
+                    <mrow>y = \frac{1}{\pi} \int_0^{\pi} \cos(n\theta - z\sin\theta) \, d\theta</mrow>
+                </md>
+                satisfies
+                <md>
+                    <mrow>\frac{d^2 y}{dz^2} + \frac{1}{z} \frac{dy}{dz} + \left(1 - \frac{n^2}{z^2}\right) y = \frac{\sin n\pi}{\pi} \left(\frac{1}{z} - \frac{n}{z^2}\right),</mrow>
+                </md>
+                which reduces to Bessel's equation when <m>n</m> is an integer.
+            </p>
+
+            <p>
+                [It is easy to shew, by differentiating under the integral sign, that the expression
+                on the left is equal to
+                <md>
+                    <mrow>-\frac{1}{\pi} \int_0^{\pi} \frac{d}{d\theta} \left\{\left(\frac{n}{z^2} + \frac{\cos\theta}{z}\right) \sin(n\theta - z\sin\theta)\right\} d\theta.]</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 17·231 -->
+    <section xml:id="ch17-section-schlafli-integral">
+        <title>The modification of Bessel's integral when <m>n</m> is not an integer</title>
+
+        <p>
+            We shall now shew that<!-- Original: footnote * --><fn>This result is due to Schläfli, <pubtitle>Math. Ann.</pubtitle> iii.</fn>, for general values of <m>n</m>,
+            <!-- Original: (A); the dotted leader before the label is not kept. -->
+            <md>
+                <mrow xml:id="ch17-eq-schlafli-A">J_n(z) = \frac{1}{\pi} \int_0^{\pi} \cos(n\theta - z\sin\theta) \, d\theta - \frac{\sin n\pi}{\pi} \int_0^{\infty} e^{-n\theta - z\sinh\theta} \, d\theta, \tag{A}</mrow>
+            </md>
+            when <m>R(z) \gt 0</m>. This obviously reduces to the result of § <xref ref="ch17-section-bessel-integral" text="custom">17·23</xref> when <m>n</m> is
+            an integer.
+        </p>
+
+        <p>
+            Taking the integral of § <xref ref="ch17-section-general-order" text="custom">17·2</xref>, viz.
+            <md>
+                <mrow>J_n(z) = \frac{z^n}{2^{n+1} \pi i} \int_{-\infty}^{(0+)} t^{-n-1} \exp\left(t - \frac{z^2}{4t}\right) dt,</mrow>
+            </md>
+            and supposing that <m>z</m> is positive, we have, on writing <m>t = \frac{1}{2} uz</m>,
+            <md>
+                <mrow>J_n(z) = \frac{1}{2\pi i} \int_{-\infty}^{(0+)} u^{-n-1} \exp\left\{\frac{1}{2} z \left(u - \frac{1}{u}\right)\right\} du.</mrow>
+            </md>
+        </p>
+
+        <!-- Relation signs on PDF 368 zoomed (p368b): plain <. -->
+        <p>
+            But, if the contour be taken to be that of the figure consisting of the real
+            axis from <m>-1</m> to <m>-\infty</m> taken twice and the circle <m>|u| = 1</m>, this integral represents
+            an analytic function of <m>z</m> when <m>R(zu)</m> is negative as <m>|u| \to \infty</m> on the
+            path, i.e. when <m>|\arg z| \lt \frac{1}{2} \pi</m>; and so, by the theory of analytic continuation,
+            the formula (which has been proved by a direct transformation for <em>positive</em>
+            values of <m>z</m>) is true whenever <m>R(z) \gt 0</m>.
+        </p>
+
+        <!-- page 357 (PDF 369) -->
+        <p>
+            Hence
+            <md>
+                <mrow>J_n(z) = \frac{1}{2\pi i} \left\{\int_{-\infty}^{-1} + \int_C + \int_{-1}^{-\infty}\right\} u^{-n-1} \exp\left\{\frac{1}{2} z \left(u - \frac{1}{u}\right)\right\} du,</mrow>
+            </md>
+            where <m>C</m> denotes the circle <m>|u| = 1</m>, and <m>\arg u = -\pi</m> on the first path of
+            integration while <m>\arg u = +\pi</m> on the third path.
+        </p>
+
+        <figure xml:id="ch17-figure-contour">
+            <!-- Original: unlabelled figure, page 357 (PDF 369); the original prints no caption. -->
+            <caption/>
+            <image source="ch17-figure-1" width="70%">
+                <description><p>The contour of § 17·231 in the u-plane: the real axis from minus infinity to minus 1, drawn as two parallel lines (taken twice), joined at minus 1 to the circle of radius 1 about the origin O, with an arrow on the circle at the right pointing upward (counter-clockwise).</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Writing <m>u = te^{\mp \pi i}</m> in the first and third integrals respectively (so that in
+            each case <m>\arg t = 0</m>), and <m>u = e^{i\theta}</m> in the second, we have
+            <md>
+                <mrow>J_n(z) = \frac{1}{2\pi} \int_{-\pi}^{\pi} e^{-ni\theta + iz\sin\theta} \, d\theta + \left\{\frac{e^{(n+1)\pi i}}{2\pi i} - \frac{e^{-(n+1)\pi i}}{2\pi i}\right\} \int_1^{\infty} t^{-n-1} e^{\frac{1}{2} z \left(-t + \frac{1}{t}\right)} \, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Modifying the former of these integrals as in § <xref ref="ch17-section-bessel-integral" text="custom">17·23</xref> and writing <m>e^{\theta}</m> for <m>t</m>
+            in the latter, we have at once
+            <md>
+                <mrow>J_n(z) = \frac{1}{\pi} \int_0^{\pi} \cos(n\theta - z\sin\theta) \, d\theta + \frac{\sin(n + 1)\pi}{\pi} \int_0^{\infty} e^{-n\theta - z\sinh\theta} \, d\theta,</mrow>
+            </md>
+            <!-- Relation signs on PDF 369 zoomed (p369a, p369b): plain < and >. -->
+            which is the required result, when <m>|\arg z| \lt \frac{1}{2} \pi</m>.
+        </p>
+
+        <!-- Small type in the original (the rest of § 17·231) -->
+        <p>
+            When <m>|\arg z|</m> lies between <m>\frac{1}{2}\pi</m> and <m>\pi</m>, since <m>J_n(z) = e^{\pm n\pi i} J_n(-z)</m>, we have
+            <!-- Original: (B); the dotted leader before the label is not kept. -->
+            <md>
+                <mrow xml:id="ch17-eq-schlafli-B">J_n(z) = \frac{e^{\pm n\pi i}}{\pi} \left\{\int_0^{\pi} \cos(n\theta + z\sin\theta) \, d\theta - \sin n\pi \int_0^{\infty} e^{-n\theta + z\sinh\theta} \, d\theta\right\}, \tag{B}</mrow>
+            </md>
+            the upper or lower sign being taken as <m>\arg z \gt \frac{1}{2}\pi</m> or <m>\lt -\frac{1}{2}\pi</m>.
+        </p>
+
+        <p>
+            When <m>n</m> is an integer <xref ref="ch17-eq-schlafli-A" text="custom">(A)</xref> reduces at once to Bessel's integral, and <xref ref="ch17-eq-schlafli-B" text="custom">(B)</xref> does so when we
+            make use of the reduction <m>J_n(z) = (-)^n J_{-n}(z)</m> which is true for integer values of <m>n</m>.
+        </p>
+
+        <p>
+            Equation <xref ref="ch17-eq-schlafli-A" text="custom">(A)</xref> is due to Schläfli, <pubtitle>Math. Ann.</pubtitle> iii. (1871), and equation <xref ref="ch17-eq-schlafli-B" text="custom">(B)</xref> was given by
+            Sonine, <pubtitle>Math. Ann.</pubtitle> xvi. (1880).
+        </p>
+
+        <p>
+            These trigonometric integrals for the Bessel functions may be regarded as corresponding
+            to Laplace's integrals for the Legendre functions. For (§ <xref ref="ch17-section-differential-equation" text="custom">17·11</xref> example <xref ref="ch17-example-differential-equation-2" text="custom">2</xref>) <m>J_m(z)</m> satisfies
+            the confluent form (obtained by making <m>n \to \infty</m>) of the equation for <m>P_n^m(1 - z^2/2n^2)</m>.
+        </p>
+
+        <p>
+            But Laplace's integral for this function is a multiple of
+            <md>
+                <mrow>\amp \int_0^{\pi} \left[1 - \frac{z^2}{2n^2} + \left\{\left(1 - \frac{z^2}{2n^2}\right)^2 - 1\right\}^{\frac{1}{2}} \cos\phi\right]^n \cos m\phi \, d\phi</mrow>
+                <mrow>\amp \qquad = \int_0^{\pi} \left\{1 + \frac{iz}{n} \cos\phi + O(n^{-2})\right\}^n \cos m\phi \, d\phi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The limit of the integrand as <m>n \to \infty</m> is <m>e^{iz\cos\phi} \cos m\phi</m>, which exhibits the similarity of
+            Laplace's integral for <m>P_n^m(z)</m> to the Bessel-Schläfli integral for <m>J_m(z)</m>.
+        </p>
+
+        <!-- page 358 (PDF 370) -->
+        <!-- Relation signs on PDF 370 zoomed (p370a): plain >. -->
+        <!-- Original: Example 1 (of § 17·231) -->
+        <example xml:id="ch17-example-schlafli-integral-1">
+            <p>
+                From the formula <m>J_0(x) = \dfrac{1}{2\pi} \displaystyle\int_{-\pi}^{\pi} e^{-ix\cos\phi} \, d\phi</m>, by a change of order of
+                integration, shew that, when <m>n</m> is a positive integer and <m>\cos\theta \gt 0</m>,<mdash/>
+                <md>
+                    <mrow>P_n(\cos\theta) = \frac{1}{\Gamma(n + 1)} \int_0^{\infty} e^{-x\cos\theta} J_0(x\sin\theta) x^n \, dx. \quad \text{(Callandreau.)}</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 17·231) -->
+        <example xml:id="ch17-example-schlafli-integral-2">
+            <p>
+                Shew that, with Ferrers' definition of <m>P_n^m(\cos\theta)</m>,
+                <md>
+                    <mrow>P_n^m(\cos\theta) = \frac{1}{\Gamma(n - m + 1)} \int_0^{\infty} e^{-x\cos\theta} J_m(x\sin\theta) x^n \, dx</mrow>
+                </md>
+                when <m>n</m> and <m>m</m> are positive integers and <m>\cos\theta \gt 0</m>. (Hobson.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 17·24 -->
+    <section xml:id="ch17-section-half-odd-order">
+        <title>Bessel functions whose order is half an odd integer</title>
+
+        <p>
+            We have seen (§ <xref ref="ch17-section-general-order" text="custom">17·2</xref>) that when the order <m>n</m> of a Bessel function <m>J_n(z)</m>
+            is half an odd integer, the difference of the roots of the indicial equation at
+            <m>z = 0</m> is <m>2n</m>, which is an integer. We now shew that, in such cases, <m>J_n(z)</m> is
+            expressible in terms of elementary functions.
+        </p>
+
+        <p>
+            For
+            <md>
+                <mrow>J_{\frac{1}{2}}(z) = \frac{2^{\frac{1}{2}} z^{\frac{1}{2}}}{\pi^{\frac{1}{2}}} \left\{1 - \frac{z^2}{2 \,.\, 3} + \frac{z^4}{2 \,.\, 3 \,.\, 4 \,.\, 5} - \ldots\right\} = \left(\frac{2}{\pi z}\right)^{\frac{1}{2}} \sin z,</mrow>
+            </md>
+            and therefore (§ <xref ref="ch17-section-orders-differ-integer" text="custom">17·211</xref>) if <m>k</m> is a positive integer
+            <md>
+                <mrow>J_{k + \frac{1}{2}}(z) = \frac{(-)^k (2z)^{k + \frac{1}{2}}}{\pi^{\frac{1}{2}}} \frac{d^k}{d(z^2)^k} \left(\frac{\sin z}{z}\right).</mrow>
+            </md>
+            On differentiating out the expression on the right, we obtain the result that
+            <md>
+                <mrow>J_{k + \frac{1}{2}}(z) = P_k \sin z + Q_k \cos z,</mrow>
+            </md>
+            where <m>P_k</m>, <m>Q_k</m> are polynomials in <m>z^{-\frac{1}{2}}</m>.
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 17·24) -->
+        <example xml:id="ch17-example-half-odd-order-1">
+            <p>
+                Shew that <m>J_{-\frac{1}{2}}(z) = \left(\dfrac{2}{\pi z}\right)^{\frac{1}{2}} \cos z</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 17·24) -->
+        <example xml:id="ch17-example-half-odd-order-2">
+            <p>
+                Prove by induction that if <m>k</m> be an integer and <m>n = k + \frac{1}{2}</m>, then
+                <md>
+                    <mrow>J_n(z) = \left(\frac{2}{\pi z}\right)^{\frac{1}{2}} \Biggl[\amp \cos\left(z - \tfrac{1}{2} n\pi - \tfrac{1}{4}\pi\right) \left\{1 + \sum_{r=1} \frac{(-)^r (4n^2 - 1^2)(4n^2 - 3^2) \ldots \{4n^2 - (4r - 1)^2\}}{(2r)\,!\, 2^{6r} z^{2r}}\right\}</mrow>
+                    <mrow>\amp + \sin\left(z - \tfrac{1}{2} n\pi - \tfrac{1}{4}\pi\right) \sum_{r=1} \frac{(-)^r (4n^2 - 1^2)(4n^2 - 3^2) \ldots \{4n^2 - (4r - 3)^2\}}{(2r - 1)\,!\, 2^{6r-3} z^{2r-1}}\Biggr],</mrow>
+                </md>
+                the summations being continued as far as the terms with the vanishing factors in
+                the numerators.
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 17·24) -->
+        <example xml:id="ch17-example-half-odd-order-3">
+            <p>
+                Shew that <m>z^{k + \frac{1}{2}} \dfrac{d^k}{d(z^2)^k} \left(\dfrac{\cos z}{z}\right)</m> is a solution of Bessel's equation for
+                <m>J_{k + \frac{1}{2}}(z)</m>.
+            </p>
+        </example>
+
+        <!-- a / alpha on PDF 370: "a_0, a_1, ... a_{2m}" and "a^{2m+1} = i" zoomed (p370d, p370e): closed bowls with a stem, Latin a. -->
+        <!-- Original: Example 4 (of § 17·24) -->
+        <example xml:id="ch17-example-half-odd-order-4">
+            <p>
+                Shew that the solution of <m>z^{m + \frac{1}{2}} \dfrac{d^{2m+1} y}{dz^{2m+1}} + y = 0</m> is
+                <md>
+                    <mrow>y = z^{\frac{1}{2} m + \frac{1}{4}} \sum_{p=0}^{2m} c_p \{J_{-m-\frac{1}{2}}(2a_p z^{\frac{1}{2}}) + iJ_{m+\frac{1}{2}}(2a_p z^{\frac{1}{2}})\},</mrow>
+                </md>
+                where <m>c_0, c_1, \ldots c_{2m}</m> are arbitrary and <m>a_0, a_1, \ldots a_{2m}</m> are the roots of
+                <md>
+                    <mrow>a^{2m+1} = i. \quad \text{(Lommel.)}</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- page 359 (PDF 371) -->
+    <!-- Original: § 17·3 -->
+    <section xml:id="ch17-section-hankel-contour">
+        <title>Hankel's contour integral for <m>J_n(z)</m></title>
+
+        <p>
+            <!-- The footnote mark * is printed on the heading ("Hankel's contour integral*"); the note is hung on the first words of the section. -->
+            Consider the integral<!-- Original: footnote * --><fn><pubtitle>Math. Ann.</pubtitle> i.</fn>
+            <md>
+                <mrow>y = z^n \int_A^{(1+, -1-)} (t^2 - 1)^{n - \frac{1}{2}} \cos(zt) \, dt,</mrow>
+            </md>
+            where <m>A</m> is a point on the right of the point <m>t = 1</m>, and
+            <md>
+                <mrow>\arg(t - 1) = \arg(t + 1) = 0</mrow>
+            </md>
+            at <m>A</m>; the contour may conveniently be regarded as being in the shape of
+            a figure of eight.
+        </p>
+
+        <p>
+            We shall shew that this integral is a constant multiple of <m>J_n(z)</m>. It is
+            easily seen that the integrand returns to its initial value after <m>t</m> has described
+            the path of integration; for <m>(t - 1)^{n - \frac{1}{2}}</m> is multiplied by the factor <m>e^{(2n-1)\pi i}</m> after
+            the circuit <m>(1+)</m> has been described, and <m>(t + 1)^{n - \frac{1}{2}}</m> is multiplied by the
+            factor <m>e^{-(2n-1)\pi i}</m> after the circuit <m>(-1-)</m> has been described.
+        </p>
+
+        <p>
+            Since
+            <md>
+                <mrow>\sum_{r=0}^{\infty} \frac{(-)^r (zt)^{2r}}{(2r)\,!} (t^2 - 1)^{n - \frac{1}{2}}</mrow>
+            </md>
+            converges uniformly on the contour, we have (§ 4·7<!-- XREF: ch4, § 4·7 -->)
+            <md>
+                <mrow>y = \sum_{r=0}^{\infty} \frac{(-)^r z^{n+2r}}{(2r)\,!} \int_A^{(1+, -1-)} t^{2r} (t^2 - 1)^{n - \frac{1}{2}} \, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            To evaluate these integrals, we observe firstly that they are analytic
+            functions of <m>n</m> for all values of <m>n</m>, and secondly that, when <m>R\left(n + \frac{1}{2}\right) \gt 0</m>, we
+            may deform the contour into the circles <m>|t - 1| = \delta</m>, <m>|t + 1| = \delta</m> and the real
+            axis joining the points <m>t = \pm(1 - \delta)</m> taken twice, and then we may make
+            <m>\delta \to 0</m>; the integrals round the circles tend to zero and, assigning to <m>t - 1</m>
+            and <m>t + 1</m> their appropriate arguments on the modified path of integration,
+            we get, if <m>\arg(1 - t^2) = 0</m> and <m>t^2 = u</m>,
+            <md>
+                <mrow>\amp \int_A^{(1+, -1-)} t^{2r} (t^2 - 1)^{n - \frac{1}{2}} \, dt</mrow>
+                <mrow>\amp \qquad = e^{(n - \frac{1}{2})\pi i} \int_1^{-1} t^{2r} (1 - t^2)^{n - \frac{1}{2}} \, dt + e^{-(n - \frac{1}{2})\pi i} \int_{-1}^{1} t^{2r} (1 - t^2)^{n - \frac{1}{2}} \, dt</mrow>
+                <mrow>\amp \qquad = -4i \sin\left(n - \frac{1}{2}\right) \pi \int_0^1 t^{2r} (1 - t^2)^{n - \frac{1}{2}} \, dt</mrow>
+                <mrow>\amp \qquad = -2i \sin\left(n - \frac{1}{2}\right) \pi \int_0^1 u^{r - \frac{1}{2}} (1 - u)^{n - \frac{1}{2}} \, du</mrow>
+                <mrow>\amp \qquad = 2i \sin\left(n + \frac{1}{2}\right) \pi \, \Gamma\left(r + \frac{1}{2}\right) \Gamma\left(n + \frac{1}{2}\right) \Big/ \Gamma(n + r + 1).</mrow>
+            </md>
+        </p>
+
+        <!-- page 360 (PDF 372) -->
+        <p>
+            Since the initial and final expressions are analytic functions of <m>n</m> for all
+            values of <m>n</m>, it follows from § 5·5<!-- XREF: ch5, § 5·5 --> that this equation, proved when
+            <md>
+                <mrow>R\left(n + \frac{1}{2}\right) \gt 0,</mrow>
+            </md>
+            is true for all values of <m>n</m>.
+        </p>
+
+        <p>
+            Accordingly
+            <md>
+                <mrow>y \amp = \sum_{r=0}^{\infty} \frac{(-)^r z^{n+2r} 2i \sin(n + \frac{1}{2})\pi \, \Gamma(r + \frac{1}{2}) \Gamma(n + \frac{1}{2})}{(2r)\,!\, \Gamma(n + r + 1)}</mrow>
+                <mrow>\amp = 2^{n+1} i \sin\left(n + \frac{1}{2}\right) \pi \, \Gamma\left(n + \frac{1}{2}\right) \Gamma\left(\frac{1}{2}\right) J_n(z),</mrow>
+            </md>
+            on reduction.
+        </p>
+
+        <!-- Relation sign zoomed (p372c): \neq. -->
+        <p>
+            <em>Accordingly, when <m>\left\{\Gamma\left(\frac{1}{2} - n\right)\right\}^{-1} \neq 0</m>, we have</em>
+            <md>
+                <mrow>J_n(z) = \frac{\Gamma(\frac{1}{2} - n)}{2^{n+1} \pi i \, \Gamma(\frac{1}{2})} \int_A^{(1+, -1-)} (t^2 - 1)^{n - \frac{1}{2}} \cos(zt) \, dt.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original (the corollary and the examples) -->
+        <!-- Original: unnumbered Corollary (of § 17·3) -->
+        <corollary xml:id="ch17-corollary-hankel-contour">
+            <statement>
+                <p>
+                    When <m>R(n + \frac{1}{2}) \gt 0</m>, we may deform the path of integration, and obtain
+                    the result
+                    <md>
+                        <mrow>J_n(z) \amp = \frac{z^n}{2^n \Gamma(n + \frac{1}{2}) \Gamma(\frac{1}{2})} \int_{-1}^{1} (1 - t^2)^{n - \frac{1}{2}} \cos(zt) \, dt</mrow>
+                        <mrow>\amp = \frac{z^n}{2^{n-1} \Gamma(n + \frac{1}{2}) \Gamma(\frac{1}{2})} \int_0^{\frac{1}{2}\pi} \sin^{2n}\phi \cos(z\cos\phi) \, d\phi.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Example 1 (of § 17·3) -->
+        <example xml:id="ch17-example-hankel-contour-1">
+            <p>
+                Shew that, when <m>R(n + \frac{1}{2}) \gt 0</m>,
+                <md>
+                    <mrow>J_n(z) = \frac{z^n}{2^n \Gamma(n + \frac{1}{2}) \Gamma(\frac{1}{2})} \int_0^{\pi} e^{\pm iz\cos\phi} \sin^{2n}\phi \, d\phi.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 17·3) -->
+        <example xml:id="ch17-example-hankel-contour-2">
+            <p>
+                Obtain the result
+                <md>
+                    <mrow>J_n(z) = \frac{z^n}{2^n \Gamma(n + \frac{1}{2}) \Gamma(\frac{1}{2})} \int_0^{\pi} \cos(z\cos\phi) \sin^{2n}\phi \, d\phi,</mrow>
+                </md>
+                when <m>R(n) \gt 0</m>, by expanding in powers of <m>z</m> and integrating (§ 4·7<!-- XREF: ch4, § 4·7 -->) term-by-term.
+            </p>
+        </example>
+
+        <!-- Relation signs in Example 3 zoomed (p372a, p372b): plain < and >. -->
+        <!-- Original: Example 3 (of § 17·3) -->
+        <example xml:id="ch17-example-hankel-contour-3">
+            <p>
+                Shew that when <m>-\frac{1}{2} \lt n \lt \frac{1}{2}</m>, <m>J_n(z)</m> has an infinite number of real zeros.
+            </p>
+
+            <p>
+                [Let <m>z = (m + \frac{1}{2})\pi</m> where <m>m</m> is zero or a positive integer; then by the corollary above
+                <md>
+                    <mrow>J_n\left(m\pi + \tfrac{1}{2}\pi\right) = \frac{z^n}{2^{n-1} \Gamma(n + \frac{1}{2}) \Gamma(\frac{1}{2})} \left\{\tfrac{1}{2} u_0 - u_1 + u_2 - \ldots + (-)^m u_m\right\},</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>u_r \amp = \left| \int_{\frac{2r-1}{2m+1}}^{\frac{2r+1}{2m+1}} (1 - t^2)^{n - \frac{1}{2}} \cos\left\{\left(m + \tfrac{1}{2}\right) \pi t\right\} dt \right|</mrow>
+                    <mrow>\amp = \int_0^{1/(m + \frac{1}{2})} \left\{1 - \left(t + \frac{2r - 1}{2m + 1}\right)^2\right\}^{n - \frac{1}{2}} \sin\left\{\left(m + \tfrac{1}{2}\right) \pi t\right\} dt,</mrow>
+                </md>
+                so, since <m>n - \frac{1}{2} \lt 0</m>, <m>u_m \gt u_{m-1} \gt u_{m-2} \gt \ldots</m>, and hence <m>J_n(m\pi + \frac{1}{2}\pi)</m> has the sign of <m>(-)^m</m>.
+                This method of proof for <m>n = 0</m> is due to Bessel.]
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 17·3) -->
+        <example xml:id="ch17-example-hankel-contour-4">
+            <p>
+                Shew that if <m>n</m> be real, <m>J_n(z)</m> has an infinite number of real zeros; and
+                find an upper limit to the numerically smallest of them.
+            </p>
+
+            <p>
+                [Use example <xref ref="ch17-example-hankel-contour-3" text="custom">3</xref> combined with § <xref ref="ch17-section-zeros" text="custom">17·22</xref>.]
+            </p>
+        </example>
+    </section>
+
+    <!-- page 361 (PDF 373) -->
+    <!-- Original: § 17·4 -->
+    <section xml:id="ch17-section-legendre-connexion">
+        <title>Connexion between Bessel coefficients and Legendre functions</title>
+
+        <!-- The whole of § 17·4 is in small type in the original. -->
+        <p>
+            We shall now establish a result due to Heine<!-- Original: footnote * --><fn>The apparently different result given in Heine's <pubtitle>Kugelfunktionen</pubtitle> is due to the difference
+            between Heine's associated Legendre function and Ferrers' function.</fn> which renders precise the statement of
+            § <xref ref="ch17-section-differential-equation" text="custom">17·11</xref> example <xref ref="ch17-example-differential-equation-2" text="custom">2</xref>, concerning the expression of Bessel coefficients as limiting forms of
+            hypergeometric functions.
+        </p>
+
+        <!-- Relation signs on PDF 373 zoomed (p373a): plain <. -->
+        <p>
+            When <m>|\arg(1 \pm z)| \lt \pi</m>, <m>n</m> is unrestricted and <m>m</m> is a positive integer, it follows by
+            differentiating the formula of § <xref ref="ch15-section-murphy-expression" text="custom">15·22</xref> that, with Ferrers' definition of <m>P_n^m(z)</m>,
+            <md>
+                <mrow>P_n^m(z) = \frac{\Gamma(n + m + 1)}{2^m \,.\, m\,!\, \Gamma(n - m + 1)} (1 - z)^{\frac{1}{2}m} (1 + z)^{\frac{1}{2}m} F(-n + m,\, n + 1 + m;\ m + 1;\ \tfrac{1}{2} - \tfrac{1}{2}z),</mrow>
+            </md>
+            and so, if <m>|\arg z| \lt \frac{1}{2}\pi</m>, <m>|\arg(1 - \frac{1}{4}z^2/n^2)| \lt \pi</m>, we have
+            <md>
+                <mrow>P_n^m\left(1 - \frac{z^2}{2n^2}\right) = \frac{\Gamma(n + m + 1) z^m n^{-m}}{2^m \,.\, m\,!\, \Gamma(n - m + 1)} \left(1 - \frac{z^2}{4n^2}\right)^{\frac{1}{2}m} F(-n + m,\, n + 1 + m;\ m + 1;\ \tfrac{1}{4}z^2 n^{-2}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now make <m>n \to +\infty</m> (<m>n</m> being positive, but not necessarily integral), so that, if <m>\delta = n^{-1}</m>,
+            <m>\delta \to 0</m> continuously through positive values.
+        </p>
+
+        <p>
+            Then <m>\dfrac{\Gamma(n + m + 1) n^{-m}}{\Gamma(n - m + 1) n^m} \to 1</m>, by § <xref ref="ch13-section-asymptotic-expansion" text="custom">13·6</xref>, and <m>\left(1 - \dfrac{z^2}{4n^2}\right)^{\frac{1}{2}m} \to 1</m>.
+        </p>
+
+        <p>
+            Further, the <m>(r + 1)</m>th term of the hypergeometric series is
+            <md>
+                <mrow>\frac{(-)^r (1 - m\delta)(1 + \delta + m\delta + r\delta) \{1 - (m + 1)^2 \delta^2\} \{1 - (m + 2)^2 \delta^2\} \ldots \{1 - (m + r)^2 \delta^2\}}{(m + 1)(m + 2) \ldots (m + r) \,.\, r\,!} \left(\tfrac{1}{2}z\right)^{2r};</mrow>
+            </md>
+            this is a continuous function of <m>\delta</m> and the series of which this is the <m>(r + 1)</m>th term is
+            easily seen to converge uniformly in a range of values of <m>\delta</m> including the point <m>\delta = 0</m>; so,
+            by § 3·32<!-- XREF: ch3, § 3·32 -->, we have
+            <!-- "(1/2 z)^r" in the numerator of the sum is as printed (zooms p373c, p373g), although the term above has (1/2 z)^{2r}. -->
+            <md>
+                <mrow>\lim_{n \to \infty} \left[n^{-m} P_n^m\left(1 - \frac{z^2}{2n^2}\right)\right] \amp = \frac{z^m}{2^m \,.\, m\,!} \sum_{r=0}^{\infty} \frac{(-)^r \left(\frac{1}{2}z\right)^r}{(m + 1)(m + 2) \ldots (m + r)\, r\,!}</mrow>
+                <mrow>\amp = J_m(z),</mrow>
+            </md>
+            which is the relation required.
+        </p>
+
+        <!-- Original: Example 1 (of § 17·4) -->
+        <example xml:id="ch17-example-legendre-connexion-1">
+            <p>
+                Shew that<!-- Original: footnote † --><fn>The special case of this when <m>m = 0</m> was given by Mehler, <pubtitle>Crelle</pubtitle>, lxviii.</fn>
+                <!-- The exponent -m of n is printed with a worn m (zoom p373d); read as -m. -->
+                <md>
+                    <mrow>\lim_{n \to \infty} \left[n^{-m} P_n^m\left(\cos\frac{z}{n}\right)\right] = J_m(z).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 17·4) -->
+        <example xml:id="ch17-example-legendre-connexion-2">
+            <p>
+                Shew that Bessel's equation is the confluent form of the equations
+                defined by the schemes
+                <md>
+                    <mrow>P \begin{Bmatrix} 0 \amp \infty \amp c \amp \\ n \amp ic \amp \frac{1}{2} + ic \amp z \\ -n \amp -ic \amp \frac{1}{2} - ic \amp \end{Bmatrix}, \quad e^{iz} P \begin{Bmatrix} 0 \amp \infty \amp c \amp \\ n \amp \frac{1}{2} \amp 0 \amp z \\ -n \amp \frac{3}{2} - 2ic \amp 2ic - 1 \amp \end{Bmatrix}, \quad P \begin{Bmatrix} 0 \amp \infty \amp c^2 \amp \\ \frac{1}{2}n \amp \frac{1}{2}(c - n) \amp 0 \amp z^2 \\ -\frac{1}{2}n \amp -\frac{1}{2}(c + n) \amp n + 1 \amp \end{Bmatrix},</mrow>
+                </md>
+                the confluence being obtained by making <m>c \to \infty</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 17·5 -->
+    <section xml:id="ch17-section-asymptotic">
+        <title>Asymptotic series for <m>J_n(z)</m> when <m>|z|</m> is large</title>
+
+        <p>
+            We have seen (§ <xref ref="ch17-section-connexion-w" text="custom">17·12</xref>) that
+            <md>
+                <mrow>J_n(z) = \frac{z^{-\frac{1}{2}}}{2^{2n + \frac{1}{2}} e^{\frac{1}{2}(n + \frac{1}{2})\pi i} \Gamma(n + 1)} M_{0, n}(2iz),</mrow>
+            </md>
+            <!-- The modulus bars round arg z are not visible on the page (zoom p373e), broken type; they are kept, as the same condition |arg z| < pi follows on PDF 374. -->
+            where it is supposed that <m>|\arg z| \lt \pi</m>,<!-- The modulus bars round "arg z" have not printed (zoom p373arg): the gaps for them are there, with a speck at the left one. --> <m>-\frac{1}{2}\pi \lt \arg(2iz) \lt \frac{3}{2}\pi</m>.
+        </p>
+
+        <!-- page 362 (PDF 374) -->
+        <!-- Relation signs on PDF 374 zoomed (p374a, p374c): plain <. -->
+        <p>
+            But for this range of values of <m>z</m>
+            <md>
+                <mrow>M_{0, n}(2iz) = \frac{\Gamma(2n + 1)}{\Gamma(\frac{1}{2} + n)} e^{(n + \frac{1}{2})\pi i} W_{0, n}(2iz) + \frac{\Gamma(2n + 1)}{\Gamma(\frac{1}{2} + n)} W_{0, n}(-2iz)</mrow>
+            </md>
+            by § <xref ref="ch16-section-relations-w-m" text="custom">16·41</xref> example <xref ref="ch16-example-relations-w-m-2" text="custom">2</xref>, if <m>-\frac{3}{2}\pi \lt \arg(-2iz) \lt \frac{1}{2}\pi</m>; and so, when <m>|\arg z| \lt \pi</m>,
+            <md>
+                <mrow>J_n(z) = \frac{1}{(2\pi z)^{\frac{1}{2}}} \{e^{\frac{1}{2}(n + \frac{1}{2})\pi i} W_{0, n}(2iz) + e^{-\frac{1}{2}(n + \frac{1}{2})\pi i} W_{0, n}(-2iz)\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But, for the values of <m>z</m> under consideration, the asymptotic expansion of
+            <m>W_{0, n}(\pm 2iz)</m> is
+            <md>
+                <mrow>e^{\mp iz} \Biggl\{1 \amp \pm \frac{(4n^2 - 1^2)}{8iz} + \frac{(4n^2 - 1^2)(4n^2 - 3^2)}{2\,!\,(8iz)^2} \pm \ldots</mrow>
+                <mrow>\amp + \frac{(\pm 1)^r \{4n^2 - 1^2\} \{4n^2 - 3^2\} \ldots \{4n^2 - (2r - 1)^2\}}{r\,!\,(8iz)^r} + O(z^{-r})\Biggr\},</mrow>
+            </md>
+            and therefore, combining the series, the asymptotic expansion of <m>J_n(z)</m>, when
+            <m>|z|</m> is large and <m>|\arg z| \lt \pi</m>, is
+            <md>
+                <mrow>J_n(z) \sim \left(\frac{2}{\pi z}\right)^{\frac{1}{2}} \Biggl[\amp \cos\left(z - \frac{1}{2} n\pi - \frac{1}{4}\pi\right)</mrow>
+                <mrow>\amp \qquad \times \left\{1 + \sum_{r=1}^{\infty} \frac{(-)^r \{4n^2 - 1^2\} \{4n^2 - 3^2\} \ldots \{4n^2 - (4r - 1)^2\}}{(2r)\,!\, 2^{6r} z^{2r}}\right\}</mrow>
+                <mrow>\amp + \sin\left(z - \frac{1}{2} n\pi - \frac{1}{4}\pi\right) \sum_{r=1}^{\infty} \frac{(-)^r \{4n^2 - 1^2\} \{4n^2 - 3^2\} \ldots \{4n^2 - (4r - 3)^2\}}{(2r - 1)\,!\, 2^{6r-3} z^{2r-1}}\Biggr]</mrow>
+                <mrow>= \left(\frac{2}{\pi z}\right)^{\frac{1}{2}} \Biggl[\amp \cos\left(z - \frac{1}{2} n\pi - \frac{1}{4}\pi\right) \,.\, U_n(z) - \sin\left(z - \frac{1}{2} n\pi - \frac{1}{4}\pi\right) \,.\, V_n(z)\Biggr],</mrow>
+            </md>
+            where <m>U_n(z)</m>, <m>-V_n(z)</m> have been written in place of the series.
+        </p>
+
+        <p>
+            The reader will observe that if <m>n</m> is half an odd integer these series
+            terminate and give the result of § <xref ref="ch17-section-half-odd-order" text="custom">17·24</xref> example <xref ref="ch17-example-half-odd-order-2" text="custom">2</xref>.
+        </p>
+
+        <!-- Small type in the original (the remarks and the examples of § 17·5) -->
+        <p>
+            Even when <m>z</m> is not very large, the value of <m>J_n(z)</m> can be computed with great accuracy
+            from this formula. Thus, for all positive values of <m>z</m> greater than <m>8</m>, the first three terms
+            of this asymptotic expansion give the value of <m>J_0(z)</m> and <m>J_1(z)</m> to six places of decimals.
+        </p>
+
+        <p>
+            This asymptotic expansion was given by Poisson<!-- Original: footnote * --><fn><pubtitle>Journal de l'Éc. Polytechnique</pubtitle> (1), cah. 19 (1823).</fn> (for <m>n = 0</m>) and by Jacobi<!-- Original: footnote † --><fn><pubtitle>Astron. Nach.</pubtitle> xxviii. p. 94.</fn> (for
+            general integral values of <m>n</m>) for real values of <m>z</m>. Complex values of <m>z</m> were considered by
+            Hankel<!-- Original: footnote ‡ --><fn><pubtitle>Math. Ann.</pubtitle> i. p. 467.</fn> and several subsequent writers. The method of obtaining the expansion here
+            given is due to Barnes<!-- Original: footnote § --><fn><pubtitle>Trans. Camb. Phil. Soc.</pubtitle> xx. p. 274.</fn>.
+        </p>
+
+        <p>
+            Asymptotic expansions for <m>J_n(z)</m> when the order <m>n</m> is large have been given by Debye
+            (<pubtitle>Math. Ann.</pubtitle> lxvii. pp. 535<ndash/>558, <pubtitle>München. Sitzungsberichte</pubtitle>, xl. 1910, Abh. 5) and Nicholson
+            (<pubtitle>Phil. Mag.</pubtitle> 1907).
+        </p>
+
+        <!-- page 363 (PDF 375) -->
+        <!-- Relation signs in Examples 1-3 zoomed (p375a, p375b, p375c): plain < and >. -->
+        <!-- Original: Example 1 (of § 17·5) -->
+        <example xml:id="ch17-example-asymptotic-1">
+            <p>
+                By suitably modifying Hankel's contour integral (§ <xref ref="ch17-section-hankel-contour" text="custom">17·3</xref>), shew that, when
+                <m>|\arg z| \lt \frac{1}{2}\pi</m> and <m>R(n + \frac{1}{2}) \gt 0</m>,
+                <md>
+                    <mrow>J_n(z) = \frac{1}{\Gamma(n + \frac{1}{2}) (2\pi z)^{\frac{1}{2}}} \Biggl[\amp e^{i(z - \frac{1}{2}n\pi - \frac{1}{4}\pi)} \int_0^{\infty} e^{-u} u^{n - \frac{1}{2}} \left(1 + \frac{iu}{2z}\right)^{n - \frac{1}{2}} du</mrow>
+                    <mrow>\amp + e^{-i(z - \frac{1}{2}n\pi - \frac{1}{4}\pi)} \int_0^{\infty} e^{-u} u^{n - \frac{1}{2}} \left(1 - \frac{iu}{2z}\right)^{n - \frac{1}{2}} du\Biggr];</mrow>
+                </md>
+                and deduce the asymptotic expansion of <m>J_n(z)</m> when <m>|z|</m> is large and <m>|\arg z| \lt \frac{1}{2}\pi</m>.
+            </p>
+
+            <p>
+                [Take the contour to be the rectangle whose corners are <m>\pm 1</m>, <m>\pm 1 + iN</m>, the rectangle
+                being indented at <m>\pm 1</m>, and make <m>N \to \infty</m>; the integrand being <m>(1 - t^2)^{n - \frac{1}{2}} e^{izt}</m>.]
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 17·5) -->
+        <example xml:id="ch17-example-asymptotic-2">
+            <p>
+                Shew that, when <m>|\arg z| \lt \frac{1}{2}\pi</m> and <m>R(n + \frac{1}{2}) \gt 0</m>,
+                <md>
+                    <mrow>J_n(z) = \frac{2^{n+1} z^n}{\Gamma(n + \frac{1}{2}) \pi^{\frac{1}{2}}} \int_0^{\frac{1}{2}\pi} e^{-2z\cot\phi} \cos^{n - \frac{1}{2}}\phi \, \mathrm{cosec}^{2n+1}\phi \, \sin\{z - (n - \tfrac{1}{2})\phi\} \, d\phi</mrow>
+                </md>
+            </p>
+
+            <p>
+                [Write <m>u = 2z\cot\phi</m> in the preceding example.]
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 17·5) -->
+        <example xml:id="ch17-example-asymptotic-3">
+            <p>
+                Shew that, if <m>|\arg z| \lt \frac{1}{2}\pi</m> and <m>R(n + \frac{1}{2}) \gt 0</m>, then
+                <md>
+                    <mrow>Ae^{iz} z^n \int_0^{\infty} v^{n - \frac{1}{2}} (1 + iv)^{n - \frac{1}{2}} e^{-2vz} \, dv + Be^{-iz} z^n \int_0^{\infty} v^{n - \frac{1}{2}} (1 - iv)^{n - \frac{1}{2}} e^{-2vz} \, dv</mrow>
+                </md>
+                is a solution of Bessel's equation.
+            </p>
+
+            <p>
+                Further, determine <m>A</m> and <m>B</m> so that this may represent <m>J_n(z)</m>.
+                (Schafheitlin, <pubtitle>Crelle</pubtitle>, cxiv.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 17·6 -->
+    <section xml:id="ch17-section-second-solution">
+        <title>The second solution of Bessel's equation when the order is an integer</title>
+
+        <!-- a / alpha on PDF 375: "alpha J_n(z) + beta J_{-n}(z)" and "where alpha and beta" zoomed (p375d): open bowl, crossed tails, no stem, Greek alpha. -->
+        <p>
+            We have seen in § <xref ref="ch17-section-general-order" text="custom">17·2</xref> that when the order <m>n</m> of Bessel's differential
+            equation is not an integer, the general solution of the equation is
+            <md>
+                <mrow>\alpha J_n(z) + \beta J_{-n}(z),</mrow>
+            </md>
+            where <m>\alpha</m> and <m>\beta</m> are arbitrary constants.
+        </p>
+
+        <p>
+            When, however, <m>n</m> is an integer, we have seen that
+            <md>
+                <mrow>J_n(z) = (-)^n J_{-n}(z),</mrow>
+            </md>
+            and consequently the two solutions <m>J_n(z)</m> and <m>J_{-n}(z)</m> are not really distinct.
+            We therefore require in this case to find another particular solution of the
+            differential equation, distinct from <m>J_n(z)</m>, in order to have the general
+            solution.
+        </p>
+
+        <p>
+            We shall now consider the function
+            <md>
+                <mrow>Y_n(z) = 2\pi e^{n\pi i} \frac{J_n(z) \cos n\pi - J_{-n}(z)}{\sin 2n\pi},</mrow>
+            </md>
+            which is a solution of Bessel's equation when <m>2n</m> is not an integer. The
+            introduction of this function <m>Y_n(z)</m> is due to Hankel<!-- Original: footnote * --><fn><pubtitle>Math. Ann.</pubtitle> i. p. 472.</fn>.
+        </p>
+
+        <!-- page 364 (PDF 376) -->
+        <p>
+            When <m>n</m> is an integer, <m>Y_n</m> is defined by the limiting form of this equation,
+            namely
+            <md>
+                <mrow>Y_n(z) \amp = \lim_{\epsilon \to 0} 2\pi e^{(n + \epsilon)\pi i} \frac{J_{n+\epsilon}(z) \cos(n\pi + \epsilon\pi) - J_{-n-\epsilon}(z)}{\sin 2(n + \epsilon)\pi}</mrow>
+                <mrow>\amp = \lim_{\epsilon \to 0} \frac{2\pi e^{n\pi i}}{\sin 2\epsilon\pi} \{J_{n+\epsilon}(z) \,.\, (-)^n - J_{-n-\epsilon}(z)\}</mrow>
+                <mrow>\amp = \lim_{\epsilon \to 0} \epsilon^{-1} \{J_{n+\epsilon}(z) - (-)^n J_{-n-\epsilon}(z)\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            To express <m>Y_n(z)</m> in terms of <m>W_{k, m}</m> functions, we have recourse to the
+            result of § <xref ref="ch17-section-asymptotic" text="custom">17·5</xref>, which gives
+            <md>
+                <mrow>Y_n(z) = \lim_{\epsilon \to 0} \frac{\epsilon^{-1}}{(2\pi z)^{\frac{1}{2}}} \Bigl[\amp \{e^{\frac{1}{2}(n + \epsilon + \frac{1}{2})\pi i} W_{0, n+\epsilon}(2iz) + e^{-\frac{1}{2}(n + \epsilon + \frac{1}{2})\pi i} W_{0, n+\epsilon}(-2iz)\}</mrow>
+                <mrow>\amp - (-)^n \{e^{\frac{1}{2}(-n - \epsilon + \frac{1}{2})\pi i} W_{0, n+\epsilon}(2iz) + e^{-\frac{1}{2}(-n - \epsilon + \frac{1}{2})\pi i} W_{0, n+\epsilon}(-2iz)\}\Bigr],</mrow>
+            </md>
+            remembering that <m>W_{k, m} = W_{k, -m}</m>.
+        </p>
+
+        <p>
+            Hence, since<!-- Original: footnote * --><fn>This is most easily seen from the uniformity of the convergence with regard to <m>\epsilon</m> of
+            Barnes' contour integral (§ <xref ref="ch16-section-barnes-integrals" text="custom">16·4</xref>) for <m>W_{0, n+\epsilon}(2iz)</m>.</fn> <m>\displaystyle\lim_{\epsilon \to 0} W_{0, n+\epsilon}(2iz) = W_{0, n}(2iz)</m>, we have
+            <md>
+                <mrow>Y_n(z) = \left(\frac{\pi}{2z}\right)^{\frac{1}{2}} \{e^{(\frac{1}{2}n + \frac{3}{4})\pi i} W_{0, n}(2iz) + e^{-(\frac{1}{2}n + \frac{3}{4})\pi i} W_{0, n}(-2iz)\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This function (<m>n</m> being an integer) is obviously a solution of Bessel's
+            equation; it is called a <em>Bessel function of the second kind</em>.
+        </p>
+
+        <!-- Relation sign zoomed (p376a): plain <. -->
+        <p>
+            The asymptotic expansion for <m>Y_n(z)</m>, corresponding to that of § <xref ref="ch17-section-asymptotic" text="custom">17·5</xref> for
+            <m>J_n(z)</m>, is that, when <m>|\arg z| \lt \pi</m> and <m>n</m> is an integer,
+            <md>
+                <mrow>Y_n(z) \sim \left(\frac{2\pi}{z}\right)^{\frac{1}{2}} \left[\sin\left(z - \frac{1}{2} n\pi - \frac{1}{4}\pi\right) \,.\, U_n(z) + \cos\left(z - \frac{1}{2} n\pi - \frac{1}{4}\pi\right) \,.\, V_n(z)\right],</mrow>
+            </md>
+            where <m>U_n(z)</m> and <m>V_n(z)</m> are the asymptotic expansions defined in § <xref ref="ch17-section-asymptotic" text="custom">17·5</xref>, their
+            leading terms being <m>1</m> and <m>(4n^2 - 1)/8z</m> respectively.
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 17·6) -->
+        <example xml:id="ch17-example-second-solution-1">
+            <p>
+                Prove that
+                <md>
+                    <mrow>Y_n(z) = \frac{dJ_n(z)}{dn} - (-)^n \frac{dJ_{-n}(z)}{dn},</mrow>
+                </md>
+                where <m>n</m> is made an integer after differentiation. (Hankel.)
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 17·6) -->
+        <example xml:id="ch17-example-second-solution-2">
+            <p>
+                Shew that if <m>Y_n(z)</m> be defined by the equation of example <xref ref="ch17-example-second-solution-1" text="custom">1</xref>, it is a
+                solution of Bessel's equation when <m>n</m> is an integer.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 17·61 -->
+    <section xml:id="ch17-section-ascending-series-y">
+        <title>The ascending series for <m>Y_n(z)</m></title>
+
+        <p>
+            The series of § <xref ref="ch17-section-second-solution" text="custom">17·6</xref> is convenient for calculating <m>Y_n(z)</m> when <m>|z|</m> is large.
+            To obtain a convenient series for small values of <m>|z|</m>, we observe that, since
+            the ascending series for <m>J_{\pm(n+\epsilon)}(z)</m> are uniformly convergent series of analytic
+            functions<!-- Original: footnote † --><fn>The proof of this is left to the reader.</fn> of <m>\epsilon</m>, each term may be expanded in powers of <m>\epsilon</m> and this double
+            series may then be rearranged in powers of <m>\epsilon</m> (§§ 5·3<!-- XREF: ch5, § 5·3 -->, 5·4<!-- XREF: ch5, § 5·4 -->).
+        </p>
+
+        <!-- page 365 (PDF 377) -->
+        <p>
+            Accordingly, to obtain <m>Y_n(z)</m>, we have to sum the coefficients of the first
+            power of <m>\epsilon</m> in the terms of the series
+            <md>
+                <mrow>\sum_{r=0}^{\infty} \frac{(-)^r (\frac{1}{2}z)^{n+2r+\epsilon}}{r\,!\, \Gamma(n + \epsilon + r + 1)} - (-)^n \sum_{r=0}^{\infty} \frac{(-)^r (\frac{1}{2}z)^{-n+2r-\epsilon}}{r\,!\, \Gamma(-n - \epsilon + r + 1)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, if <m>s</m> be a positive integer or zero and <m>t</m> a negative integer, the
+            following expansions in powers of <m>\epsilon</m> are valid:
+            <md>
+                <mrow>\left(\frac{1}{2}z\right)^{n+\epsilon+2r} \amp = \left(\frac{1}{2}z\right)^{n+2r} \left\{1 + \epsilon \log\left(\frac{1}{2}z\right) + \ldots\right\},</mrow>
+                <mrow>\frac{1}{\Gamma(s + \epsilon + 1)} \amp = \frac{1}{\Gamma(s + 1)} \left\{1 - \epsilon \frac{\Gamma'(s + 1)}{\Gamma(s + 1)} + \ldots\right\}</mrow>
+                <mrow>\amp = \frac{1}{\Gamma(s + 1)} \left\{1 - \epsilon \left(-\gamma + \sum_{m=1}^{s} m^{-1}\right) + \ldots\right\},</mrow>
+                <mrow>\frac{1}{\Gamma(t + \epsilon + 1)} \amp = -\frac{\sin(t + \epsilon)\pi}{\pi} \Gamma(-t - \epsilon) = (-)^{t+1} \epsilon \, \Gamma(-t) + \ldots,</mrow>
+            </md>
+            where <m>\gamma</m> is Euler's constant (§ <xref ref="ch12-section-weierstrassian-product" text="custom">12·1</xref>).
+        </p>
+
+        <p>
+            Accordingly, picking out the coefficient of <m>\epsilon</m>, we see that
+            <md>
+                <mrow>Y_n(z) = \amp \log\left(\frac{1}{2}z\right) \left[\sum_{r=0}^{\infty} \frac{(-)^r (\frac{1}{2}z)^{n+2r}}{r\,!\, \Gamma(n + r + 1)} + (-)^n \sum_{r=n}^{\infty} \frac{(-)^r (\frac{1}{2}z)^{-n+2r}}{r\,!\, \Gamma(-n + r + 1)}\right]</mrow>
+                <mrow>\amp + \sum_{r=0}^{\infty} \frac{(-)^r (\frac{1}{2}z)^{n+2r}}{r\,!\, \Gamma(n + r + 1)} \left(\gamma - \sum_{m=1}^{n+r} m^{-1}\right)</mrow>
+                <mrow>\amp + (-)^n \sum_{r=n}^{\infty} \frac{(-)^r (\frac{1}{2}z)^{-n+2r}}{r\,!\, \Gamma(-n + r + 1)} \left(\gamma - \sum_{m=1}^{r-n} m^{-1}\right)</mrow>
+                <mrow>\amp + (-)^n \sum_{r=0}^{n-1} \frac{(-)^r (\frac{1}{2}z)^{-n+2r}}{r\,!} (-)^{r-n+1} \Gamma(n - r),</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>Y_n(z) = \amp \sum_{r=0}^{\infty} \frac{(-)^r (\frac{1}{2}z)^{n+2r}}{r\,!\,(n + r)\,!} \left\{2\log\left(\frac{1}{2}z\right) + 2\gamma - \sum_{m=1}^{n+r} m^{-1} - \sum_{m=1}^{r} m^{-1}\right\}</mrow>
+                <mrow>\amp - \sum_{r=0}^{n-1} \frac{(\frac{1}{2}z)^{-n+2r} (n - r - 1)\,!}{r\,!}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            When <m>n</m> is an integer, fundamental solutions of Bessel's equations, regular
+            near <m>z = 0</m>, are <m>J_n(z)</m> and <m>Y_n(z)</m>.
+        </p>
+
+        <p>
+            Karl Neumann<!-- Original: footnote * --><fn><pubtitle>Theorie der Bessel'schen Funktionen</pubtitle> (Leipzig, 1867), p. 41.</fn> takes as the second solution the function <m>Y^{(n)}(z)</m> defined
+            by the equation
+            <md>
+                <mrow>Y^{(n)}(z) = \frac{1}{2} Y_n(z) + J_n(z) \,.\, (\log 2 - \gamma);</mrow>
+            </md>
+            but Hankel's function is more useful for physical applications.
+        </p>
+
+        <!-- page 366 (PDF 378) -->
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 17·61) -->
+        <example xml:id="ch17-example-ascending-series-y-1">
+            <p>
+                Shew that the function <m>Y_n(z)</m> satisfies the recurrence formulae
+                <md>
+                    <mrow>n Y_n(z) \amp = \tfrac{1}{2} z \{Y_{n+1}(z) + Y_{n-1}(z)\},</mrow>
+                    <mrow>Y_n'(z) \amp = \tfrac{1}{2} \{Y_{n-1}(z) - Y_{n+1}(z)\}.</mrow>
+                </md>
+                Shew also that Neumann's function <m>Y^{(n)}(z)</m> satisfies the same recurrence formulae.
+            </p>
+
+            <p>
+                [These are the same as the recurrence formulae satisfied by <m>J_n(z)</m>.]
+            </p>
+        </example>
+
+        <!-- Relation sign zoomed (p378a): plain <. -->
+        <!-- Original: Example 2 (of § 17·61) -->
+        <example xml:id="ch17-example-ascending-series-y-2">
+            <p>
+                Shew that, when <m>|\arg z| \lt \frac{1}{2}\pi</m>,
+                <md>
+                    <mrow>Y_n(z) = \int_0^{\pi} \sin(z\sin\theta - n\theta) \, d\theta - \int_0^{\infty} e^{-z\sinh\theta} \{e^{n\theta} - (-)^n e^{-n\theta}\} \, d\theta.</mrow>
+                </md>
+                (Schläfli.)
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 17·61) -->
+        <example xml:id="ch17-example-ascending-series-y-3">
+            <p>
+                Shew that
+                <md>
+                    <mrow>Y^{(0)}(z) = J_0(z) \log z + 2\{J_2(z) - \tfrac{1}{2} J_4(z) + \tfrac{1}{3} J_6(z) - \ldots\}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 17·7 -->
+    <section xml:id="ch17-section-imaginary-argument">
+        <title>Bessel functions with purely imaginary argument</title>
+
+        <p>
+            <!-- The footnote mark * is printed on the heading ("argument*"); the note is hung on the first words of the section. -->
+            The function<!-- Original: footnote * --><fn>This notation was introduced by Basset, <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> vi.</fn>
+            <md>
+                <mrow>I_n(z) = i^{-n} J_n(iz) = \sum_{r=0}^{\infty} \frac{(\frac{1}{2}z)^{n+2r}}{r\,!\,(n + r)\,!}</mrow>
+            </md>
+            is of frequent occurrence in various branches of applied mathematics; in
+            these applications <m>z</m> is usually positive.
+        </p>
+
+        <p>
+            The reader should have no difficulty in obtaining the following formulae:
+        </p>
+
+        <!-- The formulae (i) to (vi) are set as indented paragraphs, with run-over lines returning to the left margin; they are kept as paragraphs with the labels as text (conventions). -->
+        <p>
+            (i) <md>
+                <mrow>I_{n-1}(z) - I_{n+1}(z) = \frac{2n}{z} I_n(z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            (ii) <md>
+                <mrow>\frac{d}{dz} \{z^n I_n(z)\} = z^n I_{n-1}(z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            (iii) <md>
+                <mrow>\frac{d}{dz} \{z^{-n} I_n(z)\} = z^{-n} I_{n+1}(z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            (iv) <md>
+                <mrow>\frac{d^2 I_n(z)}{dz^2} + \frac{1}{z} \frac{dI_n(z)}{dz} - \left(1 + \frac{n^2}{z^2}\right) I_n(z) = 0.</mrow>
+            </md>
+        </p>
+
+        <!-- Relation signs in (v) and (vi) zoomed (p378b, p378c, p378d): plain < and >. -->
+        <p>
+            (v) When <m>R\left(n + \frac{1}{2}\right) \gt 0</m>,
+            <md>
+                <mrow>I_n(z) = \frac{z^n}{2^n \Gamma(\frac{1}{2}) \Gamma(n + \frac{1}{2})} \int_0^{\pi} \cosh(z\cos\phi) \sin^{2n}\phi \, d\phi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            (vi) When <m>-\frac{3}{2}\pi \lt \arg z \lt \frac{1}{2}\pi</m>, the asymptotic expansion of
+            <m>I_n(z)</m> is
+            <md>
+                <mrow>I_n(z) \sim \amp \frac{e^z}{(2\pi z)^{\frac{1}{2}}} \left[1 + \sum_{r=1}^{\infty} (-)^r \frac{\{4n^2 - 1^2\} \{4n^2 - 3^2\} \ldots \{4n^2 - (2r - 1)^2\}}{r\,!\, 2^{3r} z^r}\right]</mrow>
+                <mrow>\amp + \frac{e^{-(n + \frac{1}{2})\pi i} e^{-z}}{(2\pi z)^{\frac{1}{2}}} \left[1 + \sum_{r=1}^{\infty} \frac{\{4n^2 - 1^2\} \{4n^2 - 3^2\} \ldots \{4n^2 - (2r - 1)^2\}}{r\,!\, 2^{3r} z^r}\right],</mrow>
+            </md>
+            the second series being negligible when <m>|\arg z| \lt \frac{1}{2}\pi</m>. The result is easily
+            <!-- page 367 (PDF 379) -->
+            <!-- Relation signs on PDF 379 zoomed (p379b, p379c): plain <. -->
+            seen to be valid over the extended range <m>-\frac{3}{2}\pi \lt \arg z \lt \frac{3}{2}\pi</m> if we write
+            <m>e^{\pm(n + \frac{1}{2})\pi i}</m> for <m>e^{-(n + \frac{1}{2})\pi i}</m>, the upper or lower sign being taken according as
+            <m>\arg z</m> is positive or negative.
+        </p>
+    </section>
+
+    <!-- Original: § 17·71 -->
+    <section xml:id="ch17-section-modified-second-kind">
+        <title>Modified Bessel functions of the second kind</title>
+
+        <p>
+            When <m>n</m> is a positive integer or zero, <m>I_{-n}(z) = I_n(z)</m>; to obtain a second
+            solution of the modified Bessel equation (iv) of § <xref ref="ch17-section-imaginary-argument" text="custom">17·7</xref>, we define<!-- Original: footnote * --><fn>This notation is due to Gray and Mathews (<pubtitle>Bessel Functions</pubtitle>, p. 68) and is now generally
+            adopted (see example <xref ref="ch17-example-40" text="custom">40</xref>, <xref ref="ch17-example-40" text="custom">p. 377</xref>). The function was first considered by Hankel, <pubtitle>Math. Ann.</pubtitle> i.
+            p. 498.</fn> the function
+            <m>K_n(z)</m> for all values of <m>n</m> by the equation
+            <md>
+                <mrow>K_n(z) = \left(\frac{\pi}{2z}\right)^{\frac{1}{2}} \cos n\pi \, W_{0, n}(2z),</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>K_n(z) = \frac{1}{2} \pi \{I_{-n}(z) - I_n(z)\} \cot n\pi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>Whether <m>n</m> be an integer or not</em>, this function is a solution of the modified
+            Bessel equation, and when <m>|\arg z| \lt \frac{3}{2}\pi</m> it possesses the asymptotic expansion
+            <md>
+                <mrow>K_n(z) \sim \left(\frac{\pi}{2z}\right)^{\frac{1}{2}} e^{-z} \cos(n\pi) \left[1 + \sum_{r=1}^{\infty} \frac{\{4n^2 - 1^2\} \{4n^2 - 3^2\} \ldots \{4n^2 - (2r - 1)^2\}}{r\,!\, 2^{3r} z^r}\right]</mrow>
+            </md>
+            for large values of <m>|z|</m>.
+        </p>
+
+        <p>
+            When <m>n</m> is an integer, <m>K_n(z)</m> is defined by the equation
+            <md>
+                <mrow>K_n(z) = \lim_{\epsilon \to 0} \frac{1}{2} \pi \{I_{-n-\epsilon}(z) - I_{n+\epsilon}(z)\} \cot \pi\epsilon,</mrow>
+            </md>
+            which gives (cf. § <xref ref="ch17-section-ascending-series-y" text="custom">17·61</xref>)
+            <md>
+                <mrow>K_n(z) = \amp -\sum_{r=0}^{\infty} \frac{(\frac{1}{2}z)^{n+2r}}{r\,!\,(n + r)\,!} \left\{\log \frac{1}{2} z + \gamma - \frac{1}{2} \sum_{m=1}^{n+r} m^{-1} - \frac{1}{2} \sum_{m=1}^{r} m^{-1}\right\}</mrow>
+                <mrow>\amp + \frac{1}{2} \sum_{r=0}^{n-1} \left(\frac{1}{2} z\right)^{-n+2r} \frac{(-)^{n-r} (n - r - 1)\,!}{r\,!}</mrow>
+            </md>
+            as an ascending series.
+        </p>
+
+        <!-- Small type in the original -->
+        <!-- Original: unnumbered Example (of § 17·71) -->
+        <example xml:id="ch17-example-modified-second-kind">
+            <p>
+                Shew that <m>K_n(z)</m> satisfies the same recurrence formulae as <m>I_n(z)</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 17·8 -->
+    <section xml:id="ch17-section-neumann-expansion">
+        <title>Neumann's expansion of an analytic function in a series of Bessel coefficients</title>
+
+        <!-- a / alpha on PDF 379: "alpha_0 J_0(z) + alpha_1 J_1(z) + alpha_2 J_2(z)" and "where alpha_0, alpha_1, alpha_2" zoomed (p379a): open bowls with crossed tails and no stem, Greek alpha. -->
+        <p>
+            <!-- The footnote mark † is printed on the heading ("Neumann's expansion†"); the note is hung on the first words of the section. -->
+            We shall now consider<!-- Original: footnote † --><fn>K. Neumann, <pubtitle>Journal für Math.</pubtitle> lxvii. p. 310 (1867). The exposition here given follows
+            Kapteyn, <pubtitle>Ann. de l'École Normale</pubtitle>, (3) x. p. 106 (1893).</fn> the expansion of an arbitrary function <m>f(z)</m>,
+            analytic in a domain including the origin, in a series of Bessel coefficients, in
+            the form
+            <md>
+                <mrow>f(z) = \alpha_0 J_0(z) + \alpha_1 J_1(z) + \alpha_2 J_2(z) + \ldots,</mrow>
+            </md>
+            where <m>\alpha_0, \alpha_1, \alpha_2, \ldots</m> are independent of <m>z</m>.
+        </p>
+
+        <!-- page 368 (PDF 380) -->
+        <!-- Small type in the original (from "Assuming" to the end of the example) -->
+        <!-- a / alpha on PDF 380: "f(0) = a_0, 2f'(0) = a_1" zoomed (p380a): closed bowls with a stem and foot, Latin a. The coefficients printed alpha_n on PDF 379 are printed a_n here; both kept as printed. -->
+        <p>
+            Assuming the possibility of the expansion, let us determine the coefficients by comparing
+            the Maclaurin expansion
+            <md>
+                <mrow>f(z) = f(0) + zf'(0) + \frac{z^2}{2\,!} f''(0) + \ldots</mrow>
+            </md>
+            with the assumed series; we get
+            <md>
+                <mrow>f(0) = a_0, \quad 2f'(0) = a_1, \ldots,</mrow>
+                <mrow>2^n f^{(n)}(0) = a_n - \frac{a_{n-2}\, n\,!}{1\,!\,(n - 1)\,!} + \frac{a_{n-4}\, n\,!}{2\,!\,(n - 2)\,!} - \ldots,</mrow>
+            </md>
+            from which we find without difficulty
+            <md>
+                <mrow>a_n = 2^n \left[f^{(n)}(0) + \frac{n}{2^2 \,.\, 1\,!} f^{(n-2)}(0) + \frac{n(n - 3)}{2^4 \,.\, 2\,!} f^{(n-4)}(0) + \frac{n(n - 4)(n - 5)}{2^6 \,.\, 3\,!} f^{(n-6)}(0) + \ldots\right]</mrow>
+            </md>
+            and hence <m>a_n</m> is twice the residue of <m>O_n(t) f(t)</m> at <m>t = 0</m> where
+            <md>
+                <mrow>O_n(z) = \frac{2^{n-1} n\,!}{z^{n+1}} \left\{1 + \frac{z^2}{2(2n - 2)} + \frac{z^4}{2 \,.\, 4(2n - 2)(2n - 4)} + \ldots\right\},</mrow>
+            </md>
+            the series terminating with the term in <m>z^n</m> or <m>z^{n-1}</m>.
+        </p>
+
+        <p>
+            Thus
+            <md>
+                <mrow>a_n = \frac{1}{\pi i} \int^{(0+)} O_n(t) f(t) \, dt,</mrow>
+            </md>
+            the contour enclosing no singularities of <m>f(t)</m>.
+        </p>
+
+        <!-- Original: unnumbered Example (of § 17·8) -->
+        <example xml:id="ch17-example-neumann-expansion">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\amp O_{n+1}(t) + 2O_n'(t) - O_{n-1}(t) = 0, \amp \amp (n \gt 0)</mrow>
+                    <mrow>\amp O_0(t) = t^{-1}, \quad O_1(t) = -O_0'(t).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 17·81 -->
+    <section xml:id="ch17-section-neumann-proof">
+        <title>Proof of Neumann's expansion</title>
+
+        <p>
+            The method of § <xref ref="ch17-section-neumann-expansion" text="custom">17·8</xref> merely determined the coefficients in Neumann's
+            expansion, on the hypothesis that the expansion existed and that its rearrangement
+            in powers of <m>z</m> was legitimate.
+        </p>
+
+        <p>
+            To obtain a proof of the validity of the expansion, we observe that<!-- Original: footnote * --><fn>This result is obvious when <m>n = 0</m> or <m>1</m>; it is easily proved by induction for integer values
+            of <m>n</m> from the example of § <xref ref="ch17-section-neumann-expansion" text="custom">17·8</xref>.</fn>
+            <md>
+                <mrow>O_n(t) = \int_0^{\infty} \frac{1}{2} t^{-n-1} e^{-x} \left[\{x + (x^2 + t^2)^{\frac{1}{2}}\}^n + \{x - (x^2 + t^2)^{\frac{1}{2}}\}^n\right] dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>O_0(t) J_0(z) + 2 \sum_{n=1}^{\infty} O_n(t) J_n(z) = t^{-1} \sum_{n=-\infty}^{\infty} \int_0^{\infty} \left\{\frac{x + (x^2 + t^2)^{\frac{1}{2}}}{t}\right\}^n J_n(z) e^{-x} \, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We shall now prove that the series on the left converges uniformly with regard
+            to <m>t</m> when <m>|z| \lt |t| = 1</m>, and the interchange of summation and integration is justified.
+        </p>
+
+        <!-- Small type in the original (from "When n ⩾ N" to the end of the paragraph on PDF 381 ending "(cf. § 4·7)") -->
+        <!-- Relation signs on PDF 380 zoomed (p380b, p380c): slanted \geqslant and \leqslant, plain <. -->
+        <p>
+            When <m>n \geqslant N</m>, we have
+            <md>
+                <mrow>|J_n(z)| \leqslant \frac{|z|^n}{2^n n\,!} \{1 + K_N\},</mrow>
+            </md>
+            where <m>K_N</m> depends only on <m>N</m> and <m>z</m> (not on <m>n</m>) and <m>K_N \to 0</m> as <m>N \to \infty</m>; and if <m>|t| = 1</m>,
+            <md>
+                <mrow>\left|\frac{x \pm (x^2 + t^2)^{\frac{1}{2}}}{t}\right|^n \lt 2^n (x + 1)^n.</mrow>
+            </md>
+        </p>
+
+        <!-- page 369 (PDF 381) -->
+        <!-- Relation signs on PDF 381 zoomed (p381b, p381c): plain < and the slanted \leqslant. -->
+        <p>
+            Hence
+            <md>
+                <mrow>\sum_{n=N+1}^{M} |O_n(t) J_n(z)| \amp \lt 2|t|^{-1} \sum_{n=N+1}^{M} \int_0^{\infty} \frac{(x + 1)^n |z|^n}{n\,!} (1 + K_N) e^{-x} \, dx</mrow>
+                <mrow>\amp \lt 2e \sum_{n=N+1}^{M} |z|^n (1 + K_N),</mrow>
+            </md>
+            and, for any fixed value of <m>z</m>, this can be made arbitrarily small by taking <m>N</m> sufficiently
+            large. Hence the series in question converges uniformly on the circle <m>|t| = 1</m>; and since
+            both
+            <md>
+                <mrow>\sum_{n=N+1}^{M} O_n(t) J_n(z) \quad \text{and} \quad \sum_{n=N+1}^{M} \int_0^{\infty} \left|\left\{\frac{x \pm (x^2 + t^2)^{\frac{1}{2}}}{t}\right\}^n J_n(z)\right| e^{-x} \, dx</mrow>
+            </md>
+            tend to zero as <m>N \to \infty</m>, it is not very difficult to see that the interchange of summation
+            and integration is justifiable (cf. § 4·7<!-- XREF: ch4, § 4·7 -->).
+        </p>
+
+        <p>
+            Consequently, if <m>|z| \lt |t| = 1</m>, we have
+            <md>
+                <mrow>O_0(t) J_0(z) + 2 \sum_{n=1}^{\infty} O_n(t) J_n(z) \amp = t^{-1} \int_0^{\infty} \sum_{n=-\infty}^{\infty} \left\{\frac{x + (x^2 + t^2)^{\frac{1}{2}}}{t}\right\}^n J_n(z) e^{-x} \, dx</mrow>
+                <mrow>\amp = t^{-1} \int_0^{\infty} \exp\left(\frac{zx}{t} - x\right) dx</mrow>
+                <mrow>\amp = (t - z)^{-1},</mrow>
+            </md>
+            by § <xref ref="ch17-section-bessel-coefficients" text="custom">17·1</xref>; and the series on the left converges uniformly with regard to <m>t</m>.
+        </p>
+
+        <p>
+            Hence, if <m>f(t)</m> be analytic when <m>|t| \leqslant 1</m>, we have, when <m>|z| \lt 1</m>,
+            <md>
+                <mrow>f(z) \amp = \frac{1}{2\pi i} \int \frac{f(t)}{t - z} \, dt</mrow>
+                <mrow>\amp = \frac{1}{2\pi i} \int f(t) \left\{O_0(t) J_0(z) + 2 \sum_{n=1}^{\infty} O_n(t) J_n(z)\right\} dt</mrow>
+                <mrow>\amp = J_0(z) f(0) + \sum_{n=1}^{\infty} \frac{J_n(z)}{\pi i} \int O_n(t) f(t) \, dt,</mrow>
+            </md>
+            by § 4·7<!-- XREF: ch4, § 4·7 -->, the paths of integration being the circle <m>|t| = 1</m>; and this establishes
+            the validity of Neumann's expansion when <m>|z| \lt 1</m> and <m>f(t)</m> is analytic when
+            <m>|t| \leqslant 1</m>.
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 17·81) -->
+        <example xml:id="ch17-example-neumann-proof-1">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\cos z \amp = J_0(z) - 2J_2(z) + 2J_4(z) - \ldots,</mrow>
+                    <mrow>\sin z \amp = 2J_1(z) - 2J_3(z) + 2J_5(z) - \ldots. \quad \text{(K. Neumann.)}</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 17·81) -->
+        <example xml:id="ch17-example-neumann-proof-2">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\left(\tfrac{1}{2}z\right)^n = \sum_{r=0}^{\infty} \frac{(n + 2r) \,.\, (n + r - 1)\,!}{r\,!} J_{n+2r}(z). \quad \text{(K. Neumann.)}</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 17·82 -->
+    <section xml:id="ch17-section-schlomilch-expansion">
+        <title>Schlömilch's expansion of an arbitrary function in a series of Bessel coefficients of order zero</title>
+
+        <!-- The whole of § 17·82 is in small type in the original. -->
+        <p>
+            Schlömilch<!-- Original: footnote * --><fn><pubtitle>Zeitschrift für Math. u. Physik</pubtitle>, ii. (1857).</fn> has given an expansion of quite a different character from that of
+            Neumann. His result may be stated thus:
+        </p>
+
+        <!-- page 370 (PDF 382) -->
+        <!-- The statement is set in italics with no heading; marked up as a theorem (reviewers' standing rule). -->
+        <!-- a / alpha on PDF 382: "a_0 + a_1 J_0(x) + a_2 J_0(2x)" zoomed (p382a): closed bowls with a stem, Latin a. Relation signs (p382b, p382c, p382d): slanted \leqslant, plain >. -->
+        <!-- Original: unnumbered theorem (Schlömilch's expansion), page 370 (PDF 382) -->
+        <theorem xml:id="ch17-theorem-schlomilch-expansion">
+            <statement>
+                <p>
+                    Any function <m>f(x)</m>, which has a continuous differential coefficient for all values of <m>x</m> in
+                    the closed range <m>(0, \pi)</m>, may be expanded in the series
+                    <md>
+                        <mrow>f(x) = a_0 + a_1 J_0(x) + a_2 J_0(2x) + a_3 J_0(3x) + \ldots,</mrow>
+                    </md>
+                    valid in this range; where
+                    <md>
+                        <mrow>a_0 \amp = f(0) + \frac{1}{\pi} \int_0^{\pi} u \int_0^{\frac{1}{2}\pi} f'(u\sin\theta) \, d\theta \, du,</mrow>
+                        <mrow>a_n \amp = \frac{2}{\pi} \int_0^{\pi} u \cos nu \int_0^{\frac{1}{2}\pi} f'(u\sin\theta) \, d\theta \, du \amp \amp (n \gt 0).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Schlömilch's proof is substantially as follows:
+        </p>
+
+        <p>
+            Let <m>F(x)</m> be the continuous solution of the integral equation
+            <md>
+                <mrow>f(x) = \frac{2}{\pi} \int_0^{\frac{1}{2}\pi} F(x\sin\phi) \, d\phi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Then (§ <xref ref="ch11-section-schlomilch-equation" text="custom">11·81</xref>)
+            <md>
+                <mrow>F(x) = f(0) + x \int_0^{\frac{1}{2}\pi} f'(x\sin\theta) \, d\theta.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In order to obtain Schlömilch's expansion, it is merely necessary to apply Fourier's
+            theorem to the function <m>F(x\sin\phi)</m>. We thus have
+            <md>
+                <mrow>f(x) \amp = \frac{2}{\pi} \int_0^{\frac{1}{2}\pi} d\phi \left\{\frac{1}{\pi} \int_0^{\pi} F(u) \, du + \frac{2}{\pi} \sum_{n=1}^{\infty} \int_0^{\pi} \cos nu \cos(nx\sin\phi) F(u) \, du\right\}</mrow>
+                <mrow>\amp = \frac{1}{\pi} \int_0^{\pi} F(u) \, du + \frac{2}{\pi} \sum_{n=1}^{\infty} \int_0^{\pi} \cos nu \, F(u) J_0(nx) \, du,</mrow>
+            </md>
+            the interchange of summation and integration being permissible by §§ 4·7<!-- XREF: ch4, § 4·7 --> and 9·24<!-- XREF: ch9, § 9·24 -->.
+        </p>
+
+        <p>
+            In this equation, replace <m>F(u)</m> by its value in terms of <m>f(u)</m>. Thus we have
+            <md>
+                <mrow>f(x) = \amp \frac{1}{\pi} \int_0^{\pi} \left\{f(0) + u \int_0^{\frac{1}{2}\pi} f'(u\sin\theta) \, d\theta\right\} du</mrow>
+                <mrow>\amp + \frac{2}{\pi} \sum_{n=1}^{\infty} J_0(nx) \int_0^{\pi} \cos nu \left\{f(0) + u \int_0^{\frac{1}{2}\pi} f'(u\sin\theta) \, d\theta\right\} du,</mrow>
+            </md>
+            which gives Schlömilch's expansion.
+        </p>
+
+        <!-- Original: unnumbered Example (of § 17·82) -->
+        <example xml:id="ch17-example-schlomilch-expansion">
+            <p>
+                Shew that, if <m>0 \leqslant x \leqslant \pi</m>, the expression
+                <md>
+                    <mrow>\frac{\pi^2}{4} - 2\left\{J_0(x) + \frac{1}{9} J_0(3x) + \frac{1}{25} J_0(5x) + \ldots\right\}</mrow>
+                </md>
+                is equal to <m>x</m>; but that, if <m>\pi \leqslant x \leqslant 2\pi</m>, its value is
+                <!-- "- 2(x^2 - pi^2)" and the upper limit "pi/3" below are as printed (zooms p382c, p382f). -->
+                <md>
+                    <mrow>x + 2\pi \arccos(\pi x^{-1}) - 2(x^2 - \pi^2),</mrow>
+                </md>
+                where <m>\arccos(\pi x^{-1})</m> is taken between <m>0</m> and <m>\dfrac{\pi}{3}</m>.
+            </p>
+
+            <p>
+                Find the value of the expression when <m>x</m> lies between <m>2\pi</m> and <m>3\pi</m>.
+                (Math. Trip. 1895.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 17·9 -->
+    <section xml:id="ch17-section-tabulation">
+        <title>Tabulation of Bessel functions</title>
+
+        <!-- The whole of § 17·9 is in small type in the original. -->
+        <!-- Relation sign zoomed (p382e is the page number "33"); "x > 10" read from the close-up: plain >. -->
+        <p>
+            Hansen used the asymptotic expansion (§ <xref ref="ch17-section-asymptotic" text="custom">17·5</xref>) to calculate tables of <m>J_n(x)</m> which are
+            given in Lommel's <pubtitle>Studien über die Bessel'schen Funktionen</pubtitle>.
+        </p>
+
+        <p>
+            Meissel tabulated <m>J_0(x)</m> and <m>J_1(x)</m> to 12 places of decimals from <m>x = 0</m> to <m>x = 15{\cdot}5</m> (<pubtitle>Abh.
+            der Akad. zu Berlin</pubtitle>, 1888), while the <pubtitle>British Assoc. Report</pubtitle> (1909), p. 33 gives tables by
+            which <m>J_n(x)</m> and <m>Y_n(x)</m> may be calculated when <m>x \gt 10</m>.
+        </p>
+
+        <!-- page 371 (PDF 383) -->
+        <p>
+            Tables of <m>J_{\frac{1}{3}}(x)</m>, <m>J_{\frac{2}{3}}(x)</m>, <m>J_{-\frac{1}{3}}(x)</m>, <m>J_{-\frac{2}{3}}(x)</m> are given by Dinnik, <pubtitle>Archiv der Math. und
+            Phys.</pubtitle> xviii. (1911), p. 337.
+        </p>
+
+        <p>
+            Tables of the second solution of Bessel's equation have been given by the following
+            writers: B. A. Smith, <pubtitle>Mess. of Math.</pubtitle> xxvi. (1897), p. 98; <pubtitle>Phil. Mag.</pubtitle> xlv. (1898), p. 106;
+            Aldis, <pubtitle>Proc. R. S.</pubtitle> lxvi. (1900), p. 32; Airey, <pubtitle>Phil. Mag.</pubtitle> xxii. (1911), p. 658.
+        </p>
+
+        <p>
+            The functions <m>I_n(x)</m> have been tabulated in the <pubtitle>British Assoc. Reports</pubtitle>, (1889) p. 28,
+            (1893) p. 223, (1896) p. 98, (1907) p. 94; also by Aldis, <pubtitle>Proc. R. S.</pubtitle> lxiv. (1899); by
+            Isherwood, <pubtitle>Proc. Manchester Lit. and Phil. Soc.</pubtitle> xlviii. (1904); and by E. Anding, <pubtitle>Sechsstellige
+            Tafeln der Bessel'schen Funktionen imaginären Argumentes</pubtitle> (Leipzig, 1911).
+        </p>
+
+        <p>
+            Tables of <m>J_n(x\sqrt{i})</m>, a function employed in the theory of alternating currents in wires,
+            have been given in the <pubtitle>British Assoc. Reports</pubtitle>, 1889, 1893, 1896 and 1912; by Kelvin, <pubtitle>Math.
+            and Phys. Papers</pubtitle>, iii. p. 493; by Aldis, <pubtitle>Proc. R. S.</pubtitle> lxvi. (1900), p. 32; and by Savidge,
+            <pubtitle>Phil. Mag.</pubtitle> xix. (1910), p. 49.
+        </p>
+
+        <p>
+            Formulae for computing the roots of <m>J_0(z)</m> were given by Stokes, <pubtitle>Camb. Phil. Trans.</pubtitle> ix.
+            and the 40 smallest roots were tabulated by Wilson and Peirce, <pubtitle>Bull. American Math.
+            Soc.</pubtitle> iii. (1897), p. 153. The roots of an equation involving Bessel functions were computed
+            by Kalähne, <pubtitle>Zeitschrift für Math. und Phys.</pubtitle> liv. (1907), p. 55.
+        </p>
+
+        <p>
+            A number of tables connected with Bessel functions are given in <pubtitle>British Assoc. Reports</pubtitle>,
+            1910<ndash/>1914, and also by Jahnke und Emde, <pubtitle>Funktiontafeln</pubtitle> (Leipzig, 1909).
+        </p>
+    </section>
+
+    <!-- Original: unnumbered "References.", page 371 (PDF 383) -->
+    <!-- Small capitals in the authors' names are not kept. -->
+    <references xml:id="ch17-references">
+        <title>References</title>
+        <biblio type="raw" xml:id="ch17-biblio-lipschitz">R. Lipschitz, <pubtitle>Crelle</pubtitle>, lvi. (1859), pp. 189<ndash/>196.</biblio>
+        <biblio type="raw" xml:id="ch17-biblio-hankel">H. Hankel, <pubtitle>Math. Ann.</pubtitle> i. (1869), pp. 467<ndash/>501.</biblio>
+        <biblio type="raw" xml:id="ch17-biblio-neumann">K. Neumann, <pubtitle>Theorie der Bessel'schen Funktionen.</pubtitle> (Leipzig, 1869.)</biblio>
+        <biblio type="raw" xml:id="ch17-biblio-lommel">E. Lommel, <pubtitle>Studien über die Bessel'schen Funktionen.</pubtitle> (Leipzig, 1868.) <pubtitle>Math. Ann.</pubtitle> iii. iv.</biblio>
+        <biblio type="raw" xml:id="ch17-biblio-heine">H. E. Heine, <pubtitle>Handbuch der Kugelfunktionen.</pubtitle> (Berlin, 1878.)</biblio>
+        <biblio type="raw" xml:id="ch17-biblio-olbricht">R. Olbricht, <pubtitle>Studien über die Kugel- und Cylinder-funktionen.</pubtitle> (Halle, 1887.)</biblio>
+        <biblio type="raw" xml:id="ch17-biblio-sommerfeld">A. Sommerfeld, <pubtitle>Math. Ann.</pubtitle> xlvii.</biblio>
+        <biblio type="raw" xml:id="ch17-biblio-nielsen">N. Nielsen, <pubtitle>Handbuch der Cylinderfunktionen.</pubtitle> (Leipzig, 1904.)</biblio>
+        <biblio type="raw" xml:id="ch17-biblio-gray-mathews">A. Gray and G. B. Mathews, <pubtitle>A Treatise on Bessel Functions.</pubtitle></biblio>
+        <biblio type="raw" xml:id="ch17-biblio-nicholson">J. W. Nicholson, <pubtitle>Quarterly Journal</pubtitle>, xlii. (1911), pp. 216<ndash/>224.</biblio>
+    </references>
+
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 371 (PDF 383) -->
+    <exercises xml:id="ch17-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch17-example-1">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\cos(z\sin\theta) \amp = J_0(z) + 2J_2(z) \cos 2\theta + 2J_4(z) \cos 4\theta + \ldots,</mrow>
+                        <mrow>\sin(z\sin\theta) \amp = 2J_1(z) \sin\theta + 2J_3(z) \sin 3\theta + 2J_5(z) \sin 5\theta + \ldots.</mrow>
+                    </md>
+                    (K. Neumann.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch17-example-2">
+            <statement>
+                <p>
+                    By expanding each side of the equations of example <xref ref="ch17-example-1" text="custom">1</xref> in powers of <m>\sin\theta</m>, express
+                    <m>z^n</m> as a series of Bessel coefficients.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 372 (PDF 384) -->
+        <!-- Relation signs on PDF 384 zoomed (p384a, p384b): slanted \leqslant, plain < and >. -->
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch17-example-3">
+            <statement>
+                <p>
+                    By multiplying the expansions for <m>\exp\left\{\dfrac{1}{2} z \left(t - \dfrac{1}{t}\right)\right\}</m> and <m>\exp\left\{-\dfrac{1}{2} z \left(t - \dfrac{1}{t}\right)\right\}</m> and
+                    considering the terms independent of <m>t</m>, shew that
+                    <md>
+                        <mrow>\{J_0(z)\}^2 + 2\{J_1(z)\}^2 + 2\{J_2(z)\}^2 + 2\{J_3(z)\}^2 + \ldots = 1.</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    Deduce that, for the Bessel coefficients,
+                    <md>
+                        <mrow>|J_0(z)| \leqslant 1, \quad |J_n(z)| \leqslant 2^{-\frac{1}{2}}, \qquad (n \gt 1)</mrow>
+                    </md>
+                    when <m>z</m> is real.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch17-example-4">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>J_m^k(z) = \frac{1}{\pi} \int_0^{\pi} 2^k \cos^k u \cos(mu - z\sin u) \, du</mrow>
+                    </md>
+                    (this function reduces to a Bessel coefficient when <m>k</m> is zero and <m>m</m> an integer), shew that
+                    <md>
+                        <mrow>J_m^k(z) = \sum_{p=0}^{\infty} \frac{1}{p\,!} \left(\tfrac{1}{2}z\right)^p N_{-m, k, p},</mrow>
+                    </md>
+                    where <m>N_{-m, k, p}</m> is the <sq>Cauchy's number</sq> defined by the equation
+                    <md>
+                        <mrow>N_{-m, k, p} = \frac{1}{2\pi} \int_{-\pi}^{\pi} e^{-miu} (e^{iu} + e^{-iu})^k (e^{iu} - e^{-iu})^p \, du.</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    Shew further that
+                    <md>
+                        <mrow>J_m^k(z) = J_{m-1}^{k-1}(z) + J_{m+1}^{k-1}(z),</mrow>
+                    </md>
+                    and
+                    <md>
+                        <mrow>zJ_m^{k+2}(z) = 2mJ_m^{k+1}(z) - 2(k + 1)\{J_{m-1}^k(z) - J_{m+1}^k(z)\}.</mrow>
+                    </md>
+                    (Bourget, <pubtitle>Liouville</pubtitle> (2) vi.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- v / nu on PDF 384: "If v and M" in Example 5 (zoom p384b) is a Latin italic v, rounded at the bottom; the nu of Examples 7 and 9 (zooms p384c, p384d, p384e) has a hooked left stroke and is printed beside mu ("for all values of mu and nu"): Greek nu. -->
+        <!-- Original: Example 5 -->
+        <exercise xml:id="ch17-example-5">
+            <statement>
+                <p>
+                    If <m>v</m> and <m>M</m> are connected by the equations
+                    <md>
+                        <mrow>M = E - e\sin E, \quad \cos v = \frac{\cos E - e}{1 - e\cos E}, \quad \text{where } |e| \lt 1,</mrow>
+                    </md>
+                    shew that
+                    <md>
+                        <mrow>v = M + 2(1 - e^2)^{\frac{1}{2}} \sum_{m=1}^{\infty} \sum_{k=0}^{\infty} \left(\tfrac{1}{2}e\right)^k J_m^k(me) \frac{1}{m} \sin mM,</mrow>
+                    </md>
+                    where <m>J_m^k(z)</m> is defined as in example <xref ref="ch17-example-4" text="custom">4</xref>. (Bourget.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 6 -->
+        <exercise xml:id="ch17-example-6">
+            <statement>
+                <p>
+                    Prove that, if <m>m</m> and <m>n</m> are integers,
+                    <md>
+                        <mrow>P_n^m(\cos\theta) = \frac{c_n^m}{r^n} J_m\left\{(x^2 + y^2)^{\frac{1}{2}} \frac{\partial}{\partial z}\right\} z^n,</mrow>
+                    </md>
+                    where <m>z = r\cos\theta</m>, <m>x^2 + y^2 = r^2 \sin^2\theta</m>, and <m>c_n^m</m> is independent of <m>z</m>.
+                    (Math. Trip. 1893.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 7 -->
+        <exercise xml:id="ch17-example-7">
+            <statement>
+                <p>
+                    Shew that the solution of the differential equation
+                    <md>
+                        <mrow>\frac{d^2 y}{dz^2} - \frac{\phi'}{\phi} \frac{dy}{dz} + \left\{\frac{1}{4} \left(\frac{\phi'}{\phi}\right)^2 - \frac{1}{2} \frac{d}{dz} \left(\frac{\phi'}{\phi}\right) - \frac{1}{4} \left(\frac{\psi''}{\psi'}\right)^2 + \frac{1}{2} \frac{d}{dz} \left(\frac{\psi''}{\psi'}\right) + \left(\psi^2 - \frac{4\nu^2 - 1}{4}\right) \left(\frac{\psi'}{\psi}\right)^2\right\} y = 0,</mrow>
+                    </md>
+                    where <m>\phi</m> and <m>\psi</m> are arbitrary functions of <m>z</m>, is
+                    <md>
+                        <mrow>y = \left(\frac{\phi\psi}{\psi'}\right)^{\frac{1}{2}} \{AJ_{\nu}(\psi) + BJ_{-\nu}(\psi)\}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 8 -->
+        <exercise xml:id="ch17-example-8">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>J_1(x) + J_3(x) + J_5(x) + \ldots = \frac{1}{2} \left[J_0(x) + \int_0^x \{J_0(t) + J_1(t)\} \, dt - 1\right].</mrow>
+                    </md>
+                    (Trinity, 1908.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 9 -->
+        <exercise xml:id="ch17-example-9">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>J_{\mu}(z) \,.\, J_{\nu}(z) =\sum_{n=0}^{\infty} \frac{(-)^n \Gamma(\mu + \nu + 2n + 1) \left(\frac{1}{2}z\right)^{\mu + \nu + 2n}}{n\,!\, \Gamma(\mu + n + 1) \Gamma(\nu + n + 1) \Gamma(\mu + \nu + n + 1)}</mrow>
+                    </md>
+                    for all values of <m>\mu</m> and <m>\nu</m>. (Schönholzer.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 373 (PDF 385) -->
+        <!-- Original: Example 10 -->
+        <exercise xml:id="ch17-example-10">
+            <statement>
+                <p>
+                    Shew that, if <m>n</m> is a positive integer and <m>m + 2n + 1</m> is positive,
+                    <md>
+                        <mrow>(m - 1) \int_0^x x^m J_{n+1}(x) J_{n-1}(x) \, dx = x^{m+1} \{J_{n+1}(x) J_{n-1}(x) - J_n^2(x)\} + (m + 1) \int_0^x x^m J_n^2(x) \, dx.</mrow>
+                    </md>
+                    (Math. Trip. 1899.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 11 -->
+        <exercise xml:id="ch17-example-11">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>J_3(z) + 3 \frac{dJ_0(z)}{dz} + 4 \frac{d^3 J_0(z)}{dz^3} = 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 12 -->
+        <exercise xml:id="ch17-example-12">
+            <statement>
+                <p>
+                    Shew that
+                    <!-- The continued fraction is printed in the linear notation a/(b -) c/(d -) ...; kept in that form. -->
+                    <md>
+                        <mrow>\frac{J_{n+1}(z)}{J_n(z)} = \frac{\frac{1}{2}z}{n + 1 -} \, \frac{(\frac{1}{2}z)^2}{n + 2 -} \, \frac{(\frac{1}{2}z)^2}{n + 3 - \ldots}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 13 -->
+        <exercise xml:id="ch17-example-13">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>J_{-\mu}(z) J_{\mu-1}(z) + J_{-\mu+1}(z) J_{\mu}(z) = \frac{2\sin\mu\pi}{\pi z}. \quad \text{(Lommel.)}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 14 -->
+        <exercise xml:id="ch17-example-14">
+            <statement>
+                <p>
+                    If <m>\dfrac{J_{n+1}(z)}{zJ_n(z)}</m> be denoted by <m>Q_n(z)</m>, shew that
+                    <md>
+                        <mrow>\frac{dQ_n(z)}{dz} = \frac{1}{z} - \frac{2(n + 1)}{z} Q_n(z) + z\{Q_n(z)\}^2.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Relation signs in Examples 15, 18, 19 zoomed (p385e, p385a, p385d, p385f): plain >, \neq. -->
+        <!-- Original: Example 15 -->
+        <exercise xml:id="ch17-example-15">
+            <statement>
+                <p>
+                    Shew that, if <m>R^2 = r^2 + r_1^2 - 2rr_1 \cos\theta</m> and <m>r_1 \gt r \gt 0</m>,
+                    <md>
+                        <mrow>J_0(R) \amp = J_0(r) J_0(r_1) + 2 \sum_{n=1}^{\infty} J_n(r) J_n(r_1) \cos n\theta,</mrow>
+                        <mrow>Y_0(R) \amp = J_0(r) Y_0(r_1) + 2 \sum_{n=1}^{\infty} J_n(r) Y_n(r_1) \cos n\theta.</mrow>
+                    </md>
+                    (K. Neumann.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 16 -->
+        <exercise xml:id="ch17-example-16">
+            <statement>
+                <p>
+                    Shew that, if <m>R(n + \frac{1}{2}) \gt 0</m>,
+                    <md>
+                        <mrow>\int_0^{\frac{1}{2}\pi} J_{2n}(2z\cos\theta) \, d\theta = \tfrac{1}{2}\pi \{J_n(z)\}^2. \quad \text{(K. Neumann.)}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 17 -->
+        <exercise xml:id="ch17-example-17">
+            <statement>
+                <p>
+                    Shew how to express <m>z^{2n} J_{2n}(z)</m> in the form
+                    <md>
+                        <mrow>AJ_2(z) + BJ_0(z),</mrow>
+                    </md>
+                    where <m>A</m>, <m>B</m> are polynomials in <m>z</m>; and prove that
+                    <md>
+                        <mrow>J_4(6^{\frac{1}{2}}) + 3J_0(6^{\frac{1}{2}}) \amp = 0,</mrow>
+                        <mrow>3J_6(30^{\frac{1}{2}}) + 5J_2(30^{\frac{1}{2}}) \amp = 0.</mrow>
+                    </md>
+                    (Math. Trip. 1896.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- a / alpha on PDF 385: "a \neq beta", "(a^2 - beta^2)", "J_n(ax)" and "If a could be complex" zoomed at 600-800 dpi (p385a, p385b, p385c, p385d): a closed bowl with an upright stem and foot, Latin a, although it is paired with a Greek beta. Kept as printed. -->
+        <!-- Original: Example 18 -->
+        <exercise xml:id="ch17-example-18">
+            <statement>
+                <p>
+                    Shew that, if <m>a \neq \beta</m> and <m>n \gt -1</m>,
+                    <md>
+                        <mrow>(a^2 - \beta^2) \int_0^x xJ_n(ax) J_n(\beta x) \, dx \amp = x\left\{J_n(ax) \frac{d}{dx} J_n(\beta x) - J_n(\beta x) \frac{d}{dx} J_n(ax)\right\},</mrow>
+                        <mrow>2a^2 \int_0^x x\{J_n(ax)\}^2 \, dx \amp = (a^2 x^2 - n^2) \{J_n(ax)\}^2 + \left\{x \frac{d}{dx} J_n(ax)\right\}^2.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 19 -->
+        <exercise xml:id="ch17-example-19">
+            <statement>
+                <p>
+                    Prove that, if <m>n \gt -1</m>, and <m>J_n(a) = J_n(\beta) = 0</m> while <m>a \neq \beta</m>,
+                    <md>
+                        <mrow>\int_0^1 xJ_n(ax) J_n(\beta x) \, dx = 0, \quad \text{and} \quad \int_0^1 x\{J_n(ax)\}^2 \, dx = \tfrac{1}{2} \{J_{n+1}(a)\}^2.</mrow>
+                    </md>
+                    Hence prove that, when <m>n \gt -1</m>, the roots of <m>J_n(x) = 0</m>, other than zero, are all real and
+                    unequal.
+                </p>
+
+                <p>
+                    [If <m>a</m> could be complex, take <m>\beta</m> to be the conjugate complex.]
+                    (Lommel, <pubtitle>Studien über die Bessel'schen Funktionen</pubtitle>, p. 69.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 374 (PDF 386) -->
+        <!-- Relation signs on PDF 386 zoomed (p386a, p386b, p386c, p386d): slanted \leqslant and \geqslant, plain >. -->
+        <!-- Original: Example 20 -->
+        <exercise xml:id="ch17-example-20">
+            <statement>
+                <p>
+                    Let <m>x^{\frac{1}{2}} f(x)</m> satisfy Dirichlet's conditions (§ 9·22<!-- XREF: ch9, § 9·22 -->) in the range <m>0 \leqslant x \leqslant 1</m>; let <m>H</m> be
+                    a real constant and let <m>n \geqslant 0</m>.
+                </p>
+
+                <p>
+                    Then, if <m>k_1, k_2, \ldots</m> denote the positive roots of the equation
+                    <md>
+                        <mrow>k^{-n} \{kJ_n'(k) + HJ_n(k)\} = 0,</mrow>
+                    </md>
+                    shew that <m>f(x)</m> can be expanded in the form
+                    <md>
+                        <mrow>f(x) = \sum_{r=1}^{\infty} A_r J_n(k_r x),</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>A_r = \left[\int_0^1 x\{J_n(k_r x)\}^2 \, dx\right]^{-1} \int_0^1 x f(x) J_n(k_r x) \, dx.</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    In the special case when <m>H = -n</m>, <m>k_1</m> is to be taken to be zero, the equation determining
+                    <m>k_1, k_2, \ldots</m> being <m>J_{n+1}(k) = 0</m>, and the first term of the expansion is <m>A_0 x^n</m> where
+                    <md>
+                        <mrow>A_0 = (2n + 2) \int_0^1 x^{n+1} f(x) \, dx.</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    Discuss, in particular, the case when <m>H</m> is infinite, so that <m>J_n(k) = 0</m>, shewing that
+                    <md>
+                        <mrow>A_r = 2\{J_{n+1}(k_r)\}^{-2} \int_0^1 x f(x) J_n(k_r x) \, dx.</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    [This result is due to Hobson, <pubtitle>Proc. London Math. Soc.</pubtitle> (2) vii. p. 349; the formal
+                    expansion was given (when <m>n = 0</m>) by Fourier and (for general values of <m>n</m>) by Lommel.
+                    The formula when <m>H = -n</m> was given incorrectly by Dini, <pubtitle>Serie di Fourier</pubtitle>, the term <m>A_0 x^n</m>
+                    being printed as <m>A_0</m>, and this error was not corrected by Nielsen. See Bridgeman, <pubtitle>Phil.
+                    Mag.</pubtitle> (6) xvi. p. 947 and Chree, <pubtitle>Phil. Mag.</pubtitle> (6) xvii. p. 330.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- a / alpha on PDF 386: "a^2 - x^2", "-a \leqslant x \leqslant a", "J_0(lambda a)" and "0 \leqslant x \leqslant a" zoomed (p386b, p386c): closed bowls with a stem, Latin a, beside a Greek lambda. -->
+        <!-- Original: Example 21 -->
+        <exercise xml:id="ch17-example-21">
+            <statement>
+                <p>
+                    Prove that, if the expansion
+                    <md>
+                        <mrow>a^2 - x^2 = A_1 J_0(\lambda_1 x) + A_2 J_0(\lambda_2 x) + \ldots</mrow>
+                    </md>
+                    exists as a uniformly convergent series when <m>-a \leqslant x \leqslant a</m>, where <m>\lambda_1, \lambda_2, \ldots</m> are the positive
+                    roots of <m>J_0(\lambda a) = 0</m>, then
+                    <md>
+                        <mrow>A_n = 8\{a\lambda_n^3 J_1(\lambda_n a)\}^{-1}. \quad \text{(Clare, 1900.)}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 22 -->
+        <exercise xml:id="ch17-example-22">
+            <statement>
+                <p>
+                    If <m>k_1, k_2, \ldots</m> are the positive roots of <m>J_n(ka) = 0</m>, and if
+                    <md>
+                        <mrow>x^{n+2} = \sum_{r=1}^{\infty} A_r J_n(k_r x),</mrow>
+                    </md>
+                    this series converging uniformly when <m>0 \leqslant x \leqslant a</m>, then
+                    <md>
+                        <mrow>A_r = \frac{2a^{n-1}}{k_r^2} (4n + 4 - a^2 k_r^2) \frac{dJ_n(k_r a)}{da}.</mrow>
+                    </md>
+                    (Math. Trip. 1906.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 23 -->
+        <exercise xml:id="ch17-example-23">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>J_n(x) = \frac{x^{n-m}}{2^{n-m-1} \Gamma(n - m)} \int_0^{\frac{1}{2}\pi} J_m(x\sin\theta) \cos^{2n-2m-1}\theta \sin^{m+1}\theta \, d\theta</mrow>
+                    </md>
+                    when <m>n \gt m \gt -1</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 24 -->
+        <exercise xml:id="ch17-example-24">
+            <statement>
+                <p>
+                    Shew that, if <m>\sigma \gt 0</m>,
+                    <md>
+                        <mrow>\int_0^{\infty} \cos(t^3 - \sigma t) \, dt = \frac{\pi\sigma^{\frac{1}{2}}}{3\sqrt{3}} \left\{J_{\frac{1}{3}}\left(\frac{2\sigma^{\frac{3}{2}}}{3^{\frac{3}{2}}}\right) + J_{-\frac{1}{3}}\left(\frac{2\sigma^{\frac{3}{2}}}{3^{\frac{3}{2}}}\right)\right\}.</mrow>
+                    </md>
+                    (Nicholson.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 375 (PDF 387) -->
+        <!-- Relation signs on PDF 387 zoomed (p387a, p387b, p387c, p387e): plain < and >. -->
+        <!-- Original: Example 25 -->
+        <exercise xml:id="ch17-example-25">
+            <statement>
+                <p>
+                    If <m>m</m> be a positive integer and <m>u \gt 0</m>, deduce from Bessel's integral formula that
+                    <md>
+                        <mrow>\int_0^{\infty} e^{-x\sinh u} J_m(x) \, dx = e^{-mu} \,\mathrm{sech}\, u.</mrow>
+                    </md>
+                    (Math. Trip. 1904.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 26 -->
+        <exercise xml:id="ch17-example-26">
+            <statement>
+                <p>
+                    Prove that, when <m>x \gt 0</m>,
+                    <md>
+                        <mrow>J_0(x) = \frac{2}{\pi} \int_0^{\infty} \sin(x\cosh t) \, dt.</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    [Take the contour of § <xref ref="ch17-section-bessel-coefficients" text="custom">17·1</xref> to be the imaginary axis indented at the origin and a
+                    semicircle on the left of this line.]
+                </p>
+
+                <p>
+                    Prove also that
+                    <md>
+                        <mrow>Y_0(x) = -2 \int_0^{\infty} \cos(x\cosh t) \, dt. \quad \text{(Sonine.)}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 27 -->
+        <exercise xml:id="ch17-example-27">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\left.\begin{aligned} \int_0^{\infty} x^{-1} J_0(xt) \sin x \, dx \amp = \tfrac{1}{2}\pi \amp \amp 0 \lt t \lt 1 \\ \amp = \mathrm{arc\ cosec}\, t \amp \amp t \gt 1 \end{aligned}\right\}</mrow>
+                    </md>
+                    and that
+                    <md>
+                        <mrow>\left.\begin{aligned} \int_0^{\infty} x^{-1} J_1(xt) \sin x \, dx \amp = t^{-1} \{1 - (1 - t^2)^{\frac{1}{2}}\} \amp \amp 0 \lt t \lt 1 \\ \amp = t^{-1} \amp \amp t \gt 1 \end{aligned}\right\}.</mrow>
+                    </md>
+                    (Weber.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 28 -->
+        <exercise xml:id="ch17-example-28">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>u = \int_0^{\pi} e^{nr\cos\theta} \{A + B\log(r\sin^2\theta)\} \, d\theta</mrow>
+                    </md>
+                    is the solution of
+                    <md>
+                        <mrow>\frac{d^2 u}{dr^2} + \frac{1}{r} \frac{du}{dr} - n^2 u = 0. \quad \text{(Trinity, 1886.)}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 29 -->
+        <exercise xml:id="ch17-example-29">
+            <statement>
+                <p>
+                    Prove that no relation of the form
+                    <md>
+                        <mrow>\sum_{s=0}^{k} N_s J_{n+s}(x) = 0</mrow>
+                    </md>
+                    can exist for rational values of <m>N_s</m>, <m>n</m> and <m>x</m>. (Math. Trip. 1901.)
+                </p>
+
+                <p>
+                    [Express the left-hand side in terms of <m>J_n(x)</m> and <m>J_{n+1}(x)</m>, and shew by example <xref ref="ch17-example-12" text="custom">12</xref>
+                    that <m>J_{n+1}(x)/J_n(x)</m> is irrational when <m>n</m> and <m>x</m> are rational.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 30 -->
+        <exercise xml:id="ch17-example-30">
+            <statement>
+                <p>
+                    Prove that, when <m>R(n) \gt -\frac{1}{2}</m>,
+                    <md>
+                        <mrow>J_n(z) \amp = \frac{z^n}{2^{n-1} \Gamma(n + \frac{1}{2}) \Gamma(\frac{1}{2})} \left(1 + \frac{d^2}{dz^2}\right)^{n - \frac{1}{2}} \left(\frac{\sin z}{z}\right),</mrow>
+                        <mrow>-e^{-n\pi i} \cos n\pi \, Y_n(z) \amp = \frac{\Gamma(\frac{1}{2}) z^n}{2^{n-1} \Gamma(n + \frac{1}{2})} \left(1 + \frac{d^2}{dz^2}\right)^{n - \frac{1}{2}} \left(\frac{\cos z}{z}\right).</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    [<m>\left(1 + \dfrac{d^2}{dz^2}\right)^{n - \frac{1}{2}}</m> means <m>1 + \dfrac{n - \frac{1}{2}}{1\,!} \dfrac{d^2}{dz^2} + \dfrac{(n - \frac{1}{2})(n - \frac{3}{2})}{2\,!} \dfrac{d^4}{dz^4} + \ldots</m>. Write <m>\dfrac{e^{iz}}{z} = \displaystyle\int_{\infty i}^{1} ie^{izt} \, dt</m>.]
+                    (Hargreave, <pubtitle>Phil. Trans.</pubtitle> 1848; Macdonald, <pubtitle>Proc. London Math. Soc.</pubtitle> xxix.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 31 -->
+        <exercise xml:id="ch17-example-31">
+            <statement>
+                <p>
+                    Shew that, when <m>R(m + \frac{1}{2}) \gt 0</m>,
+                    <md>
+                        <mrow>\left(\frac{2}{\pi}\right)^{\frac{1}{2}} \int_0^{\frac{1}{2}\pi} J_m(z\sin\theta) \sin^{m+1}\theta \, d\theta = z^{-\frac{1}{2}} J_{m+\frac{1}{2}}(z).</mrow>
+                    </md>
+                    (Hobson.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 376 (PDF 388) -->
+        <!-- Relation signs on PDF 388 zoomed (p388a, p388c, p388d, p388e): plain > throughout. -->
+        <!-- a / alpha on PDF 388: "J_n(ax)", "a, b, c being positive", "(a - b)^2" zoomed (p388a, p388c, p388f, p388h): the small italic a of this type, used with b and c; read as Latin a. -->
+        <!-- Original: Example 32 -->
+        <exercise xml:id="ch17-example-32">
+            <statement>
+                <p>
+                    Shew that, if <m>2n + 1 \gt m \gt -1</m>,
+                    <md>
+                        <mrow>\int_0^{\infty} x^{-n+m} J_n(ax) \, dx = 2^{-n+m} a^{n-m-1} \frac{\Gamma(\frac{1}{2}m + \frac{1}{2})}{\Gamma(n - \frac{1}{2}m + \frac{1}{2})}.</mrow>
+                    </md>
+                    (Math. Trip. 1898.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 33 -->
+        <exercise xml:id="ch17-example-33">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\frac{z}{\pi} = \sum_{p=0}^{\infty} \frac{2p + 1}{2} \{J_{p+\frac{1}{2}}(z)\}^2.</mrow>
+                    </md>
+                    (Lommel.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 34 -->
+        <exercise xml:id="ch17-example-34">
+            <statement>
+                <p>
+                    In the equation
+                    <md>
+                        <mrow>\frac{d^2 y}{dz^2} + \frac{1}{z} \frac{dy}{dz} + \left(1 + \frac{n^2}{z^2}\right) y = 0,</mrow>
+                    </md>
+                    <m>n</m> is real; shew that a solution is given by
+                    <md>
+                        <mrow>\cos(n\log z) - \sum_{m=1}^{\infty} \frac{(-)^m z^{2m} \cos(u_m - n\log z)}{2^{2m} m\,!\,(1 + n^2)^{\frac{1}{2}} (4 + n^2)^{\frac{1}{2}} \ldots\ldots (m^2 + n^2)^{\frac{1}{2}}},</mrow>
+                    </md>
+                    where <m>u_m</m> denotes <m>\displaystyle\sum_{r=1}^{m} \arctan(n/r)</m>.
+                    (Math. Trip. 1894.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 35 -->
+        <exercise xml:id="ch17-example-35">
+            <statement>
+                <p>
+                    Shew that, when <m>n</m> is large and positive,
+                    <md>
+                        <mrow>J_n(n) = 2^{-\frac{2}{3}} 3^{-\frac{1}{6}} \pi^{-1} \Gamma(\tfrac{1}{3}) n^{-\frac{1}{3}} + o(n^{-1}).</mrow>
+                    </md>
+                    (Nicholson, <pubtitle>Phil. Mag.</pubtitle> 1908.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 36 -->
+        <exercise xml:id="ch17-example-36">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>K_0(x) = \int_0^{\infty} \frac{tJ_0(tx)}{1 + t^2} \, dt.</mrow>
+                    </md>
+                    (Mehler.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 37 -->
+        <exercise xml:id="ch17-example-37">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>e^{\lambda\cos\theta} = 2^{n-1} \Gamma(n) \sum_{k=0}^{\infty} (n + k) C_k^n(\cos\theta) \lambda^{-n} I_{n+k}(\lambda).</mrow>
+                    </md>
+                    (Math. Trip. 1900.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 38 -->
+        <exercise xml:id="ch17-example-38">
+            <statement>
+                <p>
+                    Shew that, if
+                    <md>
+                        <mrow>W = \int_0^{\infty} J_m(ax) J_m(bx) J_m(cx) x^{1-m} \, dx,</mrow>
+                    </md>
+                    <m>a</m>, <m>b</m>, <m>c</m> being positive, and <m>m</m> is a positive integer or zero, then
+                    <!-- The third condition "(a + b)^2 > c^2" is as printed (zoom p388c); compare "c^2 > (a + b)^2" in example 39. -->
+                    <md>
+                        <mrow>W \amp = 0 \amp \amp (a - b)^2 \gt c^2,</mrow>
+                        <mrow>W \amp = \frac{a^{-m} b^{-m} c^{-m}}{2^{3m-1} \pi^{\frac{1}{2}} \Gamma(m + \frac{1}{2})} \{2\Sigma b^2 c^2 - \Sigma a^4\}^{m - \frac{1}{2}} \amp \amp (a + b)^2 \gt c^2 \gt (a - b)^2,</mrow>
+                        <mrow>W \amp = 0 \amp \amp (a + b)^2 \gt c^2.</mrow>
+                    </md>
+                    (Sonine, <pubtitle>Math. Ann.</pubtitle> xvi.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 39 -->
+        <exercise xml:id="ch17-example-39">
+            <statement>
+                <p>
+                    Shew that if <m>n \gt -1</m>, <m>m \gt -\frac{1}{2}</m> and
+                    <md>
+                        <mrow>W = \int_0^{\infty} J_n(ax) J_n(bx) J_m(cx) x^{1-m} \, dx,</mrow>
+                    </md>
+                    <m>a</m>, <m>b</m>, <m>c</m> being positive, then
+                    <md>
+                        <mrow>W \amp = 0 \qquad (a - b)^2 \gt c^2,</mrow>
+                        <mrow>W \amp = (2\pi)^{-\frac{1}{2}} a^{m-1} b^{m-1} c^{-m} (1 - \mu^2)^{\frac{1}{4}(2m-1)} P_{n-\frac{1}{2}}^{\frac{1}{2}-m}(\mu) \qquad (a + b)^2 \gt c^2 \gt (a - b)^2,</mrow>
+                        <mrow>W \amp = (\tfrac{1}{2}\pi)^{-\frac{1}{2}} a^{m-1} b^{m-1} c^{-m} \frac{\sin(m - n)\pi}{\pi} e^{(m - \frac{1}{2})\pi i} (\mu_1^2 - 1)^{\frac{1}{4}(2m-1)} Q_{n-\frac{1}{2}}^{\frac{1}{2}-m}(\mu_1)</mrow>
+                        <mrow>\amp \hspace{20em} c^2 \gt (a + b)^2,</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>\mu = (a^2 + b^2 - c^2)/2ab, \quad \mu_1 = -\mu.</mrow>
+                    </md>
+                    (Macdonald, <pubtitle>Proc. London Math. Soc.</pubtitle> (2) vii.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 377 (PDF 389) -->
+        <!-- Relation signs on PDF 389 zoomed (p389c, p389d, p389e): plain < and >. -->
+        <!-- Original: Example 40 -->
+        <exercise xml:id="ch17-example-40">
+            <statement>
+                <p>
+                    Shew that, if <m>R(m + \frac{1}{2}) \gt 0</m>,
+                    <md>
+                        <mrow>I_m(z) = \frac{z^m}{2^m \Gamma(m + \frac{1}{2}) \Gamma(\frac{1}{2})} \int_0^{\pi} \cosh(z\cos\phi) \sin^{2m}\phi \, d\phi,</mrow>
+                    </md>
+                    and, if <m>|\arg z| \lt \frac{1}{2}\pi</m>,
+                    <md>
+                        <mrow>K_m(z) = \frac{z^m \Gamma(\frac{1}{2}) \cos m\pi}{2^m \Gamma(m + \frac{1}{2})} \int_0^{\infty} e^{-z\cosh\phi} \sinh^{2m}\phi \, d\phi.</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    Prove also that
+                    <md>
+                        <mrow>K_m(z) = \pi^{-\frac{1}{2}} 2^m z^{-m} \Gamma(m + \tfrac{1}{2}) \cos m\pi \int_0^{\infty} (u^2 + z^2)^{-m-\frac{1}{2}} \cos u \, du.</mrow>
+                    </md>
+                    (Math. Trip. 1898. Cf. Basset, <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> vi.)
+                </p>
+
+                <p>
+                    [The first integral may be obtained by expanding in powers of <m>z</m> and integrating term-by-term.
+                    To obtain the second, consider
+                    <md>
+                        <mrow>z^m \int_{\infty}^{(1+, -1+)} e^{-zt} (t^2 - 1)^{m - \frac{1}{2}} \, dt,</mrow>
+                    </md>
+                    where initially <m>\arg(t - 1) = \arg(t + 1) = 0</m>. Take <m>|t| \gt 1</m> on the contour, expand <m>(t^2 - 1)^{m - \frac{1}{2}}</m> in
+                    descending powers of <m>t</m>, and integrate term by term. The result is
+                    <md>
+                        <mrow>2ie^{2m\pi i} \sin(2m\pi) \Gamma(2m) 2^{-m} \Gamma(1 - m) I_{-m}(z).</mrow>
+                    </md>
+                    Also, deforming the contour by flattening it, the integral becomes
+                    <md>
+                        <mrow>2ie^{2m\pi i} z^m \sin 2m\pi \int_1^{\infty} e^{-zt} (t^2 - 1)^{m - \frac{1}{2}} \, dt + 2ie^{2m\pi i} z^m \cos m\pi \int_{-1}^{1} e^{-zt} (1 - t^2)^{m - \frac{1}{2}} \, dt;</mrow>
+                    </md>
+                    and consequently
+                    <md>
+                        <mrow>I_{-m}(z) - I_m(z) = \frac{2^{1-m} \sin(m\pi) z^m}{\Gamma(\frac{1}{2}) \Gamma(m + \frac{1}{2})} \int_1^{\infty} e^{-zt} (t^2 - 1)^{m - \frac{1}{2}} \, dt.]</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 41 -->
+        <exercise xml:id="ch17-example-41">
+            <statement>
+                <p>
+                    Shew that <m>O_n(z)</m> satisfies the differential equation
+                    <md>
+                        <mrow>\frac{d^2 O_n(z)}{dz^2} + \frac{3}{z} \frac{dO_n(z)}{dz} + \left\{1 - \frac{n^2 - 1}{z^2}\right\} O_n(z) = g_n,</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>g_n = z^{-1} \ (n \text{ even}), \quad g_n = nz^{-2} \ (n \text{ odd}).</mrow>
+                    </md>
+                    (K. Neumann.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- a / alpha on PDF 389: "1/2 a_0 J_0(z) + a_1 J_1(z)" and "a_n = ..." zoomed (p389a, p389b): closed bowls with a stem, Latin a, beside Greek beta. Kept as printed. -->
+        <!-- Original: Example 42 -->
+        <exercise xml:id="ch17-example-42">
+            <statement>
+                <p>
+                    If <m>f(z)</m> be analytic throughout the ring-shaped region bounded by the circles <m>c</m>, <m>C</m>
+                    whose centres are at the origin, establish the expansion
+                    <md>
+                        <mrow>f(z) = \amp \tfrac{1}{2} a_0 J_0(z) + a_1 J_1(z) + a_2 J_2(z) + \ldots</mrow>
+                        <mrow>\amp + \tfrac{1}{2} \beta_0 O_0(z) + \beta_1 O_1(z) + \beta_2 O_2(z) + \ldots,</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>a_n = \frac{1}{\pi i} \int_C f(t) O_n(t) \, dt, \quad \beta_n = \frac{1}{\pi i} \int_c f(t) J_n(t) \, dt.</mrow>
+                    </md>
+                    (K. Neumann.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 43 -->
+        <exercise xml:id="ch17-example-43">
+            <statement>
+                <p>
+                    Shew that, if <m>x</m> and <m>y</m> are positive,
+                    <md>
+                        <mrow>\int_0^{\infty} \frac{e^{-\beta x}}{\beta} J_0(ky) \, k \, dk = \frac{e^{-ir}}{r},</mrow>
+                    </md>
+                    where <m>r = +\sqrt{(x^2 + y^2)}</m> and <m>\beta = +\sqrt{(k^2 - 1)}</m> or <m>i\sqrt{(1 - k^2)}</m> according as <m>k \gt 1</m> or <m>k \lt 1</m>.
+                    (Math. Trip. 1905.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 44 -->
+        <exercise xml:id="ch17-example-44">
+            <statement>
+                <p>
+                    Shew that, with suitable restrictions on the form of the function <m>f(x)</m>,
+                    <md>
+                        <mrow>f(x) = \int_0^{\infty} J_0(tx) \, t \left\{\int_0^{\infty} f(x') J_0(tx') x' \, dx'\right\} dt.</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    [A proof with an historical account of this important theorem is given by Nielsen,
+                    <pubtitle>Cylinderfunktionen</pubtitle>, pp. 360<ndash/>363.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 378 (PDF 390) -->
+        <!-- Original: Example 45 -->
+        <exercise xml:id="ch17-example-45">
+            <statement>
+                <p>
+                    If <m>C</m> be any closed contour, and <m>m</m> and <m>n</m> are integers, shew that
+                    <md>
+                        <mrow>\int_C J_m(z) J_n(z) \, dz = \int_C O_m(z) O_n(z) \, dz = \int_C J_m(z) O_n(z) \, dz = 0,</mrow>
+                    </md>
+                    unless <m>C</m> contains the origin and <m>m = n</m>; in which case the first two integrals are still zero,
+                    but the third is equal to <m>\pi i</m> (or <m>2\pi i</m> if <m>m = 0</m>) if <m>C</m> encircles the origin once counter-clockwise.
+                    (K. Neumann.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- a / alpha on PDF 390: "= a_{p, q}" zoomed (p390a): a closed bowl with a stem, Latin a. -->
+        <!-- Original: Example 46 -->
+        <exercise xml:id="ch17-example-46">
+            <statement>
+                <p>
+                    Shew that, if
+                    <md>
+                        <mrow>\frac{(-)^p}{p\,!\, q\,!} = a_{p, q},</mrow>
+                    </md>
+                    and if <m>n</m> be a positive integer, then
+                    <md>
+                        <mrow>z^{-2n} = 2 \sum_{m=1}^{n} a_{n-m, n+m-1} O_{2m-1}(z),</mrow>
+                    </md>
+                    while
+                    <md>
+                        <mrow>z^{1-2n} = a_{n-1, n-1} O_0(z) + 2 \sum_{m=1}^{n-1} a_{n-m-1, n+m-1} O_{2m}(z).</mrow>
+                    </md>
+                    (K. Neumann.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 47 -->
+        <exercise xml:id="ch17-example-47">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>\Omega_n(y) = \sum_{m=0}^{n} \frac{2^{2m} (m\,!)^2}{2m\,!} \, \frac{n^2 \{n^2 - 1^2\} \{n^2 - 2^2\} \ldots \{n^2 - (m - 1)^2\}}{y^{2m+2}},</mrow>
+                    </md>
+                    shew that
+                    <md>
+                        <mrow>(y^2 - x^2)^{-1} = \Omega_0(y) \{J_0(x)\}^2 + 2 \sum_{n=1}^{\infty} \Omega_n(y) \{J_n(x)\}^2</mrow>
+                    </md>
+                    when the series on the right converges. (K. Neumann, <pubtitle>Math. Ann.</pubtitle> iii.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Relation signs in Example 48 zoomed (p390b): plain >. -->
+        <!-- Original: Example 48 -->
+        <exercise xml:id="ch17-example-48">
+            <statement>
+                <p>
+                    Shew that, if <m>c \gt 0</m>, <m>R(n) \gt -1</m> and <m>R(a \pm b)^2 \gt 0</m>, then
+                    <md>
+                        <mrow>J_n(a) J_n(b) = \frac{1}{2\pi i} \int_{c - \infty i}^{c + \infty i} t^{-1} \exp\{(t^2 - a^2 - b^2)/(2t)\} \,.\, I_n(ab/t) \, dt.</mrow>
+                    </md>
+                    (Macdonald, <pubtitle>Proc. London Math. Soc.</pubtitle> xxxii.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 49 -->
+        <exercise xml:id="ch17-example-49">
+            <statement>
+                <p>
+                    Deduce from example <xref ref="ch17-example-48" text="custom">48</xref>, or otherwise prove, that
+                    <md>
+                        <mrow>\amp (a^2 + b^2 - 2ab\cos\theta)^{-\frac{1}{2}n} J_n\{(a^2 + b^2 - 2ab\cos\theta)^{\frac{1}{2}}\}</mrow>
+                        <mrow>\amp \qquad = 2^n \Gamma(n) \sum_{m=0}^{\infty} (m + n) a^{-n} b^{-n} J_{m+n}(a) J_{m+n}(b) C_m^n(\cos\theta).</mrow>
+                    </md>
+                    (Gegenbauer, <pubtitle>Wien. Sitzungsberichte</pubtitle>, lxix, lxxiv.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- a / alpha on PDF 390, Example 50: "Gamma(a)", "F(a, beta; gamma; z)" and the subscript "a - beta" zoomed at 900 dpi (p390c, p390f, p390g): Gamma(a) shows a closed bowl with an upright stem, Latin a; the others are taken to be the same letter. Kept as Latin a beside Greek beta and gamma (listed in the notes for the reviewer). -->
+        <!-- Original: Example 50 -->
+        <exercise xml:id="ch17-example-50">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>y = \int_C J_m(t) J_n(tz^{\frac{1}{2}}) t^{k-1} \, dt</mrow>
+                    </md>
+                    satisfies the equation
+                    <md>
+                        <mrow>\frac{d^2 y}{dz^2} + \left(\frac{1}{z} + \frac{k}{z - 1}\right) \frac{dy}{dz} + \left(k^2 - m^2 + \frac{n^2}{z}\right) \frac{y}{4z(z - 1)} = 0</mrow>
+                    </md>
+                    if
+                    <md>
+                        <mrow>kt^k J_m(t) J_n(tz^{\frac{1}{2}}) - t^{k+1} J_m'(t) J_n(tz^{\frac{1}{2}}) + z^{\frac{1}{2}} t^{k+1} J_m(t) J_n'(tz^{\frac{1}{2}})</mrow>
+                    </md>
+                    resumes its initial value after describing the contour.
+                </p>
+
+                <p>
+                    Deduce that
+                    <md>
+                        <mrow>\int_0^{\infty} J_{a-\beta}(t) J_{\gamma-1}(tz^{\frac{1}{2}}) t^{a+\beta-\gamma} \, dt = \frac{\Gamma(a) z^{\frac{1}{2}(\gamma-1)}}{2^{\gamma-a-\beta} \Gamma(1 - \beta) \Gamma(\gamma)} F(a, \beta;\ \gamma;\ z).</mrow>
+                    </md>
+                    (Math. Trip. 1903.)
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
