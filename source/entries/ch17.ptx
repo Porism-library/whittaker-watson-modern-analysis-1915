@@ -60,9 +60,9 @@
                 <mrow>\amp = \frac{z^n}{2^n n\,!} \left\{1 - \frac{z^2}{2^2 \,.\, 1\,(n + 1)} + \frac{z^4}{2^4 \,.\, 1 \,.\, 2\,(n + 1)(n + 2)} - \ldots\right\};</mrow>
             </md>
             whereas, when <m>n</m> is a negative integer equal to <m>-m</m>,
-            <!-- UNREADABLE: PDF page 362, the last character of the exponent 2r - ? in the first sum is struck through in pencil and overwritten by a reader's "m" (zooms p362b, p362e, p362f); the printed glyph cannot be read. "m" is supplied, as n = -m forces it (n + 2r = 2r - m). -->
+            <!-- As printed, the exponent of (1/2 z) in the first sum is 2r - s: the full-size photograph shows an s under the stroke with which a reader struck it out, writing m above. It is a misprint for 2r - m, as n = -m gives. The print is kept. -->
             <md>
-                <mrow>J_n(z) = \sum_{r=m}^{\infty} \frac{(-)^r \left(\frac{1}{2} z\right)^{2r - m}}{r\,!\,(r - m)\,!} = \sum_{s=0}^{\infty} \frac{(-)^{m+s} \left(\frac{1}{2} z\right)^{m+2s}}{(m + s)\,!\,s\,!},</mrow>
+                <mrow>J_n(z) = \sum_{r=m}^{\infty} \frac{(-)^r \left(\frac{1}{2} z\right)^{2r - s}}{r\,!\,(r - m)\,!} = \sum_{s=0}^{\infty} \frac{(-)^{m+s} \left(\frac{1}{2} z\right)^{m+2s}}{(m + s)\,!\,s\,!},</mrow>
             </md>
             and so <m>J_n(z) = (-)^m J_m(z)</m>.
         </p>
@@ -218,7 +218,7 @@
                 <md>
                     <mrow>e^{\frac{1}{2} z \left(t - \frac{1}{t}\right)} = \sum_{n=-\infty}^{\infty} t^n J_n(z)</mrow>
                 </md>
-                with regard to <m>z</m> and with regard to <m>t</m>, shew that the Bessel coefficients satisfy Bessel's
+                with regard to <m>n</m><!-- As printed: n (clear on the full-size photograph of PDF 363), a misprint for z. --> and with regard to <m>t</m>, shew that the Bessel coefficients satisfy Bessel's
                 equation. (St John's, 1899.)
             </p>
         </example>
@@ -2073,15 +2073,15 @@
             </statement>
         </exercise>
 
-        <!-- a / alpha on PDF 385: "a \neq beta", "(a^2 - beta^2)", "J_n(ax)" and "If a could be complex" zoomed at 600-800 dpi (p385a, p385b, p385c, p385d): a closed bowl with an upright stem and foot, Latin a, although it is paired with a Greek beta. Kept as printed. -->
+        <!-- a / alpha on PDF 385: in Examples 18 and 19 the squat, heavier letter of the small type is alpha (conventions.md, a / alpha). -->
         <!-- Original: Example 18 -->
         <exercise xml:id="ch17-example-18">
             <statement>
                 <p>
-                    Shew that, if <m>a \neq \beta</m> and <m>n \gt -1</m>,
+                    Shew that, if <m>\alpha \neq \beta</m> and <m>n \gt -1</m>,
                     <md>
-                        <mrow>(a^2 - \beta^2) \int_0^x xJ_n(ax) J_n(\beta x) \, dx \amp = x\left\{J_n(ax) \frac{d}{dx} J_n(\beta x) - J_n(\beta x) \frac{d}{dx} J_n(ax)\right\},</mrow>
-                        <mrow>2a^2 \int_0^x x\{J_n(ax)\}^2 \, dx \amp = (a^2 x^2 - n^2) \{J_n(ax)\}^2 + \left\{x \frac{d}{dx} J_n(ax)\right\}^2.</mrow>
+                        <mrow>(\alpha^2 - \beta^2) \int_0^x xJ_n(\alpha x) J_n(\beta x) \, dx \amp = x\left\{J_n(\alpha x) \frac{d}{dx} J_n(\beta x) - J_n(\beta x) \frac{d}{dx} J_n(\alpha x)\right\},</mrow>
+                        <mrow>2\alpha^2 \int_0^x x\{J_n(\alpha x)\}^2 \, dx \amp = (\alpha^2 x^2 - n^2) \{J_n(\alpha x)\}^2 + \left\{x \frac{d}{dx} J_n(\alpha x)\right\}^2.</mrow>
                     </md>
                 </p>
             </statement>
@@ -2091,16 +2091,16 @@
         <exercise xml:id="ch17-example-19">
             <statement>
                 <p>
-                    Prove that, if <m>n \gt -1</m>, and <m>J_n(a) = J_n(\beta) = 0</m> while <m>a \neq \beta</m>,
+                    Prove that, if <m>n \gt -1</m>, and <m>J_n(\alpha) = J_n(\beta) = 0</m> while <m>\alpha \neq \beta</m>,
                     <md>
-                        <mrow>\int_0^1 xJ_n(ax) J_n(\beta x) \, dx = 0, \quad \text{and} \quad \int_0^1 x\{J_n(ax)\}^2 \, dx = \tfrac{1}{2} \{J_{n+1}(a)\}^2.</mrow>
+                        <mrow>\int_0^1 xJ_n(\alpha x) J_n(\beta x) \, dx = 0, \quad \text{and} \quad \int_0^1 x\{J_n(\alpha x)\}^2 \, dx = \tfrac{1}{2} \{J_{n+1}(\alpha)\}^2.</mrow>
                     </md>
                     Hence prove that, when <m>n \gt -1</m>, the roots of <m>J_n(x) = 0</m>, other than zero, are all real and
                     unequal.
                 </p>
 
                 <p>
-                    [If <m>a</m> could be complex, take <m>\beta</m> to be the conjugate complex.]
+                    [If <m>\alpha</m> could be complex, take <m>\beta</m> to be the conjugate complex.]
                     (Lommel, <pubtitle>Studien über die Bessel'schen Funktionen</pubtitle>, p. 69.)
                 </p>
             </statement>
@@ -2532,7 +2532,7 @@
             </statement>
         </exercise>
 
-        <!-- a / alpha on PDF 389: "1/2 a_0 J_0(z) + a_1 J_1(z)" and "a_n = ..." zoomed (p389a, p389b): closed bowls with a stem, Latin a, beside Greek beta. Kept as printed. -->
+        <!-- a / alpha on PDF 389: in Example 42 the squat, heavier letter of the small type is alpha (conventions.md, a / alpha). -->
         <!-- Original: Example 42 -->
         <exercise xml:id="ch17-example-42">
             <statement>
@@ -2540,12 +2540,12 @@
                     If <m>f(z)</m> be analytic throughout the ring-shaped region bounded by the circles <m>c</m>, <m>C</m>
                     whose centres are at the origin, establish the expansion
                     <md>
-                        <mrow>f(z) = \amp \tfrac{1}{2} a_0 J_0(z) + a_1 J_1(z) + a_2 J_2(z) + \ldots</mrow>
+                        <mrow>f(z) = \amp \tfrac{1}{2} \alpha_0 J_0(z) + \alpha_1 J_1(z) + \alpha_2 J_2(z) + \ldots</mrow>
                         <mrow>\amp + \tfrac{1}{2} \beta_0 O_0(z) + \beta_1 O_1(z) + \beta_2 O_2(z) + \ldots,</mrow>
                     </md>
                     where
                     <md>
-                        <mrow>a_n = \frac{1}{\pi i} \int_C f(t) O_n(t) \, dt, \quad \beta_n = \frac{1}{\pi i} \int_c f(t) J_n(t) \, dt.</mrow>
+                        <mrow>\alpha_n = \frac{1}{\pi i} \int_C f(t) O_n(t) \, dt, \quad \beta_n = \frac{1}{\pi i} \int_c f(t) J_n(t) \, dt.</mrow>
                     </md>
                     (K. Neumann.)
                 </p>
@@ -2666,7 +2666,7 @@
             </statement>
         </exercise>
 
-        <!-- a / alpha on PDF 390, Example 50: "Gamma(a)", "F(a, beta; gamma; z)" and the subscript "a - beta" zoomed at 900 dpi (p390c, p390f, p390g): Gamma(a) shows a closed bowl with an upright stem, Latin a; the others are taken to be the same letter. Kept as Latin a beside Greek beta and gamma (listed in the notes for the reviewer). -->
+        <!-- a / alpha on PDF 390: in Example 50 the squat, heavier letter of the small type is alpha (conventions.md, a / alpha). -->
         <!-- Original: Example 50 -->
         <exercise xml:id="ch17-example-50">
             <statement>
@@ -2689,7 +2689,7 @@
                 <p>
                     Deduce that
                     <md>
-                        <mrow>\int_0^{\infty} J_{a-\beta}(t) J_{\gamma-1}(tz^{\frac{1}{2}}) t^{a+\beta-\gamma} \, dt = \frac{\Gamma(a) z^{\frac{1}{2}(\gamma-1)}}{2^{\gamma-a-\beta} \Gamma(1 - \beta) \Gamma(\gamma)} F(a, \beta;\ \gamma;\ z).</mrow>
+                        <mrow>\int_0^{\infty} J_{\alpha-\beta}(t) J_{\gamma-1}(tz^{\frac{1}{2}}) t^{\alpha+\beta-\gamma} \, dt = \frac{\Gamma(\alpha) z^{\frac{1}{2}(\gamma-1)}}{2^{\gamma-\alpha-\beta} \Gamma(1 - \beta) \Gamma(\gamma)} F(\alpha, \beta;\ \gamma;\ z).</mrow>
                     </md>
                     (Math. Trip. 1903.)
                 </p>

@@ -1993,7 +1993,7 @@
                 <p>
                     Shew that
                     <md>
-                        <mrow>\prod_{n=0}^{\infty} \left\{\frac{(n - a)(n + \beta + \gamma)}{(n + \beta)(n + \gamma)} \left(1 + \frac{a}{n+1}\right)\right\} = -\frac{1}{\pi} \sin(a\pi) B(\beta, \gamma).</mrow>
+                        <mrow>\prod_{n=0}^{\infty} \left\{\frac{(n - \alpha)(n + \beta + \gamma)}{(n + \beta)(n + \gamma)} \left(1 + \frac{\alpha}{n+1}\right)\right\} = -\frac{1}{\pi} \sin(\alpha\pi) B(\beta, \gamma).</mrow>
                     </md>
                     (Trinity, 1905.)
                 </p>
@@ -2077,11 +2077,11 @@
         <exercise xml:id="ch12-example-11">
             <statement>
                 <p>
-                    <!-- The letter a of this example is read as Latin a (closed bowl with a stem), in the heavier type of these lines. -->
-                    Shew that if <m>\lambda \gt 0</m>, <m>x \gt 0</m>, <m>-\frac{1}{2}\pi \lt a \lt \frac{1}{2}\pi</m>, then
+                    <!-- a / alpha: the squat, heavier letter of the small type is alpha (conventions.md, a / alpha). -->
+                    Shew that if <m>\lambda \gt 0</m>, <m>x \gt 0</m>, <m>-\frac{1}{2}\pi \lt \alpha \lt \frac{1}{2}\pi</m>, then
                     <md>
-                        <mrow>\int_0^{\infty} t^{x-1} e^{-\lambda t \cos a} \cos(\lambda t \sin a)\, dt = \lambda^{-x} \Gamma(x) \cos ax,</mrow>
-                        <mrow>\int_0^{\infty} t^{x-1} e^{-\lambda t \cos a} \sin(\lambda t \sin a)\, dt = \lambda^{-x} \Gamma(x) \sin ax.</mrow>
+                        <mrow>\int_0^{\infty} t^{x-1} e^{-\lambda t \cos \alpha} \cos(\lambda t \sin \alpha)\, dt = \lambda^{-x} \Gamma(x) \cos \alpha x,</mrow>
+                        <mrow>\int_0^{\infty} t^{x-1} e^{-\lambda t \cos \alpha} \sin(\lambda t \sin \alpha)\, dt = \lambda^{-x} \Gamma(x) \sin \alpha x.</mrow>
                     </md>
                     (Euler.)
                 </p>
@@ -2158,9 +2158,9 @@
                 <p>
                     Prove that
                     <md>
-                        <!-- First line: the letter is set in a heavier type and is read as Latin a (as in examples 11, 29 and 30), not α; the minus sign before za is faint on the page. -->
-                        <mrow>\frac{d \log \Gamma(z)}{dz} \amp = \int_0^{\infty} \frac{e^{-a} - e^{-za}}{1 - e^{-a}}\, da - \gamma</mrow>
-                        <mrow>\amp = \int_0^{\infty} \{(1+a)^{-1} - (1+a)^{-z}\} \frac{da}{a} - \gamma</mrow>
+                        <!-- a / alpha: the squat, heavier letter of the small type is alpha (conventions.md, a / alpha); the minus sign before zα is faint on the page. -->
+                        <mrow>\frac{d \log \Gamma(z)}{dz} \amp = \int_0^{\infty} \frac{e^{-\alpha} - e^{-z\alpha}}{1 - e^{-\alpha}}\, d\alpha - \gamma</mrow>
+                        <mrow>\amp = \int_0^{\infty} \{(1+\alpha)^{-1} - (1+\alpha)^{-z}\} \frac{d\alpha}{\alpha} - \gamma</mrow>
                         <mrow>\amp = \int_0^1 \frac{x^{z-1} - 1}{x - 1}\, dx - \gamma.</mrow>
                     </md>
                     (Legendre.)
@@ -2338,10 +2338,10 @@
                     <md>
                         <mrow>\int_{-1}^{1} \frac{(1+x)^{2m-1} (1-x)^{2n-1}}{(1+x^2)^{m+n}}\, dx = 2^{m+n-2} \frac{\Gamma(m) \Gamma(n)}{\Gamma(m+n)};</mrow>
                     </md>
-                    <!-- The letter a here is set in a heavier type; read as Latin a. -->
-                    and deduce that, when <m>a</m> is real and not an integer multiple of <m>\frac{1}{2}\pi</m>,
+                    <!-- a / alpha: the squat, heavier letter of the small type is alpha (conventions.md, a / alpha). -->
+                    and deduce that, when <m>\alpha</m> is real and not an integer multiple of <m>\frac{1}{2}\pi</m>,
                     <md>
-                        <mrow>\int_{-\frac{1}{4}\pi}^{\frac{1}{4}\pi} \left(\frac{\cos \theta + \sin \theta}{\cos \theta - \sin \theta}\right)^{\cos 2a} d\theta = \frac{\pi}{2 \sin(\pi \cos^2 a)}.</mrow>
+                        <mrow>\int_{-\frac{1}{4}\pi}^{\frac{1}{4}\pi} \left(\frac{\cos \theta + \sin \theta}{\cos \theta - \sin \theta}\right)^{\cos 2\alpha} d\theta = \frac{\pi}{2 \sin(\pi \cos^2 \alpha)}.</mrow>
                     </md>
                     (St John's, 1904.)
                 </p>
@@ -2352,14 +2352,14 @@
         <exercise xml:id="ch12-example-30">
             <statement>
                 <p>
-                    <!-- The letter a here (beside β) is read as Latin a: in ψ(½ + ½a) it has a clear stem; in the condition and the exponents it is set in a heavier type. -->
-                    Shew that, if <m>a \gt 0</m>, <m>\beta \gt 0</m>,
+                    <!-- a / alpha: the squat, heavier letter of the small type is alpha (conventions.md, a / alpha). -->
+                    Shew that, if <m>\alpha \gt 0</m>, <m>\beta \gt 0</m>,
                     <md>
-                        <mrow>\int_0^1 \frac{t^{a-1}}{1+t}\, dt = \tfrac{1}{2} \psi(\tfrac{1}{2} + \tfrac{1}{2}a) - \tfrac{1}{2} \psi(\tfrac{1}{2}a),</mrow>
+                        <mrow>\int_0^1 \frac{t^{\alpha-1}}{1+t}\, dt = \tfrac{1}{2} \psi(\tfrac{1}{2} + \tfrac{1}{2}\alpha) - \tfrac{1}{2} \psi(\tfrac{1}{2}\alpha),</mrow>
                     </md>
                     and
                     <md>
-                        <mrow>\int_0^1 \frac{t^{a-1} - t^{\beta-1}}{(1+t) \log t}\, dt = \log \frac{\Gamma(\frac{1}{2} + \frac{1}{2}a) \Gamma(\frac{1}{2}\beta)}{\Gamma(\frac{1}{2}a) \Gamma(\frac{1}{2} + \frac{1}{2}\beta)}.</mrow>
+                        <mrow>\int_0^1 \frac{t^{\alpha-1} - t^{\beta-1}}{(1+t) \log t}\, dt = \log \frac{\Gamma(\frac{1}{2} + \frac{1}{2}\alpha) \Gamma(\frac{1}{2}\beta)}{\Gamma(\frac{1}{2}\alpha) \Gamma(\frac{1}{2} + \frac{1}{2}\beta)}.</mrow>
                     </md>
                     (Kummer.)
                 </p>
@@ -2516,7 +2516,7 @@
                 <p>
                     Obtain the expansion
                     <md>
-                        <mrow>\cos^s x = \frac{a}{2^{s-1}} \Gamma(s+1) \left[\frac{\cos ax}{\Gamma(\frac{1}{2}s + \frac{1}{2}a + 1) \Gamma(\frac{1}{2}s - \frac{1}{2}a + 1)} + \frac{\cos 3ax}{\Gamma(\frac{1}{2}s + \frac{3}{2}a + 1) \Gamma(\frac{1}{2}s - \frac{3}{2}a + 1)} + \ldots\right],</mrow>
+                        <mrow>\cos^s x = \frac{\alpha}{2^{s-1}} \Gamma(s+1) \left[\frac{\cos \alpha x}{\Gamma(\frac{1}{2}s + \frac{1}{2}\alpha + 1) \Gamma(\frac{1}{2}s - \frac{1}{2}\alpha + 1)} + \frac{\cos 3\alpha x}{\Gamma(\frac{1}{2}s + \frac{3}{2}\alpha + 1) \Gamma(\frac{1}{2}s - \frac{3}{2}\alpha + 1)} + \ldots\right],</mrow>
                     </md>
                     and find the values of <m>x</m> for which it is applicable.
                     (Cauchy.)
