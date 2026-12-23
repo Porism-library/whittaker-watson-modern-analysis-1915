@@ -114,7 +114,7 @@
         </p>
 
         <!-- page 333 (PDF 345) -->
-        <!-- a / alpha on PDF 345: Kummer's relation "F(2a, 2beta; a + beta + 1/2; x)" zoomed at 900 dpi (p345d): closed bowls with an upright stem and foot, Latin a, beside a Greek beta. Relation signs (p345b, p345c): the slanted \leqslant. -->
+        <!-- a / alpha on PDF 345, Kummer's relation: the squat, heavier letter of the small type is alpha (conventions.md, a / alpha). Relation signs (p345b, p345c): the slanted \leqslant. -->
         <p>
             To prove it we observe that the coefficient of <m>z^{n + m + \frac{1}{2}}</m> in the product
             <md>
@@ -128,7 +128,7 @@
             </md>
             by Kummer's relation<!-- Original: footnote * --><fn>See Chapter <xref ref="ch14" text="custom">xiv</xref>, examples <xref ref="ch14-example-12" text="custom">12</xref> and <xref ref="ch14-example-13" text="custom">13</xref>, p. 292.</fn>
             <md>
-                <mrow>F(2a,\, 2\beta;\ a + \beta + \tfrac{1}{2};\ x) = F\{a,\, \beta;\ a + \beta + \tfrac{1}{2};\ 4x(1 - x)\},</mrow>
+                <mrow>F(2\alpha,\, 2\beta;\ \alpha + \beta + \tfrac{1}{2};\ x) = F\{\alpha,\, \beta;\ \alpha + \beta + \tfrac{1}{2};\ 4x(1 - x)\},</mrow>
             </md>
             valid when <m>0 \leqslant x \leqslant \frac{1}{2}</m>; and so the coefficient of <m>z^{n + m + \frac{1}{2}}</m> (by § <xref ref="ch14-section-value-at-unity" text="custom">14·11</xref>) is
             <md>

@@ -663,32 +663,32 @@
     <section xml:id="appendix-section-solution-exp-equation">
         <title>The solution of the equation <m>\exp \gamma = 1</m></title>
 
-        <!-- The letter in γ = a + iβ is printed as the Latin italic a (zoomed at 1000 dpi: the same closed bowl and hooked stem as the a of "Log a" on PDF 545), not α. -->
+        <!-- a / alpha in this section: the squat, heavier letter of the small type is alpha (conventions.md, a / alpha). -->
         <p>
-            Let <m>\gamma = a + i\beta</m>, where <m>a</m> and <m>\beta</m> are real; then the problem of solving the equation
+            Let <m>\gamma = \alpha + i\beta</m>, where <m>\alpha</m> and <m>\beta</m> are real; then the problem of solving the equation
             <m>\exp \gamma = 1</m> is identical with that of solving the equation
             <md>
-                <mrow>\exp a \,.\, \exp i\beta = 1.</mrow>
+                <mrow>\exp \alpha \,.\, \exp i\beta = 1.</mrow>
             </md>
         </p>
 
         <p>
             Comparing the real and imaginary parts of each side of this equation we have
             <md>
-                <mrow>\exp a \,.\, \cos \beta = 1, \quad \exp a \,.\, \sin \beta = 0.</mrow>
+                <mrow>\exp \alpha \,.\, \cos \beta = 1, \quad \exp \alpha \,.\, \sin \beta = 0.</mrow>
             </md>
         </p>
 
         <p>
             Squaring and adding these equations, and using the identity <m>\cos^2 \beta + \sin^2 \beta \equiv 1</m>, we get
             <md>
-                <mrow>\exp 2a = 1.</mrow>
+                <mrow>\exp 2\alpha = 1.</mrow>
             </md>
         </p>
 
         <p>
-            Now if <m>a</m> were positive, <m>\exp 2a</m> would be greater than <m>1</m>, and if <m>a</m> were negative, <m>\exp 2a</m>
-            would be less than <m>1</m>; <em>and so the only possible value for <m>a</m> is zero.</em>
+            Now if <m>\alpha</m> were positive, <m>\exp 2\alpha</m> would be greater than <m>1</m>, and if <m>\alpha</m> were negative, <m>\exp 2\alpha</m>
+            would be less than <m>1</m>; <em>and so the only possible value for <m>\alpha</m> is zero.</em>
         </p>
 
         <p>

@@ -2124,7 +2124,7 @@
             Now <m>P_n(z)</m> is a polynomial of degree <m>n</m> in <m>\cos\omega</m>, and can consequently be expressed in
             the form <m>\frac{1}{2} A_0 + \displaystyle\sum_{m=1}^{n} A_m \cos m\omega</m>, where the coefficients <m>A_0</m>, <m>A_1 \ldots A_n</m> are independent of <m>\omega</m>;
             to determine them, we use Fourier's rule (§ 9·12<!-- XREF: ch9, § 9·12 -->), and we get
-            <!-- In the last line the inner lower limit is printed as pi with no minus sign (zoom p333c), and the exponent of the denominator is a worn sign read as + (zoom p333b: a dash with a faint upright stroke). -->
+            <!-- In the last line the inner lower limit is printed as pi with no minus sign (zoom p333c), and the exponent of the denominator is n + 1: the upright stroke of the + is thin but clear on the full-size photograph. -->
             <md>
                 <mrow>A_m \amp = \frac{1}{\pi} \int_{-\pi}^{\pi} P_n(z) \cos m\omega \, d\omega</mrow>
                 <mrow>\amp = \frac{1}{2\pi^2} \int_{-\pi}^{\pi} \left[\int_{-\pi}^{\pi} \frac{\{x + (x^2 - 1)^{\frac{1}{2}} \cos(\omega - \phi)\}^n \cos m\omega}{\{x' + (x'^2 - 1)^{\frac{1}{2}} \cos\phi\}^{n+1}} \, d\phi\right] d\omega</mrow>
@@ -2191,9 +2191,9 @@
             </md>
         </p>
 
-        <!-- a / alpha on PDF 334, zoomed at 400 dpi (p334a, p334b): "cosh a, cosh a'", "a + i\beta", "cosh(a \pm a')" print a letter with a stem, read as Latin a; beta is the Greek letter. -->
+        <!-- a / alpha on PDF 334: the squat, heavier letter of the small type is alpha (conventions.md, a / alpha). -->
         <p>
-            Let <m>\cosh a</m>, <m>\cosh a'</m> be the semi-major axes of the ellipses with foci <m>\pm 1</m> passing through
+            Let <m>\cosh \alpha</m>, <m>\cosh \alpha'</m> be the semi-major axes of the ellipses with foci <m>\pm 1</m> passing through
             <m>x</m>, <m>x'</m> respectively. Let <m>\beta</m>, <m>\beta'</m> be the eccentric angles of <m>x</m>, <m>x'</m> on these ellipses so that
             <md>
                 <mrow>-\tfrac{1}{2}\pi \lt \beta \lt \tfrac{1}{2}\pi, \quad -\tfrac{1}{2}\pi \lt \beta' \lt \tfrac{1}{2}\pi.</mrow>
@@ -2201,13 +2201,13 @@
         </p>
 
         <p>
-            Let <m>a + i\beta = \xi</m>, <m>a' + i\beta' = \xi'</m>, so that <m>x = \cosh\xi</m>, <m>x' = \cosh\xi'</m>.
+            Let <m>\alpha + i\beta = \xi</m>, <m>\alpha' + i\beta' = \xi'</m>, so that <m>x = \cosh\xi</m>, <m>x' = \cosh\xi'</m>.
         </p>
 
         <p>
             Now as <m>\omega</m> passes through all real values, <m>R(z)</m> oscillates between
             <md>
-                <mrow>R(xx') \pm R(x^2 - 1)^{\frac{1}{2}} (x'^2 - 1)^{\frac{1}{2}} = \cosh(a \pm a') \cos(\beta \pm \beta'),</mrow>
+                <mrow>R(xx') \pm R(x^2 - 1)^{\frac{1}{2}} (x'^2 - 1)^{\frac{1}{2}} = \cosh(\alpha \pm \alpha') \cos(\beta \pm \beta'),</mrow>
             </md>
             so that <em>it is necessary that <m>\beta \pm \beta'</m> be acute angles positive or negative</em>.
         </p>
@@ -2578,17 +2578,17 @@
         </exercise>
 
         <!-- Original: Example 17 -->
-        <!-- a / alpha on PDF 338 zoomed at 600 dpi (p338a, p338b): a heavier letter with a closed bowl and a stem, read as Latin a, like "cosh a" on PDF 334. -->
+        <!-- a / alpha on PDF 338: in Example 17 the squat, heavier letter of the small type is alpha (conventions.md, a / alpha); Example 18 has the larger, thinner Latin a. -->
         <exercise xml:id="ch15-example-17">
             <statement>
                 <p>
                     The equation of a nearly spherical surface of revolution is
                     <md>
-                        <mrow>r = 1 + a \{P_1(\cos\theta) + P_3(\cos\theta) + \ldots + P_{2n-1}(\cos\theta)\},</mrow>
+                        <mrow>r = 1 + \alpha \{P_1(\cos\theta) + P_3(\cos\theta) + \ldots + P_{2n-1}(\cos\theta)\},</mrow>
                     </md>
-                    where <m>a</m> is small; shew that if <m>a^2</m> be neglected the radius of curvature of the meridian is
+                    where <m>\alpha</m> is small; shew that if <m>\alpha^2</m> be neglected the radius of curvature of the meridian is
                     <md>
-                        <mrow>1 + a \sum_{m=0}^{n-1} \{n (4m + 3) - (m + 1)(8m + 3)\} P_{2m+1}(\cos\theta).</mrow>
+                        <mrow>1 + \alpha \sum_{m=0}^{n-1} \{n (4m + 3) - (m + 1)(8m + 3)\} P_{2m+1}(\cos\theta).</mrow>
                     </md>
                     (Math. Trip. 1894.)
                 </p>

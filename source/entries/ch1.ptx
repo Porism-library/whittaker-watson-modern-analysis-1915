@@ -218,17 +218,17 @@
             then the classes <m>(A_1+B_1)</m>, <m>(A_2+B_2)</m> define an irrational number. If one rational number <m>x</m>
             exists belonging to neither class, then the <m>L</m>-class formed by <m>x</m> and <m>(A_1+B_1)</m> and the
             <m>R</m>-class <m>(A_2+B_2)</m> define the rational-real number <m>x</m>. In either case, the number defined
-            is called the sum <m>a+\beta</m>.
-            <!-- As printed: the first letter of "a + β" here, of "a − β" and of "a, β" below has the closed bowl and upright stem of Latin a (zoomed at 1200 dpi, PDF 18), not the alpha of "α + β" on PDF 17. -->
+            is called the sum <m>\alpha+\beta</m>.
+            <!-- a / alpha: in "α + β" here, "α − β" and "α, β" below, the squat, heavier letter of the small type is alpha (conventions.md, a / alpha); read on the full-size photograph of PDF 18. -->
         </p>
 
         <p>
-            The difference <m>a-\beta</m> of two real numbers is defined by the <m>L</m>-class <m>(A_1-B_2)</m> and the
+            The difference <m>\alpha-\beta</m> of two real numbers is defined by the <m>L</m>-class <m>(A_1-B_2)</m> and the
             <m>R</m>-class <m>(A_2-B_1)</m>.
         </p>
 
         <p>
-            The product of two positive real numbers <m>a</m>, <m>\beta</m> is defined by the <m>R</m>-class <m>(A_2B_2)</m>
+            The product of two positive real numbers <m>\alpha</m>, <m>\beta</m> is defined by the <m>R</m>-class <m>(A_2B_2)</m>
             and the <m>L</m>-class of all other rational numbers.
         </p>
 
