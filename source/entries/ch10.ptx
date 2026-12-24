@@ -654,7 +654,7 @@
             Near a point which is not a regular point, an equation of the second order
             cannot have two regular integrals, for the indicial equation is at most of
             the first degree; there may be one regular integral or there may be none.
-            We shall see later (e.g. § 16·3<!-- XREF: ch16, § 16·3 -->) what is the nature of the solution near
+            We shall see later (e.g. <xref ref="ch16-section-asymptotic-expansion" text="custom">§ 16·3</xref>) what is the nature of the solution near
             <!-- page 197 (PDF 209) -->
             such points in some simple cases. A general investigation of such solutions<!-- Original: footnote * --><fn>Some elementary investigations are given in Forsyth's <pubtitle>Differential Equations</pubtitle> (1914).
             Complete investigations are given in his <pubtitle>Theory of Differential Equations</pubtitle>, Vol. iv.</fn>
@@ -866,7 +866,7 @@
                 </md>
             </p>
             <p>
-                Derive Legendre's equation (§§ 15·13, 15·5<!-- XREF: ch15, §§ 15·13, 15·5 -->)
+                Derive Legendre's equation (<xref ref="ch15-section-differential-equation" text="custom">§§ 15·13</xref>, <xref ref="ch15-section-ferrers-associated" text="custom">15·5</xref>)
                 <md>
                     <mrow>(1 - z^2) \frac{d^2u}{dz^2} - 2z \frac{du}{dz} + \left\{n(n + 1) - \frac{m^2}{1 - z^2}\right\} u = 0</mrow>
                 </md>
@@ -884,7 +884,7 @@
                 </md>
             </p>
             <p>
-                Derive Bessel's equation (§ 17·11<!-- XREF: ch17, § 17·11 -->)
+                Derive Bessel's equation (<xref ref="ch17-section-differential-equation" text="custom">§ 17·11</xref>)
                 <md>
                     <mrow>z^2 \frac{d^2u}{dz^2} + z \frac{du}{dz} + (z^2 - n^2) u = 0</mrow>
                 </md>
@@ -902,7 +902,7 @@
                 </md>
             </p>
             <p>
-                Derive Weber's equation (§ 16·5<!-- XREF: ch16, § 16·5 -->)
+                Derive Weber's equation (<xref ref="ch16-section-parabolic-cylinder" text="custom">§ 16·5</xref>)
                 <md>
                     <mrow>\frac{d^2u}{dz^2} + (n + \tfrac{1}{2} - \tfrac{1}{4} z^2) u = 0</mrow>
                 </md>

@@ -897,7 +897,7 @@
 
         <p>
             The unique solution of the equations <m>\cos x = \lambda</m>, <m>\sin x = \mu</m> (where <m>\lambda^2 + \mu^2 = 1</m>) which lies
-            between <m>-\pi</m> and <m>\pi</m> is called the <em>principal solution</em><!-- Original: footnote † --><fn>If <m>\lambda = -1</m>, we take <m>+\pi</m> as the principal solution; cf. p. 9<!-- XREF: page 9 (PDF 21), ch1 § 1·5, where the principal value of arg z is defined -->.</fn>, and any other solution differs from it
+            between <m>-\pi</m> and <m>\pi</m> is called the <em>principal solution</em><!-- Original: footnote † --><fn>If <m>\lambda = -1</m>, we take <m>+\pi</m> as the principal solution; cf. <xref ref="ch1-section-argand-diagram" text="custom">p. 9</xref>.</fn>, and any other solution differs from it
             by an integer multiple of <m>2\pi</m>.
         </p>
 

@@ -1384,7 +1384,7 @@
 
         <!-- page 247 (PDF 259) -->
         <p>
-            This is generally known as Stirling's series. In Chapter xiii<!-- XREF: ch13 -->, it will be
+            This is generally known as Stirling's series. In <xref ref="ch13" text="custom">Chapter xiii</xref>, it will be
             established over the extended range <m>|\arg z| \leqslant \pi - \Delta</m>.
         </p>
 
@@ -2030,7 +2030,7 @@
         <exercise xml:id="ch12-example-8">
             <statement>
                 <p>
-                    When <m>x</m> is positive, shew that<!-- Original: footnote † --><fn>This and some other examples are most easily proved by the result of § 14·11<!-- XREF: ch14, § 14·11 -->.</fn>
+                    When <m>x</m> is positive, shew that<!-- Original: footnote † --><fn>This and some other examples are most easily proved by the result of <xref ref="ch14-section-value-at-unity" text="custom">§ 14·11</xref>.</fn>
                     <md>
                         <mrow>\sqrt{\pi} \frac{\Gamma(x)}{\Gamma(x + \frac{1}{2})} = \sum_{n=0}^{\infty} \frac{2n!}{2^{2n} \,.\, n! \, n!} \frac{1}{x + n}.</mrow>
                     </md>
