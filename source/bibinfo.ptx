@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Title page and colophon.  Written by the catalog (scripts/book-skeleton.mjs) from the book's -->
+<!-- record and kept up to date by its template sync: change it there, not here.                 -->
+<bibinfo>
+    <author><personname>E. T. Whittaker</personname></author>
+    <author><personname>G. N. Watson</personname></author>
+    <credit>
+        <role>Original</role>
+        <entity>E. T. Whittaker and G. N. Watson. <pubtitle>A Course of Modern Analysis</pubtitle>. Second edition. Cambridge: Cambridge University Press, 1915.</entity>
+    </credit>
+    <credit>
+        <role>This edition</role>
+        <entity>Made by Porism, a volunteer project that turns classic mathematics into free, accessible editions. It was transcribed from <url href="https://archive.org/details/courseofmodernan00whituoft">a scan</url> at the Internet Archive. AI tools did much of the transcribing and checking. The edition aims to keep the original's words and mathematics, including its errors, but its layout, numbering and figures may differ. The <url href="https://porism-library.github.io/porism-catalog/books/whittaker-watson-modern-analysis-1915/">Porism catalog</url> says how each part was checked. Mistakes may remain; please <url href="https://github.com/porism-library/whittaker-watson-modern-analysis-1915/issues/new?template=report.yml">report</url> any you find. This copy was made on <today/>.</entity>
+    </credit>
+    <credit>
+        <role>Copyright</role>
+        <entity>The original was published in 1915. We believe that it is in the public domain in the United States, because its copyright there has expired. It may still be under copyright in other countries. If you are not in the United States, check the law where you are before you use or share this edition.</entity>
+    </credit>
+    <credit>
+        <role>Reuse</role>
+        <entity>To the extent possible under law, the contributors to this edition dedicate whatever they added to the original to the public domain, under <url href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</url>. You may copy, change and share this edition, even commercially, without asking. Credit to Porism is encouraged but not required.</entity>
+    </credit>
+    <credit>
+        <role>No warranty</role>
+        <entity>This edition is provided as is, without warranties of any kind. The original's authors and publisher, and the library that scanned it, have not reviewed or endorsed it.</entity>
+    </credit>
+    <website><url href="https://porism-library.github.io/whittaker-watson-modern-analysis-1915/" visual="porism-library.github.io/whittaker-watson-modern-analysis-1915/">porism-library.github.io/whittaker-watson-modern-analysis-1915/</url></website>
+</bibinfo>
