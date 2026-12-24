@@ -15,13 +15,14 @@
         <title>A Course of Modern Analysis</title>
 
         <frontmatter>
-            <bibinfo>
-                <author><personname>E. T. Whittaker</personname></author>
-                <author><personname>G. N. Watson</personname></author>
-            </bibinfo>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
             <titlepage>
                 <titlepage-items/>
             </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
             <!-- Original: Preface, printed pages [v]-[vi] -->
             <xi:include href="entries/preface.ptx"/>
             <!-- contents: Contents, made by PreTeXt -->
