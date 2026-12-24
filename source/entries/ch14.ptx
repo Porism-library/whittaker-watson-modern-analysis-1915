@@ -1065,7 +1065,7 @@
 
         <p>
             Many theorems which will be established subsequently, e.g. the recurrence-formulae
-            for the Legendre functions (§ 15·21<!-- XREF: ch15, § 15·21 -->), are really cases of the theorem of this article.
+            for the Legendre functions (<xref ref="ch15-section-recurrence-formulae" text="custom">§ 15·21</xref>), are really cases of the theorem of this article.
             <!-- A speck before "this" on the page is not a mark of the text. -->
         </p>
     </section>

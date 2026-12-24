@@ -1094,7 +1094,7 @@
                 </md>
             </p>
             <p>
-                [A similar investigation is given in § 15·14<!-- XREF: ch15, § 15·14 -->.]
+                [A similar investigation is given in <xref ref="ch15-section-integral-properties" text="custom">§ 15·14</xref>.]
             </p>
         </example>
     </section>
