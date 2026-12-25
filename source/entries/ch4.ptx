@@ -2,7 +2,1872 @@
 <!-- Original: IV. The theory of Riemann integration -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The theory of Riemann integration</title>
-    <p>
-        Not yet transcribed (printed pages 61-81).
-    </p>
+    <!-- page 61 (PDF 73) -->
+    <!-- The book's sections 4·1, 4·11, 4·12, ..., 4·7 are all sections here, numbered by PreTeXt in sequence (4·11 is 4.2, and so on); every reference to them is an xref carrying the printed label. -->
+    <!-- Examples, notes and other passages in small type in the original are marked with a comment where they are not examples. -->
+
+    <!-- Original: § 4·1 -->
+    <section xml:id="ch4-section-concept">
+        <title>The concept of integration</title>
+
+        <p>
+            The reader is doubtless familiar with the idea of integration as the
+            operation inverse to that of differentiation; and he is equally well aware that
+            the integral (in this sense) of a given elementary function is not always
+            expressible in terms of elementary functions. In order therefore to give
+            a definition of the integral of a function which shall be always available,
+            even though it is not practicable to obtain a function of which the given
+            function is the differential coefficient, we have recourse to the result that the
+            integral<!-- Original: footnote * --><fn>Defined as the (elementary) function whose differential coefficient is <m>f(x)</m>.</fn> of <m>f(x)</m> between the limits <m>a</m> and <m>b</m> is the area bounded by the
+            curve <m>y = f(x)</m>, the axis of <m>x</m> and the ordinates <m>x = a</m>, <m>x = b</m>. We proceed to
+            frame a formal definition of integration with this idea as the starting-point.
+        </p>
+    </section>
+
+    <!-- Original: § 4·11 -->
+    <section xml:id="ch4-section-upper-lower">
+        <title>Upper and lower integrals</title>
+
+        <p>
+            <!-- The footnote mark † is printed on "integrals" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            Let <m>f(x)</m> be<!-- Original: footnote † (on the heading) --><fn>The following procedure for establishing existence theorems concerning integrals is based
+            on that given in Goursat's <pubtitle>Cours d'Analyse</pubtitle>, Chapter iv. The concepts of upper and lower
+            integrals are due to Darboux, <pubtitle>Annales de l'École norm. sup.</pubtitle> sér. 2, t. iv.</fn> a bounded function of <m>x</m> in the range <m>(a, b)</m>. Divide the
+            interval at the points <m>x_1, x_2, \ldots x_{n-1}</m> <m>(a \leqslant x_1 \leqslant x_2 \leqslant \ldots \leqslant x_{n-1} \leqslant b)</m>. Let <m>U</m>, <m>L</m> be
+            the bounds of <m>f(x)</m> in the range <m>(a, b)</m>, and let <m>U_r</m>, <m>L_r</m> be the bounds of <m>f(x)</m>
+            in the range <m>(x_{r-1}, x_r)</m>, where <m>x_0 = a</m>, <m>x_n = b</m>.
+        </p>
+
+        <p>
+            Consider the sums<!-- Original: footnote ‡ --><fn>The reader will find a figure of great assistance in following the argument of this section.
+            <m>S_n</m> and <m>s_n</m> represent the sums of the areas of a number of rectangles which are respectively
+            greater and less than the area bounded by <m>y = f(x)</m>, <m>x = a</m>, <m>x = b</m> and <m>y = 0</m>, if this area be
+            assumed to exist.</fn>
+            <md>
+                <mrow>S_n \amp= U_1 (x_1 - a) + U_2 (x_2 - x_1) + \ldots + U_n (b - x_{n-1}),</mrow>
+                <mrow>s_n \amp= L_1 (x_1 - a) + L_2 (x_2 - x_1) + \ldots + L_n (b - x_{n-1}).</mrow>
+            </md>
+            Then
+            <md>
+                <mrow>U (b - a) \geqslant S_n \geqslant s_n \geqslant L (b - a).</mrow>
+            </md>
+        </p>
+
+        <p>
+            For a given <m>n</m>, <m>S_n</m> and <m>s_n</m> are bounded functions of <m>x_1, x_2, \ldots x_{n-1}</m>. Let
+            their lower and upper bounds<!-- Original: footnote § --><fn>The bounds of a function of <m>n</m> variables are defined in just the same manner as the bounds
+            of a function of a single variable (§ 3·62<!-- XREF: ch3, § 3·62 -->).</fn> respectively be <m>\underline{S}_n</m>, <m>\bar{s}_n</m>, so that <m>\underline{S}_n</m>, <m>\bar{s}_n</m> depend
+            <!-- page 62 (PDF 74) -->
+            only on <m>n</m> and on the form of <m>f(x)</m>, and not on the particular way of dividing
+            the interval into <m>n</m> parts.
+        </p>
+
+        <p>
+            Let the lower and upper bounds of these functions of <m>n</m> be <m>S</m>, <m>s</m>. Then
+            <!-- As printed: plain S_n, s_n here, without the under-bar and over-bar of the previous paragraph. -->
+            <md>
+                <mrow>S_n \geqslant S, \quad s_n \leqslant s.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We proceed to shew that <m>s</m> is <em>at most</em> equal to <m>S</m>; i.e. <m>S \geqslant s</m>.
+        </p>
+
+        <p>
+            Let the intervals <m>(a, x_1)</m>, <m>(x_1, x_2)</m>, <m>\ldots</m> be divided into smaller intervals by
+            new points of subdivision, and let
+            <md>
+                <mrow>a, y_1, y_2, \ldots y_{k-1}, y_k ({}= x_1), y_{k+1}, \ldots y_{l-1}, y_l ({}= x_2), y_{l+1}, \ldots y_{m-1}, b</mrow>
+            </md>
+            be the end points of the smaller intervals; let <m>U_r'</m>, <m>L_r'</m> be the bounds of <m>f(x)</m>
+            in the interval <m>(y_{r-1}, y_r)</m>.
+        </p>
+
+        <p>
+            Let
+            <md>
+                <mrow>T_m = \sum_{r=1}^{m} (y_r - y_{r-1}) U_r', \quad t_m = \sum_{r=1}^{m} (y_r - y_{r-1}) L_r'.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since <m>U_1'</m>, <m>U_2'</m>, <m>\ldots</m> <m>U_k'</m> do not exceed <m>U_1</m>, it follows without difficulty that
+            <m>S_n \geqslant T_m \geqslant t_m \geqslant s_n</m>.
+        </p>
+
+        <p>
+            Now consider the subdivision of <m>(a, b)</m> into intervals by the points
+            <m>x_1, x_2, \ldots x_{n-1}</m>, and also the subdivision by a different set of points
+            <m>x_1', x_2', \ldots x'_{n'-1}</m>. Let <m>S'_{n'}</m>, <m>s'_{n'}</m> be the sums for the second kind of subdivision
+            which correspond to the sums <m>S_n</m>, <m>s_n</m> for the first kind of subdivision.
+            Take <em>all</em> the points <m>x_1, \ldots x_{n-1}</m>; <m>x_1', \ldots x'_{n'-1}</m> as the points <m>y_1, y_2, \ldots y_m</m>.
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>S_n \amp\geqslant T_m \geqslant t_m \geqslant s_n,</mrow>
+                <mrow>\text{and}\qquad S'_{n'} \amp\geqslant T_m \geqslant t_m \geqslant s'_{n'}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- The s of s'_{n'} in this line is printed heavier than the others (a worn or filled sort); it is the same s'_{n'}. -->
+            Hence every expression of the type <m>S_n</m> <em>exceeds</em> (or at least equals) every
+            expression of the type <m>s'_{n'}</m>; and therefore <m>S</m> cannot be less than <m>s</m>.
+        </p>
+
+        <p>
+            [For if <m>S \lt s</m> and <m>s - S = 2\eta</m> we could find an <m>S_n</m> and an <m>s'_{n'}</m> such that
+            <m>S_n - S \lt \eta</m>, <m>s - s'_{n'} \lt \eta</m> and so <m>s'_{n'} \gt S_n</m>, which is impossible.]
+        </p>
+
+        <p>
+            The bound <m>S</m> is called the <em>upper</em> integral of <m>f(x)</m>, and is written <m>\overline{\int}_a^b f(x)\, dx</m>;
+            <m>s</m> is called the <em>lower</em> integral, and written <m>\underline{\int}_a^b f(x)\, dx</m>.
+        </p>
+
+        <p>
+            If <m>S = s</m>, their common value is called the <em>integral</em> of <m>f(x)</m> taken between
+            the limits<!-- Original: footnote * --><fn><sq>Extreme values</sq> would be a more appropriate term but <sq>limits</sq> has the sanction of
+            custom.</fn> of integration <m>a</m> and <m>b</m>.
+        </p>
+
+        <p>
+            The integral is written
+            <md>
+                <mrow>\int_a^b f(x)\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We define <m>\displaystyle\int_b^a f(x)\, dx</m>, when <m>a \lt b</m>, to mean <m>\displaystyle -\int_a^b f(x)\, dx</m>.
+        </p>
+
+        <!-- Original: Example 1 (of § 4·11) -->
+        <example xml:id="ch4-example-upper-lower-1">
+            <p>
+                <m>\displaystyle\int_a^b \{f(x) + \phi(x)\}\, dx = \int_a^b f(x)\, dx + \int_a^b \phi(x)\, dx</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 4·11) -->
+        <example xml:id="ch4-example-upper-lower-2">
+            <p>
+                By means of example <xref ref="ch4-example-upper-lower-1" text="custom">1</xref>, define the integral of a continuous complex
+                function of a real variable.
+            </p>
+        </example>
+    </section>
+    <!-- page 63 (PDF 75) -->
+    <!-- Original: § 4·12 -->
+    <section xml:id="ch4-section-riemann-condition">
+        <title>Riemann's condition of integrability</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "integrability" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            A function is<!-- Original: footnote * (on the heading) --><fn>Riemann (<pubtitle>Ges. Math. Werke</pubtitle>, p. 239) bases his definition of an integral on the limit of the
+            sum occurring in § <xref ref="ch4-section-general-theorem" text="custom">4·13</xref>; but it is then difficult to prove the uniqueness of the limit. A more
+            general definition of integration has been given by Lebesgue, <pubtitle>Annali di Mat.</pubtitle> Ser. iii. A, t. vii.
+            See also his <pubtitle>Leçons sur l'intégration</pubtitle>.</fn> said to be <sq>integrable in the sense of Riemann</sq> if (with the
+            notation of § <xref ref="ch4-section-upper-lower" text="custom">4·11</xref>) <m>S_n</m> and <m>s_n</m> have a common limit (called the <em>Riemann
+            integral</em> of the function) when the number of intervals <m>(x_{r-1}, x_r)</m> increases
+            indefinitely in such a way that the length of the longest of them tends to
+            zero.
+        </p>
+
+        <!-- Original: unnumbered theorem, set in italics without a heading, page 63 (PDF 75) -->
+        <theorem xml:id="ch4-theorem-riemann-condition">
+            <statement>
+                <p>
+                    The necessary and sufficient condition that a bounded function should be
+                    integrable is that <m>S_n - s_n</m> should tend to zero when the number of intervals
+                    <m>(x_{r-1}, x_r)</m> increases indefinitely in such a way that the length of the longest tends
+                    to zero.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The condition is obviously necessary, for if <m>S_n</m> and <m>s_n</m> have a common limit
+            <m>S_n - s_n \to 0</m> as <m>n \to \infty</m>. And it is sufficient; for, since <m>S_n \geqslant S \geqslant s \geqslant s_n</m>, it follows
+            that if <m>\lim (S_n - s_n) = 0</m>, then
+            <md>
+                <mrow>\lim S_n = \lim s_n = S = s.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered Note, headed "Note." in small capitals, small type, page 63 (PDF 75) -->
+        <note xml:id="ch4-note-continuous-integrable">
+            <p>
+                A continuous function <m>f(x)</m> is <sq>integrable.</sq> For, given <m>\epsilon</m>, we can find <m>\delta</m> such
+                that <m>| f(x') - f(x'') | \lt \epsilon/(b - a)</m> whenever <m>| x' - x'' | \lt \delta</m>. Take all the intervals <m>(x_{s-1}, x_s)</m>
+                less than <m>\delta</m>, and then <m>U_s - L_s \lt \epsilon/(b - a)</m> and so <m>S_n - s_n \lt \epsilon</m>; therefore <m>S_n - s_n \to 0</m> under the
+                circumstances specified in the condition of integrability.
+            </p>
+        </note>
+
+        <!-- Original: unnumbered Corollary (of § 4·12), small type, page 63 (PDF 75) -->
+        <corollary xml:id="ch4-corollary-riemann-condition">
+            <statement>
+                <p>
+                    If <m>S_n</m> and <m>s_n</m> have the same limit <m>S</m> for one mode of subdivision of <m>(a, b)</m>
+                    into intervals of the specified kind, the limits of <m>S_n</m> and of <m>s_n</m> for any other such mode of
+                    subdivision are both <m>S</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Example 1 (of § 4·12) -->
+        <example xml:id="ch4-example-riemann-1">
+            <p>
+                The product of two integrable functions is an integrable function.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 4·12) -->
+        <example xml:id="ch4-example-riemann-2">
+            <p>
+                A function which is continuous except at a finite number of ordinary
+                discontinuities is integrable.
+            </p>
+            <p>
+                <!-- As printed: the opening modulus bar before x' - x is not printed (zoom p75d, 600 dpi). -->
+                [If <m>f(x)</m> have an ordinary discontinuity at <m>c</m>, enclose <m>c</m> in an interval of length <m>\delta_1</m>;
+                given <m>\epsilon</m>, we can find <m>\delta</m> so that <m>| f(x') - f(x) | \lt \epsilon</m> when <m>x' - x | \lt \delta</m> and <m>x</m>, <m>x'</m> are not in this
+                interval.
+            </p>
+            <p>
+                Then <m>S_n - s_n \leqslant \epsilon (b - a - \delta_1) + k\delta_1</m>, where <m>k</m> is the greatest value of <m>| f(x') - f(x) |</m>, when
+                <m>x</m>, <m>x'</m> lie in the interval.
+            </p>
+            <p>
+                When <m>\delta_1 \to 0</m>, <m>k \to | f(c + 0) - f(c - 0) |</m>, and hence <m>\lim\limits_{n \to \infty} (S_n - s_n) = 0</m>.]
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 4·12) -->
+        <example xml:id="ch4-example-riemann-3">
+            <p>
+                A function with limited total fluctuation and a finite number of ordinary
+                discontinuities is integrable. (See § 3·64 example 2<!-- XREF: ch3, § 3·64 example 2 -->.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 4·13 -->
+    <section xml:id="ch4-section-general-theorem">
+        <title>A general theorem on integration</title>
+
+        <p>
+            Let <m>f(x)</m> be integrable, and let <m>\epsilon</m> be any positive number. Then it is
+            possible to choose <m>\delta</m> so that
+            <md>
+                <mrow>\left| \sum_{p=1}^{n} (x_p - x_{p-1}) f(x'_{p-1}) - \int_a^b f(x)\, dx \right| \lt \epsilon,</mrow>
+            </md>
+            provided that
+            <md>
+                <mrow>x_p - x_{p-1} \leqslant \delta, \quad x_{p-1} \leqslant x'_{p-1} \leqslant x_p.</mrow>
+            </md>
+        </p>
+
+        <!-- page 64 (PDF 76) -->
+        <p>
+            To prove the theorem we observe that, given <m>\epsilon</m>, we can choose the length
+            of the longest interval, <m>\delta</m>, so small that <m>S_n - s_n \lt \epsilon</m>.
+        </p>
+
+        <p>
+            Also
+            <md>
+                <mrow>S_n \amp\geqslant \sum_{p=1}^{n} (x_p - x_{p-1}) f(x'_{p-1}) \geqslant s_n,</mrow>
+                <mrow>S_n \amp\geqslant \int_a^b f(x)\, dx \geqslant s_n.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>\left| \sum_{p=1}^{n} (x_p - x_{p-1}) f(x'_{p-1}) - \int_a^b f(x)\, dx \right| \amp\leqslant S_n - s_n</mrow>
+                <mrow>\amp\lt \epsilon.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original, from "As an example" to the end of § 4·13 (Examples 1-6, PDF 76-77) -->
+        <p>
+            As an example<!-- Original: footnote * --><fn>Netto, <pubtitle>Zeitschrift für Math.</pubtitle> xl. (1895).</fn> of the evaluation of a definite integral directly from the theorem
+            of this section consider <m>\displaystyle\int_0^X \frac{dx}{(1 - x^2)^{\frac{1}{2}}}</m>, where <m>X \lt 1</m>.
+        </p>
+
+        <p>
+            Take <m>\delta = \dfrac{1}{p} \operatorname{arc\,sin} X</m> and let <m>x_s = \sin s\delta</m>, <m>(0 \lt s\delta \lt \frac{1}{2}\pi)</m>, so that
+            <md>
+                <mrow>x_{s+1} - x_s = 2 \sin \tfrac{1}{2}\delta \cos (s + \tfrac{1}{2}) \delta \lt \delta;</mrow>
+            </md>
+            also let
+            <md>
+                <mrow>x_s' = \sin (s + \tfrac{1}{2}) \delta.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>\sum_{s=1}^{p} \frac{x_s - x_{s-1}}{(1 - x'^2_{s-1})^{\frac{1}{2}}} \amp= \sum_{s=1}^{p} \frac{\sin s\delta - \sin (s - 1)\delta}{\cos (s - \frac{1}{2}) \delta}</mrow>
+                <mrow>\amp= 2p \sin \tfrac{1}{2}\delta</mrow>
+                <mrow>\amp= \operatorname{arc\,sin} X \,.\, \{\sin \tfrac{1}{2}\delta / (\tfrac{1}{2}\delta)\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            By taking <m>p</m> sufficiently large we can make
+            <md>
+                <mrow>\left| \int_0^X \frac{dx}{(1 - x^2)^{\frac{1}{2}}} - \sum_{s=1}^{p} \frac{x_s - x_{s-1}}{(1 - x'^2_{s-1})^{\frac{1}{2}}} \right|</mrow>
+            </md>
+            arbitrarily small.
+        </p>
+
+        <p>
+            We can also make
+            <md>
+                <mrow>\operatorname{arc\,sin} X \,.\, \left\{\frac{\sin \frac{1}{2}\delta}{\frac{1}{2}\delta} - 1\right\}</mrow>
+            </md>
+            arbitrarily small.
+        </p>
+
+        <p>
+            That is, given an arbitrary number <m>\epsilon</m>, we can make
+            <md>
+                <mrow>\left| \int_0^X \frac{dx}{(1 - x^2)^{\frac{1}{2}}} - \operatorname{arc\,sin} X \right| \lt \epsilon</mrow>
+            </md>
+            by taking <m>p</m> sufficiently large. But the expression now under consideration <em>does not
+            depend on <m>p</m></em>; and therefore it must be zero; for if not we could take <m>\epsilon</m> to be less than it,
+            and we should have a contradiction.
+        </p>
+
+        <p>
+            That is to say
+            <md>
+                <mrow>\int_0^X \frac{dx}{(1 - x^2)^{\frac{1}{2}}} = \operatorname{arc\,sin} X.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Example 1 (of § 4·13) -->
+        <example xml:id="ch4-example-general-1">
+            <p>
+                Shew that
+                <md>
+                    <!-- The sign under "lim" is printed with the shape of an italic x (zoom p76g, 600 dpi); read as a broken infinity, which the limit requires. -->
+                    <mrow>\lim_{n \to \infty} \frac{1 + \cos \dfrac{x}{n} + \cos \dfrac{2x}{n} + \ldots + \cos \dfrac{(n - 1) x}{n}}{n} = \frac{\sin x}{x}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 4·13) -->
+        <example xml:id="ch4-example-general-2">
+            <p>
+                If <m>f(x)</m> has ordinary discontinuities at the points <m>a_1, a_2, \ldots a_\kappa</m>, then
+                <md>
+                    <!-- The index is an x-height kappa with no ascender (zoom p76h, 600 dpi). -->
+                    <mrow>\int_a^b f(x)\, dx = \lim \left\{\int_a^{a_1 - \delta_1} + \int_{a_1 + \epsilon_1}^{a_2 - \delta_2} + \ldots + \int_{a_\kappa + \epsilon_\kappa}^{b} f(x)\, dx\right\},</mrow>
+                </md>
+                where the limit is taken by making <m>\delta_1, \delta_2, \ldots \delta_\kappa</m>, <m>\epsilon_1, \epsilon_2, \ldots \epsilon_\kappa</m> tend to <m>+0</m> independently.
+            </p>
+        </example>
+
+        <!-- page 65 (PDF 77) -->
+        <!-- Original: Example 3 (of § 4·13) -->
+        <example xml:id="ch4-example-general-3">
+            <p>
+                If <m>f(x)</m> is integrable when <m>a_1 \leqslant x \leqslant b_1</m> and if, when <m>a_1 \leqslant a \lt b \lt b_1</m>, we write
+                <md>
+                    <mrow>\int_a^b f(x)\, dx = \phi (a, b),</mrow>
+                </md>
+                and if <m>f(b + 0)</m> exists, then
+                <md>
+                    <mrow>\lim_{\delta \to +0} \frac{\phi (a, b + \delta) - \phi (a, b)}{\delta} = f(b + 0).</mrow>
+                </md>
+            </p>
+            <p>
+                Deduce that, if <m>f(x)</m> is continuous at <m>a</m> and <m>b</m>,
+                <md>
+                    <mrow>\frac{d}{da} \int_a^b f(x)\, dx = -f(a), \quad \frac{d}{db} \int_a^b f(x)\, dx = f(b).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 4·13) -->
+        <example xml:id="ch4-example-general-4">
+            <p>
+                Prove by differentiation that, if <m>\phi (x)</m> is a continuous function of <m>x</m> and
+                <m>\dfrac{dx}{dt}</m> a continuous function of <m>t</m>, then
+                <md>
+                    <mrow>\int_{x_0}^{x_1} \phi (x)\, dx = \int_{t_0}^{t_1} \phi (x) \frac{dx}{dt}\, dt.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 5 (of § 4·13) -->
+        <example xml:id="ch4-example-general-5">
+            <p>
+                If <m>f'(x)</m> and <m>\phi'(x)</m> are continuous when <m>a \leqslant x \leqslant b</m>, shew from example <xref ref="ch4-example-general-3" text="custom">3</xref>
+                that
+                <md>
+                    <mrow>\int_a^b f'(x) \phi (x)\, dx + \int_a^b \phi'(x) f(x)\, dx = f(b) \phi (b) - f(a) \phi (a).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 6 (of § 4·13) -->
+        <example xml:id="ch4-example-general-6">
+            <p>
+                If <m>f(x)</m> is integrable in the range <m>(a, c)</m> and <m>a \leqslant b \leqslant c</m>, shew that <m>\displaystyle\int_a^b f(x)\, dx</m>
+                is a continuous function of <m>b</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 4·14 -->
+    <!-- Small type in the original (the whole of § 4·14, PDF 77-78) -->
+    <section xml:id="ch4-section-mean-value">
+        <title>Mean Value Theorems</title>
+
+        <p>
+            The two following general theorems are frequently useful.
+        </p>
+
+        <p>
+            (I) Let <m>U</m> and <m>L</m> be the upper and lower bounds of the integrable function <m>f(x)</m> in the
+            range <m>(a, b)</m>.
+        </p>
+
+        <p>
+            Then from the definition of an integral it is obvious that
+            <md>
+                <mrow>\int_a^b \{U - f(x)\}\, dx, \quad \int_a^b \{f(x) - L\}\, dx</mrow>
+            </md>
+            are not negative; and so
+            <md>
+                <mrow>U (b - a) \geqslant \int_a^b f(x)\, dx \geqslant L (b - a).</mrow>
+            </md>
+        </p>
+
+        <p>
+            This is known as the <em>First Mean Value Theorem.</em>
+        </p>
+
+        <p>
+            If <m>f(x)</m> is <em>continuous</em> we can find a number <m>\xi</m> such that <m>a \leqslant \xi \leqslant b</m> and such that <m>f(\xi)</m> has
+            any given value lying between <m>U</m> and <m>L</m> (§ 3·63<!-- XREF: ch3, § 3·63 -->). Therefore we can find <m>\xi</m> such that
+            <md>
+                <mrow>\int_a^b f(x)\, dx = (b - a) f(\xi).</mrow>
+            </md>
+        </p>
+
+        <p>
+            If <m>F(x)</m> has a continuous differential coefficient <m>F'(x)</m> in the range <m>(a, b)</m>, we have, on
+            writing <m>F'(x)</m> for <m>f(x)</m>,
+            <md>
+                <!-- As printed: F'' (two primes) on the right (zoom p77g, 600 dpi), where F' is meant. -->
+                <mrow>F(b) - F(a) = (b - a) F''(\xi)</mrow>
+            </md>
+            for some value of <m>\xi</m> such that <m>a \leqslant \xi \leqslant b</m>.
+        </p>
+
+        <!-- Original: unnumbered Example (of § 4·14 (I)), page 65 (PDF 77) -->
+        <example xml:id="ch4-example-mean-value-first">
+            <p>
+                If <m>f(x)</m> is continuous and <m>\phi (x) \geqslant 0</m>, shew that <m>\xi</m> can be found such that
+                <md>
+                    <mrow>\int_a^b f(x) \phi (x)\, dx = f(\xi) \int_a^b \phi (x)\, dx.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- page 66 (PDF 78) -->
+        <p>
+            (II) Let <m>f(x)</m> and <m>\phi (x)</m> be integrable in the range <m>(a, b)</m> and let <m>\phi (x)</m> be a <em>positive
+            decreasing</em> function of <m>x</m>. Then <em>Bonnet's</em><!-- Original: footnote * --><fn><pubtitle>Liouville's Journal</pubtitle>, Vol. xiv. (1849), p. 249. The proof given is a slight modification
+            of one due to Hölder.</fn> <em>form of the Second Mean Value Theorem</em> is
+            that a number <m>\xi</m> exists such that <m>a \leqslant \xi \leqslant b</m>, and
+            <md>
+                <mrow>\int_a^b f(x) \phi (x)\, dx = \phi (a) \int_a^\xi f(x)\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            For, with the notation of §§ <xref ref="ch4-section-concept" text="custom">4·1</xref><ndash/><xref ref="ch4-section-general-theorem" text="custom">4·13</xref>, consider the sum
+            <md>
+                <mrow>S = \sum_{s=1}^{p} (x_s - x_{s-1}) f(x_{s-1}) \phi (x_{s-1}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Writing <m>(x_s - x_{s-1}) f(x_{s-1}) = a_{s-1}</m>, <m>\phi (x_{s-1}) = \phi_{s-1}</m>, <m>a_0 + a_1 + \ldots + a_s = b_s</m>, we have
+            <md>
+                <mrow>S = \sum_{s=1}^{p-1} b_{s-1} (\phi_{s-1} - \phi_s) + b_{p-1} \phi_{p-1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Each term in the summation is increased by writing <m>\bar{b}</m> for <m>b_{s-1}</m> and decreased by
+            writing <m>\underline{b}</m> for <m>b_{s-1}</m>, if <m>\bar{b}</m>, <m>\underline{b}</m> be the greatest and least of <m>b_0, b_1, \ldots b_{p-1}</m>; and so <m>\underline{b}\phi_0 \leqslant S \leqslant \bar{b}\phi_0</m>.
+            Therefore <m>S</m> lies between the greatest and least of the sums <m>\phi (x_0) \sum\limits_{s=1}^{m} (x_s - x_{s-1}) f(x_{s-1})</m>
+            where <m>m = 1, 2, 3, \ldots p</m>. But given <m>\epsilon</m> we can find <m>\delta</m> such that when <m>x_s - x_{s-1} \lt \delta</m>
+            <md>
+                <mrow>\left| \sum_{s=1}^{p} (x_s - x_{s-1}) f(x_{s-1}) \phi (x_{s-1}) - \int_{x_0}^{x_p} f(x) \phi (x)\, dx \right| \amp\lt \epsilon,</mrow>
+                <mrow>\left| \phi (x_0) \sum_{s=1}^{m} (x_s - x_{s-1}) f(x_{s-1}) - \phi (x_0) \int_{x_0}^{x_m} f(x)\, dx \right| \amp\lt \epsilon,</mrow>
+            </md>
+            and so, writing <m>a</m>, <m>b</m> for <m>x_0</m>, <m>x_p</m>, we find that <m>\displaystyle\int_a^b f(x) \phi (x)\, dx</m> lies between the upper and
+            lower bounds of<!-- Original: footnote † --><fn>By § <xref ref="ch4-section-general-theorem" text="custom">4·13</xref> example <xref ref="ch4-example-general-6" text="custom">6</xref>, since <m>f(x)</m> is bounded, <m>\displaystyle\int_a^{\xi_1} f(x)\, dx</m> is a continuous function of <m>\xi_1</m>.</fn> <m>\displaystyle\phi (a) \int_a^{\xi_1} f(x)\, dx \pm 2\epsilon</m>, where <m>\xi_1</m> may take all values between <m>a</m> and <m>b</m>.
+            Let <m>U</m> and <m>L</m> be the upper and lower bounds of <m>\displaystyle\phi (a) \int_a^{\xi_1} f(x)\, dx</m>.
+        </p>
+
+        <p>
+            Then <m>\displaystyle U + 2\epsilon \geqslant \int_a^b f(x) \phi (x)\, dx \geqslant L - 2\epsilon</m> for <em>all</em> positive values of <m>\epsilon</m>; therefore
+            <md>
+                <!-- The U here is worn and looks like a C on the page (zoom p78d). -->
+                <mrow>U \geqslant \int_a^b f(x) \phi (x)\, dx \geqslant L.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since <m>\displaystyle\phi (a) \int_a^{\xi_1} f(x)\, dx</m> <em>qua</em> function of <m>\xi_1</m> takes all values between its upper and lower
+            bounds, there is some value <m>\xi</m>, say, of <m>\xi_1</m> for which it is equal to <m>\displaystyle\int_a^b f(x) \phi (x)\, dx</m>. This
+            proves the Second Mean Value Theorem.
+        </p>
+
+        <!-- Original: unnumbered Example (of § 4·14 (II)), page 66 (PDF 78) -->
+        <example xml:id="ch4-example-mean-value-second">
+            <p>
+                By writing <m>| \phi (x) - \phi (b) |</m> in place of <m>\phi (x)</m> in Bonnet's form of the mean
+                value theorem, shew that if <m>\phi (x)</m> is a monotonic function, then a number <m>\xi</m> exists
+                such that <m>a \leqslant \xi \leqslant b</m> and
+                <md>
+                    <mrow>\int_a^b f(x) \phi (x)\, dx = \phi (a) \int_a^\xi f(x)\, dx + \phi (b) \int_\xi^b f(x)\, dx.</mrow>
+                </md>
+            </p>
+            <p>
+                (Du Bois Reymond.)
+            </p>
+        </example>
+    </section>
+    <!-- page 67 (PDF 79) -->
+    <!-- Original: § 4·2 -->
+    <section xml:id="ch4-section-differentiation">
+        <title>Differentiation of integrals containing a parameter</title>
+
+        <!-- Original: unnumbered theorem, without a heading, page 67 (PDF 79): "The equation ... is true" in roman, the conditions from "if" in italics. -->
+        <theorem xml:id="ch4-theorem-differentiation">
+            <statement>
+                <p>
+                    The equation<!-- Original: footnote * --><fn>This formula was given by Leibniz, without specifying the restrictions laid on <m>f(x, \alpha)</m>.</fn> <m>\displaystyle\frac{d}{d\alpha} \int_a^b f(x, \alpha)\, dx = \int_a^b \frac{\partial f}{\partial \alpha}\, dx</m> is true if <m>f(x, \alpha)</m> possesses a
+                    Riemann integral with respect to <m>x</m> and <m>f_\alpha \left(= \dfrac{\partial f}{\partial \alpha}\right)</m> is a continuous function of
+                    both<!-- Original: footnote † --><fn><m>\phi (x, y)</m> is defined to be a continuous function of <em>both</em> variables if, given <m>\epsilon</m>, we can find
+                    <m>\delta</m> such that <m>| \phi (x', y') - \phi (x, y) | \lt \epsilon</m> whenever <m>\{(x' - x)^2 + (y' - y)^2\}^{\frac{1}{2}} \lt \delta</m>. It can be shewn by § 3·6<!-- XREF: ch3, § 3·6 -->
+                    that if <m>\phi (x, y)</m> is a continuous function of both variables at all points of a closed region in
+                    a Cartesian diagram, it is <em>uniformly</em> continuous throughout the region (the proof is almost
+                    identical with that of § 3·61<!-- XREF: ch3, § 3·61 -->). It should be noticed that, if <m>\phi (x, y)</m> is a continuous function
+                    of <em>each</em> variable, it is <em>not</em> necessarily a continuous function of both; as an example take
+                    <!-- Displayed in the original; PreTeXt allows no display in a footnote. -->
+                    <m>\displaystyle\phi (x, y) = \frac{(x + y)^2}{x^2 + y^2}, \quad \phi (0, 0) = 1</m>;
+                    this is a continuous function of <m>x</m> and of <m>y</m> at <m>(0, 0)</m>, but not of both <m>x</m> and <m>y</m>.</fn> the variables <m>x</m> and <m>\alpha</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For
+            <md>
+                <mrow>\frac{d}{d\alpha} \int_a^b f(x, \alpha)\, dx = \lim_{h \to 0} \int_a^b \frac{f(x, \alpha + h) - f(x, \alpha)}{h}\, dx</mrow>
+            </md>
+            if this limit exists. But, by the first mean value theorem, since <m>f_\alpha</m> is a
+            continuous function of <m>\alpha</m>, the second integrand is <m>f_\alpha (x, \alpha + \theta h)</m>, where
+            <m>0 \leqslant \theta \leqslant 1</m>.
+        </p>
+
+        <p>
+            But, for any given <m>\epsilon</m>, a number <m>\delta</m> <em>independent</em> of <m>x</m> exists (since the continuity
+            of <m>f_\alpha</m> is uniform<!-- Original: footnote ‡ --><fn>It is obvious that it would have been sufficient to assume that <m>f_\alpha</m> had a Riemann integral
+            and was a continuous function of <m>\alpha</m> (the continuity being uniform with respect to <m>x</m>), instead
+            of assuming that <m>f_\alpha</m> was a continuous function of both variables. This is actually done by
+            Hobson, <pubtitle>Functions of a Real Variable</pubtitle>, p. 599.</fn> with respect to the variable <m>x</m>) such that
+            <md>
+                <mrow>| f_\alpha (x, \alpha') - f_\alpha (x, \alpha) | \lt \epsilon/(b - a),</mrow>
+            </md>
+            whenever <m>| \alpha' - \alpha | \lt \delta</m>.
+        </p>
+
+        <p>
+            Taking <m>| h | \lt \delta</m> we see that <m>| \theta h | \lt \delta</m>, and so <em>whenever</em> <m>| h | \lt \delta</m>,
+            <md>
+                <mrow>\left| \int_a^b \frac{f(x, \alpha + h) - f(x, \alpha)}{h}\, dx - \int_a^b f_\alpha (x, \alpha)\, dx \right| \amp\leqslant \int_a^b | f_\alpha (x, \alpha + \theta h) - f_\alpha (x, \alpha) |\, dx</mrow>
+                <mrow>\amp\lt \epsilon.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore by the definition of a limit of a function (§ 3·2<!-- XREF: ch3, § 3·2 -->),
+            <md>
+                <mrow>\lim_{h \to 0} \int_a^b \frac{f(x, \alpha + h) - f(x, \alpha)}{h}\, dx</mrow>
+            </md>
+            exists and is equal to <m>\displaystyle\int_a^b f_\alpha\, dx</m>.
+        </p>
+
+        <!-- Original: Example 1 (of § 4·2) -->
+        <example xml:id="ch4-example-differentiation-1">
+            <p>
+                <!-- Small type: the heavy squat letter of "functions of α" and of the display is alpha, unlike the thin Latin a of "If a, b" (conventions, a / α; zoom p79d). -->
+                If <m>a</m>, <m>b</m> be not constants but functions of <m>\alpha</m> with continuous differential
+                coefficients, shew that
+                <md>
+                    <mrow>\frac{d}{d\alpha} \int_a^b f(x, \alpha)\, dx = f(b, \alpha) \frac{db}{d\alpha} - f(a, \alpha) \frac{da}{d\alpha} + \int_a^b \frac{\partial f}{\partial \alpha}\, dx.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 4·2) -->
+        <example xml:id="ch4-example-differentiation-2">
+            <p>
+                If <m>f(x, \alpha)</m> is a continuous function of both variables, <m>\displaystyle\int_a^b f(x, \alpha)\, dx</m> is a
+                continuous function of <m>\alpha</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- page 68 (PDF 80) -->
+    <!-- Original: § 4·3 -->
+    <section xml:id="ch4-section-double-integrals">
+        <title>Double integrals and repeated integrals</title>
+
+        <p>
+            Let <m>f(x, y)</m> be a function which is continuous with regard to both of the
+            variables <m>x</m> and <m>y</m>, when <m>a \leqslant x \leqslant b</m>, <m>\alpha \leqslant y \leqslant \beta</m>.
+        </p>
+
+        <p>
+            By § <xref ref="ch4-section-differentiation" text="custom">4·2</xref> example <xref ref="ch4-example-differentiation-2" text="custom">2</xref> it is clear that
+            <md>
+                <mrow>\int_a^b \left\{\int_\alpha^\beta f(x, y)\, dy\right\} dx, \quad \int_\alpha^\beta \left\{\int_a^b f(x, y)\, dx\right\} dy</mrow>
+            </md>
+            both exist. These are called <em>repeated integrals.</em>
+        </p>
+
+        <p>
+            Also, as in § 3·62<!-- XREF: ch3, § 3·62 -->, <m>f(x, y)</m>, being a continuous function of both variables,
+            attains its upper and lower bounds.
+        </p>
+
+        <p>
+            Consider the range of values of <m>x</m> and <m>y</m> to be the points inside and on a
+            rectangle in a Cartesian diagram; divide it into <m>n\nu</m> rectangles by lines parallel
+            to the axes.
+        </p>
+
+        <p>
+            Let <m>U_{m,\mu}</m>, <m>L_{m,\mu}</m> be the upper and lower bounds of <m>f(x, y)</m> in one of the
+            smaller rectangles whose area is, say, <m>A_{m,\mu}</m>; and let
+            <md>
+                <mrow>\sum_{m=1}^{n} \sum_{\mu=1}^{\nu} U_{m,\mu} A_{m,\mu} = S_{n,\nu}, \quad \sum_{m=1}^{n} \sum_{\mu=1}^{\nu} L_{m,\mu} A_{m,\mu} = s_{n,\nu}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- As printed: a strict > in "S_{n,ν} > s_{n,ν}" (zoom p80e). -->
+            Then <m>S_{n,\nu} \gt s_{n,\nu}</m>, and, as in § <xref ref="ch4-section-upper-lower" text="custom">4·11</xref>, we can find numbers <m>\underline{S}_{n,\nu}</m>, <m>\bar{s}_{n,\nu}</m> which
+            are the lower and upper bounds of <m>S_{n,\nu}</m>, <m>s_{n,\nu}</m> respectively, the values of
+            <m>\underline{S}_{n,\nu}</m>, <m>\bar{s}_{n,\nu}</m> depending only on the number of the rectangles and not on their
+            shapes; and <m>\underline{S}_{n,\nu} \geqslant \bar{s}_{n,\nu}</m>. We then find the lower and upper bounds (<m>S</m> and <m>s</m>)
+            respectively of <m>\underline{S}_{n,\nu}</m>, <m>\bar{s}_{n,\nu}</m> <em>qua</em> functions of <m>n</m> and <m>\nu</m>; and <m>S_{n,\nu} \geqslant S \geqslant s \geqslant s_{n,\nu}</m>, as in
+            § <xref ref="ch4-section-upper-lower" text="custom">4·11</xref>.
+        </p>
+
+        <p>
+            Also, from the uniformity of the continuity of <m>f(x, y)</m>, given <m>\epsilon</m>, we can find
+            <m>\delta</m> such that
+            <md>
+                <mrow>U_{m,\mu} - L_{m,\mu} \lt \epsilon,</mrow>
+            </md>
+            (for all values of <m>m</m> and <m>\mu</m>) whenever the sides of all the small rectangles are
+            less than the number <m>\delta</m> which depends only on the form of the function <m>f(x, y)</m>
+            and on <m>\epsilon</m>.
+        </p>
+
+        <p>
+            And then
+            <md>
+                <mrow>S_{n,\nu} - s_{n,\nu} \amp\lt \epsilon (b - a) (\beta - \alpha),</mrow>
+                <mrow>\text{and so}\qquad S - s \amp\lt \epsilon (b - a) (\beta - \alpha).</mrow>
+            </md>
+        </p>
+
+        <p>
+            But <m>S</m> and <m>s</m> are <em>independent</em> of <m>\epsilon</m>, and so <m>S = s</m>.
+        </p>
+
+        <p>
+            The common value of <m>S</m> and <m>s</m> is called the <em>double integral</em> of <m>f(x, y)</m> and
+            is written
+            <md>
+                <mrow>\int_a^b \int_\alpha^\beta f(x, y)\, (dx\, dy).</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original, from "It is easy to shew" to the end of the proof (PDF 80-81) -->
+        <p>
+            It is easy to shew that the repeated integrals and the double integral are all equal
+            when <m>f(x, y)</m> is a continuous function of both variables.
+        </p>
+
+        <!-- page 69 (PDF 81) -->
+        <p>
+            For let <m>\Upsilon_m</m>, <m>\Lambda_m</m> be the upper and lower bounds of
+            <md>
+                <mrow>\int_\alpha^\beta f(x, y)\, dy</mrow>
+            </md>
+            as <m>x</m> varies between <m>x_{m-1}</m> and <m>x_m</m>.
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>\sum_{m=1}^{n} \Upsilon_m (x_m - x_{m-1}) \geqslant \int_a^b \left\{\int_\alpha^\beta f(x, y)\, dy\right\} dx \geqslant \sum_{m=1}^{n} \Lambda_m (x_m - x_{m-1}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            But<!-- Original: footnote * --><fn>The upper bound of <m>f(x, y)</m> in the rectangle <m>A_{m,\mu}</m> is not less than the upper bound
+            of <m>f(x, y)</m> on that portion of the line <m>x = \xi</m> which lies in the rectangle.</fn>
+            <md>
+                <mrow>\sum_{\mu=1}^{\nu} U_{m,\mu} (y_\mu - y_{\mu-1}) \geqslant \Upsilon_m \geqslant \Lambda_m \geqslant \sum_{\mu=1}^{\nu} L_{m,\mu} (y_\mu - y_{\mu-1}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Multiplying these last inequalities by <m>x_m - x_{m-1}</m>, using the preceding inequalities and
+            summing, we get
+            <md>
+                <mrow>\sum_{m=1}^{n} \sum_{\mu=1}^{\nu} U_{m,\mu} A_{m,\mu} \geqslant \int_a^b \left\{\int_\alpha^\beta f(x, y)\, dy\right\} dx \geqslant \sum_{m=1}^{n} \sum_{\mu=1}^{\nu} L_{m,\mu} A_{m,\mu};</mrow>
+            </md>
+            and so, proceeding to the limit,
+            <md>
+                <mrow>S \geqslant \int_a^b \left\{\int_\alpha^\beta f(x, y)\, dy\right\} dx \geqslant s.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But
+            <md>
+                <mrow>S = s = \int_a^b \int_\alpha^\beta f(x, y)\, (dx\, dy),</mrow>
+            </md>
+            and so one of the repeated integrals is equal to the double integral. Similarly the other
+            repeated integral is equal to the double integral.
+        </p>
+
+        <!-- Original: unnumbered Corollary (of § 4·3), small type, page 69 (PDF 81) -->
+        <corollary xml:id="ch4-corollary-double-integrals">
+            <statement>
+                <p>
+                    If <m>f(x, y)</m> be a continuous function of both variables,
+                    <md>
+                        <mrow>\int_0^1 dx \left\{\int_0^{1-x} f(x, y)\, dy\right\} = \int_0^1 dy \left\{\int_0^{1-y} f(x, y)\, dx\right\}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 4·4 -->
+    <section xml:id="ch4-section-infinite-integrals">
+        <title>Infinite integrals</title>
+
+        <p>
+            If <m>\displaystyle\lim_{b \to \infty} \left(\int_a^b f(x)\, dx\right)</m> exists, we denote it by <m>\displaystyle\int_a^\infty f(x)\, dx</m>; and the limit in
+            question is called an <em>infinite integral</em><!-- Original: footnote † --><fn>This phrase, due to Hardy (<pubtitle>Proc. London Math. Soc.</pubtitle> Vol. xxxiv. p. 16), suggests the
+            analogy between an infinite integral and an infinite series.</fn>.
+        </p>
+
+        <!-- Original: unnumbered "Examples." (1)-(3) (of § 4·4), small type, page 69 (PDF 81) -->
+        <example xml:id="ch4-example-infinite-integrals">
+            <p>
+                (1)
+                <md>
+                    <mrow>\int_a^\infty \frac{dx}{x^2} = \lim_{b \to \infty} \left(\frac{1}{a} - \frac{1}{b}\right) = \frac{1}{a}.</mrow>
+                </md>
+            </p>
+            <p>
+                (2)
+                <md>
+                    <mrow>\int_0^\infty \frac{x\, dx}{(x^2 + a^2)^2} = \lim_{b \to \infty} \left(-\frac{1}{2 (b^2 + a^2)} + \frac{1}{2a^2}\right) = \frac{1}{2a^2}.</mrow>
+                </md>
+            </p>
+            <p>
+                (3) By integrating by parts, shew that <m>\displaystyle\int_0^\infty t^n e^{-t}\, dt = n!</m>. (Euler.)
+            </p>
+        </example>
+
+        <p>
+            Similarly we define <m>\displaystyle\int_{-\infty}^b f(x)\, dx</m> to mean <m>\displaystyle\lim_{a \to -\infty} \int_a^b f(x)\, dx</m>, if this limit exists; and
+            <m>\displaystyle\int_{-\infty}^\infty f(x)\, dx</m> is defined as <m>\displaystyle\int_{-\infty}^a f(x)\, dx + \int_a^\infty f(x)\, dx</m>. In this last definition the choice
+            of <m>a</m> is a matter of indifference.
+        </p>
+    </section>
+    <!-- page 70 (PDF 82) -->
+    <!-- Original: § 4·41 -->
+    <section xml:id="ch4-section-continuous-functions">
+        <title>Infinite integrals of continuous functions. Conditions for convergence</title>
+
+        <p>
+            A necessary and sufficient condition for the convergence of <m>\displaystyle\int_a^\infty f(x)\, dx</m> is
+            that, corresponding to any positive number <m>\epsilon</m>, a positive number <m>X</m> should
+            exist such that <m>\displaystyle\left| \int_{x'}^{x''} f(x)\, dx \right| \lt \epsilon</m> whenever
+            <md>
+                <mrow>x'' \geqslant x' \geqslant X.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- As printed: no dx in the integral defining S_n (zoom p82e, 600 dpi). -->
+            The condition is obviously necessary; to prove that it is sufficient, suppose
+            it is satisfied; then, if <m>n \geqslant X - a</m> and <m>n</m> be a positive integer and <m>\displaystyle S_n = \int_a^{a+n} f(x)</m>,
+            we have
+            <md>
+                <mrow>| S_{n+p} - S_n | \lt \epsilon.</mrow>
+            </md>
+            Hence, by § 2·22<!-- XREF: ch2, § 2·22 -->, <m>S_n</m> tends to a limit, <m>S</m>; and then, if <m>\xi \gt a + n</m>,
+            <md>
+                <mrow>\left| S - \int_a^\xi f(x)\, dx \right| \amp\leqslant \left| S - \int_a^{a+n} f(x)\, dx \right| + \left| \int_{a+n}^\xi f(x)\, dx \right|</mrow>
+                <mrow>\amp\lt 2\epsilon;</mrow>
+            </md>
+            and so <m>\displaystyle\lim_{\xi \to \infty} \int_a^\xi f(x)\, dx = S</m>; so that the condition is sufficient.
+        </p>
+    </section>
+
+    <!-- Original: § 4·42 -->
+    <section xml:id="ch4-section-uniformity">
+        <title>Uniformity of convergence of an infinite integral</title>
+
+        <p>
+            The integral <m>\displaystyle\int_a^\infty f(x, \alpha)\, dx</m> is said to converge uniformly with regard to <m>\alpha</m>
+            in a given domain of values of <m>\alpha</m> if, corresponding to an arbitrary positive
+            number <m>\epsilon</m>, there exists a number <m>X</m> <em>independent</em> of <m>\alpha</m> such that
+            <md>
+                <mrow>\left| \int_{x'}^\infty f(x, \alpha)\, dx \right| \lt \epsilon</mrow>
+            </md>
+            for all values of <m>\alpha</m> in the domain and all values of <m>x' \geqslant X</m>.
+        </p>
+
+        <p>
+            The reader will see without difficulty on comparing §§ 2·22<!-- XREF: ch2, § 2·22 --> and 3·31<!-- XREF: ch3, § 3·31 --> with
+            § <xref ref="ch4-section-continuous-functions" text="custom">4·41</xref> that a necessary and sufficient condition that <m>\displaystyle\int_a^\infty f(x, \alpha)\, dx</m> should
+            converge uniformly in a given domain is that, corresponding to any positive
+            number <m>\epsilon</m>, there exists a number <m>X</m> independent of <m>\alpha</m> such that
+            <md>
+                <mrow>\left| \int_{x'}^{x''} f(x, \alpha)\, dx \right| \lt \epsilon</mrow>
+            </md>
+            for all values of <m>\alpha</m> in the domain whenever <m>x'' \geqslant x' \geqslant X</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 4·43 -->
+    <section xml:id="ch4-section-convergence-tests">
+        <title>Tests for the convergence of an infinite integral</title>
+
+        <p>
+            There are conditions for the convergence of an infinite integral analogous
+            to those given in Chapter <xref ref="ch2" text="custom">II</xref> for the convergence of an infinite series.
+        </p>
+
+        <p>
+            The following tests are of special importance.
+        </p>
+
+        <!-- page 71 (PDF 83) -->
+        <p>
+            (I) <em>Absolutely convergent integrals.</em> It may be shewn that <m>\displaystyle\int_a^\infty f(x)\, dx</m>
+            certainly converges if <m>\displaystyle\int_a^\infty | f(x) |\, dx</m> does so; and the former integral is then
+            said to be absolutely convergent. The proof is similar to that of § 2·32<!-- XREF: ch2, § 2·32 -->.
+        </p>
+
+        <!-- Original: unnumbered Example (of § 4·43 (I)), page 71 (PDF 83) -->
+        <example xml:id="ch4-example-comparison-test">
+            <p>
+                <em>The comparison test.</em> If <m>| f(x) | \leqslant g(x)</m> and <m>\displaystyle\int_a^\infty g(x)\, dx</m> converges, then
+                <m>\displaystyle\int_a^\infty f(x)\, dx</m> converges absolutely.
+            </p>
+        </example>
+
+        <!-- Original: [Note. ...], a bracketed note in small type, headed "Note" in small capitals, page 71 (PDF 83). The brackets that enclose it are kept. -->
+        <note xml:id="ch4-note-dirichlet">
+            <p>
+                [It was observed by Dirichlet<!-- Original: footnote * --><fn><pubtitle>Crelle</pubtitle>, Bd. xvii.</fn> that it is <em>not necessary</em> for the convergence of
+                <m>\displaystyle\int_a^\infty f(x)\, dx</m> that <m>f(x) \to 0</m> as <m>x \to \infty</m>: the reader may see this by considering the function
+                <md>
+                    <mrow>f(x) \amp= 0 \amp\amp (n \leqslant x \leqslant n + 1 - (n + 1)^{-2}),</mrow>
+                    <mrow>f(x) \amp= (n + 1)^4 (n + 1 - x) \{x - (n + 1) + (n + 1)^{-2}\} \amp\amp (n + 1 - (n + 1)^{-2} \leqslant x \leqslant n + 1),</mrow>
+                </md>
+                where <m>n</m> takes all integral values.
+            </p>
+            <p>
+                For <m>\displaystyle\int_0^\xi f(x)\, dx</m> increases with <m>\xi</m> and <m>\displaystyle\int_n^{n+1} f(x)\, dx = \tfrac{1}{6} (n + 1)^{-2}</m>; whence it follows
+                without difficulty that <m>\displaystyle\int_a^\infty f(x)\, dx</m> converges. But when <m>x = n + 1 - \frac{1}{2} (n + 1)^{-2}</m>, <m>f(x) = \frac{1}{4}</m>:
+                and so <m>f(x)</m> does <em>not</em> tend to zero.]
+            </p>
+        </note>
+
+        <p>
+            (II) <em>The Maclaurin-Cauchy</em><!-- Original: footnote † --><fn>Maclaurin (<pubtitle>Fluxions</pubtitle>, Vol. i. pp. 289, 290) makes a verbal statement practically equivalent
+            to this result. Cauchy's result is given in his <pubtitle>Collected Works</pubtitle>, sér. ii. t. vii. p. 269.</fn> <em>test.</em> If <m>f(x) \gt 0</m> and <m>f(x) \to 0</m> steadily,
+            <m>\displaystyle\int_1^\infty f(x)\, dx</m> and <m>\displaystyle\sum_{n=1}^{\infty} f(n)</m> converge or diverge together.
+        </p>
+
+        <!-- Small type in the original, from "For" to "(§ 2·2)." (PDF 83) -->
+        <p>
+            For
+            <md>
+                <mrow>f(m) \amp\geqslant \int_m^{m+1} f(x)\, dx \geqslant f(m + 1),</mrow>
+                <mrow>\text{and so}\qquad \sum_{m=1}^{n} f(m) \amp\geqslant \int_1^{n+1} f(x)\, dx \geqslant \sum_{m=2}^{n+1} f(m).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The first inequality shews that, if the series converges, the increasing sequence
+            <m>\displaystyle\int_1^{n+1} f(x)\, dx</m> converges (§ 2·2<!-- XREF: ch2, § 2·2 -->) when <m>n \to \infty</m> through integral values, and hence it follows
+            without difficulty that <m>\displaystyle\int_1^{x'} f(x)\, dx</m> converges when <m>x' \to \infty</m>; also if the integral diverges,
+            so does the series.
+        </p>
+
+        <p>
+            The second shews that if the series diverges so does the integral, and if the integral
+            converges so does the series (§ 2·2<!-- XREF: ch2, § 2·2 -->).
+        </p>
+
+        <p>
+            (III) <em>Bertrand's</em><!-- Original: footnote ‡ --><fn><pubtitle>Liouville's Journal</pubtitle>, t. vii. pp. 38, 39.</fn> <em>test.</em> If <m>f(x) = O(x^{\lambda - 1})</m>, <m>\displaystyle\int_a^\infty f(x)\, dx</m> converges when
+            <m>\lambda \lt 0</m>; and if <m>f(x) = O(x^{-1} \{\log x\}^{\lambda - 1})</m>, <m>\displaystyle\int_a^\infty f(x)\, dx</m> converges when <m>\lambda \lt 0</m>.
+        </p>
+
+        <p>
+            <!-- Small type in the original -->
+            These results are particular cases of the comparison test given in (I).
+        </p>
+
+        <!-- page 72 (PDF 84) -->
+        <p>
+            (IV) <em>Chartier's test</em><!-- Original: footnote * --><fn><pubtitle>Liouville's Journal</pubtitle>, t. xviii. (1853). It is remarkable that this test for <em>conditionally</em>
+            convergent integrals should have been given some years before formal definitions of absolutely
+            convergent integrals.</fn> <em>for integrals involving periodic functions.</em>
+        </p>
+
+        <p>
+            If <m>f(x) \to 0</m> steadily as <m>x \to \infty</m> and if <m>\displaystyle\left| \int_a^x \phi (x)\, dx \right|</m> is bounded as <m>x \to \infty</m>,
+            then <m>\displaystyle\int_a^\infty f(x) \phi (x)\, dx</m> is convergent.
+        </p>
+
+        <!-- Small type in the original, from "For if the upper bound" to the end of § 4·43 (PDF 84) -->
+        <p>
+            For if the upper bound of <m>\displaystyle\left| \int_a^x \phi (x)\, dx \right|</m> be <m>A</m>, we can choose <m>X</m> such that <m>f(x) \lt \epsilon/2A</m>
+            when <m>x \geqslant X</m>; and then by the second mean value theorem, when <m>x'' \geqslant x' \geqslant X</m>, we have
+            <md>
+                <mrow>\left| \int_{x'}^{x''} f(x) \phi (x)\, dx \right| \amp= \left| f(x') \int_{x'}^{\xi} \phi (x)\, dx \right| = f(x') \left| \int_a^\xi \phi (x)\, dx - \int_a^{x'} \phi (x)\, dx \right|</mrow>
+                <mrow>\amp\leqslant 2Af(x') \lt \epsilon,</mrow>
+            </md>
+            which is the condition for convergence.
+        </p>
+
+        <!-- Original: Example 1 (of § 4·43) -->
+        <example xml:id="ch4-example-chartier-1">
+            <p>
+                <m>\displaystyle\int_0^\infty \frac{\sin x}{x}\, dx</m> converges.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 4·43) -->
+        <example xml:id="ch4-example-chartier-2">
+            <p>
+                <m>\displaystyle\int_0^\infty x^{-1} \sin (x^3 - ax)\, dx</m> converges.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 4·431 -->
+    <section xml:id="ch4-section-uniformity-tests">
+        <title>Tests for uniformity of convergence of an infinite integral</title>
+
+        <p>
+            <!-- The footnote mark † is printed on "integral" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            (I)<!-- Original: footnote † (on the heading) --><fn>The results of this section and of § <xref ref="ch4-section-uniform-theorems" text="custom">4·44</xref> are due to de la Vallée Poussin, <pubtitle>Ann. de la Soc.
+            Scientifique de Bruxelles</pubtitle>, t. xvi. pp. 150<ndash/>180.</fn> <em>De la Vallée Poussin's test</em><!-- Original: footnote ‡ --><fn>This name is due to Osgood.</fn>. The reader will easily see by using
+            the reasoning of § 3·34<!-- XREF: ch3, § 3·34 --> that <m>\displaystyle\int_a^\infty f(x, \alpha)\, dx</m> converges uniformly with regard
+            to <m>\alpha</m> in a domain of values of <m>\alpha</m> if <m>| f(x, \alpha) | \lt \mu (x)</m>, where <m>\mu (x)</m> is independent
+            of <m>\alpha</m> and <m>\displaystyle\int_a^\infty \mu (x)\, dx</m> converges. [For, choosing <m>X</m> so that <m>\displaystyle\int_{x'}^{x''} \mu (x)\, dx \lt \epsilon</m>
+            when <m>x'' \geqslant x' \geqslant X</m>, we have <m>\displaystyle\left| \int_{x'}^{x''} f(x, \alpha)\, dx \right| \lt \epsilon</m>, and the choice of <m>X</m> is independent
+            of <m>\alpha</m>.]
+        </p>
+
+        <!-- Original: unnumbered Example (of § 4·431 (I)), page 72 (PDF 84) -->
+        <example xml:id="ch4-example-vallee-poussin-test">
+            <p>
+                <!-- Small type: the exponent is the heavy squat alpha (conventions, a / α; zoom p84h). -->
+                <m>\displaystyle\int_0^\infty x^{\alpha - 1} e^{-x}\, dx</m> converges uniformly in any interval <m>(A, B)</m> such that
+                <m>1 \leqslant A \leqslant B</m>.
+            </p>
+        </example>
+
+        <p>
+            (II) <em>The method of change of variable.</em>
+        </p>
+
+        <!-- Small type in the original, from "This may be illustrated" to the end of the bracketed note on PDF 85. In it the letter of "sin αx", "where α is real" and the rest is the heavy squat small-type alpha (conventions, a / α; zooms p84f, p85a, p85b); the lower limits a of § 4·431 (III) are the thin Latin a. -->
+        <p>
+            This may be illustrated by an example.
+        </p>
+
+        <p>
+            Consider <m>\displaystyle\int_0^\infty \frac{\sin \alpha x}{x}\, dx</m> where <m>\alpha</m> is real.
+        </p>
+
+        <p>
+            We have
+            <md>
+                <mrow>\int_{x'}^{x''} \frac{\sin \alpha x}{x}\, dx = \int_{\alpha x'}^{\alpha x''} \frac{\sin y}{y}\, dy.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since <m>\displaystyle\int_0^\infty \frac{\sin y}{y}\, dy</m> converges we can find <m>Y</m> such that <m>\displaystyle\left| \int_{y'}^{y''} \frac{\sin y}{y}\, dy \right| \lt \epsilon</m> when <m>y'' \geqslant y' \geqslant Y</m>.
+            <!-- The opening bar of |α| is not visible in the faint print (zoom p84k); supplied. -->
+            So <m>\displaystyle\left| \int_{x'}^{x''} \frac{\sin \alpha x}{x}\, dx \right| \lt \epsilon</m> whenever <m>| \alpha x' | \geqslant Y</m>; if <m>| \alpha | \geqslant \delta \gt 0</m>, we therefore get
+            <md>
+                <!-- The modulus bars of this display are not visible in the faint print (zoom p84m), though the spacing leaves room for them; supplied, as in the line above. -->
+                <mrow>\left| \int_{x'}^{x''} \frac{\sin \alpha x}{x}\, dx \right| \lt \epsilon</mrow>
+            </md>
+            <!-- page 73 (PDF 85) -->
+            when <m>x'' \geqslant x' \geqslant X = Y/\delta</m>; and this choice of <m>X</m> is independent of <m>\alpha</m>. So the convergence is
+            uniform when <m>\alpha \geqslant \delta \gt 0</m> and when <m>\alpha \leqslant -\delta \lt 0</m>.
+        </p>
+
+        <!-- Original: unnumbered Example (of § 4·431 (II)), page 73 (PDF 85) -->
+        <example xml:id="ch4-example-change-variable">
+            <p>
+                <m>\displaystyle\int_1^\infty \left\{\int_0^\alpha \sin (\beta^2 x^3)\, d\beta\right\} dx</m> is uniformly convergent in any range of real
+                values of <m>\alpha</m>.
+            </p>
+            <p>
+                (de la Vallée Poussin.)
+            </p>
+            <p>
+                [Write <m>\beta^2 x^3 = z</m>, and observe that <m>\displaystyle\left| \int_0^{\alpha^2 x^3} z^{-\frac{1}{2}} \sin z\, dz \right|</m> does not exceed a constant independent
+                of <m>\alpha</m> and <m>x</m> since <m>\displaystyle\int_0^\infty z^{-\frac{1}{2}} \sin z\, dz</m> converges.]
+            </p>
+        </example>
+
+        <p>
+            (III) <em>The method of integration by parts.</em>
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            If
+            <md>
+                <mrow>\int f(x, \alpha)\, dx = \phi (x, \alpha) + \int \chi (x, \alpha)\, dx</mrow>
+            </md>
+            and if <m>\phi (x, \alpha) \to 0</m> uniformly as <m>x \to \infty</m> and <m>\displaystyle\int_a^\infty \chi (x, \alpha)\, dx</m> converges uniformly with regard
+            to <m>\alpha</m>, then obviously <m>\displaystyle\int_a^\infty f(x, \alpha)\, dx</m> converges uniformly with regard to <m>\alpha</m>.
+        </p>
+
+        <p>
+            (IV) <em>The method of decomposition.</em>
+        </p>
+
+        <!-- Original: unnumbered Example (of § 4·431 (IV)), small type, page 73 (PDF 85) -->
+        <example xml:id="ch4-example-decomposition">
+            <p>
+                <m>\displaystyle\int_0^\infty \frac{\cos x \sin \alpha x}{x}\, dx = \frac{1}{2} \int_0^\infty \frac{\sin (\alpha + 1) x}{x}\, dx + \frac{1}{2} \int_0^\infty \frac{\sin (\alpha - 1) x}{x}\, dx</m>;
+                both of the latter integrals converge uniformly in any closed domain of real values of
+                <m>\alpha</m> from which the points <m>\alpha = \pm 1</m> are excluded.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 4·44 -->
+    <section xml:id="ch4-section-uniform-theorems">
+        <title>Theorems concerning uniformly convergent infinite integrals</title>
+
+        <!-- Original: (I), an unnumbered theorem set in italics without a heading, page 73 (PDF 85) -->
+        <theorem xml:id="ch4-theorem-uniform-continuity">
+            <statement>
+                <p>
+                    (I) Let <m>\displaystyle\int_a^\infty f(x, \alpha)\, dx</m> converge uniformly when <m>\alpha</m> lies in a domain <m>S</m>.
+                </p>
+                <p>
+                    Then, if <m>f(x, \alpha)</m> is a continuous function of both variables when <m>x \geqslant a</m> and
+                    <m>\alpha</m> lies in <m>S</m>, <m>\displaystyle\int_a^\infty f(x, \alpha)\, dx</m> is a continuous function<!-- Original: footnote * --><fn>This result is due to Stokes. His statement is that the integral is a continuous function
+                    of <m>\alpha</m> if it does not <sq>converge infinitely slowly.</sq></fn> of <m>\alpha</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For, given <m>\epsilon</m>, we can find <m>X</m> <em>independent of</em> <m>\alpha</m>, such that <m>\displaystyle\left| \int_\xi^\infty f(x, \alpha)\, dx \right| \lt \epsilon</m>
+            whenever <m>\xi \geqslant X</m>.
+        </p>
+
+        <p>
+            Also we can find <m>\delta</m> <em>independent of <m>x</m> and <m>\alpha</m></em>, such that
+            <md>
+                <mrow>| f(x, \alpha) - f(x, \alpha') | \lt \epsilon/(X - a)</mrow>
+            </md>
+            <!-- The closing bar of |α − α′| is not visible in the print (zoom p85g); supplied. -->
+            whenever <m>| \alpha - \alpha' | \lt \delta</m>.
+        </p>
+
+        <p>
+            That is to say, given <m>\epsilon</m>, we can find <m>\delta</m> independent of <m>\alpha</m>, such that
+            <md>
+                <!-- Several modulus bars of this display are faint or not visible in the print (zooms p85g, p85h); they are supplied in the places the inequality requires. -->
+                <mrow>\left| \int_a^\infty f(x, \alpha')\, dx - \int_a^\infty f(x, \alpha)\, dx \right| \amp\leqslant \left| \int_a^X \{f(x, \alpha) - f(x, \alpha')\}\, dx \right|</mrow>
+                <mrow>\amp\qquad + \left| \int_X^\infty f(x, \alpha')\, dx \right| + \left| \int_X^\infty f(x, \alpha)\, dx \right|</mrow>
+                <mrow>\amp\lt 3\epsilon,</mrow>
+            </md>
+            whenever <m>| \alpha' - \alpha | \lt \delta</m>; and this is the condition for continuity.
+        </p>
+
+        <!-- page 74 (PDF 86) -->
+        <!-- Original: (II), an unnumbered theorem set in italics without a heading, page 74 (PDF 86) -->
+        <theorem xml:id="ch4-theorem-uniform-integration">
+            <statement>
+                <p>
+                    (II) If <m>f(x, \alpha)</m> satisfies the same conditions as in <xref ref="ch4-theorem-uniform-continuity" text="custom">(I)</xref>, and if <m>\alpha</m> lies in <m>S</m>
+                    when <m>A \leqslant \alpha \leqslant B</m>, then
+                    <md>
+                        <mrow>\int_A^B \left\{\int_a^\infty f(x, \alpha)\, dx\right\} d\alpha = \int_a^\infty \left\{\int_A^B f(x, \alpha)\, d\alpha\right\} dx.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For, by § <xref ref="ch4-section-double-integrals" text="custom">4·3</xref>,
+            <md>
+                <mrow>\int_A^B \left\{\int_a^\xi f(x, \alpha)\, dx\right\} d\alpha = \int_a^\xi \left\{\int_A^B f(x, \alpha)\, d\alpha\right\} dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>\amp\left| \int_A^B \left\{\int_a^\infty f(x, \alpha)\, dx\right\} d\alpha - \int_a^\xi \left\{\int_A^B f(x, \alpha)\, d\alpha\right\} dx \right|</mrow>
+                <mrow>\amp\qquad = \left| \int_A^B \left\{\int_\xi^\infty f(x, \alpha)\, dx\right\} d\alpha \right|</mrow>
+                <mrow>\amp\qquad \lt \int_A^B \epsilon\, d\alpha \lt \epsilon (B - A),</mrow>
+            </md>
+            for all sufficiently large values of <m>\xi</m>.
+        </p>
+
+        <p>
+            But, from §§ 2·1<!-- XREF: ch2, § 2·1 --> and <xref ref="ch4-section-continuous-functions" text="custom">4·41</xref>, this is the condition that
+            <md>
+                <mrow>\lim_{\xi \to \infty} \int_a^\xi \left\{\int_A^B f(x, \alpha)\, d\alpha\right\} dx</mrow>
+            </md>
+            should exist, and be equal to
+            <md>
+                <mrow>\int_A^B \left\{\int_a^\infty f(x, \alpha)\, dx\right\} d\alpha.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered Corollary (of § 4·44), small type, page 74 (PDF 86). In it and in its proof the heavy squat letter is the small-type alpha, the thin one (the lower limits) the Latin a (conventions, a / α; zooms p86e-p86h). -->
+        <corollary xml:id="ch4-corollary-uniform-differentiation">
+            <statement>
+                <p>
+                    The equation <m>\displaystyle\frac{d}{d\alpha} \int_a^\infty \phi (x, \alpha)\, dx = \int_a^\infty \frac{\partial \phi}{\partial \alpha}\, dx</m> is true if the integral on the
+                    right converges uniformly and the integrand is a continuous function of both variables,
+                    when <m>x \geqslant a</m> and <m>\alpha</m> lies in a domain <m>S</m>, and if the integral on the left is convergent.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            Let <m>A</m> be a point of <m>S</m>, and let <m>\dfrac{\partial \phi}{\partial \alpha} = f(x, \alpha)</m>, so that, by § <xref ref="ch4-section-general-theorem" text="custom">4·13</xref> example <xref ref="ch4-example-general-3" text="custom">3</xref>,
+            <md>
+                <mrow>\int_A^\alpha f(x, \alpha)\, d\alpha = \phi (x, \alpha) - \phi (x, A).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Then <m>\displaystyle\int_a^\infty \left\{\int_A^\alpha f(x, \alpha)\, d\alpha\right\} dx</m> converges, that is <m>\displaystyle\int_a^\infty \{\phi (x, \alpha) - \phi (x, A)\}\, dx</m> converges,
+            and therefore, since <m>\displaystyle\int_a^\infty \phi (x, \alpha)\, dx</m> converges, so does <m>\displaystyle\int_a^\infty \phi (x, A)\, dx</m>.
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>\frac{d}{d\alpha} \left[\int_a^\infty \phi (x, \alpha)\, dx\right] \amp= \frac{d}{d\alpha} \left[\int_a^\infty \{\phi (x, \alpha) - \phi (x, A)\}\, dx\right]</mrow>
+                <mrow>\amp= \frac{d}{d\alpha} \left[\int_a^\infty \left\{\int_A^\alpha f(x, \alpha)\, d\alpha\right\} dx\right]</mrow>
+                <mrow>\amp= \frac{d}{d\alpha} \int_A^\alpha \left\{\int_a^\infty f(x, \alpha)\, dx\right\} d\alpha</mrow>
+                <mrow>\amp= \int_a^\infty f(x, \alpha)\, dx = \int_a^\infty \frac{\partial \phi}{\partial \alpha}\, dx,</mrow>
+            </md>
+            which is the required result; the change of the order of the integrations has been justified
+            above, and the differentiation of <m>\displaystyle\int_A^\alpha</m> with regard to <m>\alpha</m> is justified by § <xref ref="ch4-section-uniform-theorems" text="custom">4·44</xref> <xref ref="ch4-theorem-uniform-continuity" text="custom">(I)</xref> and § <xref ref="ch4-section-general-theorem" text="custom">4·13</xref>
+            example <xref ref="ch4-example-general-3" text="custom">3</xref>.
+        </p>
+    </section>
+    <!-- page 75 (PDF 87) -->
+    <!-- Original: § 4·5 -->
+    <section xml:id="ch4-section-improper-integrals">
+        <title>Improper integrals. Principal values</title>
+
+        <p>
+            <!-- A speck before the delta under the first "lim" is not a sign. -->
+            If <m>| f(x) | \to \infty</m> as <m>x \to a + 0</m>, then <m>\displaystyle\lim_{\delta \to +0} \int_{a+\delta}^b f(x)\, dx</m> may exist, and is
+            written simply <m>\displaystyle\int_a^b f(x)\, dx</m>; this limit is called an <em>improper integral.</em>
+        </p>
+
+        <p>
+            If <m>| f(x) | \to \infty</m> as <m>x \to c</m>, where <m>a \lt c \lt b</m>, then
+            <md>
+                <mrow>\lim_{\delta \to +0} \int_a^{c-\delta} f(x)\, dx + \lim_{\delta' \to +0} \int_{c+\delta'}^b f(x)\, dx</mrow>
+            </md>
+            may exist; this is also written <m>\displaystyle\int_a^b f(x)\, dx</m>, and is also called an improper
+            integral; it might however happen that neither of these limits exists when
+            <m>\delta</m>, <m>\delta' \to 0</m> independently, but
+            <md>
+                <mrow>\lim_{\delta \to +0} \left\{\int_a^{c-\delta} f(x)\, dx + \int_{c+\delta}^b f(x)\, dx\right\}</mrow>
+            </md>
+            exists; this is called <sq>Cauchy's principal value of <m>\displaystyle\int_a^b f(x)\, dx</m></sq> and is written
+            for brevity <m>\displaystyle P\int_a^b f(x)\, dx</m>.
+        </p>
+
+        <p>
+            Results similar to those of §§ <xref ref="ch4-section-infinite-integrals" text="custom">4·4</xref><ndash/><xref ref="ch4-section-uniform-theorems" text="custom">4·44</xref> may be obtained for improper
+            integrals. But all that is required in practice is (i) the idea of absolute
+            convergence, (ii) the analogue of Bertrand's test for convergence, (iii) the
+            analogue of de la Vallée Poussin's test for uniformity of convergence. The
+            construction of these is left to the reader, as is also the consideration
+            of integrals in which the integrand has an infinite limit at more than one
+            point of the range of integration<!-- Original: footnote * --><fn>For a detailed discussion of improper integrals, the reader is referred either to Hobson's or
+            to Pierpont's <pubtitle>Functions of a Real Variable</pubtitle>. The connexion between infinite integrals and
+            improper integrals is exhibited by Bromwich, <pubtitle>Infinite Series</pubtitle>, § 164.</fn>.
+        </p>
+
+        <!-- Original: unnumbered "Examples." (1)-(3) (of § 4·5), small type, page 75 (PDF 87) -->
+        <example xml:id="ch4-example-improper">
+            <p>
+                (1) <m>\displaystyle\int_0^\pi x^{-\frac{1}{2}} \cos x\, dx</m> is an improper integral.
+            </p>
+            <p xml:id="ch4-example-improper-2">
+                (2) <m>\displaystyle\int_0^1 x^{\lambda - 1} (1 - x)^{\mu - 1}\, dx</m> is an improper integral if <m>0 \lt \lambda \lt 1</m>, <m>0 \lt \mu \lt 1</m>.
+                It does not converge for negative values of <m>\lambda</m> and <m>\mu</m>.
+            </p>
+            <p>
+                (3) <m>\displaystyle P\int_0^2 \frac{x^{a-1}}{1 - x}\, dx</m> is the principal value of an improper integral when
+                <m>0 \lt a \lt 1</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 4·51 -->
+    <!-- Small type in the original (the whole of § 4·51, heading included, PDF 87-89) -->
+    <section xml:id="ch4-section-inversion">
+        <title>The inversion of the order of integration of a certain repeated integral</title>
+
+        <p>
+            General conditions for the legitimacy of inverting the order of integration when the
+            integrand is not continuous are difficult to obtain.
+        </p>
+
+        <p>
+            The following is a good example of the difficulties to be overcome in inverting the
+            order of integration in a repeated improper integral.
+        </p>
+
+        <!-- page 76 (PDF 88) -->
+        <!-- Original: unnumbered theorem, set in italics without a heading, page 76 (PDF 88) -->
+        <theorem xml:id="ch4-theorem-dirichlet">
+            <statement>
+                <p>
+                    Let <m>f(x, y)</m> be a continuous function of both variables, and let <m>0 \lt \lambda \leqslant 1</m>, <m>0 \lt \mu \leqslant 1</m>,
+                    <m>0 \lt \nu \leqslant 1</m>; then
+                    <md>
+                        <mrow>\amp\int_0^1 dx \left\{\int_0^{1-x} x^{\lambda - 1} y^{\mu - 1} (1 - x - y)^{\nu - 1} f(x, y)\, dy\right\}</mrow>
+                        <mrow>\amp\qquad = \int_0^1 dy \left\{\int_0^{1-y} x^{\lambda - 1} y^{\mu - 1} (1 - x - y)^{\nu - 1} f(x, y)\, dx\right\}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This integral, which was first employed by Dirichlet, is of importance in the theory of
+            integral equations; the investigation which we shall give is due to Hurwitz<!-- Original: footnote * --><fn><pubtitle>Annals of Mathematics</pubtitle>, Vol. ix (1908), p. 183.</fn>.
+        </p>
+
+        <p>
+            Let <m>x^{\lambda - 1} y^{\mu - 1} (1 - x - y)^{\nu - 1} f(x, y) = \phi (x, y)</m>; and let <m>M</m> be the upper bound of <m>| f(x, y) |</m>.
+        </p>
+
+        <p>
+            Let <m>\delta</m> be any positive number less than <m>\frac{1}{3}</m>.
+        </p>
+
+        <p>
+            Draw the triangle whose sides are <m>x = \delta</m>, <m>y = \delta</m>, <m>x + y = 1 - \delta</m>; at all points on and inside
+            this triangle <m>\phi (x, y)</m> is continuous, and hence, by § <xref ref="ch4-section-double-integrals" text="custom">4·3</xref> <xref ref="ch4-corollary-double-integrals" text="custom">corollary</xref>,
+            <md>
+                <mrow>\int_\delta^{1-2\delta} dx \left\{\int_\delta^{1-x-\delta} \phi (x, y)\, dy\right\} = \int_\delta^{1-2\delta} dy \left\{\int_\delta^{1-y-\delta} \phi (x, y)\, dx\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now
+            <md>
+                <mrow>\int_\delta^{1-2\delta} dx \left\{\int_0^{1-x} \phi (x, y)\, dy\right\} \amp= \int_\delta^{1-2\delta} dx \left\{\int_\delta^{1-x-\delta} \phi (x, y)\, dy\right\}</mrow>
+                <mrow>\amp\qquad + \int_\delta^{1-2\delta} I_1\, dx + \int_\delta^{1-2\delta} I_2\, dx,</mrow>
+            </md>
+            where
+            <md>
+                <mrow>I_1 = \int_0^\delta \phi (x, y)\, dy, \quad I_2 = \int_{1-x-\delta}^{1-x} \phi (x, y)\, dy.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But
+            <md>
+                <mrow>| I_1 | \amp\leqslant \int_0^\delta M x^{\lambda - 1} y^{\mu - 1} (1 - x - y)^{\nu - 1}\, dy</mrow>
+                <mrow>\amp\leqslant M x^{\lambda - 1} (1 - x - \delta)^{\nu - 1} \int_0^\delta y^{\mu - 1}\, dy,</mrow>
+            </md>
+            since
+            <md>
+                <mrow>(1 - x - y)^{\nu - 1} \leqslant (1 - x - \delta)^{\nu - 1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore, writing <m>x = (1 - \delta) x_1</m>, we have<!-- Original: footnote † --><fn><m>\displaystyle\int_0^1 x_1^{\lambda - 1} (1 - x_1)^{\nu - 1}\, dx_1 = B(\lambda, \nu)</m> exists if <m>\lambda \gt 0</m>, <m>\nu \gt 0</m> (§ <xref ref="ch4-section-improper-integrals" text="custom">4·5</xref> <xref ref="ch4-example-improper-2" text="custom">example 2</xref>).</fn>
+            <md>
+                <!-- As printed: dx, not dx_1, in the second line. -->
+                <mrow>\left| \int_\delta^{1-2\delta} I_1\, dx \right| \amp\leqslant M\delta^\mu \mu^{-1} \int_0^{1-\delta} x^{\lambda - 1} (1 - x - \delta)^{\nu - 1}\, dx</mrow>
+                <mrow>\amp\leqslant M\delta^\mu \mu^{-1} (1 - \delta)^{\lambda + \nu - 1} \int_0^1 x_1^{\lambda - 1} (1 - x_1)^{\nu - 1}\, dx</mrow>
+                <mrow>\amp\lt M\delta^\mu \mu^{-1} (1 - \delta)^{\lambda + \nu - 1} B(\lambda, \nu) \to 0 \text{ as } \delta \to 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The reader will prove similarly that <m>I_2 \to 0</m> as <m>\delta \to 0</m>.
+        </p>
+
+        <p>
+            Hence<!-- Original: footnote ‡ --><fn>The repeated integral exists, and is, in fact, absolutely convergent; for
+            <m>\displaystyle\int_0^{1-x} | x^{\lambda - 1} y^{\mu - 1} (1 - x - y)^{\nu - 1} f(x, y)\, dy | \lt M x^{\lambda - 1} (1 - x)^{\mu + \nu - 1} \int_0^1 s^{\mu - 1} (1 - s)^{\nu - 1}\, ds</m>,
+            writing <m>y = (1 - x) s</m>; and <m>\displaystyle\int_0^1 M x^{\lambda - 1} (1 - x)^{\mu + \nu - 1}\, dx \,.\, \int_0^1 s^{\mu - 1} (1 - s)^{\nu - 1}\, ds</m> exists. And since the
+            integral exists, its value which is <m>\displaystyle\lim_{\delta, \epsilon \to 0} \int_\delta^{1-\epsilon}</m> may be written <m>\displaystyle\lim_{\delta \to 0} \int_\delta^{1-2\delta}</m>.</fn>
+            <md>
+                <mrow>\int_0^1 dx \left\{\int_0^{1-x} \phi (x, y)\, dy\right\} \amp= \lim_{\delta \to 0} \int_\delta^{1-2\delta} dx \left\{\int_0^{1-x} \phi (x, y)\, dy\right\}</mrow>
+                <mrow>\amp= \lim_{\delta \to 0} \int_\delta^{1-2\delta} dx \left\{\int_\delta^{1-x-\delta} \phi (x, y)\, dy\right\}</mrow>
+                <mrow>\amp= \lim_{\delta \to 0} \int_\delta^{1-2\delta} dy \left\{\int_\delta^{1-y-\delta} \phi (x, y)\, dx\right\},</mrow>
+            </md>
+            <!-- page 77 (PDF 89) -->
+            by what has been already proved; but, by a precisely similar piece of work, the last
+            integral is
+            <md>
+                <mrow>\int_0^1 dy \left\{\int_0^{1-y} \phi (x, y)\, dx\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We have consequently proved the theorem in question.
+        </p>
+
+        <!-- Original: unnumbered Corollary (of § 4·51), page 77 (PDF 89) -->
+        <corollary xml:id="ch4-corollary-dirichlet-formula">
+            <statement>
+                <p>
+                    <!-- A speck before "we" ("y, ,we") is not a comma. -->
+                    Writing <m>\xi = a + (b - a) x</m>, <m>\eta = b - (b - a) y</m>, we see that, if <m>\phi (\xi, \eta)</m> is continuous,
+                    <md>
+                        <mrow>\amp\int_a^b d\xi \left\{\int_\xi^b (\xi - a)^{\lambda - 1} (b - \eta)^{\mu - 1} (\eta - \xi)^{\nu - 1} \phi (\xi, \eta)\, d\eta\right\}</mrow>
+                        <mrow>\amp\qquad = \int_a^b d\eta \left\{\int_a^\eta (\xi - a)^{\lambda - 1} (b - \eta)^{\mu - 1} (\eta - \xi)^{\nu - 1} \phi (\xi, \eta)\, d\xi\right\}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    This is called Dirichlet's formula.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: [Note. ...], a bracketed note in small type, headed "Note" in small capitals, page 77 (PDF 89). The brackets that enclose it are kept. -->
+        <note xml:id="ch4-note-history">
+            <p>
+                [What are now called infinite and improper integrals were defined by Cauchy,
+                <pubtitle>Leçons sur le calc. inf.</pubtitle> 1823, though the idea of infinite integrals seems to date from
+                Maclaurin (1742). The test for convergence was employed by Chartier (1853). Stokes
+                (1847) distinguished between <sq>essentially</sq> (absolutely) and non-essentially convergent
+                integrals though he did not give a formal definition. Such a definition was given by
+                Dirichlet in 1854 and 1858 (see his <pubtitle>Vorlesungen</pubtitle>, 1904, p. 39). In the early part of the
+                nineteenth century improper integrals received more attention than infinite integrals,
+                probably because it was not fully realised that an infinite integral is really the <em>limit</em>
+                of an integral.]
+            </p>
+        </note>
+    </section>
+
+    <!-- Original: § 4·6 -->
+    <section xml:id="ch4-section-complex-integration">
+        <title>Complex integration</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "integration" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            Integration with<!-- Original: footnote * (on the heading) --><fn>A treatment of complex integration based on a different set of ideas and not making
+            so many assumptions concerning the curve <m>AB</m> will be found in Watson's <pubtitle>Complex Integration
+            and Cauchy's Theorem</pubtitle>.</fn> regard to a real variable <m>x</m> may be regarded as integration
+            along a particular path (namely part of the real axis) in the Argand diagram.
+            Let <m>f(z)</m>, <m>(= P + iQ)</m>, be a function of a complex variable <m>z</m>, which is continuous
+            along a simple curve <m>AB</m> in the Argand diagram.
+        </p>
+
+        <p>
+            Let the equations of the curve be
+            <md>
+                <mrow>x = x(t), \quad y = y(t) \qquad (a \leqslant t \leqslant b).</mrow>
+            </md>
+            Let
+            <md>
+                <mrow>x(a) + iy(a) = z_0, \quad x(b) + iy(b) = Z.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Then if<!-- Original: footnote † --><fn>This assumption will be made throughout the subsequent work.</fn> <m>x(t)</m>, <m>y(t)</m> have continuous differential coefficients<!-- Original: footnote ‡ --><fn>Cp. § <xref ref="ch4-section-general-theorem" text="custom">4·13</xref> example <xref ref="ch4-example-general-4" text="custom">4</xref>.</fn> we <em>define</em>
+            <m>\displaystyle\int_{z_0}^Z f(z)\, dz</m> taken along the simple curve <m>AB</m> to mean
+            <md>
+                <mrow>\int_a^b (P + iQ) \left(\frac{dx}{dt} + i \frac{dy}{dt}\right) dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The <sq>length</sq> of the curve <m>AB</m> will be defined as <m>\displaystyle\int_a^b \sqrt{\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2}\, dt</m>.
+            It obviously exists if <m>\dfrac{dx}{dt}</m>, <m>\dfrac{dy}{dt}</m> are continuous; we have thus reduced the
+            discussion of a complex integral to the discussion of four real integrals, viz.
+            <md>
+                <mrow>\int_a^b P \frac{dx}{dt}\, dt, \quad \int_a^b P \frac{dy}{dt}\, dt, \quad \int_a^b Q \frac{dx}{dt}\, dt, \quad \int_a^b Q \frac{dy}{dt}\, dt.</mrow>
+            </md>
+        </p>
+
+        <!-- page 78 (PDF 90) -->
+        <p>
+            By § <xref ref="ch4-section-general-theorem" text="custom">4·13</xref> example <xref ref="ch4-example-general-4" text="custom">4</xref>, this definition is consistent with the definition of an
+            integral when <m>AB</m> happens to be part of the real axis.
+        </p>
+
+        <!-- Original: unnumbered "Examples." (of § 4·6), small type, page 78 (PDF 90) -->
+        <example xml:id="ch4-example-complex-integration">
+            <p>
+                <m>\displaystyle\int_{z_0}^Z f(z)\, dz = -\int_Z^{z_0} f(z)\, dz</m>, the paths of integration being the same (but in
+                opposite directions) in each integral.
+                <md>
+                    <mrow>\int_{z_0}^Z dz = Z - z_0. \quad \int_{z_0}^Z z\, dz \amp= \int_a^b \left\{x \frac{dx}{dt} - y \frac{dy}{dt} + i \left(x \frac{dy}{dt} + y \frac{dx}{dt}\right)\right\} dt</mrow>
+                    <mrow>\amp= \left[\tfrac{1}{2} x^2 - \tfrac{1}{2} y^2 + ixy\right]_{t=a}^{t=b} = \tfrac{1}{2} (Z^2 - z_0^2).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 4·61 -->
+    <section xml:id="ch4-section-fundamental-theorem">
+        <title>The fundamental theorem of complex integration</title>
+
+        <p>
+            From § <xref ref="ch4-section-general-theorem" text="custom">4·13</xref>, the reader will easily deduce the following theorem:
+        </p>
+
+        <p>
+            Let a sequence of points be taken on a simple curve <m>z_0 Z</m>; and let the first
+            <m>n</m> of them, rearranged in order of magnitude of their parameters, be called
+            <m>z_1^{(n)}, z_2^{(n)}, \ldots z_n^{(n)}</m> <m>(z_0^{(n)} = z_0, z_{n+1}^{(n)} = Z)</m>; let their parameters be <m>t_1^{(n)}, t_2^{(n)}, \ldots t_n^{(n)}</m>,
+            and let the sequence be such that, given any number <m>\delta</m>, we can find <m>N</m> such
+            that, when <m>n \gt N</m>, <m>t_{r+1}^{(n)} - t_r^{(n)} \lt \delta</m>, for <m>r = 0, 1, 2, \ldots, n</m>; let <m>\zeta_r^{(n)}</m> be any point
+            whose parameter lies between <m>t_r^{(n)}</m>, <m>t_{r+1}^{(n)}</m>; then we can make
+            <md>
+                <mrow>\left| \sum_{r=0}^{n} (z_{r+1}^{(n)} - z_r^{(n)}) f(\zeta_r^{(n)}) - \int_{z_0}^Z f(z)\, dz \right|</mrow>
+            </md>
+            arbitrarily small by taking <m>n</m> sufficiently large.
+        </p>
+    </section>
+
+    <!-- Original: § 4·62 -->
+    <section xml:id="ch4-section-upper-limit">
+        <title>An upper limit to the value of a complex integral</title>
+
+        <p>
+            Let <m>M</m> be the upper bound of the continuous function <m>| f(z) |</m>.
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>\left| \int_{z_0}^Z f(z)\, dz \right| \amp\leqslant \int_a^b | f(z) | \left| \left(\frac{dx}{dt} + i \frac{dy}{dt}\right) \right| dt</mrow>
+                <mrow>\amp\leqslant \int_a^b M \left\{\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2\right\}^{\frac{1}{2}} dt</mrow>
+                <mrow>\amp\leqslant Ml,</mrow>
+            </md>
+            where <m>l</m> is the <sq>length</sq> of the curve <m>z_0 Z</m>.
+        </p>
+
+        <p>
+            That is to say, <m>\displaystyle\left| \int_{z_0}^Z f(z)\, dz \right|</m> cannot exceed <m>Ml</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 4·7 -->
+    <section xml:id="ch4-section-infinite-series">
+        <title>Integration of infinite series</title>
+
+        <p>
+            We shall now shew that if <m>S(z) = u_1(z) + u_2(z) + \ldots</m> is a uniformly convergent
+            series of continuous functions of <m>z</m>, for values of <m>z</m> contained within
+            some region, then the series
+            <md>
+                <mrow>\int_C u_1(z)\, dz + \int_C u_2(z)\, dz + \ldots,</mrow>
+            </md>
+            (where all the integrals are taken along some path <m>C</m> in the region) is convergent,
+            and has for sum <m>\displaystyle\int_C S(z)\, dz</m>.
+        </p>
+
+        <!-- page 79 (PDF 91) -->
+        <p>
+            For, writing
+            <md>
+                <mrow>S(z) = u_1(z) + u_2(z) + \ldots + u_n(z) + R_n(z),</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\int_C S(z)\, dz = \int_C u_1(z)\, dz + \ldots + \int_C u_n(z)\, dz + \int_C R_n(z)\, dz.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now since the series is uniformly convergent, to every positive number <m>\epsilon</m>
+            there corresponds a number <m>r</m> <em>independent</em> of <m>z</m>, such that when <m>n \geqslant r</m> we have
+            <m>| R_n(z) | \lt \epsilon</m>, for all values of <m>z</m> in the region considered.
+        </p>
+
+        <p>
+            Therefore if <m>l</m> be the length of the path of integration, we have (§ <xref ref="ch4-section-upper-limit" text="custom">4·62</xref>)
+            <md>
+                <mrow>\left| \int_C R_n(z)\, dz \right| \lt \epsilon l.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore the modulus of the difference between <m>\displaystyle\int_C S(z)\, dz</m> and
+            <m>\displaystyle\sum_{m=1}^{n} \int_C u_m(z)\, dz</m> can be made less than any positive number, by giving <m>n</m> any
+            sufficiently large value. This proves both that the series <m>\displaystyle\sum_{m=1}^{\infty} \int_C u_m(z)\, dz</m> is
+            convergent, and that its sum is <m>\displaystyle\int_C S(z)\, dz</m>.
+        </p>
+
+        <!-- Original: unnumbered Corollary (of § 4·7), small type, page 79 (PDF 91) -->
+        <corollary xml:id="ch4-corollary-infinite-series">
+            <statement>
+                <p>
+                    As in § <xref ref="ch4-section-uniform-theorems" text="custom">4·44</xref> <xref ref="ch4-corollary-uniform-differentiation" text="custom">corollary</xref>, it may be shewn that<!-- Original: footnote * --><fn><m>\dfrac{df(z)}{dz}</m> means <m>\displaystyle\lim_{h \to 0} \frac{f(z + h) - f(z)}{h}</m> where <m>h \to 0</m> along a definite simple curve; this definition
+                    is modified slightly in § 5·12<!-- XREF: ch5, § 5·12 --> in the case when <m>f(z)</m> is an <em>analytic</em> function.</fn>
+                    <md>
+                        <mrow>\frac{d}{dz} \sum_{n=0}^{\infty} u_n(z) = \sum_{n=0}^{\infty} \frac{d}{dz} u_n(z)</mrow>
+                    </md>
+                    if the series on the right converges uniformly and the series on the left is convergent.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Example 1 (of § 4·7) -->
+        <example xml:id="ch4-example-series-1">
+            <p>
+                Consider the series
+                <md>
+                    <mrow>\sum_{n=1}^{\infty} \frac{2x \{n (n + 1) \sin^2 x^2 - 1\} \cos x^2}{\{1 + n^2 \sin^2 x^2\} \{1 + (n + 1)^2 \sin^2 x^2\}},</mrow>
+                </md>
+                in which <m>x</m> is real.
+            </p>
+            <p>
+                The <m>n</m>th term is
+                <md>
+                    <mrow>\frac{2xn \cos x^2}{1 + n^2 \sin^2 x^2} - \frac{2x (n + 1) \cos x^2}{1 + (n + 1)^2 \sin^2 x^2},</mrow>
+                </md>
+                and the sum of <m>n</m> terms is therefore
+                <md>
+                    <mrow>\frac{2x \cos x^2}{1 + \sin^2 x^2} - \frac{2x (n + 1) \cos x^2}{1 + (n + 1)^2 \sin^2 x^2}.</mrow>
+                </md>
+            </p>
+            <p>
+                Hence the series is absolutely convergent for all real values of <m>x</m> except <m>\pm \sqrt{(m\pi)}</m>
+                where <m>m = 1, 2, \ldots</m>; but
+                <md>
+                    <mrow>R_n(x) = \frac{2x (n + 1) \cos x^2}{1 + (n + 1)^2 \sin^2 x^2},</mrow>
+                </md>
+                and if <m>n</m> be any integer, by taking <m>x = (n + 1)^{-1}</m> this has the limit 2 as <m>n \to \infty</m>. The series is
+                therefore non-uniformly convergent near <m>x = 0</m>.
+            </p>
+            <!-- page 80 (PDF 92) -->
+            <p>
+                Now the sum to infinity of the series is <m>\dfrac{2x \cos x^2}{1 + \sin^2 x^2}</m>, and so the integral from 0 to <m>x</m> of
+                the sum of the series is <m>\operatorname{arc\,tan} (\sin x^2)</m>. On the other hand, the sum of the integrals from
+                0 to <m>x</m> of the first <m>n</m> terms of the series is
+                <md>
+                    <mrow>\operatorname{arc\,tan} (\sin x^2) - \operatorname{arc\,tan} (\overline{n + 1} \sin x^2),</mrow>
+                </md>
+                and as <m>n \to \infty</m> this tends to
+                <md>
+                    <mrow>\operatorname{arc\,tan} (\sin x^2) - \frac{\pi}{2}.</mrow>
+                </md>
+            </p>
+            <p>
+                Therefore the integral of the sum of the series differs from the sum of the integrals of
+                the terms by <m>\frac{1}{2}\pi</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 4·7) -->
+        <example xml:id="ch4-example-series-2">
+            <p>
+                Discuss, in a similar manner, the series
+                <md>
+                    <mrow>\sum_{n=1}^{\infty} \frac{2e^n x \{1 - n (e - 1) + e^{n+1} x^2\}}{n (n + 1) (1 + e^n x^2) (1 + e^{n+1} x^2)}</mrow>
+                </md>
+                for real values of <m>x</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 4·7) -->
+        <example xml:id="ch4-example-series-3">
+            <p>
+                Discuss the series
+                <md>
+                    <mrow>u_1 + u_2 + u_3 + \ldots,</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>u_1 = ze^{-z^2}, \quad u_n = nze^{-nz^2} - (n - 1) ze^{-(n-1) z^2},</mrow>
+                </md>
+                for real values of <m>z</m>.
+            </p>
+            <p>
+                The sum of the first <m>n</m> terms is <m>nze^{-nz^2}</m>, so the sum to infinity is 0 for all real values
+                of <m>z</m>. Since the terms <m>u_n</m> are real and ultimately all of the same sign, the convergence
+                is absolute.
+            </p>
+            <p>
+                In the series
+                <md>
+                    <mrow>\int_0^z u_1\, dz + \int_0^z u_2\, dz + \int_0^z u_3\, dz + \ldots,</mrow>
+                </md>
+                the sum of <m>n</m> terms is <m>\frac{1}{2} (1 - e^{-nz^2})</m>, and this tends to the limit <m>\frac{1}{2}</m> as <m>n</m> tends to infinity; this
+                is not equal to the integral from 0 to <m>z</m> of the sum of the series <m>\Sigma u_n</m>.
+            </p>
+            <p>
+                The explanation of this discrepancy is to be found in the non-uniformity of the
+                convergence near <m>z = 0</m>, for the remainder after <m>n</m> terms in the series <m>u_1 + u_2 + \ldots</m> is <m>-nze^{-nz^2}</m>;
+                and by taking <m>z = n^{-1}</m> we can make this equal to <m>e^{-1/n}</m>, which is not arbitrarily small; the
+                series is therefore non-uniformly convergent near <m>z = 0</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 4·7) -->
+        <example xml:id="ch4-example-series-4">
+            <p>
+                Compare the values of
+                <md>
+                    <mrow>\int_0^z \left\{\sum_{n=1}^{\infty} u_n\right\} dz \quad \text{and} \quad \sum_{n=1}^{\infty} \int_0^z u_n\, dz,</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>u_n = \frac{2n^2 z}{(1 + n^2 z^2) \log (n + 1)} - \frac{2 (n + 1)^2 z}{\{1 + (n + 1)^2 z^2\} \log (n + 2)}.</mrow>
+                </md>
+            </p>
+            <p>
+                (Trinity, 1903.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: unnumbered "References.", page 80 (PDF 92) -->
+    <!-- Small capitals in the authors' names and in the roman numerals are set in ordinary case. -->
+    <references xml:id="ch4-references">
+        <title>References</title>
+
+        <biblio type="raw" xml:id="ch4-biblio-riemann">G. F. B. Riemann, <pubtitle>Ges. Math. Werke</pubtitle>, pp. 239<ndash/>241.</biblio>
+        <biblio type="raw" xml:id="ch4-biblio-dirichlet">G. Lejeune-Dirichlet, <pubtitle>Vorlesungen.</pubtitle> (Brunswick, 1904.)</biblio>
+        <biblio type="raw" xml:id="ch4-biblio-meyer">F. G. Meyer, <pubtitle>Bestimmte Integrale.</pubtitle> (Leipzig, 1871.)</biblio>
+        <biblio type="raw" xml:id="ch4-biblio-goursat">E. Goursat, <pubtitle>Cours d'Analyse</pubtitle>, Chapters iv, xiv.</biblio>
+        <biblio type="raw" xml:id="ch4-biblio-vallee-poussin">C. J. de la Vallée Poussin, <pubtitle>Cours d'Analyse Infinitésimale</pubtitle>, Chapter vi.</biblio>
+        <biblio type="raw" xml:id="ch4-biblio-hobson">E. W. Hobson, <pubtitle>Functions of a Real Variable</pubtitle>, Chapter v.</biblio>
+        <biblio type="raw" xml:id="ch4-biblio-bromwich">T. J. I'A. Bromwich, <pubtitle>Theory of Infinite Series</pubtitle>, Appendix iii.</biblio>
+    </references>
+
+    <!-- page 81 (PDF 93) -->
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 81 (PDF 93) -->
+    <exercises xml:id="ch4-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch4-example-1">
+            <statement>
+                <p>
+                    Shew that the integrals
+                    <md>
+                        <!-- The minus sign in the third integral has a small tick under it (zoom p93d); it is a damaged minus. -->
+                        <mrow>\int_0^\infty \sin (x^2)\, dx, \quad \int_0^\infty \cos (x^2)\, dx, \quad \int_0^\infty x \exp (-x^6 \sin^2 x)\, dx</mrow>
+                    </md>
+                    converge.
+                </p>
+                <p>
+                    (Dirichlet and Du Bois Reymond.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch4-example-2">
+            <statement>
+                <p>
+                    <!-- The letter of "If α be real" and "function of α" is the heavy squat small-type alpha, the same shape as the alpha of Example 4 (zooms p93f, p93k, p93fs14). The display prints the Latin italic a, the same shape as the a of Example 3 (full-size photograph, zooms p93fs10, p93fs13): kept as printed, a printer's inconsistency for the same parameter alpha. -->
+                    If <m>\alpha</m> be real, the integral
+                    <md>
+                        <mrow>\int_0^\infty \frac{\cos (ax)}{1 + x^2}\, dx</mrow>
+                    </md>
+                    is a continuous function of <m>\alpha</m>.
+                </p>
+                <p>
+                    (Stokes.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch4-example-3">
+            <statement>
+                <p>
+                    Discuss the uniformity of the convergence of the integral
+                    <md>
+                        <mrow>\int_0^\infty x \sin (x^3 - ax)\, dx.</mrow>
+                    </md>
+                </p>
+                <p>
+                    <md>
+                        <mrow>\Biggl[3 \int x \sin (x^3 - ax)\, dx \amp= -\left(\frac{1}{x} + \frac{a}{3x^3}\right) \cos (x^3 - ax)</mrow>
+                        <mrow>\amp\qquad - \int \left(\frac{1}{x^2} + \frac{a}{x^4}\right) \cos (x^3 - ax)\, dx + \frac{1}{3} a^2 \int \frac{\sin (x^3 - ax)}{x^3}\, dx.\Biggr]</mrow>
+                    </md>
+                </p>
+                <p>
+                    (de la Vallée Poussin.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch4-example-4">
+            <statement>
+                <p>
+                    Shew that <m>\displaystyle\int_0^\infty \exp [-e^{i\alpha} (x^3 - nx)]\, dx</m> converges uniformly in the range <m>(-\frac{1}{2}\pi, \frac{1}{2}\pi)</m>
+                    of values of <m>\alpha</m>.
+                </p>
+                <p>
+                    (Stokes.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 5 -->
+        <exercise xml:id="ch4-example-5">
+            <statement>
+                <p>
+                    Discuss the convergence or divergence of <m>\displaystyle\int_0^\infty \frac{x^\mu\, dx}{1 + x^\nu | \sin x |^p}</m> when <m>\mu</m>, <m>\nu</m>, <m>p</m> are
+                    positive.
+                </p>
+                <p>
+                    (Hardy.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 6 -->
+        <exercise xml:id="ch4-example-6">
+            <statement>
+                <p>
+                    Examine the convergence of the integrals
+                    <md>
+                        <mrow>\int_0^\infty \left(\frac{1}{x} - \frac{1}{2} e^{-x} + \frac{1}{1 - e^x}\right) \frac{dx}{x}, \quad \int_0^\infty \frac{\sin (x + x^2)}{x^n}\, dx.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Math. Trip. 1914.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 7 -->
+        <exercise xml:id="ch4-example-7">
+            <statement>
+                <p>
+                    Shew that <m>\displaystyle\int_\pi^\infty \frac{dx}{x^2 (\sin x)^{\frac{2}{3}}}</m> exists.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 8 -->
+        <exercise xml:id="ch4-example-8">
+            <statement>
+                <p>
+                    Shew that <m>\displaystyle\int_a^\infty x^{-n} e^{\sin x} \sin 2x\, dx</m> converges if <m>a \gt 0</m>, <m>n \gt 0</m>.
+                </p>
+                <p>
+                    (Math. Trip. 1908.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 9 -->
+        <exercise xml:id="ch4-example-9">
+            <statement>
+                <p>
+                    If a series <m>\displaystyle g(z) = \sum_{\nu=0}^{\infty} (c_\nu - c_{\nu+1}) \sin (2\nu + 1) \pi z</m>, (in which <m>c_0 = 0</m>), converges uniformly
+                    in an interval, shew that <m>\displaystyle g(z) \frac{\pi}{\sin \pi z}</m> is the derivative of the series <m>\displaystyle f(z) = \sum_{\nu=1}^{\infty} \frac{c_\nu}{\nu} \sin 2\nu\pi z</m>.
+                </p>
+                <p>
+                    (Lerch.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 10 -->
+        <exercise xml:id="ch4-example-10">
+            <statement>
+                <p>
+                    <!-- Small type: the exponents alpha, beta, ..., lambda stand together, and the alpha of the condition stands beside beta and lambda (conventions, a / α). -->
+                    Shew that <m>\displaystyle\int^\infty \int^\infty \ldots \int^\infty \frac{dx_1\, dx_2 \ldots dx_n}{(x_1^2 + x_2^2 + \ldots + x_n^2)^\alpha}</m> and <m>\displaystyle\int^\infty \int^\infty \ldots \int^\infty \frac{dx_1\, dx_2 \ldots dx_n}{x_1^\alpha + x_2^\beta + \ldots + x_n^\lambda}</m>
+                    converge when <m>\alpha \gt \frac{1}{2} n</m> and <m>\alpha^{-1} + \beta^{-1} + \ldots + \lambda^{-1} \lt 1</m> respectively.
+                </p>
+                <p>
+                    (Math. Trip. 1904.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 11 -->
+        <exercise xml:id="ch4-example-11">
+            <statement>
+                <p>
+                    If <m>f(x, y)</m> be a continuous function of both <m>x</m> and <m>y</m> in the ranges <m>(a \leqslant x \leqslant b)</m>, <m>(a \leqslant y \leqslant b)</m>
+                    except that it has ordinary discontinuities at points on a finite number of curves with
+                    continuously turning tangents, each of which meets any line parallel to the coordinate axes
+                    only a finite number of times, then <m>\displaystyle\int_a^b f(x, y)\, dx</m> is a continuous function of <m>y</m>.
+                </p>
+                <p>
+                    [Consider <m>\displaystyle\int_a^{a_1 - \delta_1} + \int_{a_1 + \epsilon_1}^{a_2 - \delta_2} + \ldots + \int_{a_n + \epsilon_n}^b \{f(x, y + h) - f(x, y)\}\, dx</m>, where the numbers
+                    <m>\delta_1, \delta_2, \ldots</m> <m>\epsilon_1, \epsilon_2, \ldots</m> are so chosen as to exclude the discontinuities of <m>f(x, y + h)</m> from the
+                    range of integration; <m>a_1, a_2, \ldots</m> being the discontinuities of <m>f(x, y)</m>.]
+                </p>
+                <p>
+                    (Bôcher.)
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
