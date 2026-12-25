@@ -37,7 +37,7 @@
 
         <!-- Small type in the original (the Note) -->
         <p>
-            [Note. What is now known as an <em>elliptic integral</em><!-- Original: footnote * --><fn>A brief discussion of elliptic integrals will be found in §§ 22·7<!-- XREF: ch22, § 22·7 --><ndash/>22·741<!-- XREF: ch22, § 22·741 -->.</fn> occurs in the researches of Jakob
+            [Note. What is now known as an <em>elliptic integral</em><!-- Original: footnote * --><fn>A brief discussion of elliptic integrals will be found in <xref ref="ch22-section-elliptic-integrals" text="custom">§§ 22·7</xref><ndash/><xref ref="ch22-section-dynamical-application" text="custom">22·741</xref>.</fn> occurs in the researches of Jakob
             Bernoulli on the Elastica. Maclaurin, Fagnano, Legendre, and others considered such
             integrals in connexion with the problem of rectifying an arc of an ellipse; the idea of
             <sq>inverting</sq> an elliptic integral (§ 21·7<!-- XREF: ch21, § 21·7 -->) to obtain an elliptic function is due to Abel,
@@ -151,7 +151,7 @@
 
         <p>
             For, if not, the poles would have a limit point, by the two-dimensional
-            analogue of § 2·21<!-- XREF: ch2, § 2·21 -->. This point is (§ 5·61<!-- XREF: ch5, § 5·61 -->) an essential singularity of the
+            analogue of <xref ref="ch2-section-bolzano-weierstrass" text="custom">§ 2·21</xref>. This point is (<xref ref="ch5-section-singularities" text="custom">§ 5·61</xref>) an essential singularity of the
             function; and so, by definition, the function is not an elliptic function.
         </p>
 
@@ -221,7 +221,7 @@
             <title>(IV) Liouville's theorem</title>
             <statement>
                 <p>
-                    An elliptic function<!-- Original: footnote *, printed on "Liouville's theorem" --><fn>This modification of the theorem of § 5·63<!-- XREF: ch5, § 5·63 --> is the result on which Liouville based his
+                    An elliptic function<!-- Original: footnote *, printed on "Liouville's theorem" --><fn>This modification of the theorem of <xref ref="ch5-section-liouville" text="custom">§ 5·63</xref> is the result on which Liouville based his
                     lectures on elliptic functions.</fn>, <m>f(z)</m>, with no poles in a
                     cell is merely a constant.
                 </p>
@@ -230,11 +230,11 @@
 
         <p>
             For if <m>f(z)</m> has no poles inside the cell, it is analytic (and consequently
-            bounded) inside and on the boundary of the cell (§ 3·61<!-- XREF: ch3, § 3·61 --> corollary ii); that is
+            bounded) inside and on the boundary of the cell (<xref ref="ch3-section-uniform-continuity" text="custom">§ 3·61</xref> corollary ii); that is
             to say, there is a number <m>K</m> such that <m>|f(z)| \lt K</m> when <m>z</m> is inside or on the
             boundary of the cell. From the periodic properties of <m>f(z)</m> it follows that
             <!-- page 425 (PDF 437) -->
-            <m>f(z)</m> is analytic and <m>|f(z)| \lt K</m> for all values of <m>z</m>; and so (§ 5·63<!-- XREF: ch5, § 5·63 -->) <m>f(z)</m> is a
+            <m>f(z)</m> is analytic and <m>|f(z)| \lt K</m> for all values of <m>z</m>; and so (<xref ref="ch5-section-liouville" text="custom">§ 5·63</xref>) <m>f(z)</m> is a
             constant.
         </p>
 
@@ -260,7 +260,7 @@
         </p>
 
         <p>
-            By § 6·31<!-- XREF: ch6, § 6·31 -->, the difference between the number of zeros and the number
+            By <xref ref="ch6-section-number-of-roots" text="custom">§ 6·31</xref>, the difference between the number of zeros and the number
             of poles of <m>f(z) - c</m> which lie in the cell <m>C</m> is
             <md>
                 <mrow>\frac{1}{2\pi i} \int_C \frac{f'(z)}{f(z) - c}\, dz.</mrow>
@@ -280,7 +280,7 @@
         <!-- Small type in the original (the Note) -->
         <p>
             [Note. In determining the order of an elliptic function by counting the number of
-            its irreducible poles, it is obvious, from § 6·31<!-- XREF: ch6, § 6·31 -->, that each pole has to be reckoned according
+            its irreducible poles, it is obvious, from <xref ref="ch6-section-number-of-roots" text="custom">§ 6·31</xref>, that each pole has to be reckoned according
             to its multiplicity.]
         </p>
 
@@ -320,7 +320,7 @@
         </p>
 
         <p>
-            For, with the notation previously employed, it follows, from § 6·31<!-- XREF: ch6, § 6·31 -->, that
+            For, with the notation previously employed, it follows, from <xref ref="ch6-section-number-of-roots" text="custom">§ 6·31</xref>, that
             the difference between the sums in question is
             <md>
                 <mrow>\frac{1}{2\pi i} \int_C \frac{zf'(z)}{f(z)}\, dz \amp = \frac{1}{2\pi i} \left\{\int_t^{t+2\omega_1} + \int_{t+2\omega_1}^{t+2\omega_1+2\omega_2} + \int_{t+2\omega_1+2\omega_2}^{t+2\omega_2} + \int_{t+2\omega_2}^{t}\right\} \frac{zf'(z)}{f(z)}\, dz</mrow>
@@ -388,13 +388,13 @@
 
         <p>
             When <m>m</m> and <m>n</m> are such that <m>|\Omega_{m,n}|</m> is large, the general term of the
-            series defining <m>\wp(z)</m> is <m>O(|\Omega_{m,n}|^{-3})</m>, and so (§ 3·4<!-- XREF: ch3, § 3·4 -->) the series converges
+            series defining <m>\wp(z)</m> is <m>O(|\Omega_{m,n}|^{-3})</m>, and so (<xref ref="ch3-section-double-series" text="custom">§ 3·4</xref>) the series converges
             absolutely and uniformly (with regard to <m>z</m>) except near its poles, namely
             the points <m>\Omega_{m,n}</m>.
         </p>
 
         <p>
-            Therefore (§ 5·3<!-- XREF: ch5, § 5·3 -->), <m>\wp(z)</m> is analytic throughout the whole <m>z</m>-plane except
+            Therefore (<xref ref="ch5-section-uniform-series" text="custom">§ 5·3</xref>), <m>\wp(z)</m> is analytic throughout the whole <m>z</m>-plane except
             at the points <m>\Omega_{m,n}</m>, where it has double poles.
         </p>
 
@@ -430,7 +430,7 @@
 
         <p>
             Since the series for <m>\wp(z)</m> is a uniformly convergent series of analytic
-            functions, term-by-term differentiation is legitimate (§ 5·3<!-- XREF: ch5, § 5·3 -->), and so
+            functions, term-by-term differentiation is legitimate (<xref ref="ch5-section-uniform-series" text="custom">§ 5·3</xref>), and so
             <md>
                 <mrow>\wp'(z) = \frac{d}{dz} \wp(z) = -2 \sum_{m,n} \frac{1}{(z - \Omega_{m,n})^3}.</mrow>
             </md>
@@ -445,7 +445,7 @@
             <!-- page 428 (PDF 440) -->
             But the set of points <m>-\Omega_{m,n}</m> is the same as the set <m>\Omega_{m,n}</m> and so the
             terms of <m>\wp'(-z)</m> are just the same as those of <m>-\wp'(z)</m>, but in a different
-            order. But, the series for <m>\wp'(z)</m> being absolutely convergent (§ 3·4<!-- XREF: ch3, § 3·4 -->), the
+            order. But, the series for <m>\wp'(z)</m> being absolutely convergent (<xref ref="ch3-section-double-series" text="custom">§ 3·4</xref>), the
             derangement of the terms does not affect its sum, and therefore
             <!-- As printed, the right-hand side has no prime: "- ℘(z)" (zoom p440odd); the sense asks for -℘′(z). -->
             <md>
@@ -548,7 +548,7 @@
         </p>
 
         <p>
-            The reader will see later (§§ 22·82<!-- XREF: ch22, § 22·82 -->, 22·1<!-- XREF: ch22, § 22·1 -->, <xref ref="ch20-section-sigma" text="custom">20·42</xref>, <xref ref="ch20-section-differential-equation" text="custom">20·22</xref> and § <xref ref="ch20-section-sigma-quotient" text="custom">20·53</xref> <xref ref="ch20-example-sigma-quotient-4" text="custom">example 4</xref>) that
+            The reader will see later (<xref ref="ch22-section-geometrical-illustration" text="custom">§§ 22·82</xref>, <xref ref="ch22-section-two-simple-poles" text="custom">22·1</xref>, <xref ref="ch20-section-sigma" text="custom">20·42</xref>, <xref ref="ch20-section-differential-equation" text="custom">20·22</xref> and § <xref ref="ch20-section-sigma-quotient" text="custom">20·53</xref> <xref ref="ch20-example-sigma-quotient-4" text="custom">example 4</xref>) that
             elliptic functions may be defined by definitions analogous to each of these, with corresponding
             disadvantages in the cases of the first and fourth.
         </p>
@@ -789,7 +789,7 @@
         <p>
             Further, it is bounded as <m>z \to \infty</m> in the strip <m>-\frac{1}{2}\pi \leqslant R(z) \leqslant \frac{1}{2}\pi</m>, since <m>f(z)</m> is bounded
             and so is<!-- Original: footnote * --><fn>The series for <m>f''(z)</m> may be compared with <m>\sum\limits_{m=-\infty}^{\infty}{}^{\prime} m^{-4}</m>.</fn> <m>f''(z)</m>. Hence <m>f''(z) - 6f^2(z) + 4f(z)</m> is bounded in the strip, and therefore from
-            its periodicity it is bounded everywhere. By Liouville's theorem (§ 5·63<!-- XREF: ch5, § 5·63 -->) it is therefore
+            its periodicity it is bounded everywhere. By Liouville's theorem (<xref ref="ch5-section-liouville" text="custom">§ 5·63</xref>) it is therefore
             a constant. By making <m>z \to 0</m>, we see that the constant is zero. Hence the function
             <m>\operatorname{cosec}^2 z</m> satisfies the equation
             <md>
@@ -1388,7 +1388,7 @@
             Since the series for <m>\wp(z) - z^{-2}</m> converges uniformly throughout any
             domain from which the neighbourhoods of the points<!-- Original: footnote † --><fn>The symbol <m>\Omega'_{m,n}</m> is used to denote all the points <m>\Omega_{m,n}</m> with the exception of the origin
             (cf. § <xref ref="ch20-section-construction" text="custom">20·2</xref>).</fn> <m>\Omega'_{m,n}</m> are excluded, we
-            may integrate term-by-term (§ 4·7<!-- XREF: ch4, § 4·7 -->) and get
+            may integrate term-by-term (<xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>) and get
             <md>
                 <mrow>\zeta(z) - z^{-1} \amp = -\int_0^z \{\wp(z) - z^{-2}\}\, dz</mrow>
                 <mrow>\amp = -\sum_{m,n}{}^{\prime} \int_0^z \{(z - \Omega_{m,n})^{-2} - \Omega_{m,n}^{-2}\}\, dz,</mrow>
@@ -1415,7 +1415,7 @@
                 <mrow>-\zeta(-z) = \frac{1}{z} + \sum_{m,n}{}^{\prime} \left\{\frac{1}{z + \Omega_{m,n}} - \frac{1}{\Omega_{m,n}} + \frac{z}{\Omega_{m,n}^2}\right\},</mrow>
             </md>
             and as this series consists of the terms of the series for <m>\zeta(z)</m>, deranged in the
-            same way as in the corresponding series of § <xref ref="ch20-section-periodicity" text="custom">20·21</xref>, we have, by § 2·52<!-- XREF: ch2, § 2·52 -->,
+            same way as in the corresponding series of § <xref ref="ch20-section-periodicity" text="custom">20·21</xref>, we have, by <xref ref="ch2-section-absolute-double" text="custom">§ 2·52</xref>,
             <md>
                 <mrow>\zeta(-z) = -\zeta(z),</mrow>
             </md>
@@ -1776,7 +1776,7 @@
 
         <p>
             Let <m>f(z)</m> be any elliptic function with periods <m>2\omega_1</m>, <m>2\omega_2</m>. Let a set of
-            irreducible poles of <m>f(z)</m> be <m>a_1</m>, <m>a_2</m>, <m>\ldots</m> <m>a_n</m>, and let the principal part (§ 5·61<!-- XREF: ch5, § 5·61 -->)
+            irreducible poles of <m>f(z)</m> be <m>a_1</m>, <m>a_2</m>, <m>\ldots</m> <m>a_n</m>, and let the principal part (<xref ref="ch5-section-singularities" text="custom">§ 5·61</xref>)
             of <m>f(z)</m> near the pole <m>a_k</m> be
             <md>
                 <mrow>\frac{c_{k,1}}{z - a_k} + \frac{c_{k,2}}{(z - a_k)^2} + \ldots + \frac{c_{k,r_k}}{(z - a_k)^{r_k}}.</mrow>

@@ -18,7 +18,7 @@
         </p>
 
         <p>
-            To take two instances, (i) it was assumed (§ 2·7<!-- XREF: ch2, § 2·7 -->) that <m>\lim\, (\exp z) = \exp\, (\lim z)</m>, and
+            To take two instances, (i) it was assumed (<xref ref="ch2-section-infinite-products" text="custom">§ 2·7</xref>) that <m>\lim\, (\exp z) = \exp\, (\lim z)</m>, and
             (ii) the geometrical concept of an angle in the Argand diagram made it appear plausible
             that the argument of a complex number was a many-valued function, possessing the
             property that any two of its values differed by an integer multiple of <m>2\pi</m>.
@@ -125,13 +125,13 @@
             <ul marker="">
                 <li><xref ref="ch1" text="custom">Chapter i</xref> (omitting<!-- Original: footnote † --><fn xml:id="appendix-fn-argument">The properties of the argument of a complex number are not required in the text before
                 <xref ref="ch5" text="custom">Chapter v</xref>.</fn> all of <xref ref="ch1-section-argand-diagram" text="custom">§ 1·5</xref> except the first two paragraphs).</li>
-                <li><xref ref="ch2" text="custom">Chapter ii</xref> to the end of § 2·61<!-- XREF: ch2, § 2·61 --> (omitting the examples in §§ 2·31<ndash/>2·61<!-- XREF: ch2, §§ 2·31-2·61 -->).</li>
-                <li><xref ref="ch3" text="custom">Chapter iii</xref> to the end of § 3·34<!-- XREF: ch3, § 3·34 --> and §§ 3·5<ndash/>3·73<!-- XREF: ch3, §§ 3·5-3·73 -->.</li>
+                <li><xref ref="ch2" text="custom">Chapter ii</xref> to the end of <xref ref="ch2-section-derived-series" text="custom">§ 2·61</xref> (omitting the examples in <xref ref="ch2-section-dirichlet-test" text="custom">§§ 2·31</xref><ndash/><xref ref="ch2-section-derived-series" text="custom">2·61</xref>).</li>
+                <li><xref ref="ch3" text="custom">Chapter iii</xref> to the end of <xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref> and <xref ref="ch3-section-concept-uniformity" text="custom">§§ 3·5</xref><ndash/><xref ref="ch3-section-vanishing-power-series" text="custom">3·73</xref>.</li>
                 <li>The Appendix, §§ <xref ref="appendix-section-exponential-function" text="custom">A·2</xref><ndash/><xref ref="appendix-section-logarithms-complex" text="custom">A·6</xref> (omitting §§ <xref ref="appendix-section-differentiation-logarithm" text="custom">A·32</xref>, <xref ref="appendix-section-expansion-logarithm" text="custom">A·33</xref>).</li>
-                <li><xref ref="ch2" text="custom">Chapter ii</xref>, the examples of §§ 2·31<ndash/>2·61<!-- XREF: ch2, §§ 2·31-2·61 -->.</li>
-                <li><xref ref="ch3" text="custom">Chapter iii</xref>, §§ 3·341<ndash/>3·4<!-- XREF: ch3, §§ 3·341-3·4 -->.</li>
-                <li><xref ref="ch4" text="custom">Chapter iv</xref>, inserting §§ <xref ref="appendix-section-differentiation-logarithm" text="custom">A·32</xref>, <xref ref="appendix-section-expansion-logarithm" text="custom">A·33</xref>, <xref ref="appendix-section-angle" text="custom">A·7</xref> after § 4·13<!-- XREF: ch4, § 4·13 -->.</li>
-                <li><xref ref="ch2" text="custom">Chapter ii</xref>, §§ 2·7<ndash/>2·82<!-- XREF: ch2, §§ 2·7-2·82 -->.</li>
+                <li><xref ref="ch2" text="custom">Chapter ii</xref>, the examples of <xref ref="ch2-section-dirichlet-test" text="custom">§§ 2·31</xref><ndash/><xref ref="ch2-section-derived-series" text="custom">2·61</xref>.</li>
+                <li><xref ref="ch3" text="custom">Chapter iii</xref>, <xref ref="ch3-section-infinite-products" text="custom">§§ 3·341</xref><ndash/><xref ref="ch3-section-double-series" text="custom">3·4</xref>.</li>
+                <li><xref ref="ch4" text="custom">Chapter iv</xref>, inserting §§ <xref ref="appendix-section-differentiation-logarithm" text="custom">A·32</xref>, <xref ref="appendix-section-expansion-logarithm" text="custom">A·33</xref>, <xref ref="appendix-section-angle" text="custom">A·7</xref> after <xref ref="ch4-section-general-theorem" text="custom">§ 4·13</xref>.</li>
+                <li><xref ref="ch2" text="custom">Chapter ii</xref>, <xref ref="ch2-section-infinite-products" text="custom">§§ 2·7</xref><ndash/><xref ref="ch2-section-rearrangement" text="custom">2·82</xref>.</li>
             </ul>
         </p>
 
@@ -163,7 +163,7 @@
 
         <p>
             This series converges absolutely for all values of <m>z</m> (real and complex) by D'Alembert's
-            ratio test (§ 2·36<!-- XREF: ch2, § 2·36 -->) since <m>\lim\limits_{n \to \infty} |(z/n)| = 0 \lt 1</m>; so the definition is valid for all values of <m>z</m>.
+            ratio test (<xref ref="ch2-section-dalembert-test" text="custom">§ 2·36</xref>) since <m>\lim\limits_{n \to \infty} |(z/n)| = 0 \lt 1</m>; so the definition is valid for all values of <m>z</m>.
         </p>
 
         <p>
@@ -172,15 +172,15 @@
             <md>
                 <mrow>|(z^n/n!)| \leqslant R^n/n!,</mrow>
             </md>
-            and the uniformity of the convergence is a consequence of the test of Weierstrass (§ 3·34<!-- XREF: ch3, § 3·34 -->),
+            and the uniformity of the convergence is a consequence of the test of Weierstrass (<xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref>),
             by reason of the convergence of the series <m>1 + \sum\limits_{n=1}^{\infty} (R^n/n!)</m>, in which the terms are independent
             of <m>z</m>.
         </p>
 
         <p>
             Moreover, since, for any fixed value of <m>n</m>, <m>z^n/n!</m> is a continuous function of <m>z</m>, it follows
-            from § 3·32<!-- XREF: ch3, § 3·32 --> that the exponential function is continuous for all values of <m>z</m>; and hence
-            (cf. § 3·2<!-- XREF: ch3, § 3·2 -->), if <m>z</m> be a variable which tends to the limit <m>\zeta</m>, we have
+            from <xref ref="ch3-section-discontinuity" text="custom">§ 3·32</xref> that the exponential function is continuous for all values of <m>z</m>; and hence
+            (cf. <xref ref="ch3-section-continuity-real" text="custom">§ 3·2</xref>), if <m>z</m> be a variable which tends to the limit <m>\zeta</m>, we have
             <md>
                 <!-- The page shows a second, fainter dot after the full stop ("exp ζ. ."): a speck, left out. -->
                 <mrow>\lim_{z \to \zeta} \exp z = \exp \zeta.</mrow>
@@ -193,7 +193,7 @@
         <title>The addition-theorem for the exponential function, and its consequences</title>
 
         <p>
-            From Cauchy's theorem on multiplication of absolutely convergent series (§ 2·53<!-- XREF: ch2, § 2·53 -->), it
+            From Cauchy's theorem on multiplication of absolutely convergent series (<xref ref="ch2-section-multiplication" text="custom">§ 2·53</xref>), it
             follows that<!-- Original: footnote ‡ --><fn>The reader will at once verify that the general term in the product series is
             <!-- Set as a display in the original footnote; a footnote holds no display. -->
             <m>(z_1^n + {}_nC_1 z_1^{n-1} z_2 + {}_nC_2 z_1^{n-2} z_2^2 + \ldots + z_2^n)/n! = (z_1 + z_2)^n/n!</m>.</fn>
@@ -346,7 +346,7 @@
         </p>
 
         <p>
-            If, then, <m>a</m> be any positive number, it follows from § 3·63<!-- XREF: ch3, § 3·63 --> that the equation in <m>x</m>,
+            If, then, <m>a</m> be any positive number, it follows from <xref ref="ch3-section-intermediate-values" text="custom">§ 3·63</xref> that the equation in <m>x</m>,
             <md>
                 <mrow>\exp x = a,</mrow>
             </md>
@@ -429,7 +429,7 @@
             <md>
                 <mrow>| \operatorname{Log}\, (a + h) - \operatorname{Log} a | \lt \epsilon,</mrow>
             </md>
-            and so the condition for continuity (§ 3·2<!-- XREF: ch3, § 3·2 -->) is satisfied.
+            and so the condition for continuity (<xref ref="ch3-section-continuity-real" text="custom">§ 3·2</xref>) is satisfied.
         </p>
     </section>
 
@@ -447,7 +447,7 @@
         </p>
 
         <p>
-            Since <m>\operatorname{Log} 1 = 0</m>, we have, by § 4·13 example 3<!-- XREF: ch4, § 4·13 example 3 -->,
+            Since <m>\operatorname{Log} 1 = 0</m>, we have, by <xref ref="ch4-section-general-theorem" text="custom">§ 4·13</xref> example 3,
             <md>
                 <mrow>\operatorname{Log} a = \int_1^a t^{-1}\, dt.</mrow>
             </md>
@@ -527,7 +527,7 @@
                 <mrow>\sin z \amp = z - \frac{z^3}{3!} + \frac{z^5}{5!} - \ldots = \sum_{n=0}^{\infty} \frac{(-)^n z^{2n+1}}{(2n + 1)!},</mrow>
                 <mrow>\cos z \amp = 1 - \frac{z^2}{2!} + \frac{z^4}{4!} - \ldots = 1 + \sum_{n=1}^{\infty} \frac{(-)^n z^{2n}}{(2n)!};</mrow>
             </md>
-            these series converge absolutely for all values of <m>z</m> (real and complex) by § 2·36<!-- XREF: ch2, § 2·36 -->, and so the
+            these series converge absolutely for all values of <m>z</m> (real and complex) by <xref ref="ch2-section-dalembert-test" text="custom">§ 2·36</xref>, and so the
             definitions are valid for all values of <m>z</m>.
         </p>
 
@@ -604,7 +604,7 @@
             By means of this result, <m>\sin\, (z_1 + z_2)</m> can be expressed as an algebraic function of <m>\sin z_1</m>
             and <m>\sin z_2</m>, while <m>\cos\, (z_1 + z_2)</m> can similarly be expressed as an algebraic function of <m>\cos z_1</m>
             and <m>\cos z_2</m>; so the addition-formulae may be regarded as addition-theorems in the strict
-            sense (cf. §§ 20·3<!-- XREF: ch20, § 20·3 -->, 22·732<!-- XREF: ch22, § 22·732 --> note).
+            sense (cf. <xref ref="ch20-section-addition-theorem" text="custom">§§ 20·3</xref>, <xref ref="ch22-section-addition-e-z" text="custom">22·732</xref> note).
         </p>
 
         <p>
@@ -746,7 +746,7 @@
 
         <!-- page 537 (PDF 549) -->
         <p>
-            It follows from (II) and (III) combined with the results of (I) and of § 3·63<!-- XREF: ch3, § 3·63 --> that the
+            It follows from (II) and (III) combined with the results of (I) and of <xref ref="ch3-section-intermediate-values" text="custom">§ 3·63</xref> that the
             equation <m>\cos x = 0</m> has <em>at least</em> one root in the range <m>\sqrt{2} \lt x \lt 2</m>, and it has no root in the
             range <m>0 \leqslant x \leqslant \sqrt{2}</m>.
         </p>
@@ -861,7 +861,7 @@
         </p>
 
         <p>
-            First, let <m>\lambda</m> and <m>\mu</m> be not negative; then (§ 3·63<!-- XREF: ch3, § 3·63 -->) the equation <m>\cos x = \lambda</m> has at least one
+            First, let <m>\lambda</m> and <m>\mu</m> be not negative; then (<xref ref="ch3-section-intermediate-values" text="custom">§ 3·63</xref>) the equation <m>\cos x = \lambda</m> has at least one
             solution <m>x_1</m> such that <m>0 \leqslant x_1 \leqslant \tfrac{1}{2}\pi</m>, since <m>\cos 0 = 1</m>, <m>\cos \tfrac{1}{2}\pi = 0</m>. The equation has not two
             solutions in this range, for if <m>x_1</m> and <m>x_2</m> were distinct solutions we could prove (cf. § <xref ref="appendix-section-solution-exp-equation" text="custom">A·51</xref>)
             that <m>\sin\, (x_1 - x_2) = 0</m>, and this would contradict <xref ref="appendix-p-sine-bound" text="custom">§ A·51 (IV)</xref>, since
@@ -1031,7 +1031,7 @@
         </p>
 
         <p>
-            The differential coefficient of any particular branch of <m>\log z</m> (§ 5·7<!-- XREF: ch5, § 5·7 -->) may be determined
+            The differential coefficient of any particular branch of <m>\log z</m> (<xref ref="ch5-section-many-valued" text="custom">§ 5·7</xref>) may be determined
             as in § <xref ref="appendix-section-differentiation-logarithm" text="custom">A·32</xref>; and the expansion of § <xref ref="appendix-section-expansion-logarithm" text="custom">A·33</xref> may be established for <m>\log\, (1 + a)</m> when <m>| a | \lt 1</m>.
         </p>
 

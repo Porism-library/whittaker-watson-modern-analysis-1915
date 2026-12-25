@@ -375,7 +375,7 @@
 
         <p>
             <!-- The footnote mark † is printed on the heading, after "Borel's". -->
-            We have seen<!-- Original: footnote † (on the heading) --><fn>Borel, <pubtitle>Leçons sur les Séries Divergentes</pubtitle>.</fn> (§ 7·81<!-- XREF: ch7, § 7·81 -->) that
+            We have seen<!-- Original: footnote † (on the heading) --><fn>Borel, <pubtitle>Leçons sur les Séries Divergentes</pubtitle>.</fn> (<xref ref="ch7-section-borel-continuation" text="custom">§ 7·81</xref>) that
             <md>
                 <mrow>\sum_{n=0}^{\infty} a_n z^n = \int_0^\infty e^{-t} \phi (tz)\, dt,</mrow>
             </md>

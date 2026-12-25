@@ -56,7 +56,7 @@
         <p>
             For a given <m>n</m>, <m>S_n</m> and <m>s_n</m> are bounded functions of <m>x_1, x_2, \ldots x_{n-1}</m>. Let
             their lower and upper bounds<!-- Original: footnote § --><fn>The bounds of a function of <m>n</m> variables are defined in just the same manner as the bounds
-            of a function of a single variable (§ 3·62<!-- XREF: ch3, § 3·62 -->).</fn> respectively be <m>\underline{S}_n</m>, <m>\bar{s}_n</m>, so that <m>\underline{S}_n</m>, <m>\bar{s}_n</m> depend
+            of a function of a single variable (<xref ref="ch3-section-upper-bound" text="custom">§ 3·62</xref>).</fn> respectively be <m>\underline{S}_n</m>, <m>\bar{s}_n</m>, so that <m>\underline{S}_n</m>, <m>\bar{s}_n</m> depend
             <!-- page 62 (PDF 74) -->
             only on <m>n</m> and on the form of <m>f(x)</m>, and not on the particular way of dividing
             the interval into <m>n</m> parts.
@@ -251,7 +251,7 @@
         <example xml:id="ch4-example-riemann-3">
             <p>
                 A function with limited total fluctuation and a finite number of ordinary
-                discontinuities is integrable. (See § 3·64 example 2<!-- XREF: ch3, § 3·64 example 2 -->.)
+                discontinuities is integrable. (See <xref ref="ch3-section-fluctuation" text="custom">§ 3·64</xref> example 2.)
             </p>
         </example>
     </section>
@@ -459,7 +459,7 @@
 
         <p>
             If <m>f(x)</m> is <em>continuous</em> we can find a number <m>\xi</m> such that <m>a \leqslant \xi \leqslant b</m> and such that <m>f(\xi)</m> has
-            any given value lying between <m>U</m> and <m>L</m> (§ 3·63<!-- XREF: ch3, § 3·63 -->). Therefore we can find <m>\xi</m> such that
+            any given value lying between <m>U</m> and <m>L</m> (<xref ref="ch3-section-intermediate-values" text="custom">§ 3·63</xref>). Therefore we can find <m>\xi</m> such that
             <md>
                 <mrow>\int_a^b f(x)\, dx = (b - a) f(\xi).</mrow>
             </md>
@@ -565,10 +565,10 @@
                     The equation<!-- Original: footnote * --><fn>This formula was given by Leibniz, without specifying the restrictions laid on <m>f(x, \alpha)</m>.</fn> <m>\displaystyle\frac{d}{d\alpha} \int_a^b f(x, \alpha)\, dx = \int_a^b \frac{\partial f}{\partial \alpha}\, dx</m> is true if <m>f(x, \alpha)</m> possesses a
                     Riemann integral with respect to <m>x</m> and <m>f_\alpha \left(= \dfrac{\partial f}{\partial \alpha}\right)</m> is a continuous function of
                     both<!-- Original: footnote † --><fn><m>\phi (x, y)</m> is defined to be a continuous function of <em>both</em> variables if, given <m>\epsilon</m>, we can find
-                    <m>\delta</m> such that <m>| \phi (x', y') - \phi (x, y) | \lt \epsilon</m> whenever <m>\{(x' - x)^2 + (y' - y)^2\}^{\frac{1}{2}} \lt \delta</m>. It can be shewn by § 3·6<!-- XREF: ch3, § 3·6 -->
+                    <m>\delta</m> such that <m>| \phi (x', y') - \phi (x, y) | \lt \epsilon</m> whenever <m>\{(x' - x)^2 + (y' - y)^2\}^{\frac{1}{2}} \lt \delta</m>. It can be shewn by <xref ref="ch3-section-heine-borel" text="custom">§ 3·6</xref>
                     that if <m>\phi (x, y)</m> is a continuous function of both variables at all points of a closed region in
                     a Cartesian diagram, it is <em>uniformly</em> continuous throughout the region (the proof is almost
-                    identical with that of § 3·61<!-- XREF: ch3, § 3·61 -->). It should be noticed that, if <m>\phi (x, y)</m> is a continuous function
+                    identical with that of <xref ref="ch3-section-uniform-continuity" text="custom">§ 3·61</xref>). It should be noticed that, if <m>\phi (x, y)</m> is a continuous function
                     of <em>each</em> variable, it is <em>not</em> necessarily a continuous function of both; as an example take
                     <!-- Displayed in the original; PreTeXt allows no display in a footnote. -->
                     <m>\displaystyle\phi (x, y) = \frac{(x + y)^2}{x^2 + y^2}, \quad \phi (0, 0) = 1</m>;
@@ -608,7 +608,7 @@
         </p>
 
         <p>
-            Therefore by the definition of a limit of a function (§ 3·2<!-- XREF: ch3, § 3·2 -->),
+            Therefore by the definition of a limit of a function (<xref ref="ch3-section-continuity-real" text="custom">§ 3·2</xref>),
             <md>
                 <mrow>\lim_{h \to 0} \int_a^b \frac{f(x, \alpha + h) - f(x, \alpha)}{h}\, dx</mrow>
             </md>
@@ -655,7 +655,7 @@
         </p>
 
         <p>
-            Also, as in § 3·62<!-- XREF: ch3, § 3·62 -->, <m>f(x, y)</m>, being a continuous function of both variables,
+            Also, as in <xref ref="ch3-section-upper-bound" text="custom">§ 3·62</xref>, <m>f(x, y)</m>, being a continuous function of both variables,
             attains its upper and lower bounds.
         </p>
 
@@ -835,7 +835,7 @@
             <md>
                 <mrow>| S_{n+p} - S_n | \lt \epsilon.</mrow>
             </md>
-            Hence, by § 2·22<!-- XREF: ch2, § 2·22 -->, <m>S_n</m> tends to a limit, <m>S</m>; and then, if <m>\xi \gt a + n</m>,
+            Hence, by <xref ref="ch2-section-cauchy-condition" text="custom">§ 2·22</xref>, <m>S_n</m> tends to a limit, <m>S</m>; and then, if <m>\xi \gt a + n</m>,
             <md>
                 <mrow>\left| S - \int_a^\xi f(x)\, dx \right| \amp\leqslant \left| S - \int_a^{a+n} f(x)\, dx \right| + \left| \int_{a+n}^\xi f(x)\, dx \right|</mrow>
                 <mrow>\amp\lt 2\epsilon;</mrow>
@@ -859,7 +859,7 @@
         </p>
 
         <p>
-            The reader will see without difficulty on comparing §§ 2·22<!-- XREF: ch2, § 2·22 --> and 3·31<!-- XREF: ch3, § 3·31 --> with
+            The reader will see without difficulty on comparing <xref ref="ch2-section-cauchy-condition" text="custom">§§ 2·22</xref> and <xref ref="ch3-section-condition-uniformity" text="custom">3·31</xref> with
             § <xref ref="ch4-section-continuous-functions" text="custom">4·41</xref> that a necessary and sufficient condition that <m>\displaystyle\int_a^\infty f(x, \alpha)\, dx</m> should
             converge uniformly in a given domain is that, corresponding to any positive
             number <m>\epsilon</m>, there exists a number <m>X</m> independent of <m>\alpha</m> such that
@@ -887,7 +887,7 @@
         <p>
             (I) <em>Absolutely convergent integrals.</em> It may be shewn that <m>\displaystyle\int_a^\infty f(x)\, dx</m>
             certainly converges if <m>\displaystyle\int_a^\infty | f(x) |\, dx</m> does so; and the former integral is then
-            said to be absolutely convergent. The proof is similar to that of § 2·32<!-- XREF: ch2, § 2·32 -->.
+            said to be absolutely convergent. The proof is similar to that of <xref ref="ch2-section-absolute-conditional" text="custom">§ 2·32</xref>.
         </p>
 
         <!-- Original: unnumbered Example (of § 4·43 (I)), page 71 (PDF 83) -->
@@ -933,14 +933,14 @@
 
         <p>
             The first inequality shews that, if the series converges, the increasing sequence
-            <m>\displaystyle\int_1^{n+1} f(x)\, dx</m> converges (§ 2·2<!-- XREF: ch2, § 2·2 -->) when <m>n \to \infty</m> through integral values, and hence it follows
+            <m>\displaystyle\int_1^{n+1} f(x)\, dx</m> converges (<xref ref="ch2-section-increasing-sequence" text="custom">§ 2·2</xref>) when <m>n \to \infty</m> through integral values, and hence it follows
             without difficulty that <m>\displaystyle\int_1^{x'} f(x)\, dx</m> converges when <m>x' \to \infty</m>; also if the integral diverges,
             so does the series.
         </p>
 
         <p>
             The second shews that if the series diverges so does the integral, and if the integral
-            converges so does the series (§ 2·2<!-- XREF: ch2, § 2·2 -->).
+            converges so does the series (<xref ref="ch2-section-increasing-sequence" text="custom">§ 2·2</xref>).
         </p>
 
         <p>
@@ -999,7 +999,7 @@
             <!-- The footnote mark † is printed on "integral" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             (I)<!-- Original: footnote † (on the heading) --><fn>The results of this section and of § <xref ref="ch4-section-uniform-theorems" text="custom">4·44</xref> are due to de la Vallée Poussin, <pubtitle>Ann. de la Soc.
             Scientifique de Bruxelles</pubtitle>, t. xvi. pp. 150<ndash/>180.</fn> <em>De la Vallée Poussin's test</em><!-- Original: footnote ‡ --><fn>This name is due to Osgood.</fn>. The reader will easily see by using
-            the reasoning of § 3·34<!-- XREF: ch3, § 3·34 --> that <m>\displaystyle\int_a^\infty f(x, \alpha)\, dx</m> converges uniformly with regard
+            the reasoning of <xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref> that <m>\displaystyle\int_a^\infty f(x, \alpha)\, dx</m> converges uniformly with regard
             to <m>\alpha</m> in a domain of values of <m>\alpha</m> if <m>| f(x, \alpha) | \lt \mu (x)</m>, where <m>\mu (x)</m> is independent
             of <m>\alpha</m> and <m>\displaystyle\int_a^\infty \mu (x)\, dx</m> converges. [For, choosing <m>X</m> so that <m>\displaystyle\int_{x'}^{x''} \mu (x)\, dx \lt \epsilon</m>
             when <m>x'' \geqslant x' \geqslant X</m>, we have <m>\displaystyle\left| \int_{x'}^{x''} f(x, \alpha)\, dx \right| \lt \epsilon</m>, and the choice of <m>X</m> is independent
@@ -1166,7 +1166,7 @@
         </p>
 
         <p>
-            But, from §§ 2·1<!-- XREF: ch2, § 2·1 --> and <xref ref="ch4-section-continuous-functions" text="custom">4·41</xref>, this is the condition that
+            But, from <xref ref="ch2-section-limit-of-sequence" text="custom">§§ 2·1</xref> and <xref ref="ch4-section-continuous-functions" text="custom">4·41</xref>, this is the condition that
             <md>
                 <mrow>\lim_{\xi \to \infty} \int_a^\xi \left\{\int_A^B f(x, \alpha)\, d\alpha\right\} dx</mrow>
             </md>
@@ -1568,7 +1568,7 @@
             <statement>
                 <p>
                     As in § <xref ref="ch4-section-uniform-theorems" text="custom">4·44</xref> <xref ref="ch4-corollary-uniform-differentiation" text="custom">corollary</xref>, it may be shewn that<!-- Original: footnote * --><fn><m>\dfrac{df(z)}{dz}</m> means <m>\displaystyle\lim_{h \to 0} \frac{f(z + h) - f(z)}{h}</m> where <m>h \to 0</m> along a definite simple curve; this definition
-                    is modified slightly in § 5·12<!-- XREF: ch5, § 5·12 --> in the case when <m>f(z)</m> is an <em>analytic</em> function.</fn>
+                    is modified slightly in <xref ref="ch5-section-cauchy-definition" text="custom">§ 5·12</xref> in the case when <m>f(z)</m> is an <em>analytic</em> function.</fn>
                     <md>
                         <mrow>\frac{d}{dz} \sum_{n=0}^{\infty} u_n(z) = \sum_{n=0}^{\infty} \frac{d}{dz} u_n(z)</mrow>
                     </md>

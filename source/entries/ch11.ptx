@@ -13,7 +13,7 @@
         <p>
             An integral equation is one which involves an unknown function under
             the sign of integration; and the process of determining the unknown function
-            is called solving the equation<!-- Original: footnote * --><fn>Except in the case of Fourier's integral (§ 9·7<!-- XREF: ch9, § 9·7 -->) we practically <em>always</em> need <em>continuous</em>
+            is called solving the equation<!-- Original: footnote * --><fn>Except in the case of Fourier's integral (<xref ref="ch9-section-fourier-integral" text="custom">§ 9·7</xref>) we practically <em>always</em> need <em>continuous</em>
             solutions of integral equations.</fn>.
         </p>
 
@@ -30,7 +30,7 @@
                 <mrow>f(x) = \int_{-\infty}^{\infty} \cos(xt) \phi(t)\, dt,</mrow>
             </md>
             of which, in certain circumstances, a solution is<!-- Original: footnote † --><fn>If this value of <m>\phi</m> be substituted in the equation we obtain a result which is, effectively, that
-            of § 9·7<!-- XREF: ch9, § 9·7 -->.</fn>
+            of <xref ref="ch9-section-fourier-integral" text="custom">§ 9·7</xref>.</fn>
             <md>
                 <mrow>\phi(x) = \frac{2}{\pi} \int_0^{\infty} \cos(ux) f(u)\, du,</mrow>
             </md>
@@ -59,7 +59,7 @@
             <!-- page 206 (PDF 218) -->
             <m>a \leqslant x, y, \xi \leqslant b</m>; also that the given function<!-- Original: footnote * --><fn>Bôcher in his important work on integral equations (<pubtitle>Camb. Math. Tracts</pubtitle>, No. 10), always
             considers the more general case in which <m>K(x, y)</m> has discontinuities <em>regularly distributed</em>,
-            i.e. the discontinuities are of the nature described in Chapter iv, example 10<!-- XREF: ch4, Miscellaneous Example 10 -->. The reader will
+            i.e. the discontinuities are of the nature described in Chapter iv, <xref ref="ch4-example-10" text="custom">example 10</xref>. The reader will
             see from that example that the results of this chapter can almost all be generalised in this
             way. To make this chapter more simple we shall not consider such generalisations.</fn> <m>K(x, y)</m>, which occurs under the
             integral sign in the majority of equations considered, is a real function of
@@ -324,8 +324,8 @@
 
         <p>
             The series <m>\sum\limits_{n=1}^{\infty} b_n \lambda^n</m> is therefore absolutely convergent for all values of <m>\lambda</m>;
-            and so (§ 2·34<!-- XREF: ch2, § 2·34 -->) the series <m>1 + \sum\limits_{n=1}^{\infty} \dfrac{a_n \lambda^n}{n!}</m> converges for all values of <m>\lambda</m> and therefore
-            (§ 5·64<!-- XREF: ch5, § 5·64 -->) represents an integral function of <m>\lambda</m>.
+            and so (<xref ref="ch2-section-comparison-theorem" text="custom">§ 2·34</xref>) the series <m>1 + \sum\limits_{n=1}^{\infty} \dfrac{a_n \lambda^n}{n!}</m> converges for all values of <m>\lambda</m> and therefore
+            (<xref ref="ch5-section-no-essential" text="custom">§ 5·64</xref>) represents an integral function of <m>\lambda</m>.
         </p>
 
         <p>
@@ -344,7 +344,7 @@
 
         <p>
             Therefore <m>D(x, y; \lambda)</m> is an integral function of <m>\lambda</m> and the series for
-            <m>D(x, y; \lambda) - \lambda K(x, y)</m> is a uniformly convergent (§ 3·34<!-- XREF: ch3, § 3·34 -->) series of continuous<!-- Original: footnote * --><fn>It is easy to verify that every term (except possibly the first) of the series for <m>D(x, y; \lambda)</m>
+            <m>D(x, y; \lambda) - \lambda K(x, y)</m> is a uniformly convergent (<xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref>) series of continuous<!-- Original: footnote * --><fn>It is easy to verify that every term (except possibly the first) of the series for <m>D(x, y; \lambda)</m>
             is a continuous function under either hypothesis (i) or hypothesis (ii) of § <xref ref="ch11-section-definition" text="custom">11·1</xref>.</fn>
             functions of <m>x</m> and <m>y</m> when <m>a \leqslant x \leqslant b</m>, <m>a \leqslant y \leqslant b</m>.
         </p>
@@ -364,7 +364,7 @@
             Expanding in minors of the first column, we get <m>Q_n(x, y)</m> equal to the
             integral of the sum of <m>n</m> determinants; writing <m>\xi_1, \xi_2, \ldots \xi_{m-1}, \xi, \xi_m, \ldots \xi_{n-1}</m>
             in place of <m>\xi_1, \xi_2, \ldots \xi_n</m> in the <m>m</m>th of them, we see that the integrals of all
-            the determinants<!-- Original: footnote † --><fn>The order of integration is immaterial (§ 4·3<!-- XREF: ch4, § 4·3 -->).</fn> are equal and so
+            the determinants<!-- Original: footnote † --><fn>The order of integration is immaterial (<xref ref="ch4-section-double-integrals" text="custom">§ 4·3</xref>).</fn> are equal and so
             <md>
                 <mrow>Q_n(x, y) = -n \int_a^b \int_a^b \ldots \int_a^b K(\xi, y) P_n\, d\xi\, d\xi_1 \ldots d\xi_{n-1},</mrow>
             </md>
@@ -524,7 +524,7 @@
 
         <!-- Small type in the original (the next two paragraphs) -->
         <p>
-            We observe that, since the right-hand side is continuous<!-- Original: footnote * --><fn>By example 10 at the end of Chapter iv<!-- XREF: ch4, Miscellaneous Example 10 -->.</fn>, the sum of two reciprocal
+            We observe that, since the right-hand side is continuous<!-- Original: footnote * --><fn>By <xref ref="ch4-example-10" text="custom">example 10</xref> at the end of Chapter iv.</fn>, the sum of two reciprocal
             functions is continuous.
         </p>
 
@@ -577,7 +577,7 @@
         </p>
 
         <p>
-            Reversing the order of integration<!-- Original: footnote * --><fn>The reader will have no difficulty in extending the result of § 4·3<!-- XREF: ch4, § 4·3 --> to the integral under
+            Reversing the order of integration<!-- Original: footnote * --><fn>The reader will have no difficulty in extending the result of <xref ref="ch4-section-double-integrals" text="custom">§ 4·3</xref> to the integral under
             consideration.</fn> in the repeated integral and making
             use of the relation defining reciprocal functions, we get
             <md>
@@ -645,7 +645,7 @@
             <md>
                 <mrow>D(x, y; \lambda) = \frac{g_l(x, y)}{l!} (\lambda - \lambda_0)^l + \frac{g_{l+1}(x, y)}{(l + 1)!} (\lambda - \lambda_0)^{l+1} + \ldots \qquad (l \geqslant 0,\ g_l \not\equiv 0);</mrow>
             </md>
-            by § 3·34<!-- XREF: ch3, § 3·34 --> it is easily verified that the series defining <m>g_n(x, y)</m>, <m>(n = l, l + 1, \ldots)</m>
+            by <xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref> it is easily verified that the series defining <m>g_n(x, y)</m>, <m>(n = l, l + 1, \ldots)</m>
             converge absolutely and uniformly when <m>a \leqslant x \leqslant b</m>, <m>a \leqslant y \leqslant b</m>, and thence that
             the series for <m>D(x, y; \lambda)</m> converges absolutely and uniformly in the same
             domain of values of <m>x</m> and <m>y</m>.
@@ -765,7 +765,7 @@
         </p>
 
         <p>
-            The right-hand side has a differential coefficient (§ 4·2 example 1<!-- XREF: ch4, § 4·2, example 1 -->) if
+            The right-hand side has a differential coefficient (<xref ref="ch4-section-differentiation" text="custom">§ 4·2</xref> example 1) if
             <m>\dfrac{\partial K}{\partial x}</m> exists and is continuous, and so
             <md>
                 <mrow>f'(x) = \lambda K(x, x) \phi(x) + \lambda \int_a^x \frac{\partial K}{\partial x} \phi(\xi)\, d\xi.</mrow>
@@ -967,7 +967,7 @@
 
         <p>
             Therefore when <m>| \lambda^2 | \geqslant \nu^{-1}</m>, the terms of <m>\sum\limits_{n=1}^{\infty} U_n \lambda^{n-1}</m> do not tend to zero;
-            and so, by § 5·4<!-- XREF: ch5, § 5·4 -->, the function <m>\dfrac{1}{D(\lambda)} \dfrac{dD(\lambda)}{d\lambda}</m> has a singularity inside or on the
+            and so, by <xref ref="ch5-section-taylor" text="custom">§ 5·4</xref>, the function <m>\dfrac{1}{D(\lambda)} \dfrac{dD(\lambda)}{d\lambda}</m> has a singularity inside or on the
             <!-- page 218 (PDF 230) -->
             circle <m>| \lambda | = \nu^{-\frac{1}{2}}</m>; but since <m>D(\lambda)</m> is an integral function, the only possible
             singularities of <m>\dfrac{1}{D(\lambda)} \dfrac{dD(\lambda)}{d\lambda}</m> are at zeros of <m>D(\lambda)</m>; therefore <m>D(\lambda)</m> has a zero
@@ -977,7 +977,7 @@
         <!-- Small type in the original; "Note" in small capitals -->
         <p>
             [Note. By § <xref ref="ch11-section-fredholm-solution" text="custom">11·21</xref>, <m>D(\lambda)</m> is either an integral function or else a mere polynomial; in
-            the latter case, it has a zero by § 6·31 example 1<!-- XREF: ch6, § 6·31, example 1 -->; the point of the theorem is that in
+            the latter case, it has a zero by <xref ref="ch6-section-number-of-roots" text="custom">§ 6·31</xref> example 1; the point of the theorem is that in
             the former case <m>D(\lambda)</m> cannot be such a function as <m>e^{\lambda^2}</m>, which has no zeros.]
         </p>
     </section>
@@ -1368,7 +1368,7 @@
         <!-- page 223 (PDF 235) -->
         <p>
             To determine the coefficients <m>b_n</m> we observe that <m>\sum\limits_{n=1}^{\infty} b_n \phi_n(x)</m> converges uniformly
-            by § 3·35<!-- XREF: ch3, § 3·35 --><!-- Original: footnote * --><fn>Since the numbers <m>\lambda_n</m> are all real we may arrange them in two sets, one negative the
+            by <xref ref="ch3-section-hardy-tests" text="custom">§ 3·35</xref><!-- Original: footnote * --><fn>Since the numbers <m>\lambda_n</m> are all real we may arrange them in two sets, one negative the
             other positive, the members in each set being in order of magnitude; then, when <m>| \lambda_n | \gt \lambda</m>, it is
             evident that <m>\lambda_n/(\lambda_n - \lambda)</m> is a monotonic sequence in the case of either set.</fn>; then, multiplying by <m>\phi_n(x)</m> and integrating, we get
             <md>
@@ -1391,11 +1391,11 @@
         </p>
 
         <p>
-            Let <m>\phi(x) = \int_a^x u(\xi)\, d\xi</m>, and take the formula<!-- Original: footnote † --><fn>This follows from § 6·24 example 1<!-- XREF: ch6, § 6·24, example 1 -->, by writing <m>(z - x)/(x - \xi)</m> in place of <m>x</m>.</fn>
+            Let <m>\phi(x) = \int_a^x u(\xi)\, d\xi</m>, and take the formula<!-- Original: footnote † --><fn>This follows from <xref ref="ch6-section-x-power" text="custom">§ 6·24</xref> example 1, by writing <m>(z - x)/(x - \xi)</m> in place of <m>x</m>.</fn>
             <md>
                 <mrow>\frac{\pi}{\sin(\mu\pi)} = \int_\xi^z \frac{dx}{(z - x)^{1-\mu} (x - \xi)^\mu},</mrow>
             </md>
-            multiply by <m>u(\xi)</m> and integrate, and we get, on using Dirichlet's formula (§ 4·51 corollary<!-- XREF: ch4, § 4·51, corollary -->),
+            multiply by <m>u(\xi)</m> and integrate, and we get, on using Dirichlet's formula (<xref ref="ch4-section-inversion" text="custom">§ 4·51</xref> corollary),
             <md>
                 <mrow>\frac{\pi}{\sin(\mu\pi)} \{\phi(z) - \phi(a)\} \amp= \int_a^z d\xi \int_\xi^z \frac{u(\xi)\, dx}{(z - x)^{1-\mu} (x - \xi)^\mu}</mrow>
                 <mrow>\amp= \int_a^z dx \int_a^x \frac{u(\xi)\, d\xi}{(z - x)^{1-\mu} (x - \xi)^\mu}</mrow>
@@ -1436,7 +1436,7 @@
         </theorem>
 
         <p>
-            From § 4·2<!-- XREF: ch4, § 4·2 --> it follows that
+            From <xref ref="ch4-section-differentiation" text="custom">§ 4·2</xref> it follows that
             <md>
                 <mrow>f'(x) = \frac{2}{\pi} \int_0^{\frac{1}{2}\pi} \sin\theta \phi'(x \sin\theta)\, d\theta</mrow>
             </md>
@@ -1451,7 +1451,7 @@
         </p>
 
         <p>
-            Change the order of integration in the repeated integral (§ 4·3<!-- XREF: ch4, § 4·3 -->) and take a new variable <m>\chi</m>
+            Change the order of integration in the repeated integral (<xref ref="ch4-section-double-integrals" text="custom">§ 4·3</xref>) and take a new variable <m>\chi</m>
             in place of <m>\psi</m>, defined by the equation <m>\sin\chi = \sin\theta \sin\psi</m>.
         </p>
 
@@ -1463,7 +1463,7 @@
         </p>
 
         <p>
-            Changing the order of integration again (§ 4·51<!-- XREF: ch4, § 4·51 -->),
+            Changing the order of integration again (<xref ref="ch4-section-inversion" text="custom">§ 4·51</xref>),
             <md>
                 <mrow>x \int_0^{\frac{1}{2}\pi} f'(x \sin\psi)\, d\psi = \frac{2x}{\pi} \int_0^{\frac{1}{2}\pi} \left\{ \int_\chi^{\frac{1}{2}\pi} \frac{\phi'(x \sin\chi) \cos\chi \sin\theta}{\sqrt{\sin^2\theta - \sin^2\chi}}\, d\theta \right\} d\chi.</mrow>
             </md>
@@ -1576,7 +1576,7 @@
                     </md>
                 </p>
                 <p>
-                    (Whittaker; see § 19·21<!-- XREF: ch19, § 19·21 -->.)
+                    (Whittaker; see <xref ref="ch19-sec-19-21" text="custom">§ 19·21</xref>.)
                 </p>
             </statement>
         </exercise>

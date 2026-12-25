@@ -129,7 +129,7 @@
         <!-- Original: Example (of § 3·2) -->
         <example xml:id="ch3-example-continuity-real-1">
             <p>
-                From § 2·2<!-- XREF: ch2, § 2·2 --> examples 1 and 2 deduce that if <m>f(x)</m> and <m>\phi(x)</m> are continuous
+                From <xref ref="ch2-section-increasing-sequence" text="custom">§ 2·2</xref> examples 1 and 2 deduce that if <m>f(x)</m> and <m>\phi(x)</m> are continuous
                 at <m>x_1</m>, so are <m>f(x) \pm \phi(x)</m>, <m>f(x) \times \phi(x)</m> and, if <m>\phi(x_1) \neq 0</m>, <m>f(x)/\phi(x)</m>.
             </p>
         </example>
@@ -307,7 +307,7 @@
         </p>
 
         <p>
-            This series converges absolutely (§ 2·33<!-- XREF: ch2, § 2·33 -->) for all real values of <m>x</m>.
+            This series converges absolutely (<xref ref="ch2-section-geometric-series" text="custom">§ 2·33</xref>) for all real values of <m>x</m>.
         </p>
 
         <p>
@@ -408,7 +408,7 @@
 
         <!-- page 46 (PDF 58) -->
         <p>
-            If the condition is satisfied, by § 2·22<!-- XREF: ch2, § 2·22 -->, <m>S_n(z)</m> tends to a limit, <m>S(z)</m>, say for
+            If the condition is satisfied, by <xref ref="ch2-section-cauchy-condition" text="custom">§ 2·22</xref>, <m>S_n(z)</m> tends to a limit, <m>S(z)</m>, say for
             each value of <m>z</m> under consideration; and then, since <m>\epsilon</m> is <em>independent</em> of <m>p</m>,
             <md>
                 <mrow>\left|\left\{\lim_{p \to \infty} R_{N,p}(z)\right\}\right| \leqslant \epsilon,</mrow>
@@ -426,7 +426,7 @@
         <p>
             Thus (writing <m>\frac{1}{2}\epsilon</m> for <m>\epsilon</m>) a <em>necessary</em> condition for uniformity of convergence
             is that <m>|S(z) - S_n(z)| \lt \epsilon</m>, whenever <m>n \gt N</m> and <m>N</m> is <em>independent</em> of <m>z</m>; the
-            condition is also <em>sufficient</em>; for if it is satisfied it follows as in § 2·22<!-- XREF: ch2, § 2·22 --> (I)
+            condition is also <em>sufficient</em>; for if it is satisfied it follows as in <xref ref="ch2-section-cauchy-condition" text="custom">§ 2·22</xref> (I)
             that <m>|R_{N,p}(z)| \lt 2\epsilon</m>, which, by definition, is the condition for uniformity.
         </p>
 
@@ -671,7 +671,7 @@
             of <m>T</m>, and therefore the modulus of the remainder after the first <m>n</m> terms
             of <m>S</m>, is less than an assigned positive number <m>\epsilon</m>; and since the value of <m>n</m>
             thus found is independent of <m>z</m>, it follows (<xref ref="ch3-section-condition-uniformity" text="custom">§ 3·31</xref>) that the series <m>S</m> is uniformly
-            convergent; by § 2·34<!-- XREF: ch2, § 2·34 -->, the series <m>S</m> also converges absolutely.
+            convergent; by <xref ref="ch2-section-comparison-theorem" text="custom">§ 2·34</xref>, the series <m>S</m> also converges absolutely.
         </p>
 
         <!-- Small type in the original -->
@@ -717,7 +717,7 @@
 
         <!-- page 50 (PDF 62) -->
         <p>
-            To prove the validity of the condition we observe that <m>\prod\limits_{n=1}^{\infty} (1 + M_n)</m> converges (§ 2·7<!-- XREF: ch2, § 2·7 -->),
+            To prove the validity of the condition we observe that <m>\prod\limits_{n=1}^{\infty} (1 + M_n)</m> converges (<xref ref="ch2-section-infinite-products" text="custom">§ 2·7</xref>),
             and so we can choose <m>m</m> such that
             <md>
                 <mrow>\prod_{n=1}^{m+p} \{1 + M_n\} - \prod_{n=1}^{m} \{1 + M_n\} \lt \epsilon;</mrow>
@@ -742,7 +742,7 @@
             The reader<!-- Original: footnote * (on the heading) --><fn><pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. iv. (1907), pp. 247<ndash/>265. These results, which are
             generalisations of Abel's theorem (<xref ref="ch3-section-abel-continuity" text="custom">§ 3·71</xref>, below), though well known, do not appear to have been
             published before 1907. From their resemblance to the tests of Dirichlet and Abel for convergence,
-            Bromwich proposes to call them Dirichlet's and Abel's tests respectively.</fn> will see, from § 2·31<!-- XREF: ch2, § 2·31 -->, that if, in a given domain, <m>\left|\sum\limits_{n=1}^{p} a_n(z)\right| \leqslant k</m> where <m>a_n(z)</m> is
+            Bromwich proposes to call them Dirichlet's and Abel's tests respectively.</fn> will see, from <xref ref="ch2-section-dirichlet-test" text="custom">§ 2·31</xref>, that if, in a given domain, <m>\left|\sum\limits_{n=1}^{p} a_n(z)\right| \leqslant k</m> where <m>a_n(z)</m> is
             real and <m>k</m> is finite and independent of <m>p</m> and <m>z</m>, and if <m>f_n(z) \geqslant f_{n+1}(z)</m> and <m>f_n(z) \to 0</m>
             <em>uniformly</em> as <m>n \to \infty</m>, then <m>\sum\limits_{n=1}^{\infty} a_n(z) f_n(z)</m> converges uniformly.
         </p>
@@ -757,7 +757,7 @@
             <md>
                 <mrow>a_{m+1}(z), \quad a_{m+1}(z) + a_{m+2}(z), \quad \ldots, \quad a_{m+1}(z) + a_{m+2}(z) + \ldots + a_{m+p}(z)</mrow>
             </md>
-            are numerically less than <m>\epsilon/k</m>; and therefore (§ 2·301<!-- XREF: ch2, § 2·301 -->)
+            are numerically less than <m>\epsilon/k</m>; and therefore (<xref ref="ch2-section-abel-inequality" text="custom">§ 2·301</xref>)
             <md>
                 <mrow>\left|\sum_{n=m+1}^{m+p} a_n(z) u_n(z)\right| \lt \epsilon u_{m+1}(z)/k \lt \epsilon,</mrow>
             </md>
@@ -794,7 +794,7 @@
             </p>
             <!-- page 51 (PDF 63) -->
             <p>
-                [For we can choose <m>m</m>, independent of <m>x</m>, such that <m>\left|\sum\limits_{n=m+1}^{m+p} a_n\right| \lt \epsilon</m>, and then, by § 2·301<!-- XREF: ch2, § 2·301 -->
+                [For we can choose <m>m</m>, independent of <m>x</m>, such that <m>\left|\sum\limits_{n=m+1}^{m+p} a_n\right| \lt \epsilon</m>, and then, by <xref ref="ch2-section-abel-inequality" text="custom">§ 2·301</xref>
                 corollary, we have <m>\left|\sum\limits_{n=m+1}^{m+p} a_n \omega_n(x)\right| \lt (k_1 + k_2)\,\epsilon</m>.]
             </p>
         </example>
@@ -853,7 +853,7 @@
             <md>
                 <mrow>\sum{}' \frac{1}{\{(\alpha_1 m + \alpha_2 n)^2 + (\beta_1 m + \beta_2 n)^2\}^{\frac{1}{2}\alpha}}.</mrow>
             </md>
-            This converges (§ 2·5<!-- XREF: ch2, § 2·5 --> corollary) if the series
+            This converges (<xref ref="ch2-section-double-series" text="custom">§ 2·5</xref> corollary) if the series
             <md>
                 <mrow>S = \sum{}' \frac{1}{(m^2 + n^2)^{\frac{1}{2}\alpha}}</mrow>
             </md>
@@ -988,7 +988,7 @@
             <statement>
                 <p>
                     Given (i) a straight line <m>CD</m> and (ii) a law by which, corresponding to
-                    each point<!-- Original: footnote † --><fn>Examples of such laws associating intervals with points will be found in §§ <xref ref="ch3-section-uniform-continuity" text="custom">3·61</xref>, 5·13<!-- XREF: ch5, § 5·13 -->.</fn> <m>P</m> of <m>CD</m>, we can associate a closed interval <m>I(P)</m> of <m>CD</m>, <m>P</m> being
+                    each point<!-- Original: footnote † --><fn>Examples of such laws associating intervals with points will be found in §§ <xref ref="ch3-section-uniform-continuity" text="custom">3·61</xref>, <xref ref="ch5-section-heine-borel" text="custom">5·13</xref>.</fn> <m>P</m> of <m>CD</m>, we can associate a closed interval <m>I(P)</m> of <m>CD</m>, <m>P</m> being
                     an interior<!-- Original: footnote ‡ --><fn>Except when <m>P</m> is at <m>C</m> or <m>D</m>, when it is an end point.</fn> point of <m>I(P)</m>.
                 </p>
                 <p>
@@ -1044,7 +1044,7 @@
 
         <p>
             Let the distances of the end points of <m>s_n</m> from <m>C</m> be <m>x_n</m>, <m>y_n</m>; then
-            <m>x_n \leqslant x_{n+1} \lt y_{n+1} \leqslant y_n</m>. Therefore, by § 2·2<!-- XREF: ch2, § 2·2 -->, <m>x_n</m> and <m>y_n</m> have limits; and, by the
+            <m>x_n \leqslant x_{n+1} \lt y_{n+1} \leqslant y_n</m>. Therefore, by <xref ref="ch2-section-increasing-sequence" text="custom">§ 2·2</xref>, <m>x_n</m> and <m>y_n</m> have limits; and, by the
             condition <xref ref="ch3-heine-borel-condition-i" text="custom">(i)</xref> above, these limits are the same, say <m>\xi</m>; let <m>Q</m> be the point whose
             distance from <m>C</m> is <m>\xi</m>. But, by hypothesis, there is a number <m>\delta_Q</m> such that
             every point of <m>CD</m>, whose distance from <m>Q</m> is less than <m>\delta_Q</m>, is a point of the
@@ -1348,7 +1348,7 @@
         <p>
             Hence, by <xref ref="ch3-section-discontinuity" text="custom">§ 3·32</xref>, a power series is a continuous function of the variable
             throughout the closed region formed by the interior and boundary of any
-            circle concentric with the circle of convergence and of smaller radius (§ 2·6<!-- XREF: ch2, § 2·6 -->).
+            circle concentric with the circle of convergence and of smaller radius (<xref ref="ch2-section-power-series" text="custom">§ 2·6</xref>).
         </p>
     </section>
 
@@ -1384,7 +1384,7 @@
         <p>
             <!-- The footnote mark * is printed on "Abel's theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             This is<!-- Original: footnote * (on the heading) --><fn><pubtitle>Crelle's Journal</pubtitle>, i. (1826), pp. 311<ndash/>339, Theorem vi. This is Abel's original proof. In
-            some text-books a more elaborate proof, by the use of Cesàro's sums (§ 8·43<!-- XREF: ch8, § 8·43 -->), is given.</fn> a modification of the theorem of § 2·53<!-- XREF: ch2, § 2·53 --> for absolutely convergent
+            some text-books a more elaborate proof, by the use of Cesàro's sums (<xref ref="ch8-section-cesaro" text="custom">§ 8·43</xref>), is given.</fn> a modification of the theorem of <xref ref="ch2-section-multiplication" text="custom">§ 2·53</xref> for absolutely convergent
             series.
         </p>
 
@@ -1413,11 +1413,11 @@
 
         <p>
             Then the series for <m>A(x)</m>, <m>B(x)</m>, <m>C(x)</m> are absolutely convergent when
-            <m>|x| \lt 1</m>, (§ 2·6<!-- XREF: ch2, § 2·6 -->); and consequently, by § 2·53<!-- XREF: ch2, § 2·53 -->,
+            <m>|x| \lt 1</m>, (<xref ref="ch2-section-power-series" text="custom">§ 2·6</xref>); and consequently, by <xref ref="ch2-section-multiplication" text="custom">§ 2·53</xref>,
             <md>
                 <mrow>A(x)\, B(x) = C(x)</mrow>
             </md>
-            when <m>0 \lt x \lt 1</m>; therefore, by § 2·2<!-- XREF: ch2, § 2·2 --> example 2,
+            when <m>0 \lt x \lt 1</m>; therefore, by <xref ref="ch2-section-increasing-sequence" text="custom">§ 2·2</xref> example 2,
             <md>
                 <mrow>\left\{\lim_{x \to 1-0} A(x)\right\} \left\{\lim_{x \to 1-0} B(x)\right\} = \left\{\lim_{x \to 1-0} C(x)\right\}</mrow>
             </md>

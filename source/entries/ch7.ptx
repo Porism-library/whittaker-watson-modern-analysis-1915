@@ -503,7 +503,7 @@
                 <mrow>\amp= \frac{1}{2\pi i} \int_C \frac{\theta'(z)\, dz}{\theta(z)},</mrow>
             </md>
             of which the left-hand and right-hand members represent respectively the
-            number of roots of the equation considered (§ 6·31<!-- XREF: ch6, § 6·31 -->) and the number of the
+            number of roots of the equation considered (<xref ref="ch6-section-number-of-roots" text="custom">§ 6·31</xref>) and the number of the
             roots of the equation <m>\theta(z) = 0</m> contained within <m>C</m>.
         </p>
 
@@ -550,7 +550,7 @@
 
         <p>
             If the zeros and poles of <m>f(z)</m> and <m>\theta(z)</m> inside <m>C</m> are known, <m>A_n</m> and <m>B_n</m> can
-            be evaluated by § 5·22<!-- XREF: ch5, § 5·22 --> or by § 6·1<!-- XREF: ch6, § 6·1 -->.
+            be evaluated by <xref ref="ch5-section-derivates" text="custom">§ 5·22</xref> or by <xref ref="ch6-section-residues" text="custom">§ 6·1</xref>.
         </p>
 
         <!-- Original: Example 1 (of § 7·31) -->
@@ -594,7 +594,7 @@
             Suppose now that the function <m>f(z)</m> of § <xref ref="ch7-section-teixeira" text="custom">7·31</xref> is analytic at all points in
             the interior of <m>C</m>, and let <m>\theta(x) = (x - a) \theta_1(x)</m>. Then <m>\theta_1(x)</m> is analytic and
             not zero on or inside <m>C</m> and the contour <m>c</m> can be dispensed with; therefore
-            the formulae which give <m>A_n</m> and <m>B_n</m> now become, by § 5·22<!-- XREF: ch5, § 5·22 --> and § 6·1<!-- XREF: ch6, § 6·1 -->,
+            the formulae which give <m>A_n</m> and <m>B_n</m> now become, by <xref ref="ch5-section-derivates" text="custom">§ 5·22</xref> and <xref ref="ch6-section-residues" text="custom">§ 6·1</xref>,
             <md>
                 <mrow>A_n \amp= \frac{1}{2\pi in} \int_C \frac{f'(z)\, dz}{(z - a)^n \{\theta_1(z)\}^n} = \frac{1}{n!} \frac{d^{n-1}}{da^{n-1}} \left\{\frac{f'(a)}{\theta_1{}^n(a)}\right\} \qquad (n \geqslant 1),</mrow>
                 <mrow>A_0 \amp= \frac{1}{2\pi i} \int_C \frac{f(z) \theta'(z)}{\theta_1(z)} \frac{dz}{z - a} = f(a),</mrow>
@@ -718,7 +718,7 @@
 
         <p>
             Then, if <m>x</m> be not a pole of <m>f(z)</m>, since the only poles of the integrand are
-            the poles of <m>f(z)</m> and the point <m>z = x</m>, we have, by § 6·1<!-- XREF: ch6, § 6·1 -->,
+            the poles of <m>f(z)</m> and the point <m>z = x</m>, we have, by <xref ref="ch6-section-residues" text="custom">§ 6·1</xref>,
             <md>
                 <mrow>\frac{1}{2\pi i} \int_{C_m} \frac{f(z)}{z - x}\, dz = f(x) + \sum_r \frac{b_r}{a_r - x},</mrow>
             </md>
@@ -934,7 +934,7 @@
         </p>
 
         <p>
-            Then <m>f'(z)</m> is analytic for all values of <m>z</m> (§ 5·22<!-- XREF: ch5, § 5·22 -->), and so <m>\dfrac{f'(z)}{f(z)}</m> can have
+            Then <m>f'(z)</m> is analytic for all values of <m>z</m> (<xref ref="ch5-section-derivates" text="custom">§ 5·22</xref>), and so <m>\dfrac{f'(z)}{f(z)}</m> can have
             singularities only at the points <m>a_1, a_2, a_3, \ldots</m>.
         </p>
 
@@ -1112,7 +1112,7 @@
             <md>
                 <mrow>F(z) = \prod_{n=1}^{\infty} \left[\left\{\left(1 - \frac{z}{a_n}\right) e^{g_n(z)}\right\}^{m_n}\right].</mrow>
             </md>
-            Then if <m>f(z) \div F(z) = G_1(z)</m>, <m>G_1(z)</m> is an integral function (§ 5·64<!-- XREF: ch5, § 5·64 -->) of <m>z</m>
+            Then if <m>f(z) \div F(z) = G_1(z)</m>, <m>G_1(z)</m> is an integral function (<xref ref="ch5-section-no-essential" text="custom">§ 5·64</xref>) of <m>z</m>
             and has no zeros.
         </p>
 
@@ -1238,7 +1238,7 @@
         <p>
             <!-- The footnote mark † is printed on "integral" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             Let<!-- Original: footnote † (on the heading) --><fn><pubtitle>Leçons sur les séries divergentes</pubtitle>, Ch. iii. See also the memoirs cited on p. 94 of that
-            work.</fn> <m>f(z) = \sum\limits_{n=0}^{\infty} a_n z^n</m> be analytic when <m>| z | \leqslant r</m>, so that, by § 5·23<!-- XREF: ch5, § 5·23 -->, <m>| a_n r^n | \lt M</m>,
+            work.</fn> <m>f(z) = \sum\limits_{n=0}^{\infty} a_n z^n</m> be analytic when <m>| z | \leqslant r</m>, so that, by <xref ref="ch5-section-cauchy-inequality" text="custom">§ 5·23</xref>, <m>| a_n r^n | \lt M</m>,
             where <m>M</m> is independent of <m>n</m>.
         </p>
 
@@ -1252,7 +1252,7 @@
 
         <p>
             Now consider <m>f_1(z) = \displaystyle\int_0^\infty e^{-t} \phi(zt)\, dt</m>; this integral is an analytic function
-            of <m>z</m> when <m>| z | \lt r</m>, by § 5·32<!-- XREF: ch5, § 5·32 -->.
+            of <m>z</m> when <m>| z | \lt r</m>, by <xref ref="ch5-section-infinite-integrals" text="custom">§ 5·32</xref>.
         </p>
 
         <p>
@@ -1303,7 +1303,7 @@
         <!-- Small type in the original. -->
         <p>
             If <m>S = \sum\limits_{n=0}^{\infty} a_n</m> and <m>\phi(z) = \sum\limits_{n=0}^{\infty} \dfrac{a_n z^n}{n!}</m> and if we can establish the relation <m>S = \displaystyle\int_0^\infty e^{-t} \phi(t)\, dt</m>,
-            the series <m>S</m> is said (§ 8·41<!-- XREF: ch8, § 8·41 -->) to be <sq><em>summable</em> (<m>B</m>)</sq>; so that the theorem just proved
+            the series <m>S</m> is said (<xref ref="ch8-section-borel" text="custom">§ 8·41</xref>) to be <sq><em>summable</em> (<m>B</m>)</sq>; so that the theorem just proved
             shews that a Taylor's series representing an analytic function is summable (<m>B</m>).
         </p>
     </section>
@@ -1342,7 +1342,7 @@
         <theorem xml:id="ch7-theorem-borel-continuation">
             <statement>
                 <p>
-                    Then Borel's integral represents an analytic function (which, by § 5·5<!-- XREF: ch5, § 5·5 --> and § <xref ref="ch7-section-borel-integral" text="custom">7·8</xref>, is
+                    Then Borel's integral represents an analytic function (which, by <xref ref="ch5-section-continuation" text="custom">§ 5·5</xref> and § <xref ref="ch7-section-borel-integral" text="custom">7·8</xref>, is
                     obviously that defined by <m>f(z)</m> and its continuations) throughout the interior of this
                     polygon.
                 </p>
@@ -1351,7 +1351,7 @@
 
         <p>
             The reader will observe that this is the first actual formula obtained for the
-            analytic continuation of a function, except the trivial one of § 5·5, example<!-- XREF: ch5, § 5·5, example -->.
+            analytic continuation of a function, except the trivial one of <xref ref="ch5-section-continuation" text="custom">§ 5·5</xref>, example.
         </p>
 
         <!-- page 142 (PDF 154) -->
@@ -1360,7 +1360,7 @@
             diameter has no singularity on or inside it<!-- Original: footnote * --><fn>The reader will easily verify this by considering the figure; for if there were such a
             singularity the side of the polygon corresponding to it would pass between <m>O</m> and <m>P</m>; i.e. <m>P</m> would
             be outside the polygon.</fn>; and consequently we can draw a slightly
-            larger concentric circle<!-- Original: footnote † --><fn>The difference of the radii of the circles being, say, <m>\delta</m>.</fn> <m>C</m> with no singularity on or inside it. Then, by § 5·4<!-- XREF: ch5, § 5·4 -->,
+            larger concentric circle<!-- Original: footnote † --><fn>The difference of the radii of the circles being, say, <m>\delta</m>.</fn> <m>C</m> with no singularity on or inside it. Then, by <xref ref="ch5-section-taylor" text="custom">§ 5·4</xref>,
             <md>
                 <mrow>a_n = \frac{1}{2\pi i} \int_C \frac{f(z)}{z^{n+1}}\, dz,</mrow>
             </md>
@@ -1389,7 +1389,7 @@
         </p>
 
         <p>
-            We can get a similar inequality for <m>\phi'(\zeta t)</m> and hence, by § 5·32<!-- XREF: ch5, § 5·32 -->, <m>\displaystyle\int_0^\infty e^{-t} \phi(\zeta t)\, dt</m> is
+            We can get a similar inequality for <m>\phi'(\zeta t)</m> and hence, by <xref ref="ch5-section-infinite-integrals" text="custom">§ 5·32</xref>, <m>\displaystyle\int_0^\infty e^{-t} \phi(\zeta t)\, dt</m> is
             analytic at <m>\zeta</m> and is obviously a one-valued function of <m>\zeta</m>.
         </p>
 
@@ -1439,7 +1439,7 @@
         </p>
 
         <p>
-            Now suppose that <m>0 \leqslant \xi \lt 1</m>; then, by § 5·23<!-- XREF: ch5, § 5·23 -->, <m>| F^{(n)}(\xi) | \lt M_2 \cdot n! \rho^{-n}</m>, where
+            Now suppose that <m>0 \leqslant \xi \lt 1</m>; then, by <xref ref="ch5-section-cauchy-inequality" text="custom">§ 5·23</xref>, <m>| F^{(n)}(\xi) | \lt M_2 \cdot n! \rho^{-n}</m>, where
             <m>M_2</m> is the upper bound of <m>| F(z) |</m> on a circle with centre <m>\xi</m> and radius
             <m>\rho \lt 1 - \xi</m>.
         </p>
@@ -2095,7 +2095,7 @@
                     <md>
                         <mrow>f(a) + \sum_{n=1}^{\infty} \frac{t^n}{n!} \frac{d^{n-1}}{da^{n-1}} [f'(a) \{\phi(a)\}^n].</mrow>
                     </md>
-                    Hence, by using §§ 6·3, 6·31<!-- XREF: ch6, §§ 6·3, 6·31 -->, obtain Lagrange's theorem.
+                    Hence, by using <xref ref="ch6-section-cauchy-integral" text="custom">§§ 6·3</xref>, <xref ref="ch6-section-number-of-roots" text="custom">6·31</xref>, obtain Lagrange's theorem.
                 </p>
             </statement>
         </exercise>
