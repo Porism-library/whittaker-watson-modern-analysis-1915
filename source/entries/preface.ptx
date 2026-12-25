@@ -1,7 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Preface</title>
+    <!-- page [v] (PDF 9) -->
+    <!-- "When" is printed in small capitals, the book's opening typography. -->
     <p>
-        Not yet transcribed (printed pages [v]-[vi]).
+        When the first edition of my <pubtitle>Course of Modern Analysis</pubtitle> became
+        exhausted, and the Syndics of the Press invited me to prepare a second
+        edition, I determined to introduce many new features into the work. The
+        pressure of other duties prevented me for some time from carrying out this
+        plan, and it seemed as if the appearance of the new edition might be
+        indefinitely postponed. At this juncture, my friend and former pupil,
+        Mr G. N. Watson, offered to share the work of preparation; and, with his
+        cooperation, it has now been completed.
     </p>
+    <p>
+        The appearance of several treatises on the Theory of Convergence, such
+        as Mr Hardy's <pubtitle>Course of Pure Mathematics</pubtitle> and, more particularly,
+        Dr Bromwich's <pubtitle>Theory of Infinite Series</pubtitle>, led us to consider the desirability
+        of omitting the first four chapters of this work; but we finally decided to
+        retain all that was necessary for subsequent developments, in order to make
+        the book complete in itself. The concise account which will be found in
+        these chapters is by no means exhaustive, although we believe it to be fairly
+        complete. For the discussion of Infinite Series on their own merits, we may
+        refer to the work of Dr Bromwich.
+    </p>
+    <p>
+        The new chapters on Riemann Integration, on Integral Equations, and
+        on the Riemann Zeta-Function, are entirely due to Mr Watson: he has
+        revised and improved the new chapters which I had myself drafted and he
+        has enlarged or partly rewritten much of the matter which appeared in the
+        original work. It is therefore fitting that our names should stand together
+        on the title-page.
+    </p>
+    <p>
+        <!-- The point after "C. E" is faint and has a slight tail, like a small comma; read as a full stop, like the other initials. -->
+        Grateful acknowledgment must be made to Mr W. H. A. Lawrence, B.A.,
+        and Mr C. E. Winn, B.A., Scholars of Trinity College, who with great
+        kindness and care have read the proof-sheets, to Miss Wrinch, Scholar of
+        Girton College, who assisted in preparing the index, and to Mr Littlewood,
+        who read the early chapters in manuscript and made many helpful criticisms.
+        Thanks are due also to many readers of the first edition who supplied
+        corrections to it; and to the staff of the University Press for much courtesy
+        and consideration during the progress of the printing.
+    </p>
+    <!-- The signature is set at the right, the date below it at the left; the name is in full capitals, kept. -->
+    <p>
+        E. T. WHITTAKER.
+    </p>
+    <p>
+        <em>July</em> 1915
+    </p>
+    <!-- page [vi] (PDF 10) is blank. -->
 </preface>

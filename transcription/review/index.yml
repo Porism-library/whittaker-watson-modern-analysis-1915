@@ -1,0 +1,10 @@
+entry: index
+decisions:
+  - pdf_page: 567
+    where: "P, entry 'Parabolic cylinder functions', 'zeros of, 348'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "the page sets 348 in italic (a reference to an example); it was in roman and is now <em>348</em>"
+summary: "One finding, and it was right: the page number 348 after 'zeros of' under Parabolic cylinder functions (PDF 567) is italic on the page and is now set in italic. Nothing else changed."
