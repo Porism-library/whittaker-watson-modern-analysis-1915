@@ -1,0 +1,45 @@
+entry: ch21
+decisions:
+  - pdf_page: 469
+    where: "§ 21·11, Example 2, second row (M ϑ_3(z + ½πτ))"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "At 300 dpi (zoom p469u) a faint trace of the closing parenthesis stands after τ: broken type, not a missing glyph. The parenthesis stays; the sense is unchanged either way."
+  - pdf_page: 474
+    where: "§ 21·2, after the [3344] formula, the word 'etc'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'etc.'; 'ete' is the OCR's reading of it."
+  - pdf_page: 486
+    where: "§ 21·71, definition of h(τ) (third line of the f, g, h display)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "The full-size photograph (zoom p486g) shows a clear solidus between f(τ) and g(τ), of the same slant, height and weight as the solidi in c = ϑ₂⁴(0|τ)/ϑ₃⁴(0|τ) and 1 − c = ϑ₄⁴(0|τ)/ϑ₃⁴(0|τ) higher on the page (zooms p486h, p486i); it was only faint in the 150-dpi scan. The page prints h(τ) = −f(τ)/g(τ), as the entry has; this rests on the photograph, not only on h(τ) = f(τ+1). READING 1 and its reader note are removed, and the entry's 'UNREADABLE' comment is replaced by one saying what the photograph shows."
+  - pdf_page: 487
+    where: "figure description, the word 'tau'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "'tau-plane' is in our own alt-text description of the figure, not the printed text; it is meant as written."
+  - pdf_page: 491
+    where: "§ 21·8, the bracketed Note (0·933...)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The page leaves a point-sized gap between 0 and 933 (zoom p491d): a point that failed to ink, as in the other decimals of the line. The sensible reading 0·933 is kept with the comment already there; the sense is not in doubt."
+  - pdf_page: 493
+    where: "Miscellaneous Example 10, last formula (½ q^{-¼} k^{½} k'^{-1})"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "A minus-width gap stands before the 1 (zoom p493a): an un-inked minus. The product of ∏(1+q^{2n})^6 and ∏(1+q^{2n-1})^6 gives k'^{-1}, so the minus is certain. It is kept, with the comment already there."
+summary: "Six findings were checked on the page images, and all six were rejected: two OCR flags were already right, three supplied glyphs (a parenthesis, a decimal point, a minus) stand where faint traces or gaps show failed inking, and the full-size photograph of PDF 486 shows the solidus in h(τ) = −f(τ)/g(τ) clearly, so that question and its reader note are gone."

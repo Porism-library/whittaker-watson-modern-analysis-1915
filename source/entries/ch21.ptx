@@ -2,7 +2,2461 @@
 <!-- Original: XXI. The Theta functions -->
 <chapter xml:id="ch21" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The Theta functions</title>
-    <p>
-        Not yet transcribed (printed pages 455-483).
-    </p>
+    <!-- page 455 (PDF 467) -->
+    <!-- The book's sections 21·1, 21·11, 21·12, 21·2, ... are all sections here, numbered by PreTeXt in sequence; every reference to them is an xref carrying the printed label. -->
+    <!-- This library copy carries a reader's pencil ticks beside many of the examples (and a pencil mark in the margin of PDF 471); they are not transcribed. -->
+
+    <!-- Original: § 21·1 -->
+    <section xml:id="ch21-section-definition">
+        <title>The definition of a Theta-function</title>
+
+        <p>
+            When it is desired to obtain definite numerical results in problems
+            involving Elliptic functions, the calculations are most simply performed
+            with the aid of certain auxiliary functions known as <em>Theta-functions</em>. These
+            functions are of considerable intrinsic interest, apart from their connexion
+            with Elliptic functions, and we shall now give an account of their fundamental
+            properties.
+        </p>
+
+        <p>
+            The Theta-functions were first systematically studied by Jacobi<!-- Original: footnote * --><fn><pubtitle>Fundamenta Nova Theoriae Functionum Ellipticarum</pubtitle>, and <pubtitle>Ges. Werke</pubtitle>, i. pp. 497<ndash/>538.</fn>, who
+            obtained their properties by purely algebraical methods; and his analysis
+            was so complete that practically all the results contained in this chapter
+            (with the exception of the discussion of the problem of inversion in §§ <xref ref="ch21-section-inversion" text="custom">21·7</xref>
+            <em>et seq.</em>) are to be found in his works. In accordance with the general scheme
+            of this book, we shall not employ the methods of Jacobi, but the more
+            powerful methods based on the use of Cauchy's theorem. These methods
+            were first employed in the theory of Elliptic and allied functions by Liouville
+            in his lectures and have since been given in several treatises on Elliptic
+            functions, the earliest of these works being that by Briot and Bouquet.
+        </p>
+
+        <!-- Small type in the original (the Note, PDF 467-468) -->
+        <p>
+            [Note. The first function of the Theta-function type to appear in Analysis was the
+            <em>Partition function</em><!-- Original: footnote † --><fn>The Partition function and associated functions have been studied by Gauss (<pubtitle>Werke</pubtitle>, ii.
+            pp. 16<ndash/>21 and iii. pp. 433<ndash/>480) and Cauchy (<pubtitle>Comptes Rendus</pubtitle>, x. p. 179). For a discussion of
+            properties of various functions involving what are known as <em>Basic numbers</em> (which are closely
+            connected with Partition functions) see Jackson, <pubtitle>Proc. Royal Soc.</pubtitle> lxxiv., <pubtitle>Proc. London Math.
+            Soc.</pubtitle> (1) xxviii. and (2) i., ii.; and Watson, <pubtitle>Camb. Phil. Trans.</pubtitle> xxi. A fundamental formula in
+            the theory of Basic numbers was given by Heine, <pubtitle>Kugelfunktionen</pubtitle>, i. p. 107.</fn> <m>\prod_{n=1}^{\infty} (1 - x^n z)^{-1}</m> of Euler, <pubtitle>Introductio in Analysin Infinitorum</pubtitle>, 1748,
+            i. § 304; by means of the results given in § <xref ref="ch21-section-products" text="custom">21·3</xref>, it is easy to express Theta-functions in
+            terms of Partition functions. Euler also obtained properties of products of the type
+            <md>
+                <mrow>\prod_{n=1}^{\infty} (1 \pm x^n), \quad \prod_{n=1}^{\infty} (1 \pm x^{2n}), \quad \prod_{n=1}^{\infty} (1 \pm x^{2n-1}).</mrow>
+            </md>
+            The associated series <m>\sum_{n=0}^{\infty} m^{\frac{1}{2}n(n+3)}</m>, <m>\sum_{n=0}^{\infty} m^{\frac{1}{2}n(n+1)}</m> and <m>\sum_{n=0}^{\infty} m^{n^2}</m> had previously occurred in the
+            posthumous work of Jakob Bernoulli (<pubtitle>Ars Conjectandi</pubtitle>, 1713, p. 55).
+        </p>
+
+        <!-- page 456 (PDF 468) -->
+        <p>
+            Theta-functions also occur in Fourier's <pubtitle>La Théorie Analytique de la Chaleur</pubtitle>, cf. p. 265
+            of Freeman's translation.
+        </p>
+
+        <p>
+            The theory of Theta-functions was developed from the theory of elliptic functions
+            by Jacobi in his <pubtitle>Fundamenta Nova Theoriae Functionum Ellipticarum</pubtitle> (1829), reprinted
+            in his <pubtitle>Ges. Werke</pubtitle>, i. pp. 49<ndash/>239; the notation there employed is explained in § <xref ref="ch21-section-earlier-notation" text="custom">21·62</xref>.<!-- A speck follows the full stop on the page; not a mark. -->
+            In his subsequent lectures, he introduced the functions discussed in this chapter; an
+            account of these lectures (1838) is given by Borchardt in Jacobi's <pubtitle>Ges. Werke</pubtitle>, i. pp. 497<ndash/>538.
+            The most important results contained in them seem to have been discovered in 1835,
+            cf. Kronecker, <pubtitle>Sitzungsberichte der K. Preussischen Akad. zu Berlin</pubtitle> (1891), pp. 653<ndash/>659.]
+        </p>
+
+        <p>
+            Let <m>\tau</m> be a (constant) complex number whose imaginary part is <em>positive</em>;
+            and write <m>q = e^{\pi i\tau}</m>, so that <m>|q| \lt 1</m>.
+        </p>
+
+        <p>
+            Consider the function <m>\vartheta(z, q)</m>, defined by the series
+            <md>
+                <mrow>\vartheta(z, q) = \sum_{n=-\infty}^{\infty} (-)^n q^{n^2} e^{2niz},</mrow>
+            </md>
+            <em>qua</em> function of the variable <m>z</m>.
+        </p>
+
+        <p>
+            If <m>A</m> be any positive constant, then, when <m>|z| \leqslant A</m>, we have
+            <md>
+                <mrow>|q^{n^2} e^{\pm 2niz}| \leqslant |q|^{n^2} e^{2nA},</mrow>
+            </md>
+            <m>n</m> being a positive integer.
+        </p>
+
+        <p>
+            Now d'Alembert's ratio (§ 2·36<!-- XREF: ch2, § 2·36 -->) for the series <m>\sum_{n=-\infty}^{\infty} |q|^{n^2} e^{2nA}</m> is <m>|q|^{2n+1} e^{2A}</m>,
+            which tends to zero as <m>n \to \infty</m>. The series for <m>\vartheta(z, q)</m> is therefore a series
+            of analytic functions, uniformly convergent (§ 3·34<!-- XREF: ch3, § 3·34 -->) in any bounded domain
+            of values of <m>z</m>, and so it is an integral function (§§ 5·3<!-- XREF: ch5, § 5·3 -->, 5·64<!-- XREF: ch5, § 5·64 -->).
+        </p>
+
+        <p>
+            It is evident that
+            <md>
+                <mrow>\vartheta(z, q) = 1 + 2 \sum_{n=1}^{\infty} (-)^n q^{n^2} \cos 2nz,</mrow>
+            </md>
+            and that
+            <md>
+                <mrow>\vartheta(z + \pi, q) = \vartheta(z, q);</mrow>
+            </md>
+            further
+            <md>
+                <mrow>\vartheta(z + \pi\tau, q) \amp = \sum_{n=-\infty}^{\infty} (-)^n q^{n^2} q^{2n} e^{2niz}</mrow>
+                <mrow>\amp = -q^{-1} e^{-2iz} \sum_{n=-\infty}^{\infty} (-)^{n+1} q^{(n+1)^2} e^{2(n+1)iz},</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\vartheta(z + \pi\tau, q) = -q^{-1} e^{-2iz} \vartheta(z, q).</mrow>
+            </md>
+        </p>
+
+        <p>
+            In consequence of these results, <m>\vartheta(z, q)</m> is called a <em>quasi doubly-periodic
+            function</em> of <m>z</m>. The effect of increasing <m>z</m> by <m>\pi</m> or <m>\pi\tau</m> is the same as the effect
+            of multiplying <m>\vartheta(z, q)</m> by <m>1</m> or <m>-q^{-1} e^{-2iz}</m>, and accordingly <m>1</m> and <m>-q^{-1} e^{-2iz}</m> are
+            called the <em>multipliers</em> or <em>periodicity factors</em> associated with the <em>periods</em> <m>\pi</m> and
+            <m>\pi\tau</m> respectively.
+        </p>
+    </section>
+
+    <!-- Original: § 21·11 -->
+    <section xml:id="ch21-section-four-types">
+        <title>The four types of Theta-functions</title>
+
+        <p>
+            It is customary to write <m>\vartheta_4(z, q)</m> in place of <m>\vartheta(z, q)</m>; the other three
+            types of Theta-functions are then defined as follows:
+        </p>
+
+        <!-- page 457 (PDF 469) -->
+        <p>
+            The function <m>\vartheta_3(z, q)</m> is defined by the equation
+            <md>
+                <mrow>\vartheta_3(z, q) = \vartheta_4\left(z + \frac{1}{2}\pi, q\right) = 1 + 2 \sum_{n=1}^{\infty} q^{n^2} \cos 2nz.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Next, <m>\vartheta_1(z, q)</m> is defined in terms of <m>\vartheta_4(z, q)</m> by the equation
+            <md>
+                <mrow>\vartheta_1(z, q) \amp = -ie^{iz + \frac{1}{4}\pi i\tau} \vartheta_4\left(z + \frac{1}{2}\pi\tau, q\right)</mrow>
+                <mrow>\amp = -i \sum_{n=-\infty}^{\infty} (-)^n q^{(n+\frac{1}{2})^2} e^{(2n+1)iz},</mrow>
+            </md>
+            and hence<!-- Original: footnote * --><fn>Throughout the chapter, the many-valued function <m>q^{\lambda}</m> is to be interpreted to mean
+            <m>\exp(\lambda\pi i\tau)</m>.</fn>
+            <md>
+                <mrow>\vartheta_1(z, q) = 2 \sum_{n=0}^{\infty} (-)^n q^{(n+\frac{1}{2})^2} \sin(2n + 1) z.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Lastly, <m>\vartheta_2(z, q)</m> is defined by the equation
+            <md>
+                <mrow>\vartheta_2(z, q) = \vartheta_1\left(z + \frac{1}{2}\pi, q\right) = 2 \sum_{n=0}^{\infty} q^{(n+\frac{1}{2})^2} \cos(2n + 1) z.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Writing down the series at length, we have
+            <md>
+                <mrow>\vartheta_1(z, q) \amp = 2q^{\frac{1}{4}} \sin z - 2q^{\frac{9}{4}} \sin 3z + 2q^{\frac{25}{4}} \sin 5z - \ldots,</mrow>
+                <mrow>\vartheta_2(z, q) \amp = 2q^{\frac{1}{4}} \cos z + 2q^{\frac{9}{4}} \cos 3z + 2q^{\frac{25}{4}} \cos 5z + \ldots,</mrow>
+                <mrow>\vartheta_3(z, q) \amp = 1 + 2q \cos 2z + 2q^4 \cos 4z + 2q^9 \cos 6z + \ldots,</mrow>
+                <mrow>\vartheta_4(z, q) \amp = 1 - 2q \cos 2z + 2q^4 \cos 4z - 2q^9 \cos 6z + \ldots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            It is obvious that <m>\vartheta_1(z, q)</m> is an <em>odd</em> function of <m>z</m> and that the other
+            Theta-functions are <em>even</em> functions of <m>z</m>.
+        </p>
+
+        <p>
+            The notation which has now been introduced is a modified form of
+            that employed in the treatise of Tannery and Molk; the only difference
+            between it and Jacobi's notation is that <m>\vartheta_4(z, q)</m> is written where Jacobi
+            would have written <m>\vartheta(z, q)</m>. There are, unfortunately, several notations in
+            use; a scheme, giving the connexions between them, will be found in § <xref ref="ch21-section-notations" text="custom">21·9</xref>.
+        </p>
+
+        <p>
+            For brevity, the parameter <m>q</m> will usually not be specified, so that <m>\vartheta_1(z), \ldots</m>
+            will be written for <m>\vartheta_1(z, q), \ldots</m>. When it is desired to exhibit the dependence
+            of a Theta-function on the parameter <m>\tau</m>, it will be written <m>\vartheta(z \mid \tau)</m>. Also
+            <m>\vartheta_2(0)</m>, <m>\vartheta_3(0)</m>, <m>\vartheta_4(0)</m> will be replaced by <m>\vartheta_2</m>, <m>\vartheta_3</m>, <m>\vartheta_4</m> respectively; and <m>\vartheta_1'</m> will
+            denote the result of making <m>z</m> equal to zero in the derivate of <m>\vartheta_1(z)</m>.
+        </p>
+
+        <!-- Small type in the original (the examples of § 21·11) -->
+        <!-- Original: Example 1 (of § 21·11) -->
+        <example xml:id="ch21-example-four-types-1">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\vartheta_3(z, q) \amp = \vartheta_3(2z, q^4) + \vartheta_2(2z, q^4),</mrow>
+                    <mrow>\vartheta_4(z, q) \amp = \vartheta_3(2z, q^4) - \vartheta_2(2z, q^4).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 21·11) -->
+        <example xml:id="ch21-example-four-types-2">
+            <p>
+                Obtain the results
+                <!-- In the second row the closing parenthesis of M\vartheta_3(z + \frac{1}{2}\pi\tau) is not printed (zoom p469d); supplied. -->
+                <md>
+                    <mrow>\vartheta_1(z) \amp = -\vartheta_2\left(z + \tfrac{1}{2}\pi\right) \amp \amp = -iM\vartheta_3\left(z + \tfrac{1}{2}\pi + \tfrac{1}{2}\pi\tau\right) \amp \amp = -iM\vartheta_4\left(z + \tfrac{1}{2}\pi\tau\right),</mrow>
+                    <mrow>\vartheta_2(z) \amp = M\vartheta_3\left(z + \tfrac{1}{2}\pi\tau\right) \amp \amp = M\vartheta_4\left(z + \tfrac{1}{2}\pi + \tfrac{1}{2}\pi\tau\right) \amp \amp = \vartheta_1\left(z + \tfrac{1}{2}\pi\right),</mrow>
+                    <mrow>\vartheta_3(z) \amp = \vartheta_4\left(z + \tfrac{1}{2}\pi\right) \amp \amp = M\vartheta_1\left(z + \tfrac{1}{2}\pi + \tfrac{1}{2}\pi\tau\right) \amp \amp = M\vartheta_2\left(z + \tfrac{1}{2}\pi\tau\right),</mrow>
+                    <mrow>\vartheta_4(z) \amp = -iM\vartheta_1\left(z + \tfrac{1}{2}\pi\tau\right) \amp \amp = iM\vartheta_2\left(z + \tfrac{1}{2}\pi + \tfrac{1}{2}\pi\tau\right) \amp \amp = \vartheta_3\left(z + \tfrac{1}{2}\pi\right),</mrow>
+                </md>
+                where <m>M = q^{\frac{1}{4}} e^{iz}</m>.
+            </p>
+        </example>
+
+        <!-- page 458 (PDF 470) -->
+        <!-- Original: Example 3 (of § 21·11) -->
+        <example xml:id="ch21-example-four-types-3">
+            <p>
+                Shew that the multipliers of the Theta-functions associated with the
+                periods <m>\pi</m>, <m>\pi\tau</m> are given by the scheme
+            </p>
+            <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+                <row bottom="minor">
+                    <cell right="minor"/>
+                    <cell><m>\vartheta_1(z)</m></cell>
+                    <cell><m>\vartheta_2(z)</m></cell>
+                    <cell><m>\vartheta_3(z)</m></cell>
+                    <cell><m>\vartheta_4(z)</m></cell>
+                </row>
+                <row bottom="minor">
+                    <cell right="minor"><m>\pi</m></cell>
+                    <cell><m>-1</m></cell>
+                    <cell><m>-1</m></cell>
+                    <cell><m>1</m></cell>
+                    <cell><m>1</m></cell>
+                </row>
+                <row>
+                    <cell right="minor"><m>\pi\tau</m></cell>
+                    <cell><m>-N</m></cell>
+                    <cell><m>N</m></cell>
+                    <cell><m>N</m></cell>
+                    <cell><m>-N</m></cell>
+                </row>
+            </tabular>
+            <p>
+                where <m>N = q^{-1} e^{-2iz}</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 21·11) -->
+        <example xml:id="ch21-example-four-types-4">
+            <p>
+                If <m>\vartheta(z)</m> be any one of the four Theta-functions and <m>\vartheta'(z)</m> its derivate with
+                respect to <m>z</m>, shew that
+                <md>
+                    <mrow>\frac{\vartheta'(z + \pi)}{\vartheta(z + \pi)} = \frac{\vartheta'(z)}{\vartheta(z)}, \qquad \frac{\vartheta'(z + \pi\tau)}{\vartheta(z + \pi\tau)} = -2i + \frac{\vartheta'(z)}{\vartheta(z)}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 21·12 -->
+    <section xml:id="ch21-section-zeros">
+        <title>The zeros of the Theta-functions</title>
+
+        <p>
+            From the quasi-periodic properties of the Theta-functions it is obvious
+            that if <m>\vartheta(z)</m> be any one of them, and if <m>z_0</m> be any zero of <m>\vartheta(z)</m>, then
+            <md>
+                <mrow>z_0 + m\pi + n\pi\tau</mrow>
+            </md>
+            is also a zero of <m>\vartheta(z)</m>, for all integral values of <m>m</m> and <m>n</m>.
+        </p>
+
+        <p>
+            It will now be shewn that if <m>C</m> be a cell with corners <m>t</m>, <m>t + \pi</m>, <m>t + \pi + \pi\tau</m>,
+            <m>t + \pi\tau</m>, then <m>\vartheta(z)</m> has one and only one zero inside <m>C</m>.
+        </p>
+
+        <p>
+            Since <m>\vartheta(z)</m> is analytic throughout the finite part of the <m>z</m>-plane, it follows,
+            from § 6·31<!-- XREF: ch6, § 6·31 -->, that the number of its zeros inside <m>C</m> is
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_C \frac{\vartheta'(z)}{\vartheta(z)} \, dz.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Treating the contour after the manner of § 20·12<!-- XREF: ch20, § 20·12 -->, we see that
+            <md>
+                <mrow>\amp \frac{1}{2\pi i} \int_C \frac{\vartheta'(z)}{\vartheta(z)} \, dz</mrow>
+                <mrow>\amp \qquad = \frac{1}{2\pi i} \int_t^{t+\pi} \left\{\frac{\vartheta'(z)}{\vartheta(z)} - \frac{\vartheta'(z + \pi\tau)}{\vartheta(z + \pi\tau)}\right\} dz - \frac{1}{2\pi i} \int_t^{t+\pi\tau} \left\{\frac{\vartheta'(z)}{\vartheta(z)} - \frac{\vartheta'(z + \pi)}{\vartheta(z + \pi)}\right\} dz</mrow>
+                <mrow>\amp \qquad = \frac{1}{2\pi i} \int_t^{t+\pi} 2i \, dz,</mrow>
+            </md>
+            by § <xref ref="ch21-section-four-types" text="custom">21·11</xref> example <xref ref="ch21-example-four-types-4" text="custom">4</xref>. Therefore
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_C \frac{\vartheta'(z)}{\vartheta(z)} \, dz = 1,</mrow>
+            </md>
+            that is to say, <m>\vartheta(z)</m> has one simple zero only inside <m>C</m>; this is the theorem
+            stated.
+        </p>
+
+        <!-- page 459 (PDF 471) -->
+        <p>
+            Since one zero of <m>\vartheta_1(z)</m> is obviously <m>z = 0</m>, it follows that the zeros of
+            <m>\vartheta_1(z)</m>, <m>\vartheta_2(z)</m>, <m>\vartheta_3(z)</m>, <m>\vartheta_4(z)</m> are the points congruent respectively to <m>0</m>, <m>\frac{1}{2}\pi</m>,
+            <m>\frac{1}{2}\pi + \frac{1}{2}\pi\tau</m>, <m>\frac{1}{2}\pi\tau</m>. The reader will observe that these four points form the
+            corners of a parallelogram described counter-clockwise.
+        </p>
+    </section>
+
+    <!-- Original: § 21·2 -->
+    <section xml:id="ch21-section-squares">
+        <title>The relations between the squares of the Theta-functions</title>
+
+        <p>
+            It is evident that, if the Theta-functions be regarded as functions of a
+            single variable <m>z</m>, this variable can be eliminated from the equations defining
+            any pair of Theta-functions, the result being a relation<!-- Original: footnote * --><fn>The analogous relation for the functions <m>\sin z</m> and <m>\cos z</m> is, of course, <m>(\sin z)^2 + (\cos z)^2 = 1</m>.</fn> between the functions
+            which might be expected, on general grounds, to be non-algebraic; there
+            are, however, extremely simple relations connecting any <em>three</em> of the Theta-functions;
+            these relations will now be obtained.
+        </p>
+
+        <p>
+            Each of the four functions <m>\vartheta_1^2(z)</m>, <m>\vartheta_2^2(z)</m>, <m>\vartheta_3^2(z)</m>, <m>\vartheta_4^2(z)</m> is analytic for all
+            values of <m>z</m> and has periodicity factors <m>1</m>, <m>q^{-2} e^{-4iz}</m> associated with the periods
+            <m>\pi</m>, <m>\pi\tau</m>; and each has a double zero (and no other zeros) in any cell.
+        </p>
+
+        <p>
+            From these considerations it is obvious that, if <m>a</m>, <m>b</m>, <m>a'</m> and <m>b'</m> are suitably
+            chosen constants, each of the functions
+            <md>
+                <mrow>\frac{a\vartheta_1^2(z) + b\vartheta_4^2(z)}{\vartheta_2^2(z)}, \quad \frac{a'\vartheta_1^2(z) + b'\vartheta_4^2(z)}{\vartheta_3^2(z)}</mrow>
+            </md>
+            is a <em>doubly-periodic function</em> (with periods <m>\pi</m>, <m>\pi\tau</m>) having at most only a
+            <em>simple</em> pole in each cell. By § 20·13<!-- XREF: ch20, § 20·13 -->, such a function is merely a constant;
+            and obviously we can adjust <m>a</m>, <m>b</m>, <m>a'</m>, <m>b'</m> so as to make the constants, in each
+            of the cases under consideration, equal to unity.
+        </p>
+
+        <p>
+            There exist, therefore, relations of the form
+            <md>
+                <mrow>\vartheta_2^2(z) = a\vartheta_1^2(z) + b\vartheta_4^2(z), \quad \vartheta_3^2(z) = a'\vartheta_1^2(z) + b'\vartheta_4^2(z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            To determine <m>a</m>, <m>b</m>, <m>a'</m>, <m>b'</m>, give <m>z</m> the special values <m>\frac{1}{2}\pi\tau</m> and <m>0</m>; since
+            <md>
+                <mrow>\vartheta_2\left(\frac{1}{2}\pi\tau\right) = q^{-\frac{1}{4}} \vartheta_3, \quad \vartheta_4\left(\frac{1}{2}\pi\tau\right) = 0, \quad \vartheta_1\left(\frac{1}{2}\pi\tau\right) = iq^{-\frac{1}{4}} \vartheta_4,</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\vartheta_3^2 = -a\vartheta_4^2, \ \vartheta_2^2 = b\vartheta_4^2; \quad \vartheta_2^2 = -a'\vartheta_4^2, \ \vartheta_3^2 = b'\vartheta_4^2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Consequently, we have obtained the relations
+            <md>
+                <mrow>\vartheta_2^2(z) \vartheta_4^2 = \vartheta_4^2(z) \vartheta_2^2 - \vartheta_1^2(z) \vartheta_3^2, \quad \vartheta_3^2(z) \vartheta_4^2 = \vartheta_4^2(z) \vartheta_3^2 - \vartheta_1^2(z) \vartheta_2^2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If we write <m>z + \frac{1}{2}\pi</m> for <m>z</m>, we get the additional relations
+            <md>
+                <mrow>\vartheta_1^2(z) \vartheta_4^2 = \vartheta_3^2(z) \vartheta_2^2 - \vartheta_2^2(z) \vartheta_3^2, \quad \vartheta_4^2(z) \vartheta_4^2 = \vartheta_3^2(z) \vartheta_3^2 - \vartheta_2^2(z) \vartheta_2^2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            By means of these results it is possible to express any Theta-function in
+            terms of any other pair of Theta-functions.
+        </p>
+
+        <!-- page 460 (PDF 472) -->
+        <!-- Small type in the original (the corollary of § 21·2) -->
+        <!-- Original: Corollary (of § 21·2), unnumbered -->
+        <corollary xml:id="ch21-corollary-squares">
+            <statement>
+                <p>
+                    Writing <m>z = 0</m> in the last relation, we have
+                    <md>
+                        <mrow>\vartheta_2^4 + \vartheta_4^4 = \vartheta_3^4,</mrow>
+                    </md>
+                    that is to say
+                    <md>
+                        <mrow>16q (1 + q^{1 \cdot 2} + q^{2 \cdot 3} + q^{3 \cdot 4} + \ldots)^4 + (1 - 2q + 2q^4 - 2q^9 + \ldots)^4 = (1 + 2q + 2q^4 + 2q^9 + \ldots)^4.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 21·21 -->
+    <section xml:id="ch21-section-addition">
+        <title>The addition-formulae for the Theta-functions</title>
+
+        <p>
+            The results just obtained are particular cases of formulae containing two
+            variables; these formulae are not addition-theorems in the strict sense, as
+            they do not express Theta-functions of <m>z + y</m> algebraically in terms of Theta-functions
+            of <m>z</m> and <m>y</m>, but all involve Theta-functions of <m>z - y</m> as well as of
+            <m>z + y</m>, <m>z</m> and <m>y</m>.
+        </p>
+
+        <p>
+            To obtain one of these formulae, consider <m>\vartheta_3(z + y) \vartheta_3(z - y)</m> <em>qua</em> function
+            of <m>z</m>. The periodicity factors of this function associated with the periods <m>\pi</m>
+            and <m>\pi\tau</m> are <m>1</m> and <m>q^{-1} e^{-2i(z+y)} \,.\, q^{-1} e^{-2i(z-y)} = q^{-2} e^{-4iz}</m>.
+        </p>
+
+        <p>
+            But the function <m>a\vartheta_3^2(z) + b\vartheta_1^2(z)</m> has the same periodicity factors, and
+            we can obviously choose the ratio <m>a : b</m> so that <em>the doubly-periodic function</em>
+            <md>
+                <mrow>\frac{a\vartheta_3^2(z) + b\vartheta_1^2(z)}{\vartheta_3(z + y) \vartheta_3(z - y)}</mrow>
+            </md>
+            <em>has no poles at the zeros of</em> <m>\vartheta_3(z - y)</m>; it then has, at most, a single simple
+            pole in any cell, namely the zero of <m>\vartheta_3(z + y)</m> in that cell, and consequently
+            (§ 20·13<!-- XREF: ch20, § 20·13 -->) it is a constant, i.e. independent of <m>z</m>; and, as only the ratio <m>a : b</m> is
+            so far fixed, we may choose <m>a</m> and <m>b</m> so that the constant is unity.
+        </p>
+
+        <p>
+            We then have to determine <m>a</m> and <m>b</m> from the identity in <m>z</m>,
+            <md>
+                <mrow>a\vartheta_3^2(z) + b\vartheta_1^2(z) \equiv \vartheta_3(z + y) \vartheta_3(z - y).</mrow>
+            </md>
+        </p>
+
+        <p>
+            To do this, put <m>z</m> in turn equal to <m>0</m> and <m>\frac{1}{2}\pi + \frac{1}{2}\pi\tau</m>, and we get
+            <md>
+                <mrow>a\vartheta_3^2 = \vartheta_3^2(y), \quad b\vartheta_1^2\left(\frac{1}{2}\pi + \frac{1}{2}\pi\tau\right) = \vartheta_3\left(\frac{1}{2}\pi + \frac{1}{2}\pi\tau + y\right) \vartheta_3\left(\frac{1}{2}\pi + \frac{1}{2}\pi\tau - y\right);</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>a = \vartheta_3^2(y)/\vartheta_3^2, \quad b = \vartheta_1^2(y)/\vartheta_3^2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We have therefore obtained an addition-formula, namely
+            <md>
+                <mrow>\vartheta_3(z + y) \vartheta_3(z - y) \vartheta_3^2 = \vartheta_3^2(y) \vartheta_3^2(z) + \vartheta_1^2(y) \vartheta_1^2(z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The set of formulae, of which this is typical, will be found in examples <xref ref="ch21-example-1" text="custom">1</xref>
+            and <xref ref="ch21-example-2" text="custom">2</xref> at the end of this chapter.
+        </p>
+    </section>
+
+    <!-- Original: § 21·22 (the whole section is in small type) -->
+    <section xml:id="ch21-section-jacobi-fundamental">
+        <title>Jacobi's fundamental formulae</title>
+
+        <p>
+            <!-- The footnote mark * is printed on the heading. -->
+            The addition-formulae just obtained<!-- Original: footnote * --><fn><pubtitle>Ges. Werke</pubtitle>, i. p. 505.</fn> are particular cases of a set of identities first given
+            by Jacobi, who obtained them by purely algebraical methods; each identity involves as
+            many as four independent variables, <m>w</m>, <m>x</m>, <m>y</m>, <m>z</m>.
+        </p>
+
+        <p>
+            Let <m>w'</m>, <m>x'</m>, <m>y'</m>, <m>z'</m> be defined in terms of <m>w</m>, <m>x</m>, <m>y</m>, <m>z</m>, by the set of equations
+            <md>
+                <mrow>2w' \amp = -w + x + y + z,</mrow>
+                <mrow>2x' \amp = w - x + y + z,</mrow>
+                <mrow>2y' \amp = w + x - y + z,</mrow>
+                <mrow>2z' \amp = w + x + y - z.</mrow>
+            </md>
+        </p>
+
+        <!-- page 461 (PDF 473) -->
+        <p>
+            The reader will easily verify that the connexion between <m>w</m>, <m>x</m>, <m>y</m>, <m>z</m> and <m>w'</m>, <m>x'</m>, <m>y'</m>, <m>z'</m> is a
+            reciprocal one<!-- Original: footnote * --><fn>In Jacobi's work the signs of <m>w</m>, <m>x'</m>, <m>y'</m>, <m>z'</m> are changed throughout so that the complete
+            symmetry of the relations is destroyed; the symmetrical forms just given are due to H. J. S.
+            Smith, <pubtitle>Proc. London Math. Soc.</pubtitle> i. (1865).<!-- "w" is printed without a prime here (zoom p473d), beside x', y', z'; kept as printed. --></fn>.
+        </p>
+
+        <p>
+            For brevity<!-- Original: footnote † --><fn>The idea of this abridged notation is to be traced in H. J. S. Smith's memoir. It seems,
+            however, not to have been used before Kronecker, <pubtitle>Crelle</pubtitle>, cii. (1887).</fn>, write <m>[r]</m> for <m>\vartheta_r(w) \vartheta_r(x) \vartheta_r(y) \vartheta_r(z)</m> and <m>[r]'</m> for <m>\vartheta_r(w') \vartheta_r(x') \vartheta_r(y') \vartheta_r(z')</m>.
+        </p>
+
+        <p>
+            Consider <m>[3]</m>, <m>[1]'</m>, <m>[2]'</m>, <m>[3]'</m>, <m>[4]'</m> <em>qua</em> functions of <m>z</m>. The effect of increasing <m>z</m> by <m>\pi</m> or <m>\pi\tau</m>
+            is to transform the functions in the first row of the following table into those in the second
+            or third row respectively.
+        </p>
+
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+            <row bottom="minor">
+                <cell right="minor"/>
+                <cell right="minor"><m>[3]</m></cell>
+                <cell right="minor"><m>[1]'</m></cell>
+                <cell right="minor"><m>[2]'</m></cell>
+                <cell right="minor"><m>[3]'</m></cell>
+                <cell><m>[4]'</m></cell>
+            </row>
+            <row bottom="minor">
+                <cell right="minor"><m>(\pi)</m></cell>
+                <cell right="minor"><m>[3]</m></cell>
+                <cell right="minor"><m>-[2]'</m></cell>
+                <cell right="minor"><m>-[1]'</m></cell>
+                <cell right="minor"><m>[4]'</m></cell>
+                <cell><m>[3]'</m></cell>
+            </row>
+            <row>
+                <cell right="minor"><m>(\pi\tau)</m></cell>
+                <cell right="minor"><m>N[3]</m></cell>
+                <cell right="minor"><m>-N[4]'</m></cell>
+                <cell right="minor"><m>N[3]'</m></cell>
+                <cell right="minor"><m>N[2]'</m></cell>
+                <cell><m>-N[1]'</m></cell>
+            </row>
+        </tabular>
+
+        <p>
+            For brevity, <m>N</m> has been written in place of <m>q^{-1} e^{-2iz}</m>.
+        </p>
+
+        <p>
+            Hence both <m>-[1]' + [2]' + [3]' + [4]'</m> and <m>[3]</m> have periodicity factors <m>1</m> and <m>N</m>, and so
+            their quotient is a doubly-periodic function with, at most, a single simple pole in any cell,
+            namely the zero of <m>\vartheta_3(z)</m> in that cell.
+        </p>
+
+        <p>
+            By § 20·13<!-- XREF: ch20, § 20·13 -->, this quotient is merely a constant, i.e. independent of <m>z</m>; and considerations
+            of symmetry shew that it is also independent of <m>w</m>, <m>x</m> and <m>y</m>.
+        </p>
+
+        <p>
+            We have thus obtained the result
+            <md>
+                <mrow>A[3] = -[1]' + [2]' + [3]' + [4]',</mrow>
+            </md>
+            where <m>A</m> is independent of <m>w</m>, <m>x</m>, <m>y</m>, <m>z</m>; to determine <m>A</m> put <m>w = x = y = z = 0</m>, and we get
+            <md>
+                <mrow>A\vartheta_3^4 = \vartheta_2^4 + \vartheta_3^4 + \vartheta_4^4;</mrow>
+            </md>
+            and so, by § <xref ref="ch21-section-squares" text="custom">21·2</xref> <xref ref="ch21-corollary-squares" text="custom">corollary</xref>, we see that <m>A = 2</m>.
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow xml:id="ch21-eq-jacobi-i">2[3] = -[1]' + [2]' + [3]' + [4]'. \tag{i}</mrow>
+            </md>
+        </p>
+
+        <p>
+            This is one of Jacobi's formulae; to obtain another, increase <m>w</m>, <m>x</m>, <m>y</m>, <m>z</m> (and therefore
+            also <m>w'</m>, <m>x'</m>, <m>y'</m>, <m>z'</m>) by <m>\frac{1}{2}\pi</m>; and we get
+            <md>
+                <mrow xml:id="ch21-eq-jacobi-ii">2[4] = [1]' - [2]' + [3]' + [4]'. \tag{ii}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Increasing all the variables in <xref ref="ch21-eq-jacobi-i" text="custom">(i)</xref> and <xref ref="ch21-eq-jacobi-ii" text="custom">(ii)</xref> by <m>\frac{1}{2}\pi\tau</m>, we obtain the further results
+            <md>
+                <mrow xml:id="ch21-eq-jacobi-iii">2[2] = [1]' + [2]' + [3]' - [4]', \tag{iii}</mrow>
+                <mrow xml:id="ch21-eq-jacobi-iv">2[1] = [1]' + [2]' - [3]' + [4]'. \tag{iv}</mrow>
+            </md>
+        </p>
+
+        <p>
+            [Note. There are 256 expressions of the form <m>\vartheta_p(w) \vartheta_q(x) \vartheta_r(y) \vartheta_s(z)</m> which can be
+            obtained from <m>\vartheta_3(w) \vartheta_3(x) \vartheta_3(y) \vartheta_3(z)</m> by increasing <m>w</m>, <m>x</m>, <m>y</m>, <m>z</m> by suitable half-periods, but
+            only those in which the suffixes <m>p</m>, <m>q</m>, <m>r</m>, <m>s</m> are either equal in pairs or all different give rise
+            to formulae not containing quarter-periods on the right-hand side.]
+        </p>
+
+        <!-- Original: Example 1 (of § 21·22) -->
+        <example xml:id="ch21-example-jacobi-fundamental-1">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\amp [1] + [2] = [1]' + [2]', \quad [2] + [3] = [2]' + [3]', \quad [1] + [4] = [1]' + [4]', \quad [3] + [4] = [3]' + [4]',</mrow>
+                    <mrow>\amp \qquad [1] + [3] = [2]' + [4]', \quad [2] + [4] = [1]' + [3]'.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- page 462 (PDF 474) -->
+        <!-- Original: Example 2 (of § 21·22) -->
+        <example xml:id="ch21-example-jacobi-fundamental-2">
+            <p>
+                By writing <m>w + \frac{1}{2}\pi</m>, <m>x + \frac{1}{2}\pi</m> for <m>w</m>, <m>x</m> (and consequently <m>y' + \frac{1}{2}\pi</m>, <m>z' + \frac{1}{2}\pi</m>
+                for <m>y'</m>, <m>z'</m>), shew that
+                <md>
+                    <mrow>[3344] + [2211] = [4433]' + [1122]',</mrow>
+                </md>
+                where <m>[3344]</m> means <m>\vartheta_3(w) \vartheta_3(x) \vartheta_4(y) \vartheta_4(z)</m>, etc.
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 21·22) -->
+        <example xml:id="ch21-example-jacobi-fundamental-3">
+            <p>
+                Shew that
+                <md>
+                    <mrow>2[1234] = [3412]' + [2143]' - [1234]' + [4321]'.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 21·22) -->
+        <example xml:id="ch21-example-jacobi-fundamental-4">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\vartheta_1^4(z) + \vartheta_3^4(z) = \vartheta_2^4(z) + \vartheta_4^4(z).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 21·3 -->
+    <section xml:id="ch21-section-products">
+        <title>Jacobi's expressions for the Theta-functions as infinite products</title>
+
+        <p>
+            <!-- The footnote mark * is printed on the heading. -->
+            We shall now establish<!-- Original: footnote * --><fn>Cf. <pubtitle>Fundamenta Nova</pubtitle>, p. 145.</fn> the result
+            <md>
+                <mrow>\vartheta_4(z) = G \prod_{n=1}^{\infty} (1 - 2q^{2n-1} \cos 2z + q^{4n-2}),</mrow>
+            </md>
+            (where <m>G</m> is independent of <m>z</m>), and three similar formulae.
+        </p>
+
+        <p>
+            Let
+            <md>
+                <mrow>f(z) = \prod_{n=1}^{\infty} (1 - q^{2n-1} e^{2iz}) \prod_{n=1}^{\infty} (1 - q^{2n-1} e^{-2iz});</mrow>
+            </md>
+            each of the two products converges absolutely and uniformly in any bounded
+            domain of values of <m>z</m>, by § 3·341<!-- XREF: ch3, § 3·341 -->, on account of the absolute convergence of
+            <m>\sum_{n=1}^{\infty} q^{2n-1}</m>; hence <m>f(z)</m> is analytic throughout the finite part of the <m>z</m>-plane,
+            and so it is an integral function.
+        </p>
+
+        <p>
+            The zeros of <m>f(z)</m> are simple zeros at the points where
+            <md>
+                <mrow>e^{2iz} = e^{(2n+1)\pi i\tau}, \qquad (n = \ldots, -2, -1, 0, 1, 2, \ldots)</mrow>
+            </md>
+            i.e. where <m>2iz = (2n + 1)\pi i\tau + 2m\pi i</m>; so that <m>f(z)</m> and <m>\vartheta_4(z)</m> have the same
+            zeros; consequently the quotient <m>\vartheta_4(z)/f(z)</m> has neither zeros nor poles in
+            the finite part of the plane.
+        </p>
+
+        <p>
+            Now, obviously <m>f(z + \pi) = f(z)</m>;
+            and
+            <md>
+                <mrow>f(z + \pi\tau) \amp = \prod_{n=1}^{\infty} (1 - q^{2n+1} e^{2iz}) \prod_{n=1}^{\infty} (1 - q^{2n-3} e^{-2iz})</mrow>
+                <mrow>\amp = f(z) (1 - q^{-1} e^{-2iz})/(1 - qe^{2iz})</mrow>
+                <mrow>\amp = -q^{-1} e^{-2iz} f(z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>That is to say</em> <m>f(z)</m> <em>and</em> <m>\vartheta_4(z)</m> <em>have the same periodicity factors</em> (§ <xref ref="ch21-section-four-types" text="custom">21·11</xref>
+            example <xref ref="ch21-example-four-types-3" text="custom">3</xref>). Therefore <m>\vartheta_4(z)/f(z)</m> is a doubly-periodic function with no
+            zeros or poles, and so (§ 20·12<!-- XREF: ch20, § 20·12 -->) it is a constant <m>G</m>, say; consequently
+            <md>
+                <mrow>\vartheta_4(z) = G \prod_{n=1}^{\infty} (1 - 2q^{2n-1} \cos 2z + q^{4n-2}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            [It will appear in § <xref ref="ch21-section-constant-g" text="custom">21·42</xref> that <m>G = \prod_{n=1}^{\infty} (1 - q^{2n})</m>.]
+        </p>
+
+        <p>
+            Write <m>z + \frac{1}{2}\pi</m> for <m>z</m> in this result, and we get
+            <md>
+                <mrow>\vartheta_3(z) = G \prod_{n=1}^{\infty} (1 + 2q^{2n-1} \cos 2z + q^{4n-2}).</mrow>
+            </md>
+        </p>
+
+        <!-- page 463 (PDF 475) -->
+        <p>
+            Also
+            <md>
+                <mrow>\vartheta_1(z) \amp = -iq^{\frac{1}{4}} e^{iz} \vartheta_4\left(z + \frac{1}{2}\pi\tau\right)</mrow>
+                <mrow>\amp = -iq^{\frac{1}{4}} e^{iz} G \prod_{n=1}^{\infty} (1 - q^{2n} e^{2iz}) \prod_{n=1}^{\infty} (1 - q^{2n-2} e^{-2iz})</mrow>
+                <mrow>\amp = 2Gq^{\frac{1}{4}} \sin z \prod_{n=1}^{\infty} (1 - q^{2n} e^{2iz}) \prod_{n=1}^{\infty} (1 - q^{2n} e^{-2iz}),</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\vartheta_1(z) = 2Gq^{\frac{1}{4}} \sin z \prod_{n=1}^{\infty} (1 - 2q^{2n} \cos 2z + q^{4n})</mrow>
+            </md>
+            while
+            <md>
+                <mrow>\vartheta_2(z) \amp = \vartheta_1\left(z + \frac{1}{2}\pi\right)</mrow>
+                <mrow>\amp = 2Gq^{\frac{1}{4}} \cos z \prod_{n=1}^{\infty} (1 + 2q^{2n} \cos 2z + q^{4n}).</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original (the example of § 21·3) -->
+        <!-- Original: Example (of § 21·3) -->
+        <example xml:id="ch21-example-products-1">
+            <p>
+                Shew that<!-- Original: footnote * --><fn>Jacobi describes this result (<pubtitle>Fund. Nova</pubtitle>, p. 90) as <sq>aequatio identica satis abstrusa.</sq></fn>
+                <md>
+                    <mrow>\left\{\prod_{n=1}^{\infty} (1 - q^{2n-1})\right\}^8 + 16q \left\{\prod_{n=1}^{\infty} (1 + q^{2n})\right\}^8 = \left\{\prod_{n=1}^{\infty} (1 + q^{2n-1})\right\}^8.</mrow>
+                </md>
+                (Jacobi.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 21·4 -->
+    <section xml:id="ch21-section-differential-equation">
+        <title>The differential equation satisfied by the Theta-functions</title>
+
+        <p>
+            We may regard <m>\vartheta_3(z \mid \tau)</m> as a function of two independent variables <m>z</m>
+            and <m>\tau</m>; and it is permissible to differentiate the series for <m>\vartheta_3(z \mid \tau)</m> any
+            number of times with regard to <m>z</m> or <m>\tau</m>, on account of the uniformity of
+            convergence of the resulting series (§ 4·7<!-- XREF: ch4, § 4·7 --> corollary); in particular
+            <md>
+                <mrow>\frac{\partial^2 \vartheta_3(z \mid \tau)}{\partial z^2} \amp = -4 \sum_{n=-\infty}^{\infty} n^2 \exp(n^2 \pi i\tau + 2niz)</mrow>
+                <mrow>\amp = -\frac{4}{\pi i} \frac{\partial \vartheta_3(z \mid \tau)}{\partial \tau}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>Consequently, the function</em> <m>\vartheta_3(z \mid \tau)</m> <em>satisfies the partial differential equation</em>
+            <md>
+                <mrow>\frac{1}{4} \pi i \frac{\partial^2 y}{\partial z^2} + \frac{\partial y}{\partial \tau} = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The reader will readily prove that the other three Theta-functions also
+            satisfy this equation.
+        </p>
+    </section>
+
+    <!-- Original: § 21·41 -->
+    <section xml:id="ch21-section-zero-argument">
+        <title>A relation between Theta-functions of zero argument</title>
+
+        <p>
+            The remarkable result that
+            <md>
+                <mrow>\vartheta_1'(0) = \vartheta_2(0) \vartheta_3(0) \vartheta_4(0)</mrow>
+            </md>
+            will now be established<!-- Original: footnote † --><fn>Several proofs of this important proposition have been given, but none are simple.
+            Jacobi's original proof (<pubtitle>Ges. Werke</pubtitle>, i. pp. 515<ndash/>517), though somewhat more difficult than the
+            proof given here, is well worth study.</fn>. It is first necessary to obtain some formulae for
+            differential coefficients of all the Theta-functions.
+        </p>
+
+        <!-- page 464 (PDF 476) -->
+        <p>
+            Since the resulting series converge uniformly, except near the zeros of
+            the respective Theta-functions, we may differentiate the formulae for the
+            logarithms of Theta-functions, obtainable from § <xref ref="ch21-section-products" text="custom">21·3</xref>, as many times as we
+            please.
+        </p>
+
+        <p>
+            Denoting differentiations with regard to <m>z</m> by primes, we thus get
+            <md>
+                <mrow>\vartheta_3'(z) \amp = \vartheta_3(z) \left[\sum_{n=1}^{\infty} \frac{2iq^{2n-1} e^{2iz}}{1 + q^{2n-1} e^{2iz}} - \sum_{n=1}^{\infty} \frac{2iq^{2n-1} e^{-2iz}}{1 + q^{2n-1} e^{-2iz}}\right],</mrow>
+                <mrow>\vartheta_3''(z) \amp = \vartheta_3'(z) \left[\sum_{n=1}^{\infty} \frac{2iq^{2n-1} e^{2iz}}{1 + q^{2n-1} e^{2iz}} - \sum_{n=1}^{\infty} \frac{2iq^{2n-1} e^{-2iz}}{1 + q^{2n-1} e^{-2iz}}\right]</mrow>
+                <mrow>\amp \qquad + \vartheta_3(z) \left[\sum_{n=1}^{\infty} \frac{(2i)^2 q^{2n-1} e^{2iz}}{(1 + q^{2n-1} e^{2iz})^2} + \sum_{n=1}^{\infty} \frac{(2i)^2 q^{2n-1} e^{-2iz}}{(1 + q^{2n-1} e^{-2iz})^2}\right].</mrow>
+            </md>
+        </p>
+
+        <p>
+            Making <m>z \to 0</m>, we get
+            <md>
+                <mrow>\vartheta_3'(0) = 0, \quad \vartheta_3''(0) = -8\vartheta_3(0) \sum_{n=1}^{\infty} \frac{q^{2n-1}}{(1 + q^{2n-1})^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In like manner,
+            <md>
+                <mrow>\vartheta_4'(0) = 0, \amp \quad \vartheta_4''(0) = 8\vartheta_4(0) \sum_{n=1}^{\infty} \frac{q^{2n-1}}{(1 - q^{2n-1})^2},</mrow>
+                <mrow>\vartheta_2'(0) = 0, \amp \quad \vartheta_2''(0) = \vartheta_2(0) \left[-1 - 8 \sum_{n=1}^{\infty} \frac{q^{2n}}{(1 + q^{2n})^2}\right];</mrow>
+            </md>
+            and, if we write <m>\vartheta_1(z) = \sin z \,.\, \phi(z)</m>, we get
+            <md>
+                <mrow>\phi'(0) = 0, \quad \phi''(0) = 8\phi(0) \sum_{n=1}^{\infty} \frac{q^{2n}}{(1 - q^{2n})^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If, however, we differentiate the equation <m>\vartheta_1(z) = \sin z \,.\, \phi(z)</m> three times,
+            we get
+            <md>
+                <mrow>\vartheta_1'(0) = \phi(0), \quad \vartheta_1'''(0) = 3\phi''(0) - \phi(0).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>\frac{\vartheta_1'''(0)}{\vartheta_1'(0)} = 24 \sum_{n=1}^{\infty} \frac{q^{2n}}{(1 - q^{2n})^2} - 1;</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\amp 1 + \frac{\vartheta_2''(0)}{\vartheta_2(0)} + \frac{\vartheta_3''(0)}{\vartheta_3(0)} + \frac{\vartheta_4''(0)}{\vartheta_4(0)}</mrow>
+                <mrow>\amp \qquad = 8 \left[-\sum_{n=1}^{\infty} \frac{q^{2n}}{(1 + q^{2n})^2} - \sum_{n=1}^{\infty} \frac{q^{2n-1}}{(1 + q^{2n-1})^2} + \sum_{n=1}^{\infty} \frac{q^{2n-1}}{(1 - q^{2n-1})^2}\right]</mrow>
+                <mrow>\amp \qquad = 8 \left[-\sum_{n=1}^{\infty} \frac{q^n}{(1 + q^n)^2} + \sum_{n=1}^{\infty} \frac{q^n}{(1 - q^n)^2} - \sum_{n=1}^{\infty} \frac{q^{2n}}{(1 - q^{2n})^2}\right],</mrow>
+            </md>
+            on combining the first two series and writing the third as the difference of
+            two series. If we add corresponding terms of the first two series in the last
+            line, we get at once
+            <!-- The lower limit of the sum reads "n - 1" on the page (zoom p476f): the lower bar of the = is broken; read as n = 1, as in every other sum. -->
+            <md>
+                <mrow>1 + \frac{\vartheta_2''(0)}{\vartheta_2(0)} + \frac{\vartheta_3''(0)}{\vartheta_3(0)} + \frac{\vartheta_4''(0)}{\vartheta_4(0)} = 24 \sum_{n=1}^{\infty} \frac{q^{2n}}{(1 - q^{2n})^2} = 1 + \frac{\vartheta_1'''(0)}{\vartheta_1'(0)}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 465 (PDF 477) -->
+        <p>
+            Utilising the differential equations of § <xref ref="ch21-section-differential-equation" text="custom">21·4</xref>, this may be written
+            <md>
+                <mrow>\amp \frac{1}{\vartheta_1'(0 \mid \tau)} \frac{d\vartheta_1'(0 \mid \tau)}{d\tau}</mrow>
+                <mrow>\amp \qquad = \frac{1}{\vartheta_2(0 \mid \tau)} \frac{d\vartheta_2(0 \mid \tau)}{d\tau} + \frac{1}{\vartheta_3(0 \mid \tau)} \frac{d\vartheta_3(0 \mid \tau)}{d\tau} + \frac{1}{\vartheta_4(0 \mid \tau)} \frac{d\vartheta_4(0 \mid \tau)}{d\tau}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Integrating with regard to <m>\tau</m>, we get
+            <md>
+                <mrow>\vartheta_1'(0, q) = C\vartheta_2(0, q) \vartheta_3(0, q) \vartheta_4(0, q),</mrow>
+            </md>
+            where <m>C</m> is a constant (independent of <m>q</m>). To determine <m>C</m>, make <m>q \to 0</m>; since
+            <md>
+                <mrow>\lim_{q \to 0} q^{-\frac{1}{4}} \vartheta_1' = 2, \quad \lim_{q \to 0} q^{-\frac{1}{4}} \vartheta_2 = 2, \quad \lim_{q \to 0} \vartheta_3 = 1, \quad \lim_{q \to 0} \vartheta_4 = 1,</mrow>
+            </md>
+            we see that <m>C = 1</m>; and so
+            <md>
+                <mrow>\vartheta_1' = \vartheta_2 \vartheta_3 \vartheta_4,</mrow>
+            </md>
+            which is the result stated.
+        </p>
+    </section>
+
+    <!-- Original: § 21·42 -->
+    <section xml:id="ch21-section-constant-g">
+        <title>The value of the constant <m>G</m></title>
+
+        <p>
+            From the result just obtained, we can at once deduce the value of the
+            constant <m>G</m> which was introduced in § <xref ref="ch21-section-products" text="custom">21·3</xref>.
+        </p>
+
+        <p>
+            For, by the formulae of that section,
+            <md>
+                <mrow>\vartheta_1' = \phi(0) = 2q^{\frac{1}{4}} G \prod_{n=1}^{\infty} (1 - q^{2n})^2, \quad \vartheta_2 = 2q^{\frac{1}{4}} G \prod_{n=1}^{\infty} (1 + q^{2n})^2,</mrow>
+                <mrow>\vartheta_3 = G \prod_{n=1}^{\infty} (1 + q^{2n-1})^2, \quad \vartheta_4 = G \prod_{n=1}^{\infty} (1 - q^{2n-1})^2,</mrow>
+            </md>
+            and so, by § <xref ref="ch21-section-zero-argument" text="custom">21·41</xref>, we have
+            <md>
+                <mrow>\prod_{n=1}^{\infty} (1 - q^{2n})^2 = G^2 \prod_{n=1}^{\infty} (1 + q^{2n})^2 \prod_{n=1}^{\infty} (1 + q^{2n-1})^2 \prod_{n=1}^{\infty} (1 - q^{2n-1})^2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now all the products converge absolutely, since <m>|q| \lt 1</m>, and so the
+            following rearrangements are permissible:
+            <md>
+                <mrow>\amp \left\{\prod_{n=1}^{\infty} (1 - q^{2n-1}) \prod_{n=1}^{\infty} (1 - q^{2n})\right\} \,.\, \left\{\prod_{n=1}^{\infty} (1 + q^{2n-1}) \prod_{n=1}^{\infty} (1 + q^{2n})\right\}</mrow>
+                <mrow>\amp \qquad = \prod_{n=1}^{\infty} (1 - q^n) \prod_{n=1}^{\infty} (1 + q^n)</mrow>
+                <mrow>\amp \qquad = \prod_{n=1}^{\infty} (1 - q^{2n}),</mrow>
+            </md>
+            the first step following from the consideration that all positive integers are
+            comprised under the forms <m>2n - 1</m> and <m>2n</m>.
+        </p>
+
+        <p>
+            Hence the equation determining <m>G</m> is
+            <md>
+                <mrow>\prod_{n=1}^{\infty} (1 - q^{2n})^2 = G^2,</mrow>
+            </md>
+            and so <m>G = \pm \prod_{n=1}^{\infty} (1 - q^{2n})</m>.
+        </p>
+
+        <!-- page 466 (PDF 478) -->
+        <p>
+            To determine the ambiguity in sign, we observe that <m>G</m> is an analytic
+            function of <m>q</m> (and consequently one-valued) throughout the domain <m>|q| \lt 1</m>;
+            and from the product for <m>\vartheta_3(z)</m>, we see that <m>G \to 1</m> as <m>q \to 0</m>. Hence the
+            plus sign must always be taken; and so we have established the result
+            <md>
+                <mrow>G = \prod_{n=1}^{\infty} (1 - q^{2n}).</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original (the examples of § 21·42) -->
+        <!-- Original: Example 1 (of § 21·42) -->
+        <example xml:id="ch21-example-constant-g-1">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\vartheta_1' = 2q^{\frac{1}{4}} G^3.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 21·42) -->
+        <example xml:id="ch21-example-constant-g-2">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\vartheta_4 = \prod_{n=1}^{\infty} \{(1 - q^{2n-1}) (1 - q^n)\}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 21·42) -->
+        <example xml:id="ch21-example-constant-g-3">
+            <p>
+                Shew that
+                <md>
+                    <mrow>1 + 2 \sum_{n=1}^{\infty} q^{n^2} = \prod_{n=1}^{\infty} \{(1 - q^{2n}) (1 + q^{2n-1})^2\}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 21·43 (the whole section is in small type) -->
+    <section xml:id="ch21-section-sigma">
+        <title>Connexion of the Sigma-function with the Theta-functions</title>
+
+        <p>
+            It has been seen (§ 20·421<!-- XREF: ch20, § 20·421 --> example 3<!-- XREF: ch20, § 20·421, Example 3 -->) that the function <m>\sigma(z \mid \omega_1, \omega_2)</m>, formed with
+            the periods <m>2\omega_1</m>, <m>2\omega_2</m>, is expressible in the form
+            <md>
+                <mrow>\sigma(z) = \frac{2\omega_1}{\pi} \exp\left(\frac{\eta_1 z^2}{2\omega_1}\right) \sin\left(\frac{\pi z}{2\omega_1}\right) \prod_{n=1}^{\infty} \left\{\left(1 - 2q^{2n} \cos \frac{\pi z}{\omega_1} + q^{4n}\right) (1 - q^{2n})^{-2}\right\},</mrow>
+            </md>
+            where <m>q = \exp(\pi i\omega_2/\omega_1)</m>.
+        </p>
+
+        <p>
+            If we compare this result with the product of § <xref ref="ch21-section-differential-equation" text="custom">21·4</xref><!-- As printed: "§ 21·4"; the product for \vartheta_1 is in § 21·3. --> for <m>\vartheta_1(z \mid \tau)</m>, we see at once that
+            <md>
+                <mrow>\sigma(z) = \frac{2\omega_1}{\pi} \exp\left(\frac{\eta_1 z^2}{2\omega_1}\right) \,.\, \frac{1}{2} q^{-\frac{1}{4}} \prod_{n=1}^{\infty} (1 - q^{2n})^{-3} \vartheta_1\left(\frac{\pi z}{2\omega_1} \middle| \frac{\omega_2}{\omega_1}\right).</mrow>
+            </md>
+        </p>
+
+        <p>
+            To express <m>\eta_1</m> in terms of Theta-functions, take logarithms and differentiate twice,
+            so that
+            <md>
+                <mrow>-\wp(z) = \frac{\eta_1}{\omega_1} - \left(\frac{\pi}{2\omega_1}\right)^2 \operatorname{cosec}^2\left(\frac{\pi z}{2\omega_1}\right) + \left(\frac{\pi}{2\omega_1}\right)^2 \left[\frac{\phi''(\nu)}{\phi(\nu)} - \left\{\frac{\phi'(\nu)}{\phi(\nu)}\right\}^2\right],</mrow>
+            </md>
+            where <m>\nu = \frac{1}{2}\pi z/\omega_1</m> and the function <m>\phi</m> is that defined in § <xref ref="ch21-section-zero-argument" text="custom">21·41</xref>.
+        </p>
+
+        <p>
+            Expanding in ascending powers of <m>z</m> and equating the terms independent of <m>z</m> in this
+            result, we get
+            <!-- The fraction bars of 1/3 and of \phi''(0)/\phi(0), and the lower bar of the =, are faint or not printed (zoom p478f); read as fractions and =. -->
+            <md>
+                <mrow>0 = \frac{\eta_1}{\omega_1} - \frac{1}{3} \left(\frac{\pi}{2\omega_1}\right)^2 + \left(\frac{\pi}{2\omega_1}\right)^2 \frac{\phi''(0)}{\phi(0)},</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\eta_1 = -\frac{\pi^2}{12\omega_1} \frac{\vartheta_1'''}{\vartheta_1'}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Consequently <m>\sigma(z \mid \omega_1, \omega_2)</m> can be expressed in terms of Theta-functions by the
+            formula
+            <!-- The bar in \sigma(z | \omega_1, \omega_2) and in \vartheta_1(\nu | \omega_2/\omega_1), and the stroke in \nu = \frac{1}{2}\pi z/\omega_1, print faintly (zoom p478d). -->
+            <md>
+                <mrow>\sigma(z \mid \omega_1, \omega_2) = \frac{2\omega_1}{\pi\vartheta_1'} \exp\left(-\frac{\nu^2 \vartheta_1'''}{6\vartheta_1'}\right) \vartheta_1\left(\nu \middle| \frac{\omega_2}{\omega_1}\right),</mrow>
+            </md>
+            where <m>\nu = \frac{1}{2}\pi z/\omega_1</m>.
+        </p>
+
+        <!-- Original: Example (of § 21·43) -->
+        <example xml:id="ch21-example-sigma-1">
+            <p>
+                Prove that
+                <md>
+                    <mrow>\eta_2 = -\left(\frac{\pi^2 \omega_2 \vartheta_1'''}{12\omega_1^2 \vartheta_1'} + \frac{\pi i}{2\omega_1}\right).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 21·5 -->
+    <section xml:id="ch21-section-elliptic-functions">
+        <title>The expression of elliptic functions by means of Theta-functions</title>
+
+        <p>
+            It has just been seen that Theta-functions are substantially equivalent
+            to Sigma-functions, and so, corresponding to the formulae of §§ 20·5<!-- XREF: ch20, § 20·5 --><ndash/>20·53<!-- XREF: ch20, § 20·53 -->,
+            there will exist expressions for elliptic functions in terms of Theta-functions.
+            <!-- page 467 (PDF 479) -->
+            From the theoretical point of view, the formulae of §§ 20·5<!-- XREF: ch20, § 20·5 --><ndash/>20·53<!-- XREF: ch20, § 20·53 --> are the
+            more important on account of their symmetry in the periods, but in practice
+            the Theta-function formulae have two advantages, (i) that Theta-functions
+            are more readily computed than Sigma-functions, (ii) that the Theta-functions
+            have a specially simple behaviour with respect to the real period,
+            which is generally the significant period in applications of elliptic functions
+            in Applied Mathematics.
+        </p>
+
+        <p>
+            Let <m>f(z)</m> be an elliptic function with periods <m>2\omega_1</m>, <m>2\omega_2</m>; let a fundamental
+            set of zeros <m>(\alpha_1, \alpha_2, \ldots \alpha_n)</m> and poles <m>(\beta_1, \beta_2, \ldots \beta_n)</m> be chosen, so that
+            <md>
+                <mrow>\sum_{r=1}^{n} (\alpha_r - \beta_r) = 0,</mrow>
+            </md>
+            as in § 20·53<!-- XREF: ch20, § 20·53 -->.
+        </p>
+
+        <p>
+            Then, by the methods of § 20·53<!-- XREF: ch20, § 20·53 -->, the reader will at once verify that
+            <md>
+                <mrow>f(z) = A_3 \prod_{r=1}^{n} \left\{\vartheta_1\left(\frac{\pi z - \pi\alpha_r}{2\omega_1} \middle| \frac{\omega_2}{\omega_1}\right) \div \vartheta_1\left(\frac{\pi z - \pi\beta_r}{2\omega_1} \middle| \frac{\omega_2}{\omega_1}\right)\right\},</mrow>
+            </md>
+            where <m>A_3</m> is a constant; and if
+            <md>
+                <mrow>\sum_{m=1}^{m_r} A_{r,m} (z - \beta_r)^{-m}</mrow>
+            </md>
+            be the principal part of <m>f(z)</m> at its pole <m>\beta_r</m>, then, by the methods of § 20·52<!-- XREF: ch20, § 20·52 -->,
+            <md>
+                <mrow>f(z) = A_2 + \sum_{r=1}^{n} \left\{\sum_{m=1}^{m_r} \frac{(-)^{m-1} A_{r,m}}{(m - 1)!} \frac{d^m}{dz^m} \log \vartheta_1\left(\frac{\pi z - \pi\beta_r}{2\omega_1} \middle| \frac{\omega_2}{\omega_1}\right)\right\},</mrow>
+            </md>
+            where <m>A_2</m> is a constant.
+        </p>
+
+        <p>
+            This formula is important in connexion with the integration of elliptic
+            functions. An example of an application of the formula to a dynamical
+            problem will be found in § 22·741<!-- XREF: ch22, § 22·741 -->.
+        </p>
+
+        <!-- Small type in the original (the example of § 21·5) -->
+        <!-- In both displays the exponent of \vartheta_1' in the last denominator is a printed digit struck through in pencil, with a reader's "2" written after it (zooms p479d, p479e). The printed digit has the shape of a 3, and is kept; the other terms make the expression homogeneous only with 2. -->
+        <!-- Original: Example (of § 21·5) -->
+        <example xml:id="ch21-example-elliptic-functions-1">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\frac{\vartheta_3^2(z)}{\vartheta_1^2(z)} = -\frac{\vartheta_3^2}{\vartheta_1'^2} \frac{d}{dz} \frac{\vartheta_1'(z)}{\vartheta_1(z)} + \frac{\vartheta_3 \vartheta_3''}{\vartheta_1'^3},</mrow>
+                </md>
+                and deduce that
+                <md>
+                    <mrow>\int_z^{\frac{1}{2}\pi} \frac{\vartheta_3^2(z)}{\vartheta_1^2(z)} \, dz = \frac{\vartheta_3^2}{\vartheta_1'^2} \frac{\vartheta_1'(z)}{\vartheta_1(z)} + \left(\frac{1}{2}\pi - z\right) \frac{\vartheta_3 \vartheta_3''}{\vartheta_1'^3}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 21·51 -->
+    <section xml:id="ch21-section-imaginary-transformation">
+        <title>Jacobi's imaginary transformation</title>
+
+        <p>
+            If an elliptic function be constructed with periods <m>2\omega_1</m>, <m>2\omega_2</m>, such that
+            <md>
+                <mrow>I(\omega_2/\omega_1) \gt 0,</mrow>
+            </md>
+            it might be convenient to regard the periods as being <m>2\omega_2</m>, <m>-2\omega_1</m>; for these
+            numbers are periods and, if <m>I(\omega_2/\omega_1) \gt 0</m>, then also <m>I(-\omega_1/\omega_2) \gt 0</m>. In the
+            case of the elliptic functions which have been considered up to this point,
+            the periods have appeared in a symmetrical manner and nothing is gained
+            by this point of view. But in the case of the Theta-functions, which are
+            only quasi-periodic, the behaviour of the function with respect to the real
+            <!-- page 468 (PDF 480) -->
+            period <m>\pi</m> is quite different from its behaviour with respect to the complex
+            period <m>\pi\tau</m>. Consequently, in view of the result of § <xref ref="ch21-section-sigma" text="custom">21·43</xref>, we may expect to
+            obtain transformations of Theta-functions in which the period-ratios of the
+            two Theta-functions involved are respectively <m>\tau</m> and <m>-1/\tau</m>.
+        </p>
+
+        <p>
+            These transformations were first obtained by Jacobi<!-- Original: footnote * --><fn><pubtitle>Ges. Werke</pubtitle>, i. p. 264. A particular case of Jacobi's results had been previously given by
+            Poisson, <pubtitle>Journal de l'École polytechnique</pubtitle>, cahier xix.</fn>, who obtained them
+            from the theory of elliptic functions. A direct proof of the transformations
+            is due to Landsberg, who used the methods of contour integration<!-- Original: footnote † --><fn>This method is indicated in example 17<!-- XREF: ch6, Example 17 (Miscellaneous Examples) --> of Chapter <xref ref="ch6" text="custom">vi</xref>, p. 124<!-- XREF: ch6, Miscellaneous Example 17, page 124 (PDF 136) -->. See Landsberg, <pubtitle>Crelle</pubtitle>, cxi.</fn>. The
+            investigation of Jacobi's formulae, which we shall now give, is based on
+            Liouville's theorem; the precise formula which we shall establish is
+            <md>
+                <mrow>\vartheta_3(z \mid \tau) = (-i\tau)^{-\frac{1}{2}} \exp\left(\frac{z^2}{\pi i\tau}\right) \,.\, \vartheta_3\left(\frac{z}{\tau} \middle| -\frac{1}{\tau}\right),</mrow>
+            </md>
+            where <m>(-i\tau)^{-\frac{1}{2}}</m> is to be interpreted by the convention <m>|\arg(-i\tau)| \lt \frac{1}{2}\pi</m>.
+        </p>
+
+        <p>
+            For brevity, we shall write <m>-1/\tau \equiv \tau'</m>, <m>q' = \exp(\pi i\tau')</m>.
+        </p>
+
+        <p>
+            The only zeros of <m>\vartheta_3(z \mid \tau)</m> and <m>\vartheta_3(\tau' z \mid \tau')</m> are simple zeros at the points
+            at which
+            <md>
+                <mrow>z = m\pi + n\pi\tau + \frac{1}{2}\pi + \frac{1}{2}\pi\tau, \quad \tau' z = m'\pi + n'\pi\tau' + \frac{1}{2}\pi + \frac{1}{2}\pi\tau'</mrow>
+            </md>
+            respectively, where <m>m</m>, <m>n</m>, <m>m'</m>, <m>n'</m> take all integer values; taking <m>m' = -n - 1</m>,
+            <m>n' = m</m>, we see that the quotient
+            <md>
+                <mrow>\psi(z) \equiv \exp\left(\frac{z^2}{\pi i\tau}\right) \vartheta_3\left(\frac{z}{\tau} \middle| -\frac{1}{\tau}\right) \div \vartheta_3(z \mid \tau)</mrow>
+            </md>
+            is an integral function with no zeros.
+        </p>
+
+        <p>
+            Also
+            <md>
+                <mrow>\psi(z + \pi\tau) \div \psi(z) = \exp\left(\frac{2z\pi\tau + \pi^2\tau^2}{\pi i\tau}\right) \div q^{-1} e^{-2iz} = 1,</mrow>
+            </md>
+            while
+            <md>
+                <mrow>\psi(z - \pi) \div \psi(z) = \exp\left(\frac{-2z\pi + \pi^2}{\pi i\tau}\right) \times q'^{-1} e^{-2iz/\tau} = 1.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Consequently <m>\psi(z)</m> is a doubly-periodic function with no zeros or poles;
+            and so (§ 20·12<!-- XREF: ch20, § 20·12 -->) <m>\psi(z)</m> must be a constant, <m>A</m> (independent of <m>z</m>).
+        </p>
+
+        <p>
+            Thus
+            <md>
+                <mrow>A\vartheta_3(z \mid \tau) = \exp(i\tau' z^2/\pi) \vartheta_3(z\tau' \mid \tau');</mrow>
+            </md>
+            and writing <m>z + \frac{1}{2}\pi</m>, <m>z + \frac{1}{2}\pi\tau</m>, <m>z + \frac{1}{2}\pi + \frac{1}{2}\pi\tau</m> in turn for <m>z</m>, we easily get
+            <!-- The bars in A\vartheta_r(z | \tau) on the left print faintly or not at all (zoom p480c); supplied, as in the line above. -->
+            <md>
+                <mrow>A\vartheta_4(z \mid \tau) \amp = \exp(i\tau' z^2/\pi) \vartheta_2(z\tau' \mid \tau'),</mrow>
+                <mrow>A\vartheta_2(z \mid \tau) \amp = \exp(i\tau' z^2/\pi) \vartheta_4(z\tau' \mid \tau'),</mrow>
+                <mrow>A\vartheta_1(z \mid \tau) \amp = -i \exp(i\tau' z^2/\pi) \vartheta_1(z\tau' \mid \tau').</mrow>
+            </md>
+        </p>
+
+        <p>
+            We still have to prove that <m>A = (-i\tau)^{\frac{1}{2}}</m>; to do so, differentiate the last
+            equation and then put <m>z = 0</m>; we get
+            <md>
+                <mrow>A\vartheta_1'(0 \mid \tau) = -i\tau' \vartheta_1'(0 \mid \tau').</mrow>
+            </md>
+        </p>
+
+        <!-- page 469 (PDF 481) -->
+        <p>
+            But
+            <md>
+                <mrow>\vartheta_1'(0 \mid \tau) = \vartheta_2(0 \mid \tau) \vartheta_3(0 \mid \tau) \vartheta_4(0 \mid \tau)</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\vartheta_1'(0 \mid \tau') = \vartheta_2(0 \mid \tau') \vartheta_3(0 \mid \tau') \vartheta_4(0 \mid \tau');</mrow>
+            </md>
+            on dividing these results and substituting, we at once get <m>A^{-2} = -i\tau'</m>, and so
+            <md>
+                <mrow>A = \pm (-i\tau)^{\frac{1}{2}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            To determine the ambiguity in sign, we observe that
+            <md>
+                <mrow>A\vartheta_3(0 \mid \tau) = \vartheta_3(0 \mid \tau'),</mrow>
+            </md>
+            both the Theta-functions being analytic functions of <m>\tau</m> when <m>I(\tau) \gt 0</m>;
+            thus <m>A</m> is analytic and one-valued in the upper half <m>\tau</m>-plane. Since the
+            Theta-functions are both positive when <m>\tau</m> is a pure imaginary, the <em>plus</em> sign
+            must then be taken. Hence, by the theory of analytic continuation, we
+            <em>always</em> have
+            <md>
+                <mrow>A = +(-i\tau)^{\frac{1}{2}};</mrow>
+            </md>
+            this gives the transformation stated.
+        </p>
+
+        <!-- Small type in the original (the examples of § 21·51) -->
+        <!-- Original: Example 1 (of § 21·51) -->
+        <example xml:id="ch21-example-imaginary-transformation-1">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\frac{\vartheta_4(0 \mid \tau)}{\vartheta_3(0 \mid \tau)} = \frac{\vartheta_2(0 \mid \tau')}{\vartheta_3(0 \mid \tau')}</mrow>
+                </md>
+                when <m>\tau\tau' = -1</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 21·51) -->
+        <example xml:id="ch21-example-imaginary-transformation-2">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\frac{\vartheta_2(0 \mid \tau + 1)}{\vartheta_3(0 \mid \tau + 1)} = e^{\frac{1}{4}\pi i} \frac{\vartheta_2(0 \mid \tau)}{\vartheta_4(0 \mid \tau)}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 21·51) -->
+        <example xml:id="ch21-example-imaginary-transformation-3">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\prod_{n=1}^{\infty} \left(\frac{1 - q^{2n-1}}{1 + q^{2n-1}}\right) = \pm 2^{\frac{1}{2}} q'^{\frac{1}{8}} \prod_{n=1}^{\infty} \left(\frac{1 + q'^{2n}}{1 + q'^{2n-1}}\right);</mrow>
+                </md>
+                and shew that the plus sign should be taken.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 21·52 -->
+    <section xml:id="ch21-section-landen">
+        <title>Landen's type of transformation</title>
+
+        <p>
+            A transformation of elliptic integrals (§ 22·7<!-- XREF: ch22, § 22·7 -->), which is of historical
+            interest, is due to Landen (§ 22·42<!-- XREF: ch22, § 22·42 -->); this transformation follows at once
+            from a transformation connecting Theta-functions with parameters <m>\tau</m> and <m>2\tau</m>,
+            namely
+            <md>
+                <mrow>\frac{\vartheta_3(z \mid \tau) \vartheta_4(z \mid \tau)}{\vartheta_4(2z \mid 2\tau)} = \frac{\vartheta_3(0 \mid \tau) \vartheta_4(0 \mid \tau)}{\vartheta_4(0 \mid 2\tau)},</mrow>
+            </md>
+            which we shall now prove.
+        </p>
+
+        <p>
+            The zeros of <m>\vartheta_3(z \mid \tau) \vartheta_4(z \mid \tau)</m> are simple zeros at the points where
+            <m>z = \left(m + \frac{1}{2}\right)\pi + \left(n + \frac{1}{2}\right)\pi\tau</m> and where <m>z = m\pi + \left(n + \frac{1}{2}\right)\pi\tau</m>, where <m>m</m> and <m>n</m>
+            take all integral values; these are the points where <m>2z = m\pi + \left(n + \frac{1}{2}\right)\pi \,.\, 2\tau</m>,
+            which are the zeros of <m>\vartheta_4(2z \mid 2\tau)</m>. Hence the quotient
+            <md>
+                <mrow>\frac{\vartheta_3(z \mid \tau) \vartheta_4(z \mid \tau)}{\vartheta_4(2z \mid 2\tau)}</mrow>
+            </md>
+            <!-- page 470 (PDF 482) -->
+            has no zeros or poles. Moreover, associated with the periods <m>\pi</m> and <m>\pi\tau</m>, it
+            has multipliers <m>1</m> and <m>(q^{-1} e^{-2iz}) (-q^{-1} e^{-2iz}) \div (-q^{-2} e^{-4iz}) = 1</m>; it is therefore
+            a doubly-periodic function, and is consequently (§ 20·12<!-- XREF: ch20, § 20·12 -->) a constant. The
+            value of this constant may be obtained by putting <m>z = 0</m>, and we then have
+            the result stated.
+        </p>
+
+        <p>
+            If we write <m>z + \frac{1}{2}\pi\tau</m> for <m>z</m>, we get a corresponding result for the other
+            Theta-functions, namely
+            <md>
+                <mrow>\frac{\vartheta_2(z \mid \tau) \vartheta_1(z \mid \tau)}{\vartheta_1(2z \mid 2\tau)} = \frac{\vartheta_3(0 \mid \tau) \vartheta_4(0 \mid \tau)}{\vartheta_4(0 \mid 2\tau)}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 21·6 -->
+    <section xml:id="ch21-section-quotients">
+        <title>The differential equations satisfied by quotients of Theta-functions</title>
+
+        <p>
+            From § <xref ref="ch21-section-four-types" text="custom">21·11</xref> example <xref ref="ch21-example-four-types-3" text="custom">3</xref>, it is obvious that the function
+            <md>
+                <mrow>\vartheta_1(z) \div \vartheta_4(z)</mrow>
+            </md>
+            has periodicity factors <m>-1</m>, <m>+1</m> associated with the periods <m>\pi</m>, <m>\pi\tau</m> respectively;
+            and consequently its derivative
+            <md>
+                <mrow>\{\vartheta_1'(z) \vartheta_4(z) - \vartheta_4'(z) \vartheta_1(z)\} \div \vartheta_4^2(z)</mrow>
+            </md>
+            has the same periodicity factors.
+        </p>
+
+        <p>
+            But it is easy to verify that <m>\vartheta_2(z) \vartheta_3(z)/\vartheta_4^2(z)</m> has periodicity factors <m>-1</m>,
+            <m>+1</m>; and consequently, if <m>\phi(z)</m> be defined as the quotient
+            <md>
+                <mrow>\{\vartheta_1'(z) \vartheta_4(z) - \vartheta_4'(z) \vartheta_1(z)\} \div \{\vartheta_2(z) \vartheta_3(z)\},</mrow>
+            </md>
+            then <m>\phi(z)</m> is doubly-periodic with periods <m>\pi</m> and <m>\pi\tau</m>; and the only possible
+            poles of <m>\phi(z)</m> are simple poles at points congruent to <m>\frac{1}{2}\pi</m> and <m>\frac{1}{2}\pi + \frac{1}{2}\pi\tau</m>.
+        </p>
+
+        <p>
+            Now consider <m>\phi\left(z + \frac{1}{2}\pi\tau\right)</m>; from the relations of § <xref ref="ch21-section-four-types" text="custom">21·11</xref>, namely
+            <md>
+                <mrow>\vartheta_1\left(z + \frac{1}{2}\pi\tau\right) = iq^{-\frac{1}{4}} e^{-iz} \vartheta_4(z), \quad \vartheta_4\left(z + \frac{1}{2}\pi\tau\right) = iq^{-\frac{1}{4}} e^{-iz} \vartheta_1(z),</mrow>
+                <mrow>\vartheta_2\left(z + \frac{1}{2}\pi\tau\right) = q^{-\frac{1}{4}} e^{-iz} \vartheta_3(z), \quad \vartheta_3\left(z + \frac{1}{2}\pi\tau\right) = q^{-\frac{1}{4}} e^{-iz} \vartheta_2(z),</mrow>
+            </md>
+            we easily see that
+            <md>
+                <mrow>\phi\left(z + \frac{1}{2}\pi\tau\right) = \{-\vartheta_4'(z) \vartheta_1(z) + \vartheta_1'(z) \vartheta_4(z)\} \div \{\vartheta_3(z) \vartheta_2(z)\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence <m>\phi(z)</m> is doubly-periodic with periods <m>\pi</m> and <m>\frac{1}{2}\pi\tau</m>; <em>and, relative to
+            these periods, the only possible poles of</em> <m>\phi(z)</m> <em>are simple poles at points
+            congruent to</em> <m>\frac{1}{2}\pi</m>.
+        </p>
+
+        <p>
+            Therefore (§ 20·12<!-- XREF: ch20, § 20·12 -->), <m>\phi(z)</m> is a constant; and making <m>z \to 0</m>, we see that
+            the value of this constant is <m>\{\vartheta_1' \vartheta_4\} \div \{\vartheta_2 \vartheta_3\} = \vartheta_4^2</m>.
+        </p>
+
+        <!-- page 471 (PDF 483) -->
+        <p>
+            We have therefore established the important result that
+            <md>
+                <mrow>\frac{d}{dz} \left\{\frac{\vartheta_1(z)}{\vartheta_4(z)}\right\} = \vartheta_4^2 \frac{\vartheta_2(z)}{\vartheta_4(z)} \,.\, \frac{\vartheta_3(z)}{\vartheta_4(z)};</mrow>
+            </md>
+            writing <m>\xi \equiv \vartheta_1(z)/\vartheta_4(z)</m> and making use of the results of § <xref ref="ch21-section-squares" text="custom">21·2</xref>, we see that
+            <md>
+                <mrow>\left(\frac{d\xi}{dz}\right)^2 = (\vartheta_2^2 - \xi^2 \vartheta_3^2) (\vartheta_3^2 - \xi^2 \vartheta_2^2).</mrow>
+            </md>
+        </p>
+
+        <p>
+            This differential equation possesses the solution <m>\vartheta_1(z)/\vartheta_4(z)</m>. It is not
+            difficult to see that the general solution is <m>\pm \vartheta_1(z + \alpha)/\vartheta_4(z + \alpha)</m> where <m>\alpha</m>
+            is the constant of integration; since this quotient changes sign when <m>\alpha</m> is
+            increased by <m>\pi</m>, the negative sign may be suppressed without affecting the
+            generality of the solution.
+        </p>
+
+        <!-- Small type in the original (the examples of § 21·6) -->
+        <!-- Original: Example 1 (of § 21·6) -->
+        <example xml:id="ch21-example-quotients-1">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\frac{d}{dz} \left\{\frac{\vartheta_2(z)}{\vartheta_4(z)}\right\} = -\vartheta_3^2 \frac{\vartheta_1(z)}{\vartheta_4(z)} \frac{\vartheta_3(z)}{\vartheta_4(z)}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 21·6) -->
+        <example xml:id="ch21-example-quotients-2">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\frac{d}{dz} \left\{\frac{\vartheta_3(z)}{\vartheta_4(z)}\right\} = -\vartheta_2^2 \frac{\vartheta_1(z)}{\vartheta_4(z)} \frac{\vartheta_2(z)}{\vartheta_4(z)}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 21·61 -->
+    <section xml:id="ch21-section-sn">
+        <title>The genesis of the Jacobian Elliptic function <m>\operatorname{sn} u</m></title>
+
+        <!-- The pencil marks on the y's of the displays on PDF 483-484 are a reader's, not the print's. -->
+        <p>
+            <!-- The footnote mark * is printed on the heading, after "function". -->
+            The differential equation<!-- Original: footnote * --><fn>Jacobi and other early writers used the notation <em>sin am</em> in place of sn.</fn>
+            <md>
+                <mrow>\left(\frac{d\xi}{dz}\right)^2 = (\vartheta_2^2 - \xi^2 \vartheta_3^2) (\vartheta_3^2 - \xi^2 \vartheta_2^2),</mrow>
+            </md>
+            which was obtained in § <xref ref="ch21-section-quotients" text="custom">21·6</xref>, may be brought to a canonical form by a slight
+            change of variable.
+        </p>
+
+        <p>
+            Write<!-- Original: footnote † --><fn>Notice, from the formulae of § <xref ref="ch21-section-products" text="custom">21·3</xref>, that <m>\vartheta_2 \neq 0</m>, <m>\vartheta_3 \neq 0</m> when <m>|q| \lt 1</m>, except when <m>q = 0</m>, in
+            which case the Theta-functions degenerate; the substitutions are therefore legitimate.<!-- The not-equal sign is printed as = with a vertical stroke (the book's old form); written \neq. --></fn>
+            <md>
+                <mrow>\xi \vartheta_3/\vartheta_2 = y, \quad z\vartheta_3^2 = u;</mrow>
+            </md>
+            then, if <m>k^{\frac{1}{2}}</m> be written in place of <m>\vartheta_2/\vartheta_3</m>, the equation determining <m>y</m> in terms
+            of <m>u</m> is
+            <md>
+                <mrow>\left(\frac{dy}{du}\right)^2 = (1 - y^2) (1 - k^2 y^2).</mrow>
+            </md>
+        </p>
+
+        <p>
+            This differential equation has the particular solution
+            <md>
+                <mrow>y = \frac{\vartheta_3}{\vartheta_2} \frac{\vartheta_1(u\vartheta_3^{-2})}{\vartheta_4(u\vartheta_3^{-2})}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The function of <m>u</m> on the right has multipliers <m>-1</m>, <m>+1</m> associated with
+            the periods <m>\pi\vartheta_3^2</m>, <m>\pi\tau\vartheta_3^2</m>; it is therefore a doubly-periodic function with
+            periods <m>2\pi\vartheta_3^2</m>, <m>\pi\tau\vartheta_3^2</m>. In any cell, it has two simple poles at the points
+            congruent to <m>\frac{1}{2}\pi\tau\vartheta_3^2</m> and <m>\pi\vartheta_3^2 + \frac{1}{2}\pi\tau\vartheta_3^2</m>; and, on account of the nature of the
+            quasi-periodicity of <m>y</m>, the residues at these points are equal and opposite in
+            sign; the zeros of the function are the points congruent to <m>0</m> and <m>\pi\vartheta_3^2</m>.
+        </p>
+
+        <!-- page 472 (PDF 484) -->
+        <p>
+            It is customary to regard <m>y</m> as depending on <m>k</m> rather than on <m>q</m>; and to
+            exhibit <m>y</m> as a function of <m>u</m> and <m>k</m>, we write
+            <md>
+                <mrow>y = \operatorname{sn}(u, k),</mrow>
+            </md>
+            or simply
+            <md>
+                <mrow>y = \operatorname{sn} u.</mrow>
+            </md>
+        </p>
+
+        <p>
+            It is now evident that <m>\operatorname{sn}(u, k)</m> is an elliptic function of the second
+            of the types described in § 20·13<!-- XREF: ch20, § 20·13 -->; when <m>q \to 0</m> (so that <m>k \to 0</m>), it is easy to see
+            that <m>\operatorname{sn}(u, k) \to \sin u</m>.
+        </p>
+
+        <p>
+            The constant <m>k</m> is called the <em>modulus</em>; if <m>k'^{\frac{1}{2}} = \vartheta_4/\vartheta_3</m>, so that <m>k^2 + k'^2 = 1</m>,
+            <m>k'</m> is called the <em>complementary modulus</em>. The quasi-periods <m>\pi\vartheta_3^2</m>, <m>\pi\tau\vartheta_3^2</m> are
+            usually written <m>2K</m>, <m>2iK'</m>, so that <m>\operatorname{sn}(u, k)</m> has periods <m>4K</m>, <m>2iK'</m>.
+        </p>
+
+        <p>
+            From § <xref ref="ch21-section-imaginary-transformation" text="custom">21·51</xref>, we see that <m>2K' = \pi\vartheta_3^2(0 \mid \tau')</m>, so that <m>K'</m> is the same
+            function of <m>\tau'</m> as <m>K</m> is of <m>\tau</m>, when <m>\tau\tau' = -1</m>.
+        </p>
+
+        <!-- Small type in the original (the examples of § 21·61) -->
+        <!-- Original: Example 1 (of § 21·61) -->
+        <example xml:id="ch21-example-sn-1">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\frac{d}{dz} \frac{\vartheta_2(z)}{\vartheta_4(z)} = -\vartheta_3^2 \frac{\vartheta_1(z)}{\vartheta_4(z)} \frac{\vartheta_3(z)}{\vartheta_4(z)};</mrow>
+                </md>
+                and deduce that, if <m>y = \frac{\vartheta_4}{\vartheta_2} \frac{\vartheta_2(z)}{\vartheta_4(z)}</m>, and <m>u = z\vartheta_3^2</m>, then
+                <md>
+                    <mrow>\left(\frac{dy}{du}\right)^2 = (1 - y^2) (k'^2 + k^2 y^2).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 21·61) -->
+        <example xml:id="ch21-example-sn-2">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\frac{d}{dz} \frac{\vartheta_3(z)}{\vartheta_4(z)} = -\vartheta_2^2 \frac{\vartheta_1(z)}{\vartheta_4(z)} \frac{\vartheta_2(z)}{\vartheta_4(z)};</mrow>
+                </md>
+                and deduce that, if <m>y = \frac{\vartheta_4}{\vartheta_3} \frac{\vartheta_3(z)}{\vartheta_4(z)}</m>, and <m>u = z\vartheta_3^2</m>, then
+                <md>
+                    <mrow>\left(\frac{dy}{du}\right)^2 = (1 - y^2) (y^2 - k'^2).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 21·61) -->
+        <example xml:id="ch21-example-sn-3">
+            <p>
+                Obtain the following results:
+                <!-- The third line prints "+ 2q^9 - ..." (zoom p484e), against the signs of \vartheta_4 in § 21·11; kept as printed. -->
+                <md>
+                    <mrow>\left(\frac{2kK}{\pi}\right)^{\frac{1}{2}} \amp = \vartheta_2 = 2q^{\frac{1}{4}} (1 + q^2 + q^6 + q^{12} + q^{20} + \ldots),</mrow>
+                    <mrow>\left(\frac{2K}{\pi}\right)^{\frac{1}{2}} \amp = \vartheta_3 = 1 + 2q + 2q^4 + 2q^9 + \ldots,</mrow>
+                    <mrow>\left(\frac{2k'K}{\pi}\right)^{\frac{1}{2}} \amp = \vartheta_4 = 1 - 2q + 2q^4 + 2q^9 - \ldots,</mrow>
+                    <mrow>K' \amp = K\pi^{-1} \log(1/q).</mrow>
+                </md>
+                [These results are convenient for calculating <m>k</m>, <m>k'</m>, <m>K</m>, <m>K'</m> when <m>q</m> is given.]
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 21·62 -->
+    <section xml:id="ch21-section-earlier-notation">
+        <title>Jacobi's earlier notation. The Theta-function <m>\Theta(u)</m> and the Eta-function <m>\mathrm{H}(u)</m></title>
+
+        <p>
+            <!-- The footnote mark * is printed on the heading, after "notation". -->
+            The presence of the factors <m>\vartheta_3^{-2}</m> in the expression for <m>\operatorname{sn}(u, k)</m> renders it<!-- A speck before "it" on the page; not a mark. -->
+            sometimes desirable to use the notation which Jacobi employed<!-- Original: footnote * --><fn>This is the notation employed throughout the <pubtitle>Fundamenta Nova</pubtitle>.</fn> in the
+            <pubtitle>Fundamenta Nova</pubtitle>, and subsequently discarded. The function which is of
+            primary importance with this notation is <m>\Theta(u)</m>, defined by the equation
+            <md>
+                <mrow>\Theta(u) = \vartheta_4(u\vartheta_3^{-2} \mid \tau),</mrow>
+            </md>
+            so that the periods associated with <m>\Theta(u)</m> are <m>2K</m> and <m>2iK'</m>.
+        </p>
+
+        <!-- page 473 (PDF 485) -->
+        <p>
+            The function <m>\Theta(u + K)</m> then replaces <m>\vartheta_3(z)</m>; and in place of <m>\vartheta_1(z)</m> we
+            have the function <m>\mathrm{H}(u)</m> defined by the equation
+            <md>
+                <mrow>\mathrm{H}(u) = -iq^{+\frac{1}{4}} e^{i\pi u/(2K)} \Theta(u + iK') = \vartheta_1(u\vartheta_3^{-2} \mid \tau),</mrow>
+            </md>
+            and <m>\vartheta_2(z)</m> is replaced by <m>\mathrm{H}(u + K)</m>.
+        </p>
+
+        <p>
+            The reader will have no difficulty in translating the analysis of this
+            chapter into Jacobi's earlier notation.
+        </p>
+
+        <!-- Small type in the original (the examples of § 21·62) -->
+        <!-- Original: Example 1 (of § 21·62) -->
+        <example xml:id="ch21-example-earlier-notation-1">
+            <p>
+                If <m>\Theta'(u) = \frac{d\Theta(u)}{du}</m>, shew that the singularities of <m>\frac{\Theta'(u)}{\Theta(u)}</m> are simple poles
+                at the points congruent to <m>iK' \pmod{2K, 2iK'}</m>; and the residue at each singularity is <m>1</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 21·62) -->
+        <example xml:id="ch21-example-earlier-notation-2">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\mathrm{H}'(0) = \frac{1}{2}\pi K^{-1} \mathrm{H}(K) \Theta(0) \Theta(K).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 21·7 -->
+    <section xml:id="ch21-section-inversion">
+        <title>The problem of Inversion</title>
+
+        <p>
+            Up to the present, the Jacobian elliptic function <m>\operatorname{sn}(u, k)</m> has been
+            implicitly regarded as depending on the parameter <m>q</m> rather than on the
+            modulus <m>k</m>; and it has been shewn that it satisfies the differential equation
+            <md>
+                <mrow>\left(\frac{d \operatorname{sn} u}{du}\right)^2 = (1 - \operatorname{sn}^2 u) (1 - k^2 \operatorname{sn}^2 u),</mrow>
+            </md>
+            where
+            <md>
+                <mrow>k^2 = \vartheta_2^4(0, q)/\vartheta_3^4(0, q).</mrow>
+            </md>
+        </p>
+
+        <p>
+            But, in those problems of Applied Mathematics in which elliptic functions
+            occur, we have to deal with the solution of the differential equation
+            <md>
+                <mrow>\left(\frac{dy}{du}\right)^2 = (1 - y^2) (1 - k^2 y^2)</mrow>
+            </md>
+            in which the <em>modulus</em> <m>k</m> is given, and we have no <em>a priori</em> knowledge of the
+            value of <m>q</m>; and, to prove the existence of an analytic function <m>\operatorname{sn}(u, k)</m>
+            which satisfies this equation, we have to shew that a number <m>\tau</m> exists<!-- Original: footnote * --><fn>The existence of a number <m>\tau</m>, for which <m>I(\tau) \gt 0</m>, involves the existence of a number <m>q</m> such
+            that <m>|q| \lt 1</m>. An alternative procedure would be to discuss the differential equation directly,
+            after the manner of Chapter <xref ref="ch10" text="custom">x</xref>.</fn> such
+            that
+            <md>
+                <mrow>k^2 = \vartheta_2^4(0 \mid \tau)/\vartheta_3^4(0 \mid \tau).</mrow>
+            </md>
+        </p>
+
+        <p>
+            When this number <m>\tau</m> has been shewn to exist, the function <m>\operatorname{sn}(u, k)</m> can
+            be constructed as a quotient of Theta-functions, satisfying the differential
+            equation and possessing the properties of being doubly-periodic and analytic
+            except at simple poles; and also
+            <md>
+                <mrow>\lim_{u \to 0} \operatorname{sn}(u, k)/u = 1.</mrow>
+            </md>
+        </p>
+
+        <p>
+            That is to say, we can <em>invert</em> the integral
+            <md>
+                <mrow>u = \int_0^y \frac{dt}{(1 - t^2)^{\frac{1}{2}} (1 - k^2 t^2)^{\frac{1}{2}}},</mrow>
+            </md>
+            so as to obtain the equation <m>y = \operatorname{sn}(u, k)</m>.
+        </p>
+
+        <!-- page 474 (PDF 486) -->
+        <p>
+            The difficulty, of course, arises in shewing that the equation
+            <md>
+                <mrow>c = \vartheta_2^4(0 \mid \tau)/\vartheta_3^4(0 \mid \tau),</mrow>
+            </md>
+            (where <m>c</m> has been written for <m>k^2</m>), has a solution.
+        </p>
+
+        <p>
+            When<!-- Original: footnote * --><fn>This is the case which is of practical importance.</fn> <m>0 \lt c \lt 1</m>, it is easy to shew that a solution exists. From the
+            identity given in § <xref ref="ch21-section-squares" text="custom">21·2</xref> <xref ref="ch21-corollary-squares" text="custom">corollary</xref>, it is evident that it is sufficient to prove
+            the existence of a solution of the equation
+            <md>
+                <mrow>1 - c = \vartheta_4^4(0 \mid \tau)/\vartheta_3^4(0 \mid \tau),</mrow>
+            </md>
+            which may be written
+            <md>
+                <mrow>1 - c = \prod_{n=1}^{\infty} \left(\frac{1 - q^{2n-1}}{1 + q^{2n-1}}\right)^8.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, as <m>q</m> increases from <m>0</m> to <m>1</m>, the product on the right is continuous
+            and steadily decreases from <m>1</m> to <m>0</m>; and so (§ 3·63<!-- XREF: ch3, § 3·63 -->) it passes through the
+            value <m>1 - c</m> once and only once. Consequently a solution of the equation
+            in <m>\tau</m> exists and the problem of inversion may be regarded as solved.
+        </p>
+    </section>
+
+    <!-- Original: § 21·71 (§§ 21·71-21·712 are in small type) -->
+    <section xml:id="ch21-section-inversion-complex">
+        <title>The problem of inversion for complex values of <m>c</m>. The modular functions <m>f(\tau)</m>, <m>g(\tau)</m>, <m>h(\tau)</m></title>
+
+        <p>
+            The problem of inversion may be regarded as a problem of Integral Calculus, and it
+            may be proved, by somewhat lengthy algebraical investigations involving a discussion of
+            the behaviour of <m>\int_0^y (1 - t^2)^{-\frac{1}{2}} (1 - k^2 t^2)^{-\frac{1}{2}} \, dt</m>, when <m>y</m> lies on a <sq>Riemann surface,</sq> that the
+            problem of inversion possesses a solution. For an exhaustive discussion of this aspect of
+            the problem, the reader is referred to Hancock, <pubtitle>Elliptic Functions</pubtitle>, Vol. i.
+        </p>
+
+        <p>
+            It is, however, more in accordance with the spirit of this work to prove by Cauchy's
+            method (§ 6·31<!-- XREF: ch6, § 6·31 -->) that the equation <m>c = \vartheta_2^4(0 \mid \tau)/\vartheta_3^4(0 \mid \tau)</m> has one root lying in a certain
+            domain of the <m>\tau</m>-plane and that (subject to certain limitations) this root is an analytic
+            function of <m>c</m>, when <m>c</m> is regarded as variable. It has been seen that the existence of this
+            root yields the solution of the inversion problem, so that the existence of the Jacobian
+            elliptic function with given modulus <m>k</m> will have been demonstrated.
+        </p>
+
+        <p>
+            The method just indicated has the advantage of exhibiting the potentialities of what
+            are known as <em>modular functions</em>. The general theory of these functions (which are of
+            great importance in connexion with the Theories of Transformation of Elliptic Functions)
+            has been considered in a treatise by Klein and Fricke<!-- Original: footnote † --><fn>F. Klein, <pubtitle>Vorlesungen über die Theorie der elliptischen Modulfunktionen, ausgearbeitet
+            und vervollständigt von</pubtitle> R. Fricke. (Leipzig, 1890.)</fn>.
+        </p>
+
+        <p>
+            Let
+            <!-- The lower limit of the first product reads "n - 1" (zoom p486e): a broken =; read n = 1. -->
+            <!-- In h(\tau) the solidus between f(\tau) and g(\tau) is faint in the 150-dpi scan but clear in the full-size photograph (zoom p486g), shaped like the solidi in c = \vartheta_2^4/\vartheta_3^4 above (zooms p486h, p486i). -->
+            <md>
+                <mrow>f(\tau) \amp = 16e^{\pi i\tau} \prod_{n=1}^{\infty} \left\{\frac{1 + e^{2n\pi i\tau}}{1 + e^{(2n-1)\pi i\tau}}\right\}^8 = \frac{\vartheta_2^4(0 \mid \tau)}{\vartheta_3^4(0 \mid \tau)},</mrow>
+                <mrow>g(\tau) \amp = \prod_{n=1}^{\infty} \left\{\frac{1 - e^{(2n-1)\pi i\tau}}{1 + e^{(2n-1)\pi i\tau}}\right\}^8 = \frac{\vartheta_4^4(0 \mid \tau)}{\vartheta_3^4(0 \mid \tau)},</mrow>
+                <mrow>h(\tau) \amp = -f(\tau)/g(\tau).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Then, if <m>\tau\tau' = -1</m>, the functions just introduced possess the following properties:
+            <md>
+                <mrow>f(\tau + 2) \amp = f(\tau), \amp g(\tau + 2) \amp = g(\tau), \amp f(\tau) + g(\tau) \amp = 1,</mrow>
+                <mrow>f(\tau + 1) \amp = h(\tau), \amp f(\tau') \amp = g(\tau), \amp g(\tau') \amp = f(\tau),</mrow>
+            </md>
+            by §§ <xref ref="ch21-section-squares" text="custom">21·2</xref> <xref ref="ch21-corollary-squares" text="custom">corollary</xref>, <xref ref="ch21-section-imaginary-transformation" text="custom">21·51</xref> example <xref ref="ch21-example-imaginary-transformation-1" text="custom">1</xref>.
+        </p>
+
+        <!-- page 475 (PDF 487) -->
+        <p>
+            It is easy to see that as <m>I(\tau) \to +\infty</m>, the functions <m>\frac{1}{16} e^{-\pi i\tau} f(\tau) = f_1(\tau)</m> and <m>g(\tau)</m> tend to
+            unity, uniformly with respect to <m>R(\tau)</m>, when <m>-1 \leqslant R(\tau) \leqslant 1</m>; and the derivates of these two
+            functions (with regard to <m>\tau</m>) tend uniformly to zero<!-- Original: footnote * --><fn>This follows from the expressions for the Theta-functions as power series in <m>q</m>, it being
+            observed that <m>|q| \to 0</m> as <m>I(\tau) \to +\infty</m>.</fn> in the same circumstances.
+        </p>
+    </section>
+
+    <!-- Original: § 21·711 -->
+    <section xml:id="ch21-section-principal-solution">
+        <title>The principal solution of <m>f(\tau) - c = 0</m></title>
+
+        <p>
+            It has been seen in § 6·31<!-- XREF: ch6, § 6·31 --> that, if <m>f(\tau)</m> is analytic inside and on any contour, <m>2\pi i</m> times
+            the number of roots of the equation <m>f(\tau) - c = 0</m> inside the contour is equal to
+            <md>
+                <mrow>\int \frac{1}{f(\tau) - c} \frac{df(\tau)}{d\tau} \, d\tau,</mrow>
+            </md>
+            taken round the contour in question.
+        </p>
+
+        <p>
+            Take the contour <m>ABCDEFE'D'C'B'A</m> shewn in the figure, it being supposed
+            temporarily<!-- Original: footnote † --><fn>The values of <m>f(\tau)</m> at points on the contour are discussed in § <xref ref="ch21-section-values-on-contour" text="custom">21·712</xref>.</fn> that <m>f(\tau) - c</m> has no zero actually on the contour.
+        </p>
+
+        <!-- Original: unlabelled figure, no number or caption (PDF 487) -->
+        <figure xml:id="ch21-figure-1">
+            <caption/>
+            <image source="ch21-figure-1" width="45%">
+                <description><p>A contour in the tau-plane over the real axis from -1 to 1, with 0 marked at the middle. Two vertical sides rise from D' above -1 and D above 1 to the top corners E' and E, joined by a horizontal top side E'FE with F above 0; arrows run up the right side, leftwards along the top and down the left side. At the bottom, from D' the contour runs by a small arc to C', along a large arc from C' to B', a small arc through A above 0 to B, a large arc from B to C, and a small arc from C to D. A dash-dotted vertical line runs from F down to A, a dash-dotted semicircle spans from near D' to near D, and dash-dotted lines drop from D' and D to -1 and 1.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            The contour is constructed in the following manner:
+        </p>
+
+        <p>
+            <m>FE</m> is drawn parallel to the real axis, at a large distance from it.
+        </p>
+
+        <p>
+            <m>AB</m> is the inverse of <m>FE</m> with respect to the circle <m>|\tau| = 1</m>.
+        </p>
+
+        <p>
+            <m>BC</m> is the inverse of <m>ED</m> with respect to <m>|\tau| = 1</m>, <m>D</m> being chosen so that <m>D1 = A0</m>.<!-- A speck between "so" and "that" on the page; not a mark. -->
+        </p>
+
+        <p>
+            By elementary geometry, it follows that, since <m>C</m> and <m>D</m> are inverse points and <m>1</m> is its
+            own inverse, the circle on <m>D1</m> as diameter passes through <m>C</m>; and so the arc <m>CD</m> of this
+            circle is the reflexion of the arc <m>AB</m> in the line <m>R(\tau) = \frac{1}{2}</m>.
+        </p>
+
+        <p>
+            The left-hand half of the figure is the reflexion of the right-hand half in the line
+            <m>R(\tau) = 0</m>.
+        </p>
+
+        <!-- page 476 (PDF 488) -->
+        <p>
+            It will now be shewn that, unless<!-- Original: footnote * --><fn>It is shewn in § <xref ref="ch21-section-values-on-contour" text="custom">21·712</xref> that, if <m>c \geqslant 1</m> or <m>c \leqslant 0</m>, then <m>f(\tau) - c</m> has a zero on the contour.</fn> <m>c \geqslant 1</m> or <m>c \leqslant 0</m>, the equation <m>f(\tau) - c = 0</m> has one, and
+            only one, root inside the contour, provided that <m>FE</m> is sufficiently distant from the real
+            axis. This root will be called the <em>principal root</em> of the equation.
+        </p>
+
+        <p>
+            To establish the existence of this root, consider <m>\int \frac{1}{f(\tau) - c} \frac{df(\tau)}{d\tau} \, d\tau</m> taken along the
+            various portions of the contour.
+        </p>
+
+        <p>
+            Since <m>f(\tau + 2) = f(\tau)</m>, we have
+            <md>
+                <mrow>\left\{\int_{DE} + \int_{E'D'}\right\} \frac{1}{f(\tau) - c} \frac{df(\tau)}{d\tau} \, d\tau = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Also, as <m>\tau</m> describes <m>BC</m> and <m>B'C'</m>, <m>\tau'\ (= -1/\tau)</m> describes <m>E'D'</m> and <m>ED</m> respectively;
+            and so
+            <md>
+                <mrow>\left\{\int_{BC} + \int_{C'B'}\right\} \frac{1}{f(\tau) - c} \frac{df(\tau)}{d\tau} \, d\tau \amp = \left\{\int_{BC} + \int_{C'B'}\right\} \frac{1}{g(\tau') - c} \frac{dg(\tau')}{d\tau} \, d\tau</mrow>
+                <mrow>\amp = \left\{\int_{E'D'} + \int_{DE}\right\} \frac{1}{g(\tau') - c} \frac{dg(\tau')}{d\tau'} \, d\tau'</mrow>
+                <mrow>\amp = 0,</mrow>
+            </md>
+            because <m>g(\tau' + 2) = g(\tau')</m>, and consequently corresponding elements of the integrals cancel.
+        </p>
+
+        <p>
+            Since <m>f(\tau \pm 1) = h(\tau)</m>, we have
+            <md>
+                <mrow>\left\{\int_{D'C'} + \int_{CD}\right\} \frac{1}{f(\tau) - c} \frac{df(\tau)}{d\tau} = \int_{B'AB} \frac{1}{h(\tau) - c} \frac{dh(\tau)}{d\tau} \, d\tau;</mrow>
+            </md>
+            but as <m>\tau'</m> describes <m>B'AB</m>, <m>\tau</m> describes <m>EE'</m>, and so the integral round the complete contour
+            reduces to
+            <!-- The third fraction prints 1/f(\tau'), without "- c" (zoom p488g); kept as printed. -->
+            <md>
+                <mrow>\amp \int_{EE'} \left\{\frac{1}{f(\tau) - c} \frac{df(\tau)}{d\tau} + \frac{1}{h(\tau') - c} \frac{dh(\tau')}{d\tau} + \frac{1}{f(\tau')} \frac{df(\tau')}{d\tau}\right\} d\tau</mrow>
+                <mrow>\amp \qquad = \int_{EE'} \left\{\frac{1}{f(\tau) - c} \frac{df(\tau)}{d\tau} - \frac{1}{h(\tau) \{1 - c \,.\, h(\tau)\}} \frac{dh(\tau)}{d\tau} + \frac{1}{g(\tau) - c} \frac{dg(\tau)}{d\tau}\right\} d\tau.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now as <m>EE'</m> moves off to infinity<!-- Original: footnote † --><fn>It has been supposed temporarily that <m>c \neq 0</m> and <m>c \neq 1</m>.</fn>, <m>f(\tau) - c \to -c \neq 0</m>, <m>g(\tau) - c \to 1 - c \neq 0</m>, and so the
+            limit of the integral is
+            <md>
+                <mrow>\amp -\lim \int_{EE'} \frac{1}{1 - c \,.\, h(\tau)} \frac{d}{d\tau} \{\log h(\tau)\} \, d\tau</mrow>
+                <mrow>\amp \qquad = \lim \int_{E'E} \frac{1}{1 - c \,.\, h(\tau)} \left\{\pi i + \frac{d \log f_1(\tau)}{d\tau} - \frac{d \log g(\tau)}{d\tau}\right\} d\tau.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But <m>1 - c \,.\, h(\tau) \to 1</m>, <m>f_1(\tau) \to 1</m>, <m>g_1(\tau) \to 1</m>, <m>\frac{df_1(\tau)}{d\tau} \to 0</m>, <m>\frac{dg(\tau)}{d\tau} \to 0</m>, and so the limit of the
+            integral is
+            <md>
+                <mrow>\int_{E'E} \pi i \, d\tau = 2\pi i.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, if we choose <m>EE'</m> to be initially so far from the real axis that <m>f(\tau) - c</m>, <m>1 - c \,.\, h(\tau)</m>,
+            <m>g(\tau) - c</m> have no zeros when <m>\tau</m> is above <m>EE'</m>, then the contour will pass over no zeros
+            of <m>f(\tau) - c</m> as <m>EE'</m> moves off to infinity and the radii of the arcs <m>CD</m>, <m>D'C'</m>, <m>B'AB</m> diminish
+            to zero; and then the integral will not change as the contour is modified, and so the
+            original contour integral will be <m>2\pi i</m>, and the number of zeros of <m>f(\tau) - c</m> inside the original
+            contour will be precisely one.
+        </p>
+    </section>
+
+    <!-- page 477 (PDF 489) -->
+    <!-- Original: § 21·712 -->
+    <section xml:id="ch21-section-values-on-contour">
+        <title>The values of the modular function <m>f(\tau)</m> on the contour considered</title>
+
+        <p>
+            We now have to discuss the point mentioned at the beginning of § <xref ref="ch21-section-principal-solution" text="custom">21·711</xref>, concerning
+            the zeros of <m>f(\tau) - c</m> on the lines<!-- Original: footnote * --><fn>We have seen that <m>EE'</m> can be so chosen that <m>f(\tau) - c</m> has no zeros either on <m>EE'</m> or on
+            the small circular arcs.</fn> joining <m>\pm 1</m> to <m>\pm 1 + \infty i</m> and on the semicircles of
+            <m>0BC1</m>, <m>(-1)C'B'0</m>.
+        </p>
+
+        <p>
+            As <m>\tau</m> goes from <m>1</m> to <m>1 + \infty i</m> or from <m>-1</m> to <m>-1 + \infty i</m>, <m>f(\tau)</m> goes from <m>-\infty</m> to <m>0</m> through
+            real negative values. So, if <m>c</m> is negative, we make an indentation in <m>DE</m> and a corresponding
+            indentation in <m>D'E'</m>; and the integrals along the indentations cancel in virtue of
+            the relation <m>f(\tau + 2) = f(\tau)</m>.
+        </p>
+
+        <p>
+            As <m>\tau</m> describes the semicircle <m>0BC1</m>, <m>\tau'</m> goes from <m>-1 + \infty i</m> to <m>-1</m>, and <m>f(\tau) = g(\tau') = 1 - f(\tau')</m>,
+            and goes from <m>1</m> to <m>+\infty</m> through real values; it would be possible to make indentations in
+            <m>BC</m> and <m>B'C'</m> to avoid this difficulty, but we do not do so for the following reason: the
+            effect of changing the sign of the imaginary part of a number is to change the sign of the
+            real part of <m>\tau</m>. Now, if <m>0 \lt R(c) \lt 1</m> and <m>I(c)</m> be small, this merely makes <m>\tau</m> cross <m>0F</m> by a
+            short path; if <m>R(c) \lt 0</m>, <m>\tau</m> goes from <m>DE</m> to <m>D'E'</m> (or <em>vice versa</em>) and the value of <m>q</m> alters
+            only slightly; but if <m>R(c) \gt 1</m>, <m>\tau</m> goes from <m>BC</m> to <m>B'C'</m>, and so <m>q</m> is not a one-valued function
+            of <m>c</m> so far as circuits round <m>c = +1</m> are concerned; to make <m>q</m> a one-valued function of <m>c</m>,
+            we cut the <m>c</m>-plane from <m>+1</m> to <m>+\infty</m>; and then for values of <m>c</m> in the cut plane, <m>q</m> is
+            determined as a one-valued analytic function of <m>c</m>, say <m>q(c)</m>, by the formula <m>q(c) = e^{\pi i \,.\, \tau(c)}</m>
+            where
+            <md>
+                <mrow>\tau(c) = \frac{1}{2\pi i} \int \frac{\tau}{f(\tau) - c} \frac{df(\tau)}{d\tau} \, d\tau,</mrow>
+            </md>
+            as may be seen from § 6·3<!-- XREF: ch6, § 6·3 -->, by using the method of § 5·22<!-- XREF: ch5, § 5·22 -->.
+        </p>
+
+        <p>
+            If <m>c</m> describes a circuit not surrounding the point <m>c = 1</m>, <m>q(c)</m> is one-valued, but <m>\tau(c)</m> is
+            one-valued only if, in addition, the circuit does not surround the point <m>c = 0</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 21·72 (small type) -->
+    <section xml:id="ch21-section-periods-modulus">
+        <title>The periods, regarded as functions of the modulus</title>
+
+        <p>
+            Since <m>K = \frac{1}{2}\pi\vartheta_3^2(0, q)</m> we see from § <xref ref="ch21-section-values-on-contour" text="custom">21·712</xref> that <m>K</m> is a one-valued analytic function of
+            <m>c\ (= k^2)</m> when a cut from <m>1</m> to <m>+\infty</m> is made in the <m>c</m>-plane; but since <m>K' = -i\tau K</m>, we see
+            that <m>K'</m> is not a one-valued function of <m>c</m> unless an additional cut is made from <m>0</m> to <m>-\infty</m>;
+            it will appear later (§ 22·32<!-- XREF: ch22, § 22·32 -->) that the cut from <m>1</m> to <m>+\infty</m> which was necessary so far as
+            <m>K</m> is concerned is <em>not</em> necessary as regards <m>K'</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 21·73 (small type) -->
+    <section xml:id="ch21-section-weierstrass-inversion">
+        <title>The inversion-problem associated with Weierstrassian elliptic functions</title>
+
+        <p>
+            It will now be shewn that, when invariants <m>g_2</m> and <m>g_3</m> are given, such that <m>g_2^3 \neq 27g_3^2</m>, it
+            is possible to construct the Weierstrassian elliptic function with these invariants; that is
+            to say, we shall shew that <em>it is possible to construct periods</em> <m>2\omega_1</m>, <m>2\omega_2</m> <em>such that the function</em>
+            <m>\wp(z \mid \omega_1, \omega_2)</m> <em>has invariants</em> <m>g_2</m> <em>and</em> <m>g_3</m>.<!-- The not-equal sign is the book's = with a vertical stroke; written \neq, here and on PDF 488. -->
+        </p>
+
+        <p>
+            The problem is solved if we can obtain a solution of the differential equation
+            <md>
+                <mrow>\left(\frac{dy}{dz}\right)^2 = 4y^3 - g_2 y - g_3</mrow>
+            </md>
+            of the form
+            <md>
+                <mrow>y = \wp(z \mid \omega_1, \omega_2).</mrow>
+            </md>
+        </p>
+
+        <p>
+            We proceed to effect the solution of the equation with the aid of Theta-functions.
+        </p>
+
+        <p>
+            <!-- \nu, not v: the same Greek letter as in § 21·43 (zooms p478nu, p489nu), and footnote † on PDF 490 has "functions of \nu and z". -->
+            Let <m>\nu = Az</m>, where <m>A</m> is a constant to be determined presently.
+        </p>
+
+        <!-- page 478 (PDF 490) -->
+        <p>
+            By the methods of § <xref ref="ch21-section-quotients" text="custom">21·6</xref>, it is easily seen that
+            <md>
+                <mrow>\vartheta_2'(\nu) \vartheta_1(\nu) - \vartheta_1'(\nu) \vartheta_2(\nu) = -\vartheta_3(\nu) \vartheta_4(\nu) \vartheta_2^2,</mrow>
+            </md>
+            and hence, using the results of § <xref ref="ch21-section-squares" text="custom">21·2</xref>, we have
+            <md>
+                <mrow>\left\{\frac{d}{dz} \frac{\vartheta_2^2(\nu)}{\vartheta_1^2(\nu)} \vartheta_3^2 \vartheta_4^2\right\}^2 = 4A^2 \left(\frac{\vartheta_2^2(\nu)}{\vartheta_1^2(\nu)} \vartheta_3^2 \vartheta_4^2\right) \left(\frac{\vartheta_2^2(\nu)}{\vartheta_1^2(\nu)} \vartheta_3^2 \vartheta_4^2 + \vartheta_4^4\right) \left(\frac{\vartheta_2^2(\nu)}{\vartheta_1^2(\nu)} \vartheta_3^2 \vartheta_4^2 + \vartheta_3^4\right).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now let <m>e_1</m>, <m>e_2</m>, <m>e_3</m> be the roots of the equation <m>4y^3 - g_2 y - g_3 = 0</m>, chosen in such an order
+            that <m>(e_1 - e_3)/(e_1 - e_2)</m> is not<!-- Original: footnote * --><fn>If <m>\frac{e_i - e_k}{e_i - e_j} \gt 1</m>, then <m>0 \lt \frac{e_i - e_j}{e_i - e_k} \lt 1</m>; and if <m>\frac{e_i - e_k}{e_i - e_j} \lt 0</m>, then <m>1 - \frac{e_i - e_k}{e_i - e_j} \gt 1</m>, and
+            <m>\frac{e_j - e_i}{e_j - e_k} = \left\{1 - \frac{e_i - e_k}{e_i - e_j}\right\}^{-1} \lt 1</m>.
+            The values <m>0</m>, <m>1</m>, <m>\infty</m> of <m>(e_1 - e_3)/(e_1 - e_2)</m> are excluded since <m>g_2^3 \neq 27g_3^2</m>.<!-- The footnote sets the formula (e_j - e_i)/(e_j - e_k) = ... < 1 on a line of its own; a footnote holds no display, so it is inline here. --></fn> a real number greater than unity or negative.
+        </p>
+
+        <p>
+            In these circumstances the equation
+            <md>
+                <mrow>\frac{e_1 - e_3}{e_1 - e_2} = \frac{\vartheta_4^4(0 \mid \tau)}{\vartheta_3^4(0 \mid \tau)}</mrow>
+            </md>
+            possesses a solution (§ <xref ref="ch21-section-values-on-contour" text="custom">21·712</xref>) such that <m>I(\tau) \gt 0</m>; this equation determines the parameter
+            <m>\tau</m> of the Theta-functions, which has, up till now, been at our disposal.
+        </p>
+
+        <p>
+            Choosing <m>\tau</m> in this manner, let <m>A</m> be next chosen so that<!-- Original: footnote † --><fn>The sign attached to <m>A</m> is a matter of indifference, since we deal exclusively with <em>even</em>
+            functions of <m>\nu</m> and <m>z</m>.</fn>
+            <md>
+                <mrow>A^2 \vartheta_4^4 = e_1 - e_3.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Then the function
+            <md>
+                <mrow>y = A^2 \frac{\vartheta_2^2(\nu \mid \tau)}{\vartheta_1^2(\nu \mid \tau)} \vartheta_3^2(0 \mid \tau) \vartheta_4^2(0 \mid \tau) + e_1</mrow>
+            </md>
+            satisfies the equation
+            <md>
+                <mrow>\left(\frac{dy}{dz}\right)^2 = 4(y - e_1)(y - e_2)(y - e_3).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The periods of <m>y</m>, <em>qua</em> function of <m>z</m>, are <m>\pi/A</m>, <m>\pi\tau/A</m>; calling these <m>2\omega_1</m>, <m>2\omega_2</m> we have
+            <md>
+                <mrow>I(\omega_2/\omega_1) \gt 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The function <m>\wp(z \mid \omega_1, \omega_2)</m> may be constructed with these periods, and it is easily
+            seen that <m>\wp(z) - A^2 \frac{\vartheta_2^2(\nu \mid \tau)}{\vartheta_1^2(\nu \mid \tau)} \vartheta_3^2(0 \mid \tau) \vartheta_4^2(0 \mid \tau) - e_1</m> is an elliptic function with no pole at
+            the origin<!-- Original: footnote ‡ --><fn>The terms in <m>z^{-2}</m> cancel, and there is no term in <m>z^{-1}</m> because the function is even.</fn>; it is therefore a constant, <m>C</m>, say.
+        </p>
+
+        <p>
+            If <m>G_2</m>, <m>G_3</m> be the invariants of <m>\wp(z \mid \omega_1, \omega_2)</m>, we have
+            <md>
+                <mrow>4\wp^3(z) - G_2 \wp(z) - G_3 = \wp'^2(z) = 4\{\wp(z) - C - e_1\} \{\wp(z) - C - e_2\} \{\wp(z) - C - e_3\},</mrow>
+            </md>
+            and so, comparing coefficients of powers of <m>\wp(z)</m>, we have
+            <md>
+                <mrow>0 = 12C, \quad G_2 = g_2 - 12C^2, \quad G_3 = g_3 - g_2 C + 4C^3.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>C = 0, \quad G_2 = g_2, \quad G_3 = g_3;</mrow>
+            </md>
+            and so the function <m>\wp(z \mid \omega_1, \omega_2)</m> with the required invariants has been constructed.
+        </p>
+    </section>
+
+    <!-- Original: § 21·8 -->
+    <section xml:id="ch21-section-numerical">
+        <title>The numerical computation of elliptic functions</title>
+
+        <p>
+            The series proceeding in ascending powers of <m>q</m> are convenient for
+            calculating Theta-functions generally, even when <m>|q|</m> is as large as <m>0{\cdot}9</m>. But
+            it usually happens in practice that the modulus <m>k</m> is given and the calculation
+            <!-- page 479 (PDF 491) -->
+            of <m>K</m>, <m>K'</m> and <m>q</m> is necessary. It will be seen later (§§ 22·301<!-- XREF: ch22, § 22·301 -->, 22·32<!-- XREF: ch22, § 22·32 -->) that
+            <m>K</m>, <m>K'</m> are expressible in terms of hypergeometric functions, by the equations
+            <md>
+                <mrow>K = \frac{1}{2}\pi F\left(\frac{1}{2}, \frac{1}{2};\ 1;\ k^2\right), \quad K' = \frac{1}{2}\pi F\left(\frac{1}{2}, \frac{1}{2};\ 1;\ k'^2\right);</mrow>
+            </md>
+            but these series converge slowly except when <m>|k|</m> and <m>|k'|</m> respectively are
+            quite small; so that the series are never simultaneously suitable for numerical
+            calculations.
+        </p>
+
+        <p>
+            To obtain more convenient series for numerical work, we first calculate <m>q</m>
+            as a root of the equation <m>k = \vartheta_2^2(0, q)/\vartheta_3^2(0, q)</m>, and then obtain <m>K</m> from the
+            formula <m>K = \frac{1}{2}\pi\vartheta_3^2(0, q)</m> and <m>K'</m> from the formula
+            <md>
+                <mrow>K' = \pi^{-1} K \log_e(1/q).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The equation
+            <md>
+                <mrow>k = \vartheta_2^2(0, q)/\vartheta_3^2(0, q)</mrow>
+            </md>
+            is equivalent to<!-- Original: footnote * --><fn>In numerical work <m>0 \lt k \lt 1</m>, and so <m>q</m> is positive and <m>0 \lt \sqrt{k'} \lt 1</m>.</fn>
+            <md>
+                <mrow>\sqrt{k'} = \vartheta_4(0, q)/\vartheta_3(0, q).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Writing <m>2\epsilon = \frac{1 - \sqrt{k'}}{1 + \sqrt{k'}}</m>, (so that <m>0 \lt \epsilon \lt \frac{1}{2}</m> when <m>0 \lt k \lt 1</m>), we get
+            <md>
+                <mrow>2\epsilon = \frac{\vartheta_3(0, q) - \vartheta_4(0, q)}{\vartheta_3(0, q) + \vartheta_4(0, q)} = \frac{\vartheta_2(0, q^4)}{\vartheta_3(0, q^4)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We have seen (§§ <xref ref="ch21-section-inversion-complex" text="custom">21·71</xref><ndash/><xref ref="ch21-section-values-on-contour" text="custom">21·712</xref>) that this equation in <m>q^4</m> possesses a
+            solution which is an analytic function of <m>\epsilon^4</m> when <m>|\epsilon| \lt \frac{1}{2}</m>; and so <m>q</m> will be
+            expansible in a Maclaurin series in powers of <m>\epsilon</m> in this domain<!-- Original: footnote † --><fn>The Theta-functions do not vanish when <m>|q| \lt 1</m> except at <m>q = 0</m>, so this gives the only
+            possible branch point.</fn>.<!-- A reader's pencil mark touches the exponent 4 of \epsilon^4 (zoom p491e). -->
+        </p>
+
+        <p>
+            It remains to determine the coefficients in this expansion from the
+            equation
+            <md>
+                <mrow>\epsilon = \frac{q + q^9 + q^{25} + \ldots}{1 + 2q^4 + 2q^{16} + \ldots},</mrow>
+            </md>
+            which may be written
+            <md>
+                <mrow>q = \epsilon + 2q^4 \epsilon - q^9 + 2q^{16} \epsilon - q^{25} + \ldots;</mrow>
+            </md>
+            the reader will easily verify by continually substituting <m>\epsilon + 2q^4 \epsilon - q^9 + \ldots</m>
+            for <m>q</m> wherever <m>q</m> occurs on the right that the first few terms<!-- Original: footnote ‡ --><fn>This expansion was given by Weierstrass, <pubtitle>Werke</pubtitle>, ii. p. 276.</fn> are given by
+            <md>
+                <mrow>q = \epsilon + 2\epsilon^5 + 15\epsilon^9 + 150\epsilon^{13} + O(\epsilon^{17}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            It has just been seen that this series converges when <m>|\epsilon| \lt \frac{1}{2}</m>.
+        </p>
+
+        <!-- Small type in the original (the Note and the example of § 21·8) -->
+        <p>
+            <!-- "0 933": the decimal point is not printed (zoom p491f); read 0·933. -->
+            [Note. The first two terms of this expansion usually suffice; thus, even if <m>k</m> be as
+            large as <m>\sqrt{(0{\cdot}8704)} = 0{\cdot}933\ldots</m>, <m>\epsilon = \frac{1}{8}</m>, <m>2\epsilon^5 = 0{\cdot}0000609</m>, <m>15\epsilon^9 = 0{\cdot}0000002</m>.]
+        </p>
+
+        <!-- Original: Example (of § 21·8) -->
+        <example xml:id="ch21-example-numerical-1">
+            <p>
+                Given <m>k = k' = 1/\sqrt{2}</m>, calculate <m>q</m>, <m>K</m>, <m>K'</m> by means of the expansion just
+                obtained, and also by observing that <m>\tau = i</m>, so that <m>q = e^{-\pi}</m>.
+            </p>
+            <p>
+                [<m>q = 0{\cdot}0432139</m>, <m>K = K' = 1{\cdot}854075</m>.]
+            </p>
+        </example>
+    </section>
+
+    <!-- page 480 (PDF 492) -->
+    <!-- Original: § 21·9 (the whole section is in small type) -->
+    <section xml:id="ch21-section-notations">
+        <title>The notations employed for the Theta-functions</title>
+
+        <p>
+            The following scheme indicates the principal systems of notation which have been
+            employed by various writers; the symbols in any one column all denote the same
+            function.
+        </p>
+
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col halign="left"/>
+            <row bottom="minor">
+                <cell><m>\vartheta_1(\pi z)</m></cell>
+                <cell><m>\vartheta_2(\pi z)</m></cell>
+                <cell><m>\vartheta_3(\pi z)</m></cell>
+                <cell><m>\vartheta(\pi z)</m></cell>
+                <cell>Jacobi</cell>
+            </row>
+            <row bottom="minor">
+                <cell><m>\vartheta_1(z)</m></cell>
+                <cell><m>\vartheta_2(z)</m></cell>
+                <cell><m>\vartheta_3(z)</m></cell>
+                <cell><m>\vartheta_4(z)</m></cell>
+                <cell>Tannery and Molk</cell>
+            </row>
+            <row bottom="minor">
+                <cell><m>\theta_1(\omega z)</m></cell>
+                <cell><m>\theta_2(\omega z)</m></cell>
+                <cell><m>\theta_3(\omega z)</m></cell>
+                <cell><m>\theta(\omega z)</m></cell>
+                <cell>Briot and Bouquet</cell>
+            </row>
+            <row bottom="minor">
+                <cell><m>\theta_1(z)</m></cell>
+                <cell><m>\theta_2(z)</m></cell>
+                <cell><m>\theta_3(z)</m></cell>
+                <cell><m>\theta_0(z)</m></cell>
+                <cell>Weierstrass, Halphen, Hancock</cell>
+            </row>
+            <row>
+                <cell><m>\theta(z)</m></cell>
+                <cell><m>\theta_1(z)</m></cell>
+                <cell><m>\theta_3(z)</m></cell>
+                <cell><m>\theta_2(z)</m></cell>
+                <cell>Jordan, Harkness and Morley</cell>
+            </row>
+        </tabular>
+
+        <p>
+            The notation employed by Hermite, H. J. S. Smith and some other mathematicians is
+            expressed by the equation
+            <md>
+                <mrow>\theta_{\mu, \nu}(x) = \sum_{n=-\infty}^{\infty} (-)^{n\nu} q^{\frac{1}{4}(2n+\mu)^2} e^{i\pi(2n+\mu)x/a};</mrow>
+            </md>
+            with this notation the results of § <xref ref="ch21-section-four-types" text="custom">21·11</xref> example <xref ref="ch21-example-four-types-3" text="custom">3</xref> take the very concise form
+            <md>
+                <mrow>\theta_{\mu, \nu}(x + a) = (-)^{\mu} \theta_{\mu, \nu}(x), \quad \theta_{\mu, \nu}(x + a\tau) = (-)^{\nu} q^{-1} e^{-2i\pi x/a} \theta_{\mu, \nu}(x).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Cayley employs Jacobi's earlier notation (§ <xref ref="ch21-section-earlier-notation" text="custom">21·62</xref>). The advantage of the Weierstrassian
+            notation is that unity (instead of <m>\pi</m>) is the real period of <m>\theta_3(z)</m> and <m>\theta_0(z)</m>.
+        </p>
+
+        <p>
+            Jordan's notation exhibits the analogy between the Theta-functions and the three
+            Sigma-functions defined in § 20·421<!-- XREF: ch20, § 20·421 -->. The reader will easily obtain relations, similar
+            to that of § <xref ref="ch21-section-sigma" text="custom">21·43</xref>, connecting <m>\theta_r(z)</m> with <m>\sigma_r(2\omega_1 z)</m> when <m>r = 1, 2, 3</m>.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered "References.", page 480 (PDF 492) -->
+    <!-- Small capitals in the authors' names are not kept. -->
+    <references xml:id="ch21-references">
+        <title>References</title>
+        <biblio type="raw" xml:id="ch21-biblio-euler">L. Euler, <pubtitle>Opera Omnia</pubtitle>, ser. 1, Vol. xx.</biblio>
+        <!-- The print has a footnote mark * after "Fundamenta Nova", with the footnote "Reprinted in his Ges. Math. Werke, i. pp. 49-239." at the foot of the page. A biblio may hold no fn, so the footnote is the entry's note. -->
+        <biblio type="raw" xml:id="ch21-biblio-jacobi">C. G. J. Jacobi, <pubtitle>Fundamenta Nova</pubtitle>; <pubtitle>Ges. Math. Werke</pubtitle>, i. pp. 497<ndash/>538.<note><p>Reprinted in his <pubtitle>Ges. Math. Werke</pubtitle>, i. pp. 49<ndash/>239.</p></note></biblio>
+        <biblio type="raw" xml:id="ch21-biblio-hermite">C. Hermite, <pubtitle>Oeuvres Mathématiques.</pubtitle></biblio>
+        <biblio type="raw" xml:id="ch21-biblio-klein">F. Klein, <pubtitle>Vorlesungen über die Theorie der elliptischen Modulfunktionen</pubtitle> (Ausgearbeitet und vervollständigt von R. Fricke). (Leipzig, 1890.)</biblio>
+        <biblio type="raw" xml:id="ch21-biblio-weber">H. Weber, <pubtitle>Elliptische Funktionen und algebraische Zahlen.</pubtitle> (Brunswick, 1891.)</biblio>
+        <biblio type="raw" xml:id="ch21-biblio-tannery-molk">J. Tannery et J. Molk, <pubtitle>Fonctions Elliptiques.</pubtitle> (Paris, 1893<ndash/>1902.)</biblio>
+    </references>
+
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 480 (PDF 492) -->
+    <exercises xml:id="ch21-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch21-example-1">
+            <statement>
+                <p>
+                    Obtain the addition-formulae
+                    <md>
+                        <mrow>\vartheta_1(y + z) \vartheta_1(y - z) \vartheta_4^2 \amp = \vartheta_3^2(y) \vartheta_2^2(z) - \vartheta_2^2(y) \vartheta_3^2(z) = \vartheta_1^2(y) \vartheta_4^2(z) - \vartheta_4^2(y) \vartheta_1^2(z),</mrow>
+                        <mrow>\vartheta_2(y + z) \vartheta_2(y - z) \vartheta_4^2 \amp = \vartheta_4^2(y) \vartheta_2^2(z) - \vartheta_1^2(y) \vartheta_3^2(z) = \vartheta_2^2(y) \vartheta_4^2(z) - \vartheta_3^2(y) \vartheta_1^2(z),</mrow>
+                        <mrow>\vartheta_3(y + z) \vartheta_3(y - z) \vartheta_4^2 \amp = \vartheta_4^2(y) \vartheta_3^2(z) - \vartheta_1^2(y) \vartheta_2^2(z) = \vartheta_3^2(y) \vartheta_4^2(z) - \vartheta_2^2(y) \vartheta_1^2(z),</mrow>
+                        <mrow>\vartheta_4(y + z) \vartheta_4(y - z) \vartheta_4^2 \amp = \vartheta_3^2(y) \vartheta_3^2(z) - \vartheta_2^2(y) \vartheta_2^2(z) = \vartheta_4^2(y) \vartheta_4^2(z) - \vartheta_1^2(y) \vartheta_1^2(z).</mrow>
+                    </md>
+                    (Jacobi.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 481 (PDF 493) -->
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch21-example-2">
+            <statement>
+                <p>
+                    Obtain the addition-formulae
+                    <md>
+                        <mrow>\vartheta_4(y + z) \vartheta_4(y - z) \vartheta_2^2 \amp = \vartheta_4^2(y) \vartheta_2^2(z) + \vartheta_3^2(y) \vartheta_1^2(z) = \vartheta_2^2(y) \vartheta_4^2(z) + \vartheta_1^2(y) \vartheta_3^2(z),</mrow>
+                        <mrow>\vartheta_4(y + z) \vartheta_4(y - z) \vartheta_3^2 \amp = \vartheta_4^2(y) \vartheta_3^2(z) + \vartheta_2^2(y) \vartheta_1^2(z) = \vartheta_3^2(y) \vartheta_4^2(z) + \vartheta_1^2(y) \vartheta_2^2(z);</mrow>
+                    </md>
+                    and, by increasing <m>y</m> by half periods, obtain the corresponding formulae for
+                    <md>
+                        <mrow>\vartheta_r(y + z) \vartheta_r(y - z) \vartheta_2^2 \quad \text{and} \quad \vartheta_r(y + z) \vartheta_r(y - z) \vartheta_3^2,</mrow>
+                    </md>
+                    where <m>r = 1, 2, 3</m>. (Jacobi.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch21-example-3">
+            <statement>
+                <p>
+                    Obtain the formulae
+                    <md>
+                        <mrow>\vartheta_1(y \pm z) \vartheta_2(y \mp z) \vartheta_3 \vartheta_4 \amp = \vartheta_1(y) \vartheta_2(y) \vartheta_3(z) \vartheta_4(z) \pm \vartheta_3(y) \vartheta_4(y) \vartheta_1(z) \vartheta_2(z),</mrow>
+                        <mrow>\vartheta_1(y \pm z) \vartheta_3(y \mp z) \vartheta_2 \vartheta_4 \amp = \vartheta_1(y) \vartheta_3(y) \vartheta_2(z) \vartheta_4(z) \pm \vartheta_2(y) \vartheta_4(y) \vartheta_1(z) \vartheta_3(z),</mrow>
+                        <mrow>\vartheta_1(y \pm z) \vartheta_4(y \mp z) \vartheta_2 \vartheta_3 \amp = \vartheta_1(y) \vartheta_4(y) \vartheta_2(z) \vartheta_3(z) \pm \vartheta_2(y) \vartheta_3(y) \vartheta_1(z) \vartheta_4(z),</mrow>
+                        <mrow>\vartheta_2(y \pm z) \vartheta_3(y \mp z) \vartheta_2 \vartheta_3 \amp = \vartheta_2(y) \vartheta_3(y) \vartheta_2(z) \vartheta_3(z) \mp \vartheta_1(y) \vartheta_4(y) \vartheta_1(z) \vartheta_4(z),</mrow>
+                        <mrow>\vartheta_2(y \pm z) \vartheta_4(y \mp z) \vartheta_2 \vartheta_4 \amp = \vartheta_2(y) \vartheta_4(y) \vartheta_2(z) \vartheta_4(z) \mp \vartheta_1(y) \vartheta_3(y) \vartheta_1(z) \vartheta_3(z),</mrow>
+                        <mrow>\vartheta_3(y \pm z) \vartheta_4(y \mp z) \vartheta_3 \vartheta_4 \amp = \vartheta_3(y) \vartheta_4(y) \vartheta_3(z) \vartheta_4(z) \mp \vartheta_1(y) \vartheta_2(y) \vartheta_1(z) \vartheta_2(z).</mrow>
+                    </md>
+                    (Jacobi.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch21-example-4">
+            <statement>
+                <p>
+                    Obtain the duplication-formulae
+                    <md>
+                        <mrow>\vartheta_2(2y) \vartheta_2 \vartheta_4^2 \amp = \vartheta_2^2(y) \vartheta_4^2(y) - \vartheta_1^2(y) \vartheta_3^2(y),</mrow>
+                        <mrow>\vartheta_3(2y) \vartheta_3 \vartheta_4^2 \amp = \vartheta_3^2(y) \vartheta_4^2(y) - \vartheta_1^2(y) \vartheta_2^2(y),</mrow>
+                        <mrow>\vartheta_4(2y) \vartheta_4^3 \amp = \vartheta_3^4(y) - \vartheta_2^4(y) = \vartheta_4^4(y) - \vartheta_1^4(y).</mrow>
+                    </md>
+                    (Jacobi.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 5 -->
+        <exercise xml:id="ch21-example-5">
+            <statement>
+                <p>
+                    Obtain the duplication-formula
+                    <md>
+                        <mrow>\vartheta_1(2y) \vartheta_2 \vartheta_3 \vartheta_4 = 2\vartheta_1(y) \vartheta_2(y) \vartheta_3(y) \vartheta_4(y).</mrow>
+                    </md>
+                    (Jacobi.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 6 -->
+        <exercise xml:id="ch21-example-6">
+            <statement>
+                <p>
+                    Obtain duplication-formulae from the results indicated in example <xref ref="ch21-example-2" text="custom">2</xref>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 7 -->
+        <exercise xml:id="ch21-example-7">
+            <statement>
+                <p>
+                    Shew that, with the notation of § <xref ref="ch21-section-jacobi-fundamental" text="custom">21·22</xref>,
+                    <md>
+                        <mrow>\amp [1] - [2] = [4]' - [3]', \quad [1] - [3] = [1]' - [3]', \quad [1] - [4] = [2]' - [3]',</mrow>
+                        <mrow>\amp [2] - [3] = [1]' - [4]', \quad [2] - [4] = [2]' - [4]', \quad [3] - [4] = [2]' - [1]'.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 8 -->
+        <exercise xml:id="ch21-example-8">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>2[1122] \amp = [1122]' + [2211]' - [4433]' + [3344]',</mrow>
+                        <mrow>2[1133] \amp = [1133]' + [3311]' - [4422]' + [2244]',</mrow>
+                        <mrow>2[1144] \amp = [1144]' + [4411]' - [3322]' + [2233]',</mrow>
+                        <mrow>2[2233] \amp = [2233]' + [3322]' - [4411]' + [1144]',</mrow>
+                        <mrow>2[2244] \amp = [2244]' + [4422]' - [3311]' + [1133]',</mrow>
+                        <mrow>2[3344] \amp = [3344]' + [4433]' - [2211]' + [1122]'.</mrow>
+                    </md>
+                    (Jacobi.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 9 -->
+        <exercise xml:id="ch21-example-9">
+            <statement>
+                <p>
+                    Obtain the formulae
+                    <md>
+                        <mrow>2\pi^{-1} K k^{\frac{1}{2}} \amp = 2q^{\frac{1}{4}} \prod_{n=1}^{\infty} \{(1 - q^{2n})^2 (1 - q^{2n-1})^{-2}\},</mrow>
+                        <mrow>k^{\frac{1}{2}} k'^{-\frac{1}{2}} \amp = 2q^{\frac{1}{4}} \prod_{n=1}^{\infty} \{(1 + q^{2n})^2 (1 - q^{2n-1})^{-2}\}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 10 -->
+        <exercise xml:id="ch21-example-10">
+            <statement>
+                <p>
+                    Deduce the following results from example <xref ref="ch21-example-9" text="custom">9</xref>:
+                    <!-- In the last formula the minus of k'^{-1} does not print (a gap before the 1, zoom p493h); supplied, as the product of the two formulae above it requires. -->
+                    <md>
+                        <mrow>\prod_{n=1}^{\infty} (1 - q^{2n-1})^6 \amp = 2q^{\frac{1}{4}} k' k^{-\frac{1}{2}}, \amp \prod_{n=1}^{\infty} (1 + q^{2n-1})^6 \amp = 2q^{\frac{1}{4}} (kk')^{-\frac{1}{2}},</mrow>
+                        <mrow>\prod_{n=1}^{\infty} (1 - q^{2n})^6 \amp = 2\pi^{-3} q^{-\frac{1}{2}} kk' K^3, \amp \prod_{n=1}^{\infty} (1 + q^{2n})^6 \amp = \frac{1}{4} q^{-\frac{1}{2}} kk'^{-\frac{1}{2}},</mrow>
+                        <mrow>\prod_{n=1}^{\infty} (1 - q^n)^6 \amp = 4\pi^{-3} q^{-\frac{1}{4}} k^{\frac{1}{2}} k'^2 K^3, \amp \prod_{n=1}^{\infty} (1 + q^n)^6 \amp = \frac{1}{2} q^{-\frac{1}{4}} k^{\frac{1}{2}} k'^{-1}.</mrow>
+                    </md>
+                    (Jacobi.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 482 (PDF 494) -->
+        <!-- Original: Example 11 -->
+        <exercise xml:id="ch21-example-11">
+            <statement>
+                <p>
+                    By considering <m>\int \frac{\vartheta_4'(z)}{\vartheta_4(z)} e^{2niz} \, dz</m> taken along the contour formed by the parallelogram
+                    whose corners are <m>-\frac{1}{2}\pi</m>, <m>\frac{1}{2}\pi</m>, <m>\frac{1}{2}\pi + \pi\tau</m>, <m>-\frac{1}{2}\pi + \pi\tau</m>, shew that
+                    <md>
+                        <mrow>(1 - q^{2n}) \int_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi} \frac{\vartheta_4'(z)}{\vartheta_4(z)} e^{2niz} \, dz = 2\pi i q^n,</mrow>
+                    </md>
+                    and deduce that, when <m>|I(z)| \lt \frac{1}{2} I(\pi\tau)</m>,
+                    <md>
+                        <mrow>\frac{\vartheta_4'(z)}{\vartheta_4(z)} = 4 \sum_{n=1}^{\infty} \frac{q^n \sin 2nz}{1 - q^{2n}}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 12 -->
+        <exercise xml:id="ch21-example-12">
+            <statement>
+                <p>
+                    Obtain the following expansions:
+                    <md>
+                        <mrow>\frac{\vartheta_1'(z)}{\vartheta_1(z)} \amp = \cot z + 4 \sum_{n=1}^{\infty} \frac{q^{2n} \sin 2nz}{1 - q^{2n}},</mrow>
+                        <mrow>\frac{\vartheta_2'(z)}{\vartheta_2(z)} \amp = -\tan z + 4 \sum_{n=1}^{\infty} \frac{(-)^n q^{2n} \sin 2nz}{1 - q^{2n}},</mrow>
+                        <mrow>\frac{\vartheta_3'(z)}{\vartheta_3(z)} \amp = 4 \sum_{n=1}^{\infty} \frac{(-)^n q^n \sin 2nz}{1 - q^{2n}},</mrow>
+                    </md>
+                    each expansion being valid in the strip of the <m>z</m>-plane in which the series involved is
+                    absolutely convergent. (Jacobi.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 13 -->
+        <exercise xml:id="ch21-example-13">
+            <statement>
+                <p>
+                    Shew that, if <m>|I(y)| \lt I(\pi\tau)</m> and <m>|I(z)| \lt I(\pi\tau)</m>, then
+                    <md>
+                        <mrow>\frac{\vartheta_1(y + z) \vartheta_1'}{\vartheta_1(y) \vartheta_1(z)} = \cot y + \cot z + 4 \sum_{m=1}^{\infty} \sum_{n=1}^{\infty} q^{2mn} \sin(2my + 2nz).</mrow>
+                    </md>
+                    (Math. Trip. 1908.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 14 -->
+        <exercise xml:id="ch21-example-14">
+            <statement>
+                <p>
+                    Shew that, if <m>|I(z)| \lt \frac{1}{2} I(\pi\tau)</m>, then
+                    <md>
+                        <mrow>\frac{Kk^{\frac{1}{2}}}{\pi} \frac{\vartheta_4}{\vartheta_4(z)} = \frac{1}{2} a_0 + \sum_{n=1}^{\infty} a_n \cos 2nz,</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>a_n = 2 \sum_{m=0}^{\infty} q^{(m+\frac{1}{2})(2n+m+\frac{1}{2})}.</mrow>
+                    </md>
+                    (Math. Trip. 1903.)
+                </p>
+                <p>
+                    [Obtain a reduction formula for <m>a_n</m> by considering <m>\int \{\vartheta_4(z)\}^{-1} e^{2niz} \, dz</m> taken round the
+                    contour of example <xref ref="ch21-example-11" text="custom">11</xref>.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 15 -->
+        <exercise xml:id="ch21-example-15">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\frac{\vartheta_1'(z)}{\vartheta_1(z)} - \left[\cot z + 4 \sum_{n=1}^{\infty} \frac{q^{2n} \sin 2z}{1 - 2q^{2n} \cos 2z + q^{4n}}\right]</mrow>
+                    </md>
+                    is a doubly-periodic function of <m>z</m> with no singularities, and deduce that it is zero.
+                </p>
+                <p>
+                    Prove similarly that
+                    <md>
+                        <mrow>\frac{\vartheta_2'(z)}{\vartheta_2(z)} \amp = -\tan z - 4 \sum_{n=1}^{\infty} \frac{q^{2n} \sin 2z}{1 + 2q^{2n} \cos 2z + q^{4n}},</mrow>
+                        <mrow>\frac{\vartheta_3'(z)}{\vartheta_3(z)} \amp = -4 \sum_{n=1}^{\infty} \frac{q^{2n-1} \sin 2z}{1 - 2q^{2n-1} \cos 2z + q^{4n-2}},</mrow>
+                        <mrow>\frac{\vartheta_4'(z)}{\vartheta_4(z)} \amp = 4 \sum_{n=1}^{\infty} \frac{q^{2n-1} \sin 2z}{1 + 2q^{2n-1} \cos 2z + q^{4n-2}}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 16 -->
+        <exercise xml:id="ch21-example-16">
+            <statement>
+                <p>
+                    Obtain the values of <m>k</m>, <m>k'</m>, <m>K</m>, <m>K'</m> correct to six places of decimals when <m>q = \frac{1}{10}</m>.
+                </p>
+                <p>
+                    [<m>k = 0{\cdot}895769</m>, <m>k' = 0{\cdot}444518</m>,
+                    <m>K = 2{\cdot}262700</m>, <m>K' = 1{\cdot}658414</m>.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 483 (PDF 495) -->
+        <!-- Original: Example 17 -->
+        <exercise xml:id="ch21-example-17">
+            <statement>
+                <p>
+                    Shew that, if <m>w + x + y + z = 0</m>, then, with the notation of § <xref ref="ch21-section-jacobi-fundamental" text="custom">21·22</xref>,
+                    <md>
+                        <mrow>[3] + [1] = [2] + [4],</mrow>
+                        <mrow>[1234] + [3412] + [2143] + [4321] = 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 18 -->
+        <exercise xml:id="ch21-example-18">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\frac{\vartheta_4'(y)}{\vartheta_4(y)} + \frac{\vartheta_4'(z)}{\vartheta_4(z)} - \frac{\vartheta_4'(y + z)}{\vartheta_4(y + z)} = \vartheta_2 \vartheta_3 \frac{\vartheta_1(y) \vartheta_1(z) \vartheta_1(y + z)}{\vartheta_4(y) \vartheta_4(z) \vartheta_4(y + z)}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 19 -->
+        <exercise xml:id="ch21-example-19">
+            <statement>
+                <p>
+                    By putting <m>x = y = z</m>, <m>w = 3x</m> in Jacobi's fundamental formulae, obtain the following
+                    results:
+                    <md>
+                        <mrow>\vartheta_1^3(x) \vartheta_1(3x) + \vartheta_4^3(x) \vartheta_4(3x) = \vartheta_4^3(2x) \vartheta_4,</mrow>
+                        <mrow>\vartheta_3^3(x) \vartheta_3(3x) - \vartheta_4^3(x) \vartheta_4(3x) = \vartheta_2^3(2x) \vartheta_2,</mrow>
+                        <mrow>\vartheta_2^3(x) \vartheta_2(3x) + \vartheta_4^3(x) \vartheta_4(3x) = \vartheta_3^3(2x) \vartheta_3.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 20 -->
+        <exercise xml:id="ch21-example-20">
+            <statement>
+                <p>
+                    Deduce from example <xref ref="ch21-example-19" text="custom">19</xref> that
+                    <md>
+                        <mrow>\amp \{\vartheta_1^3(x) \vartheta_1(3x) \vartheta_4^2 + \vartheta_4^3(x) \vartheta_4(3x) \vartheta_4^2\}^{\frac{2}{3}} + \{\vartheta_3^3(x) \vartheta_3(3x) \vartheta_2^2 - \vartheta_4^3(x) \vartheta_4(3x) \vartheta_2^2\}^{\frac{2}{3}}</mrow>
+                        <mrow>\amp \qquad = \{\vartheta_2^3(x) \vartheta_2(3x) \vartheta_3^2 + \vartheta_4^3(x) \vartheta_4(3x) \vartheta_3^2\}^{\frac{2}{3}}.</mrow>
+                    </md>
+                    (Trinity, 1882.)
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
