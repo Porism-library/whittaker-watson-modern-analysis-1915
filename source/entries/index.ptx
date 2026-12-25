@@ -1,7 +1,621 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+    General index, printed pages 545-560 (PDF 557-572).
+    Layout: the print sets one entry per line with a hanging indent, a bold headword,
+    and the letters separated by a blank line. Each letter's entries are one unmarked
+    list (ul marker=""), each entry an li; the bold headword (and the bold heading named
+    after "see") is a term. Page numbers printed in italics (theorems in examples, as the
+    preamble says) are em. Page numbers are kept as printed text, not linked: see notes.
+    References to whole chapters, "(Chapter v)", are xrefs to the chapter.
+-->
 <appendix xml:id="book-index" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>General index</title>
+    <!-- page 545 (PDF 557) -->
     <p>
-        Not yet transcribed (printed pages 545-560).
+        [<em>The numbers refer to the pages. References to theorems contained in a few of the more important examples are given by numbers in italics</em>]
+    </p>
+    <!-- A -->
+    <p>
+        <ul marker="">
+            <li><term>Abel's</term> discovery of elliptic functions, 422, 505; inequality, 16; integral equation, 223, <em>224</em>; method of establishing addition theorems, 435, <em>489</em>, <em>490</em>, <em>523</em>, <em>527</em>; special form, <m>\phi_m(z)</m>, of the confluent hypergeometric function, 347; test for convergence, 17; theorem on continuity of power series, 57; theorem on multiplication of convergent series, 58, <em>59</em></li>
+            <li><term>Abridged notation</term> for products of Theta-functions, 461, <em>462</em>; for quotients and reciprocals of elliptic functions, 487</li>
+            <li><term>Absolute convergence</term>, 18, 28; Cauchy's test for, 21; D'Alembert's ratio test for, 22; De Morgan's test for, 23</li>
+            <li><term>Absolute value</term>, <em>see</em> <term>Modulus</term></li>
+            <li><term>Absolutely convergent</term> double series, 28; infinite products, 32; series, 18, (fundamental property of) 25, (multiplication of) 29</li>
+            <li><term>Addition formulae</term>, distinguished from addition theorems, 512</li>
+            <li><term>Addition formula</term> for Bessel functions, <em>351</em>, <em>373</em>; for Gegenbauer's function, <em>329</em>; for Legendre polynomials, 320, 387; for Legendre functions, 322; for the Sigma-function, 444; for Theta-functions, 460; for the Jacobian Zeta-function and for <m>E(u)</m>, 511, <em>527</em>; for the third kind of elliptic integral, <em>516</em>; for the Weierstrassian Zeta-function, <em>439</em></li>
+            <li><term>Addition theorem</term> for circular functions, 535; for the exponential function, 531; for Jacobian elliptic functions, 487, 490, <em>523</em>; for the Weierstrassian elliptic function, 433, <em>450</em>; proofs of, by Abel's method, 435, <em>489</em>, <em>490</em>, <em>523</em>, <em>527</em></li>
+            <li><term>Affix</term>, 9</li>
+            <li><term>Air in a sphere</term>, vibrations of, 391</li>
+            <li><term>Amplitude</term>, 9</li>
+            <li><term>Analytic continuation</term>, 96, (not always possible) 98; and Borel's integral, 141; of the hypergeometric function, 282. <em>See also</em> <term>Asymptotic expansions</term></li>
+            <li><term>Analytic functions</term>, 82<ndash/>110 (Chapter <xref ref="ch5" text="custom">v</xref>); defined, 83; derivates of, 89, (inequality satisfied by) 91; represented by integrals, 92; Riemann's equations connected with, <em>84</em>; values of, at points inside a contour, 88; uniformly convergent series of, 91</li>
+            <li><term>Angle</term>, analytical definition of, 539; and popular conception of an angle, 540</li>
+            <li><term>Angle, modular</term>, 485</li>
+            <li><term>Area</term> represented by an integral, 61, 540</li>
+            <li><term>Argand diagram</term>, 9</li>
+            <li><term>Argument</term>, 9, 538; principal value of, 9, 538; continuity of, 538</li>
+            <li><term>Associated function</term> of Borel, 141; of Riemann, 177; of Legendre [<m>P_n^m(z)</m> and <m>Q_n^m(z)</m>], 317<ndash/>319</li>
+            <li><term>Asymptotic expansions</term>, 150<ndash/>159 (Chapter <xref ref="ch8" text="custom">viii</xref>); differentiation of, 153; integration of, 153; multiplication of, 152; of Bessel functions, 361, 366, 367; of confluent hypergeometric functions, 336, 337; of Gamma-functions, 245, 270; of parabolic cylinder functions, 342; uniqueness of, 154</li>
+            <li><term>Asymptotic inequality</term> for parabolic cylinder functions of large order, <em>348</em></li>
+            <li><term>Asymptotic solutions</term> of Mathieu's equation, 418</li>
+            <li><term>Auto-functions</term>, 220</li>
+            <li><term>Automorphic functions</term>, 448</li>
+            <li><term>Axioms</term> of arithmetic and geometry, 529</li>
+        </ul>
+    </p>
+    <!-- page 546 (PDF 558) -->
+    <!-- B -->
+    <p>
+        <ul marker="">
+            <li><term>Barnes' contour integrals</term> for the hypergeometric function, 280, 283; for the confluent hypergeometric function, 337<ndash/>339</li>
+            <li><term>Barnes' G-function</term>, <em>258</em>, <em>272</em></li>
+            <li><term>Barnes' Lemma</term>, 283</li>
+            <li><term>Basic numbers</term>, 455</li>
+            <li><term>Bernoullian</term> numbers, 126; polynomials, 126, 127</li>
+            <li><term>Bertrand's</term> test for convergence of infinite integrals, 71</li>
+            <li><term>Bessel coefficients</term> [<m>J_n(z)</m>], <em>100</em>, 349; addition formulae for, <em>351</em>; Bessel's integral for, 355; differential equation satisfied by, 351; expansion of, as power series, 350; expansion of functions in series of (by Neumann), 367, <em>377</em>, (by Schlömilch), viii, 369; expansion of <m>(t-z)^{-1}</m> in series of, 368; expressible as a confluent form of Legendre functions, 361; expressible as confluent hypergeometric functions, 352; inequality satisfied by, <em>372</em>; Neumann's function <m>O_n(z)</m> connected with, <em>see</em> <term>Neumann's function</term>; order of, 351; recurrence formulae for, 353; special case of confluent hypergeometric functions, 352. <em>See also</em> <term>Bessel functions</term></li>
+            <li><term>Bessel functions</term>, 349<ndash/>378 (Chapter <xref ref="ch17" text="custom">xvii</xref>), <m>J_n(z)</m> defined, 353; addition formulae for, <em>373</em>; asymptotic expansion of, 361, 366, 367; expansion of, as an ascending series, 353, 364; expansion of functions in series of, 367, 369, <em>374</em>; first kind of, 353; Hankel's integral for, 359; integral connecting Legendre functions with, <em>358</em>, <em>394</em>; integral properties of, <em>373</em>, <em>378</em>; integrals involving products of, <em>373</em>, <em>376</em>, <em>378</em>; notations for, 350, 365; order of, 351; products of, <em>372</em>, <em>373</em>, <em>376</em>, <em>378</em>, <em>421</em>; recurrence formulae for, 353, 366, <em>367</em>; relations between, 354, <em>364</em>; relation between Gegenbauer's function and, <em>378</em>; Schläfli's form of Bessel's integral for, 356, <em>366</em>; second kind of, <m>Y_n(z)</m> (Hankel), 363, <m>Y^{(n)}(z)</m> (Neumann), 365; second kind of modified, <m>K_n(z)</m>, 367; solution of Laplace's equation by, 388; solution of the wave-motion equation by, 390; tabulation of, 370; whose order is large, 362, <em>376</em>; whose order is half an odd integer, 358; with imaginary argument, <m>I_n(z)</m>, <m>K_n(z)</m>, 366, 367, <em>377</em>; zeros of, 354, <em>360</em>, <em>371</em>, <em>373</em>. <em>See also</em> <term>Bessel coefficients</term> <em>and</em> <term>Bessel's equation</term></li>
+            <li><term>Bessel's equation</term>, 198, 353, 366; fundamental system of solutions of (when <m>n</m> is not an integer), 353, 367; second solution when <m>n</m> is an integer, 363, 367. <em>See also</em> <term>Bessel functions</term></li>
+            <li><term>Binet's integrals</term> for <m>\log\Gamma(z)</m>, 242<ndash/>245</li>
+            <li><term>Binomial theorem</term>, 95</li>
+            <li><term>Bôcher's theorem</term> on linear differential equations with five singularities, 197</li>
+            <li><term>Bolzano's theorem</term> on limit points, 13</li>
+            <li><term>Bonnet's</term> form of the second mean value theorem, 66</li>
+            <li><term>Borel's</term> associated function, 141; integral, 140; integral and analytic continuation, 141; method of <sq>summing</sq> series, 154; theorem (the modified Heine-Borel theorem), 53</li>
+            <li><term>Boundary</term>, 44</li>
+            <li><term>Boundary conditions</term>, 380; and Laplace's equation, 386</li>
+            <li><term>Bounds</term> of continuous functions, 55</li>
+            <li><term>Branch</term> of a function, 106</li>
+            <li><term>Branch-point</term>, 106</li>
+            <li><term>Burmann's theorem</term>, 129; extended by Teixeira, 131</li>
+        </ul>
+    </p>
+    <!-- C -->
+    <p>
+        <ul marker="">
+            <li><term>Cantor's Lemma</term>, 177</li>
+            <li><term>Cauchy's</term> condition for the existence of a limit, 13; discontinuous factor, 123; formula for the remainder in Taylor's series, 96; inequality for derivates of an analytic function, 91; integral, 119; numbers, 372; tests for convergence of series and integrals, 21, 71</li>
+            <li><term>Cauchy's theorem</term>, 85; extension to curves on a cone, 87</li>
+            <li><term>Cell</term>, 423</li>
+            <li><term>Cesàro's method of <sq>summing</sq> series</term>, 155; generalised, 156</li>
+            <li><term>Change of order of terms</term> in a series, 25; in an infinite determinant, 37</li>
+            <li><term>Change of parameter</term> (method of solution of Mathieu's equation), 417</li>
+            <li><term>Characteristic</term> functions, 220; numbers, 213; numbers associated with symmetric nuclei are real, 220</li>
+            <!-- page 547 (PDF 559) -->
+            <li><term>Chartier's</term> test for convergence of infinite integrals, 72</li>
+            <li><term>Circle</term>, area of sector of, 540; limiting, 98; of convergence, 30</li>
+            <li><term>Circular functions</term>, 428, 534; addition theorems for, 535; continuity of, 535; differentiation of, 535; duplication formulae, <em>535</em>; periodicity of, 537; relation with Gamma-functions, 233<!-- the last digit is a little blurred: read as 3 (OCR: 238) --></li>
+            <li><term>Circular membrane</term>, vibrations of, 389</li>
+            <li><term>Class</term>, left (<m>L</m>), 4; right (<m>R</m>), 4</li>
+            <li><term>Closed</term>, 44</li>
+            <li><term>Coefficients</term>, equating, 59; in Fourier series, nature of, 173; in trigonometrical series, values of, 163</li>
+            <li><term>Coefficients of Bessel</term>, <em>see</em> <term>Bessel coefficients</term></li>
+            <li><term>Comparison theorem</term> for convergence of integrals, 71; for convergence of series, 20</li>
+            <li><term>Complementary moduli</term>, 472, 486; elliptic integrals with, 472, 494, 513</li>
+            <li><term>Complete elliptic integrals</term> [<m>E</m>, <m>K</m>, <m>E'</m>, <m>K'</m>] (first and second kinds), 491, 492, 511; Legendre's relation between, 513; properties of (<em>qua</em> functions of the modulus), 477, 491, 492, 494, 514; series for, <em>293</em>; tables of, 511; the Gaussian transformation, <em>526</em>; values for small values of <m>|k|</m>, 514; values (as Gamma functions) for special values of <m>k</m>, 517<ndash/>520; with complementary moduli, 472, 494, 513</li>
+            <li><term>Complex integrals</term>, 77; upper limit to value of, 78</li>
+            <li><term>Complex integration</term>, fundamental theorem of, 78</li>
+            <li><term>Complex numbers</term>, 3<ndash/>10 (Chapter <xref ref="ch1" text="custom">i</xref>), defined, 6; amplitude of, 9; argument of, 9, 538; dependence of one on another, 41; imaginary part of (<m>I</m>), 9; logarithm of, 539; modulus of, 8; real part of (<m>R</m>), 9; representative point of, 9</li>
+            <li><term>Complex variable</term>, continuous function of a, 44</li>
+            <li><term>Computation</term> of elliptic functions, 478</li>
+            <li><term>Conditional convergence</term> of series, 18; of infinite determinants, 408. <em>See also</em> <term>Convergence</term> <em>and</em> <term>Absolute convergence</term></li>
+            <li><term>Condition of integrability</term> (Riemann's), 63</li>
+            <li><term>Conditions</term>, Dirichlet's, 167</li>
+            <li><term>Conduction of Heat</term>, equation of, 380</li>
+            <li><term>Confluence</term>, 196, 331</li>
+            <li><term>Confluent form</term>, 197, 331</li>
+            <li><term>Confluent hypergeometric function</term> [<m>W_{k,m}(z)</m>], 331<ndash/>348 (Chapter <xref ref="ch16" text="custom">xv</xref><!-- As printed: "xv"; the confluent hypergeometric function is Chapter XVI (pp. 331-348), and the link goes there -->); equation for, 331; general asymptotic expansion of, 336, 339; integral defining, 333; integrals of Barnes' type for, 337<ndash/>339; Kummer's formulae for, 332; recurrence formulae for, <em>346</em>; relations with Bessel functions, 352; the functions <m>W_{k,m}(z)</m> and <m>M_{k,m}(z)</m>, 332, 333; the relations between functions of these types, 340; various functions expressed in terms of <m>W_{k,m}(z)</m>, 334, <em>346</em>, <em>347</em>, 352. <em>See also</em> <term>Bessel functions</term> <em>and</em> <term>Parabolic cylinder functions</term></li>
+            <li><term>Confocal coordinates</term>, 398</li>
+            <li><term>Congruence</term> of points in the Argand diagram, 423</li>
+            <li><term>Constant, Euler's</term> or Mascheroni's, [<m>\gamma</m>], 229, 240, <em>242</em></li>
+            <li><term>Constants</term> <m>e_1</m>, <m>e_2</m>, <m>e_3</m>, 436; <m>E</m>, <m>E'</m>, 511, 513; of Fourier, 175; <m>\eta_1</m>, <m>\eta_2</m>, 439, (relation between <m>\eta_1</m> and <m>\eta_2</m>) 439; <m>G</m>, 465; <m>K</m>, 477, 491, 492; <m>K'</m>, 477, 494, 496</li>
+            <li><term>Construction</term> of elliptic functions, 426, 471, 485; of Mathieu functions, 402, (second method) 413</li>
+            <li><term>Contiguous</term> hypergeometric functions, 288</li>
+            <li><term>Continua</term>, 43</li>
+            <li><term>Continuation, analytic</term>, 96, (not always possible) 98; and Borel's integral, 141; of the hypergeometric function, 282. <em>See also</em> <term>Asymptotic expansions</term></li>
+            <li><term>Continuity</term>, 42; of power series, 57, (Abel's theorem) 57; of the argument of a complex variable, 538; of the circular functions, 535; of the exponential function, 531; of the logarithmic function, 533, 539; uniformity of, 54</li>
+            <li><term>Continuous functions</term>, 41<ndash/>60 (Chapter <xref ref="ch3" text="custom">iii</xref>), defined, 42; bounds of, 55; integrability of, 63; of a complex variable, 44; of two variables, 67</li>
+            <li><term>Contour</term>, 85; roots of an equation in the interior of a, 119, <em>123</em></li>
+            <!-- page 548 (PDF 560) -->
+            <li><term>Contour integrals</term>, 85; evaluation of definite integrals by, 112<ndash/>124; the Mellin-Barnes type of, 280, 337; <em>see also under the special function represented by the integral</em></li>
+            <li><term>Convergence</term>, 11<ndash/>40 (Chapter <xref ref="ch2" text="custom">ii</xref>), defined, 14; circle of, 30; conditional, 18; of a double series, 27; of an infinite determinant, 36; of an infinite product, 32; of an infinite integral, 70, (tests for) 71, 72; of a series 15, (Abel's test for) 17, (Dirichlet's test for) 17; of the geometric series, 19; of the hypergeometric series, 24; of the series <m>\Sigma n^{-s}</m>, 19; of the series occurring in Mathieu functions, 415; of trigonometrical series, 161; principle of, 14; radius of, 30; theorem on (Hardy's), 156. <em>See also</em> <term>Absolute convergence</term>, <term>Non-uniform convergence</term> <em>and</em> <term>Uniformity of convergence</term></li>
+            <li><term>Coordinates</term>, confocal, 398; orthogonal, 394</li>
+            <li><term>Cosecant</term>, series for, 135</li>
+            <li><term>Cosine</term>, <em>see</em> <term>Circular functions</term></li>
+            <li><term>Cosine</term>-integral [<m>\mathrm{Ci}(z)</m>], 346; -series (Fourier series), 171</li>
+            <li><term>Cotangents</term>, expansion of a function in series of, 139</li>
+            <li><term>Cubic function</term>, integration problem connected with, 445, 505</li>
+            <li><term>Cunningham's function</term> [<m>\omega_{n,m}(z)</m>], 347</li>
+            <li><term>Curve</term>, simple, 43; on a cone, extension of Cauchy's theorem to, 87; on a sphere (Seiffert's spiral), 520</li>
+            <li><term>Cut</term>, 275</li>
+        </ul>
+    </p>
+    <!-- D -->
+    <p>
+        <ul marker="">
+            <li><term>D'Alembert's ratio test</term> for convergence of series, 22</li>
+            <li><term>Darboux' formula</term>, 125</li>
+            <li><term>Decreasing sequence</term>, 12</li>
+            <li><term>Dedekind's theory of irrational numbers</term>, 4</li>
+            <li><term>Deficiency</term>, 448</li>
+            <li><term>Definite integrals</term>, evaluation of, 111<ndash/>124 (Chapter <xref ref="ch6" text="custom">vi</xref>)</li>
+            <li><term>Degree</term> of Legendre functions, 296, 301, 318</li>
+            <li><term>De la Vallée Poussin's test</term> for uniformity of convergence of an infinite integral, 72</li>
+            <li><term>De Morgan's test</term> for convergence of series, 23</li>
+            <li><term>Dependence</term> of one complex number on another, 41</li>
+            <li><term>Derangement</term> of convergent series, 25; of double series, 28; of infinite determinants, 37; of infinite products, 33, 34</li>
+            <li><term>Derivates of an analytic function</term>, 89; Cauchy's inequality for, 91; integrals for, 89</li>
+            <li><term>Derivates</term> of elliptic functions, <em>423</em></li>
+            <li><term>Determinant</term>, Hadamard's, 206</li>
+            <li><term>Determinants, infinite</term>, 36; convergence of, 36, (conditional) 408; discussed by Hill, 36, 408; evaluated by Hill in a particular case, 408; rearrangement of, 37</li>
+            <li><term>Difference equation</term> satisfied by the Gamma-function, 231</li>
+            <li><term>Differential equations</term> satisfied by elliptic functions and quotients of Theta-functions, 429, 463, 485; (partial) satisfied by Theta-functions, 463; Weierstrass' theorem on Gamma-functions and, 230. <em>See also</em> <term>Linear differential equations</term> <em>and</em> <term>Partial differential equations</term></li>
+            <li><term>Differentiation</term> of an asymptotic expansion, 153; of a Fourier series, 174; of an infinite integral, 74; of an integral, 67; of a series, 79, 91; of elliptic functions, <em>423</em>, 486; of the circular functions, 535; of the exponential function, 532; of the logarithmic function, 534, 539</li>
+            <li><term>Dirichlet's</term> conditions, 167; form of Fourier's theorem, 167; formula connecting repeated integrals, 75; integral, 252; integral for <m>\psi(z)</m>, 241; integral for Legendre functions, 308; test for convergence, 17</li>
+            <li><term>Discontinuities</term>, 42; and non-uniform convergence, 47; of Fourier series, 175; ordinary, 42; regular distribution of, 206; removable, 42</li>
+            <li><term>Discontinuous factor</term>, Cauchy's, 123</li>
+            <li><term>Discriminant</term> associated with Weierstrassian elliptic functions, 437</li>
+            <li><term>Divergence</term> of a series, 15; of infinite products, 33</li>
+            <li><term>Domain</term>, 44</li>
+            <li><term>Double circuit</term> integrals, 250, 287</li>
+            <!-- page 549 (PDF 561) -->
+            <li><term>Double integrals</term>, 68, 249</li>
+            <li><term>Double series</term>, 26; absolute convergence of, 28; convergence of (Stolz' condition), 27; methods of summing, 27; a particular form of, 51; rearrangement of, 28</li>
+            <li><term>Doubly periodic functions</term>, 422 <em>et seq.</em> <em>See</em> <term>Jacobian elliptic functions</term>, <term>Theta-functions</term> <em>and</em> <term>Weierstrassian elliptic functions</term></li>
+            <li><term>Duplication formula</term> for the circular functions, <em>535</em>; for the Gamma-function, 234; for the Jacobian elliptic functions, <em>491</em>; for the Sigma-function, <em>452</em>, <em>453</em>; for the Theta-functions, <em>481</em>; for the Weierstrassian elliptic function, 434; for the Weierstrassian Zeta-function, <em>452</em></li>
+        </ul>
+    </p>
+    <!-- E -->
+    <p>
+        <ul marker="">
+            <li><term>Electromagnetic waves</term>, equations for, 397</li>
+            <li><term>Elementary functions</term>, 82</li>
+            <li><term>Elementary transcendental functions</term>, 529<ndash/>540 (<xref ref="appendix" text="custom">Appendix</xref>). <em>See also</em> <term>Circular functions</term>, <term>Exponential function</term> <em>and</em> <term>Logarithm</term></li>
+            <li><term>Elliptic cylinder functions</term>, <em>see</em> <term>Mathieu functions</term></li>
+            <li><term>Elliptic functions</term>, 422<ndash/>528 (Chapters <xref ref="ch20" text="custom">xx</xref><ndash/><xref ref="ch22" text="custom">xxii</xref>); computation of, 478; construction of, 426, 471; derivate of, <em>423</em>; discovery of, by Abel, Gauss and Jacobi, 422, 505, 517; expressed by means of Theta-functions, 466; expressed by means of Weierstrassian functions, 441<ndash/>444; general addition formula, <em>450</em>; number of zeros (or poles) in a cell, 424, 425; order of, 425; periodicity of, 422, 472, 493, 495, 496; period parallelogram of, 423; relation between zeros and poles of, 426; residues of, 424, 497; transformations of, 501; with no poles (are constant), 424; with one double pole, 425, 427; with the same periods (relations between), 445; with two simple poles, 425, 484. <em>See also</em> <term>Jacobian elliptic functions</term>, <term>Theta-functions</term> <em>and</em> <term>Weierstrassian elliptic functions</term></li>
+            <li><term>Elliptic integrals</term>, 422, 505; first kind of, 508; function <m>E(u)</m> and, 510; function <m>\mathrm{Z}(u)</m> and, 511; inversion of, 422, 445, <em>447</em>, 473, 477, 505, 517; second kind of, 510, (addition formulae for) 511, 512, <em>527</em>, (imaginary transformation of) 512; third kind of, 515, <em>516</em>, (dynamical application of) 516, (parameter of) 515; three kinds of, 507. <em>See also</em> <term>Complete elliptic integrals</term></li>
+            <li><term>Elliptic membrane</term>, vibrations of, 397</li>
+            <li><term>Equating coefficients</term>, 59</li>
+            <li><term>Equation of degree <m>m</m></term> has <m>m</m> roots, <em>120</em></li>
+            <li><term>Equations</term>, indicial, 192; number of roots inside a contour, 119, <em>123</em>; of Mathematical Physics, 197, 379<ndash/>396; with periodic coefficients, 405. <em>See also</em> <term>Difference equation</term>, <term>Integral equations</term>, <term>Linear differential equations</term>, <em>and under the names of special equations</em></li>
+            <li><term>Equivalence of curvilinear integrals</term>, 83</li>
+            <li><term>Error</term>-function [<m>\mathrm{Erf}(x)</m> and <m>\mathrm{Erfc}(x)</m>], 335</li>
+            <li><term>Essential singularity</term>, 102; at infinity, 104</li>
+            <li><term>Eta-function</term> [<m>\mathrm{H}(u)</m>], 472</li>
+            <li><term>Eulerian integrals</term>, first kind of [<m>B(m, n)</m>], 247; expressed by Gamma-functions, 248; extended by Pochhammer, 250</li>
+            <li><term>Eulerian integrals</term>, second kind of, 235; <em>see</em> <term>Gamma-function</term></li>
+            <li><term>Euler's</term> constant [<m>\gamma</m>], 229, 240, <em>242</em>; expansion (Maclaurin's), 127; method of <sq>summing</sq> series, 155; product for the Gamma-function, 231; product for the Zeta-function of Riemann, 265</li>
+            <li><term>Evaluation of definite integrals and of infinite integrals</term>, 111<ndash/>124 (Chapter <xref ref="ch6" text="custom">vi</xref>)</li>
+            <li><term>Evaluation of Hill's infinite determinant</term>, 408</li>
+            <li><term>Even functions</term>, 115, 171; of Mathieu [<m>ce_n(z, q)</m>], 400</li>
+            <li><term>Existence</term> of derivatives of analytic function, 89; -theorems, 381</li>
+            <li><term>Expansions of functions</term>, 125<ndash/>149 (Chapter <xref ref="ch7" text="custom">vii</xref>); by Burmann, 129, 131; by Darboux, 125; by Euler and Maclaurin, 127; by Fourier and Bessel, <em>374</em>; by Lagrange, 132, <em>149</em>; by Laurent, 99; by Maclaurin, 94; by Plana, <em>145</em>; by Taylor, 93; by Wronski, viii, <em>147</em>; in infinite products, 136; in series of Bessel coefficients or Bessel functions, 368, 369, <em>374</em>, <em>377</em>; in series of cotangents, 139; in series of inverse factorials, 142; in series of Legendre polynomials or Legendre functions, 304, 316, <em>324</em>, <em>325</em>, <em>329</em>; in series of Neumann functions, 369, <em>377</em>; in series of parabolic cylinder functions, 345; in series of rational <!-- page 550 (PDF 562) -->functions, 134. <em>See also</em> <term>Asymptotic expansions</term>, <term>Fourier series</term>, <term>Series</term>, <em>and under the names of special functions</em></li>
+            <li><term>Exponential function</term>, 531; addition theorem for, 531; continuity of, 531; differentiation of, 532; periodicity of, 535</li>
+            <li><term>Exponential-integral</term> [<m>\mathrm{Ei}(z)</m>], 346</li>
+            <li><term>Exponents</term> at a regular point of a linear differential equation, 192</li>
+            <li><term>Exterior</term>, 44</li>
+            <li><term>External spheroidal harmonic</term>, 396</li>
+        </ul>
+    </p>
+    <!-- F -->
+    <p>
+        <ul marker="">
+            <li><term>Factor</term>, Cauchy's discontinuous, 123; periodicity-, 456</li>
+            <li><term>Factorials</term>, expansion in a series of inverse, 142</li>
+            <li><term>Factor-theorem</term> of Weierstrass, 137</li>
+            <li><term>Féjer's theorem</term> on the summability of Fourier series, 164</li>
+            <li><term>Ferrers' associated Legendre functions</term> [<m>P_n^m(z)</m> and <m>Q_n^m(z)</m>], 317</li>
+            <li><term>First kind</term>, Bessel functions of, 353; elliptic integrals of, 508, (complete) 511, (integration of) 508; Eulerian integral of, 247, (expressed by Gamma-functions) 248; integral equation of, 215; Legendre functions of, 301</li>
+            <li><term>First mean-value theorem</term>, 65, 96</li>
+            <li><term>Floquet's solution</term> of differential equations with periodic coefficients, 405</li>
+            <li><term>Fluctuation</term>, 56; total, 57</li>
+            <li><term>Foundations</term> of arithmetic and geometry, 529</li>
+            <li><term>Fourier-Bessel</term> expansion, <em>374</em>; integral, <em>377</em></li>
+            <li><term>Fourier constants</term>, 175</li>
+            <li><term>Fourier series</term>, 160<ndash/>187 (Chapter <xref ref="ch9" text="custom">ix</xref>); coefficients in, 173; differentiation of, 174; discontinuities of, 175; expansions of a function in, 167<ndash/>169; expansions of Jacobian elliptic functions in, 503, 504; expansion of Mathieu functions in, 402, <em>404</em>, 407, 413; Féjer's theorem on, 164; Hurwitz-Liapounoff theorem on, 175; series of sines and series of cosines, 171; summability of, 164; uniformity of convergence of, 169. <em>See also</em> <term>Trigonometrical series</term></li>
+            <li><term>Fourier's theorem</term>, Dirichlet's statement of, 167</li>
+            <li><term>Fourier's theorem on integrals</term>, 182, 205</li>
+            <li><term>Fredholm's</term> integral equation, 207<ndash/>211, 222</li>
+            <li><term>Functionality</term>, concept of, 41</li>
+            <li><term>Functions</term>, branches of, 106; identity of two, 98; limits of, 42; principal parts of, 102; without essential singularities, 105; which cannot be continued, 98. <em>See also under the names of special functions or special types of functions</em>, e.g. <term>Legendre functions</term>, <term>Analytic functions</term></li>
+            <li><term>Fundamental formulae of Jacobi</term> connecting Theta-functions, 460, <em>481</em></li>
+            <li><term>Fundamental</term> period parallelogram, 423; polygon (of automorphic functions), 448</li>
+            <li><term>Fundamental system</term> of solutions of a linear differential equation, 191, 194. <em>See also under the names of special equations</em></li>
+        </ul>
+    </p>
+    <!-- G -->
+    <p>
+        <ul marker="">
+            <li><term>Gamma-function</term> [<m>\Gamma(z)</m>], 229<ndash/>258 (Chapter <xref ref="ch12" text="custom">xii</xref>); asymptotic expansion of, 245, 270; circular functions and, 233; complete elliptic integrals and, 517<ndash/>520, <em>528</em>; contour integral (Hankel's) for, 238; difference equation satisfied by, 231; differential equations and, 230; duplication formula, 234; Euler's integral of the first kind and, 248; Euler's integral of the second kind, 235, (modified by Hankel) 238, (modified by Saalschütz) 237; Euler's product, 231; incomplete form of, 335; integrals for, (Binet's) 242<ndash/>245, (Euler's) 235; minimum value of, 247; multiplication formula, 234; series, (Kummer's) <em>244</em>, (Stirling's) 245; tabulation of, 247; trigonometrical integrals and, 250; Weierstrassian product, 229. <em>See also</em> <term>Eulerian integrals</term> <em>and</em> <term>Logarithmic derivate of the Gamma-function</term></li>
+            <li><term>Gauss'</term> discovery of elliptic functions, 422, 505, 517; integral for <m>\Gamma'(z)/\Gamma(z)</m>, 240; lemniscate functions, <em>see</em> <term>Lemniscate functions</term>; transformation of elliptic integrals, <em>526</em></li>
+            <li><term>Gegenbauer's function</term> [<m>C_n^\nu(z)</m>], 323; addition formula, <em>329</em>; differential equation for, 323; recurrence formulae, 324; relation with Legendre functions, 323; relation involving <!-- page 551 (PDF 563) -->Bessel functions and, <em>378</em>; Rodrigues' formula (analogue), 323; Schläfli's integral (analogue), 323</li>
+            <li><term>Genus</term>, 448</li>
+            <li><term>Geometric series</term>, 19</li>
+            <li><term>Glaisher's notation</term> for quotients and reciprocals of elliptic functions, 487</li>
+            <li><term>Greatest of the limits</term>, 13</li>
+            <li><term>Green's functions</term>, 387</li>
+        </ul>
+    </p>
+    <!-- H -->
+    <p>
+        <ul marker="">
+            <li><term>Hadamard's lemma</term>, 206</li>
+            <li><term>Half-periods</term> of Weierstrassian elliptic functions, 437</li>
+            <li><term>Hankel's</term> Bessel function of the second kind, <m>Y_n(z)</m>, 363; contour integral for <m>\Gamma(z)</m>, 238; integral for <m>J_n(z)</m>, 359</li>
+            <li><term>Hardy's</term> convergence theorem, 156; test for uniform convergence, 50</li>
+            <li><term>Harmonics</term>, solid and surface, 385; spheroidal, 396; zonal, 296; Sylvester's theorem concerning integrals of, <em>393</em></li>
+            <li><term>Heat</term>, equation of conduction of, 380</li>
+            <li><term>Heine-Borel theorem</term> (modified), 53</li>
+            <li><term>Heine's expansion</term> of <m>(t-z)^{-1}</m> in series of Legendre functions, 315</li>
+            <li><term>Hermite's equation</term>, 198, <em>203</em>, 336, 341. <em>See also</em> <term>Parabolic cylinder functions</term></li>
+            <li><term>Hermite's formula</term> for the generalised Zeta-function <m>\zeta(s, a)</m>, 263</li>
+            <li><term>Hill's equation</term>, 399, 406<ndash/>410; Hill's method of solution, 406</li>
+            <li><term>Hill's infinite determinant</term>, 36, <em>40</em>, 408; evaluation of, 408</li>
+            <li><term>Hobson's</term> associated Legendre functions, 319</li>
+            <li><term>Homogeneity</term> of Weierstrassian elliptic functions, <em>432</em></li>
+            <li><term>Homogeneous integral equations</term>, 211, 213</li>
+            <li><term>Hurwitz'</term> definition of the generalised Zeta-function <m>\zeta(s, a)</m>, 259; formula for <m>\zeta(s, a)</m>, 262; theorem concerning Fourier constants, 175</li>
+            <li><term>Hypergeometric equation</term>, <em>see</em> <term>Hypergeometric functions</term></li>
+            <li><term>Hypergeometric functions</term>, 275<ndash/>295 (Chapter <xref ref="ch14" text="custom">xiv</xref>); Barnes' integrals, 280, 283; contiguous, 288; continuation of, 282; contour integrals for, 285; differential equation for, <em>196</em>, <em>201</em>, 277; functions expressed in terms of, 275, 305; of two variables (Appell's), <em>294</em>; relations between twenty-four expressions involving, 278, 279, 284; Riemann's <m>P</m>-equation and, 202, 277; series for (convergence of), 24, 275; squares and products of, <em>292</em>; value of <m>F(a, b; c; 1)</m>, 275, <em>287</em>; values of special forms of hypergeometric functions, <em>292</em>, <em>295</em>. <em>See also</em> <term>Bessel functions</term>, <term>Confluent hypergeometric functions</term> <em>and</em> <term>Legendre functions</term></li>
+            <li><term>Hypergeometric series</term>, <em>see</em> <term>Hypergeometric functions</term></li>
+            <li><term>Hypothesis of Riemann</term> on zeros of <m>\zeta(s)</m>, 266</li>
+        </ul>
+    </p>
+    <!-- I -->
+    <p>
+        <ul marker="">
+            <li><term>Identically vanishing</term> power series, 58</li>
+            <li><term>Identity</term> of two functions, 98</li>
+            <li><term>Imaginary argument</term>, Bessel functions with [<m>I_n(z)</m> and <m>K_n(z)</m>], 366, 367, <em>377</em></li>
+            <li><term>Imaginary part</term> (<m>I</m>) of a complex number, 9</li>
+            <li><term>Imaginary transformation (Jacobi's)</term> of elliptic functions, 498, 499; of Theta-functions, <em>124</em>, 467; of <m>E(u)</m> and <m>\mathrm{Z}(u)</m>, 512</li>
+            <li><term>Improper integrals</term>, 75</li>
+            <li><term>Incomplete Gamma-functions</term> [<m>\gamma(n, x)</m>], 335</li>
+            <li><term>Increasing sequence</term>, 12</li>
+            <li><term>Indicial equation</term>, 192</li>
+            <li><term>Inequality</term> (Abel's), 16; (Hadamard's) 206; satisfied by Bessel coefficients, <em>372</em>; satisfied by Legendre polynomials, <em>297</em>; satisfied by Parabolic cylinder functions, <em>348</em>; satisfied by <m>\zeta(s, a)</m>, 268, 269</li>
+            <li><term>Infinite determinants</term>, <em>see</em> <term>Determinants</term></li>
+            <li><term>Infinite integrals</term>, 69; convergence of, 70, 71; differentiation of, 74; evaluation of, 111<ndash/>124; functions represented by, <em>see under the names of special functions</em>; representing analytic <!-- page 552 (PDF 564) -->functions, 92; theorems concerning, 73; uniform convergence of, 70, 72, 73. <em>See also</em> <term>Integrals</term> <em>and</em> <term>Integration</term></li>
+            <li><term>Infinite products</term>, 32; absolute convergence of, 32; convergence of, 32; divergence to zero, 33; expansions of functions as, 136, 137 (<em>see also under the names of special functions</em>); expressed by means of Theta-functions, <em>466</em>, <em>481</em>; uniform convergence of, 49</li>
+            <li><term>Infinite series</term>, <em>see</em> <term>Series</term></li>
+            <li><term>Infinity</term>, 11, 103; essential singularity at, 104; point at, 103; pole at, 104; zero at, 104</li>
+            <li><term>Integers</term>, positive, 3; signless, 3</li>
+            <li><term>Integrability</term> of continuous functions, 63; Riemann's condition of, 63</li>
+            <li><term>Integral, Borel's</term>, 140; and analytic continuation, 141</li>
+            <li><term>Integral, Cauchy's</term>, 119</li>
+            <li><term>Integral, Dirichlet's</term>, 252</li>
+            <li><term>Integral equations</term>, 205<ndash/>225 (Chapter <xref ref="ch11" text="custom">xi</xref>); Abel's, 223, <em>224</em>; Fredholm's, 207<ndash/>211, 222; homogeneous, 211, 213; kernel of, 207; Liouville-Neumann method of solution of, 215; nucleus of, 207; numbers (characteristic) associated with, 213; of the first and second kinds, 207, 215; satisfied by Mathieu functions, 400; satisfied by parabolic cylinder functions, <em>225</em>; Schlömilch's, 223; solutions in series, 222; Volterra's, 215; with variable upper limit, 207, 215</li>
+            <li><term>Integral formulae</term> for the Weierstrassian elliptic function, 430; for the Jacobian elliptic functions, 485, <em>487</em></li>
+            <li><term>Integral functions</term>, 106; and Mathieu's equation, 411</li>
+            <li><term>Integral properties</term> of Bessel functions, <em>373</em>, <em>378</em>; of Legendre functions, <em>219</em>, 299, 318; of Mathieu functions, 404; of Neumann's function, <em>378</em>; of parabolic cylinder functions, 344</li>
+            <li><term>Integrals</term>, 61<ndash/>81 (Chapter <xref ref="ch4" text="custom">iv</xref>); along curves (equivalence of), 87; complex, 77, 78; differentiation of, 67; double, 68, 249; double-circuit, 250, 287; evaluation of, 111<ndash/>124; for derivates of an analytic function, 89; functions represented by, <em>see under the names of the special functions</em>; improper, 75; lower, 61; of harmonics (Sylvester's theorem), <em>393</em>; of irrational functions, 445; of periodic functions, 112; principal values of, 75, 117; regular, 195; repeated, 68, 75; representing analytic functions, 92; representing areas, 61, 540; round a contour, 85; upper, 61. <em>See also</em> <term>Elliptic integrals</term>, <term>Infinite integrals</term>, <em>and</em> <term>Integration</term></li>
+            <li><term>Integral theorem</term>, Fourier's, 182, 205; of Fourier-Bessel, 377</li>
+            <li><term>Integration</term>, 61; complex, 77; contour-, 77; general theorem on, 63; general theorem on complex, 78; of asymptotic expansions, 153; of integrals, 68, 74, 75; of series, 78; problem connected with cubics or quartics and elliptic functions, 445, 505. <em>See also</em> <term>Infinite integrals</term> <em>and</em> <term>Integrals</term></li>
+            <li><term>Interior</term>, 44</li>
+            <li><term>Internal spheroidal harmonics</term>, 396</li>
+            <li><term>Invariants</term> of Weierstrassian elliptic functions, 430</li>
+            <li><term>Inverse factorials</term>, expansions in series of, 142</li>
+            <li><term>Inversion</term> of elliptic integrals, 422, 445, <em>447</em>, 473, 477, 505, 517</li>
+            <li><term>Irrational functions</term>, integration of, 445, 505</li>
+            <li><term>Irrational-real</term> numbers, 5</li>
+            <li><term>Irreducible set</term> of zeros or poles, 423</li>
+            <li><term>Irregular points</term> (singularities) of differential equations, 191, 196</li>
+            <li><term>Iterated functions</term>, 216</li>
+        </ul>
+    </p>
+    <!-- J -->
+    <p>
+        <ul marker="">
+            <li><term>Jacobian elliptic functions</term> [<m>\sn u</m>, <m>\cn u</m>, <m>\dn u</m>], 425, 471, 484<ndash/>528 (Chapter <xref ref="ch22" text="custom">xxii</xref>); addition theorems for, 487, 490, <em>523</em>, <em>528</em>; connexion with Weierstrassian functions, 498; definitions of <m>\operatorname{am} u</m>, <m>\Delta\phi</m>, <m>\sn u</m> (<m>\sin\operatorname{am} u</m>), <m>\cn u</m>, <m>\dn u</m>, 471, 485, 487; differential equations satisfied by, 463, 485; differentiation of, 486; duplication formulae for, <em>491</em>; Fourier series for, 503, 504, <em>528</em>; geometrical illustration of, 517, 520; general description of, 497; Glaisher's notation for quotients and reciprocals of, 487; infinite products for, 501, <em>525</em>; integral formulae for, 485, <em>487</em>; Jacobi's imaginary transformation of, 498, 499; Landen's transformation of, 500; modular angle of, 485; modulus of, 472, 485, (complementary) 472, 486; parametric <!-- page 553 (PDF 565) -->representation of points on curves by, 517, <em>520</em>, 520, <em>526</em>; periodicity of, 472, 493, 495, 496; poles of, 425, 496, 497; quarter periods, <m>K</m>, <m>iK'</m>, of, 472, 491, 492, 494; relations between, 485; residues of, 497; Seiffert's spherical spiral and, 520; triplication formulae, 523, <em>527</em>, <em>528</em>; values of, when <m>u</m> is <m>\tfrac{1}{2}K</m>, <m>\tfrac{1}{2}iK'</m> or <m>\tfrac{1}{2}(K+iK')</m>, <em>493</em>, <em>499</em>, <em>500</em>; values of, when the modulus is small, <em>525</em>. <em>See also</em> <term>Elliptic functions</term>, <term>Elliptic integrals</term>, <term>Lemniscate functions</term>, <term>Theta-functions</term>, <em>and</em> <term>Weierstrassian elliptic functions</term></li>
+            <li><term>Jacobi's</term> discovery of elliptic functions, 422, 505; earlier notation for Theta-functions, 472; fundamental Theta-function formulae, 460, <em>481</em>; imaginary transformations, <em>124</em>, 467, 498, 499, 512; Zeta-function, <em>see under</em> <term>Zeta-function of Jacobi</term></li>
+            <li><term>Jordan's lemma</term>, 115</li>
+        </ul>
+    </p>
+    <!-- K -->
+    <p>
+        <ul marker="">
+            <li><term>Kernel</term>, 207</li>
+            <li><term>Klein's theorem</term> on linear differential equations with five singularities, 197</li>
+            <li><term>Kummer's</term> formulae for confluent hypergeometric functions, 332; series for <m>\log\Gamma(z)</m>, <em>244</em></li>
+        </ul>
+    </p>
+    <!-- L -->
+    <p>
+        <ul marker="">
+            <li><term>Lacunary function</term>, 48<!-- UNREADABLE: PDF page 565, the first digit of this page number is covered by a reader's handwritten "9" in ink; the printed digit beneath is not legible. "48" is the OCR's reading, kept provisionally; the reader's correction would give 98. --></li>
+            <li><term>Lagrange's</term> expansion, 132, <em>149</em>; form for the remainder in Taylor's series, 96</li>
+            <li><term>Lamé's equation</term>, 198; generalised, 198; solution of, <em>452</em>, <em>528</em></li>
+            <li><term>Landen's transformation</term> of Jacobian elliptic functions, 469, 500, <em>526</em></li>
+            <li><term>Laplace's equation</term>, 379; its general solution, 381; solutions involving functions of Legendre and Bessel, 384, 388; solution with given boundary conditions, 386; symmetrical solution of, <em>392</em>; transformations of, <em>394</em></li>
+            <li><term>Laplace's integrals</term> for Legendre polynomials and functions, 306, 307, 308, 313, 320, <em>328</em></li>
+            <li><term>Laurent's expansion</term>, 99</li>
+            <li><term>Least of limits</term>, 13</li>
+            <li><term>Lebesgue's lemma</term>, 167</li>
+            <li><term>Left (<m>L</m>-) class</term>, 4</li>
+            <li><term>Legendre's equation</term>, 198, 298; for associated functions, 318; second solution of, 310. <em>See also</em> <term>Legendre functions</term> <em>and</em> <term>Legendre polynomials</term></li>
+            <li><term>Legendre functions</term>, 296<ndash/>330 (Chapter <xref ref="ch15" text="custom">xv</xref>); <m>P_n(z)</m>, <m>Q_n(z)</m>, <m>P_n^m(z)</m>, <m>Q_n^m(z)</m> defined, 300, 310, 317, 319; addition formulae for, 322, 387; Bessel functions and, <em>358</em>, 361, <em>394</em>; degree of, 301, 318; differential equation for, 198, 300, 318; distinguished from Legendre polynomials, 300; expansions in ascending series, 305, 320; expansions in descending series, 296, 311, 320, <em>328</em>; expansion of a function as a series of, <em>328</em>; expressed by Murphy as hypergeometric functions, 305, <em>306</em>; expression of <m>Q_n(z)</m> in terms of Legendre polynomials, <em>313</em>, 314, <em>327</em>; Ferrers' functions associated with, 317, 318; first kind of, 301; Gegenbauer's function, <m>C_n^\nu(z)</m>, associated with, <em>see</em> <term>Gegenbauer's function</term>; Heine's expansion of <m>(t-z)^{-1}</m> as a series of, 315; Hobson's functions associated with, 319; integral connecting Bessel functions with, <em>358</em>; integral properties of, 318; Laplace's integrals for, 306, 307, 313, 320, <em>328</em>; Mehler-Dirichlet integral for, 308; order of, 318; recurrence formulae for, 301, 312; Schläfli's integral for, <em>298</em>, 300; second kind of, 310<ndash/>314, 319, 320; summation of <m>\Sigma h^n P_n(z)</m> and <m>\Sigma h^n Q_n(z)</m>, 296, <em>315</em>; zeros of, <em>297</em>, <em>310</em>, <em>329</em>. <em>See also</em> <term>Legendre polynomials</term> <em>and</em> <term>Legendre's equation</term></li>
+            <li><term>Legendre polynomials</term> [<m>P_n(z)</m>], <em>95</em>, 296; addition formula for, 320, 387; degree of, 296; differential equation for, 198, 298; expansion in ascending series, 305; expansion in descending series, 296, <em>328</em>; expansion of a function as a series of, 304, 316, <em>324</em>, <em>325</em>, <em>326</em>, <em>329</em>; expressed by Murphy as a hypergeometric function, 305, <em>306</em>; Heine's expansion of <m>(t-z)^{-1}</m> as a series of, 315; integral connecting Bessel functions with, <em>358</em>; integral properties of, <em>219</em>, 299; Laplace's equation and, 384; Laplace's integrals for, 306, <em>308</em>; Mehler-Dirichlet integral for, 308; Neumann's expansion in series of, 316; numerical inequality satisfied by, <em>297</em>; recurrence formulae for, 301, 303; Rodrigues' formula for, <em>219</em>, 297; Schläfli's integral for, 297, <em>298</em>; summation of <m>\Sigma h^n P_n(z)</m>, 296; zeros of, <em>297</em>, <em>310</em>. <em>See also</em> <term>Legendre functions</term></li>
+            <li><term>Legendre's relation</term> between complete elliptic integrals, 513</li>
+            <li><term>Lemniscate functions</term> [<m>\mathrm{sin\,lemn}\,\phi</m> and <m>\mathrm{cos\,lemn}\,\phi</m>], 517</li>
+            <!-- page 554 (PDF 566) -->
+            <li><term>Liapounoff's theorem</term> concerning Fourier constants, 175</li>
+            <li><term>Limit</term>, condition for existence of, 13</li>
+            <li><term>Limit</term> of a function, 42; of a sequence, viii, 11, 12; -point (the Bolzano-Weierstrass theorem), 13</li>
+            <li><term>Limiting circle</term>, 98</li>
+            <li><term>Limits, greatest of</term> and <term>least of</term>, 13</li>
+            <li><term>Limit to the value</term> of a complex integral, 78</li>
+            <li><term>Lindemann's theory</term> of Mathieu's equation, 410</li>
+            <li><term>Linear differential equations</term>, 188<ndash/>204 (Chapter <xref ref="ch10" text="custom">x</xref>), 379<ndash/>396 (Chapter <xref ref="ch18" text="custom">xviii</xref>); exponents of, 192; fundamental system of solutions of, 191, 194; irregular singularities of, 191, 196; ordinary point of, 188; regular integral of, 195; regular point of, 191; singular points of, 188, 191, (confluence of) 196; solution of, 188, 191, (uniqueness of) 190; special types of equations:<mdash/>Bessel's for circular cylinder functions, 198, 336, 351, 352, 366; Gauss' for hypergeometric functions, <em>196</em>, <em>201</em>, 277; Gegenbauer's, 323; Hermite's, 198, 336, 341; Hill's, 399, 406; Jacobi's for Theta-functions, 463; Lamé's, 198; Laplace's, 379, 381; Legendre's for zonal and surface harmonics, 198, 298, 318; Mathieu's for elliptic cylinder functions, 198, 399; Neumann's, <em>377</em>; Riemann's for <m>P</m>-functions, 200, 277, 285, 288; Stokes', 198; Weber's for parabolic cylinder functions, 198, <em>203</em>, 336, 341; Whittaker's for confluent hypergeometric functions, 331; equation for conduction of Heat, 380; equation of Telegraphy, 380; equation of wave motions, 380, 390, <em>395</em>; equations with five singularities (the Klein-Bôcher theorem), 197; equations with three singularities, 200; equations with two singularities, 202; equations with <m>r</m> singularities, <em>203</em>; equation of the third order with regular integrals, <em>204</em></li>
+            <li><term>Liouville's</term> method of solving integral equations, 215</li>
+            <li><term>Liouville's theorem</term>, 105, 424</li>
+            <li><term>Logarithm</term>, 533; continuity of, 533, 539; differentiation of, 534, 539; expansion of, 534, 539; of complex numbers, 539</li>
+            <li><term>Logarithmic derivate</term> of the Gamma-function [<m>\psi(z)</m>], 234, 235; Binet's integrals for, 242<ndash/>245; circular functions and, 234; Dirichlet's integral for, 241; Gauss' integral for, 240</li>
+            <li><term>Logarithmic derivate</term> of the Riemann Zeta-function, <em>273</em></li>
+            <li><term>Logarithmic-integral function</term> [<m>\mathrm{Li}\, z</m>], 335</li>
+            <li><term>Lower integral</term>, 61</li>
+            <li><term>Lunar perigee and node</term>, motions of, 399</li>
+        </ul>
+    </p>
+    <!-- M -->
+    <p>
+        <ul marker="">
+            <li><term>Maclaurin's</term> (and Euler's) expansion, 127; test for convergence of infinite integrals, 71; theorem, 94</li>
+            <li><term>Many-valued</term> functions, 106</li>
+            <li><term>Mascheroni's constant</term> [<m>\gamma</m>], 229, 240, <em>242</em></li>
+            <li><term>Mathematical Physics</term>, equations of, 197, 379<ndash/>396 (Chapter <xref ref="ch18" text="custom">xviii</xref>). <em>See also under</em> <term>Linear differential equations</term> <em>and the names of special equations</em></li>
+            <li><term>Mathieu functions</term> [<m>ce_n(z, q)</m>, <m>se_n(z, q)</m>, <m>in_n(z, q)</m>], 397<ndash/>421 (Chapter <xref ref="ch19" text="custom">xix</xref>); construction of, 402, 413; convergence of series in, 415; even and odd, 400; expansions as Fourier series, 402, <em>404</em>, 413; integral equations satisfied by, 400, <em>402</em>; integral formulae, 404; order of, 403; second kind of, <em>420</em></li>
+            <li><term>Mathieu's equation</term>, 198, 397<ndash/>421 (Chapter <xref ref="ch19" text="custom">xix</xref>); general form, solutions by Floquet, 405, by Lindemann and Stieltjes, 410, by the method of change of parameter, 417; second solution of, 406, 413, <em>420</em>; solutions in asymptotic series, 418; solutions which are periodic, <em>see</em> <term>Mathieu functions</term>; the integral function associated with, 411. <em>See also</em> <term>Hill's equation</term></li>
+            <li><term>Mean-value theorems</term>, 65, 66, 96</li>
+            <li><term>Mehler's integral</term> for Legendre functions, 308</li>
+            <li><term>Mellin's</term> (and Barnes') type of contour integral, 280, 337</li>
+            <li><term>Membranes</term>, vibrations of, 389, 397, 398</li>
+            <li><term>Mesh</term>, 423</li>
+            <li><term>Methods of <sq>summing</sq> series</term>, 154<ndash/>156</li>
+            <li><term>Minding's formula</term>, <em>119</em></li>
+            <!-- page 555 (PDF 567) -->
+            <li><term>Minimum value</term> of <m>\Gamma(x)</m>, 247</li>
+            <li><term>Modified Heine-Borel theorem</term>, 53</li>
+            <li><term>Modular</term> angle, 485; function, 474, (equation connected with) 475; -surface, 41</li>
+            <li><term>Modulus</term>, 423; of a complex number, 8; of Jacobian elliptic functions, 472, 485, (complementary) 472, 486; periods of elliptic functions regarded as functions of the, 477, 491, 492, 494, 514</li>
+            <li><term>Monogenic</term>, 83</li>
+            <li><term>Motions</term> of lunar perigee and node, 399</li>
+            <li><term>M-test</term> for uniformity of convergence, 49</li>
+            <li><term>Multiplication formula</term> for <m>\Gamma(z)</m>, 234; for the Sigma-function, <em>453</em></li>
+            <li><term>Multiplication</term> of absolutely convergent series, 29; of asymptotic expansions, 152; of convergent series (Abel's theorem<!-- a speck over the second e makes it look accented -->), 58, <em>59</em></li>
+            <li><term>Multipliers</term> of Theta-functions, 456</li>
+            <li><term>Murphy's formulae</term> for Legendre functions and polynomials, 305, <em>306</em></li>
+        </ul>
+    </p>
+    <!-- N -->
+    <p>
+        <ul marker="">
+            <li><term>Neumann's</term> definition of Bessel functions of the second kind, 365; expansions in series of Legendre and Bessel functions, 316, 367; integral for the Legendre function of the second kind, 314; method of solving integral equations, 215</li>
+            <li><term>Neumann's function</term> [<m>O_n(z)</m>], 368; differential equation satisfied by, <em>377</em>; expansion of, 368; expansion of functions in series of, 369, <em>377</em>; integral for, 368; integral properties of, <em>378</em>; recurrence formulae for, <em>368</em></li>
+            <li><term>Non-uniform convergence</term>, 44; and discontinuity, 47</li>
+            <li><term>Normal functions</term>, 218</li>
+            <li><term>Notations</term>, for Bessel functions, 350, 365; for Legendre functions, 319, 320; for quotients and reciprocals of elliptic functions, 487; for Theta-functions, 457, 472, 480</li>
+            <li><term>Nucleus</term> of an integral equation, 207; symmetric, 217, 222</li>
+            <li><term>Numbers</term>, 3<ndash/>10 (Chapter <xref ref="ch1" text="custom">i</xref>); basic, 455; Bernoulli's, 126; Cauchy's, 372; characteristic, 213, (reality of) 220; complex, 6; irrational, 6; irrational-real, 5; pairs of, 6; rational, 3, 4; rational-real, 5; real, 5</li>
+        </ul>
+    </p>
+    <!-- O -->
+    <p>
+        <ul marker="">
+            <li><term>Odd functions</term>, 115, 171; of Mathieu, [<m>se_n(z, q)</m>], 400</li>
+            <li><term>Open</term>, 44</li>
+            <li><term>Order</term> (<m>O</m> and <m>o</m>), 11; of Bernoullian polynomials, 126; of Bessel functions, 351; of elliptic functions, 425; of Legendre functions, 318; of Mathieu functions, 403; of poles of a function, 102; of terms in a series, 24; of zeros of a function, 94</li>
+            <li><term>Ordinary discontinuity</term>, 42</li>
+            <li><term>Ordinary point</term> of a linear differential equation, 188</li>
+            <li><term>Orthogonal</term> coordinates, 394; functions, 218</li>
+            <li><term>Oscillation</term>, 11</li>
+        </ul>
+    </p>
+    <!-- P -->
+    <p>
+        <ul marker="">
+            <li><term>Parabolic cylinder functions</term> [<m>D_n(z)</m>], 341; contour integral for, 343; differential equation for, 198, <em>203</em>, 341; expansion in a power series, 341; expansion of a function as a series of, 345; general asymptotic expansion of, 342; inequalities satisfied by, <em>348</em>; integral equation satisfied by, <em>225</em>; integral properties, 344; integrals involving, <em>347</em>; integrals representing, <em>347</em>; properties when <m>n</m> is an integer, 344, <em>347</em>, <em>348</em>; recurrence formulae, 344; relations between different kinds of [<m>D_n(z)</m> and <m>D_{-n-1}(\pm iz)</m>], 342; zeros of, 348. <em>See also</em> <term>Weber's equation</term></li>
+            <li><term>Parallelogram of periods</term>, 423</li>
+            <li><term>Parameter</term>, change of (method of solving Mathieu's equation), 417; connected with Theta-functions, 456; of a point on a curve, 435, <em>489</em>, <em>490</em>, <em>520</em>, <em>523</em>, <em>526</em>; of third kind of elliptic integral, 515; thermometric, 398</li>
+            <li><term>Parseval's theorem</term>, 177</li>
+            <li><term>Partial differential equations</term>, property of, 383, <em>384</em>; <em>see also</em> <term>Linear differential equations</term></li>
+            <li><term>Partition function</term>, 455</li>
+            <li><term>Parts</term>, real and imaginary, 9</li>
+            <!-- page 556 (PDF 568) -->
+            <li><term>Pearson's function</term> [<m>\omega_{n,m}(z)</m>], 347</li>
+            <li><term>P-equation, Riemann's</term>, 200, 331; connexion with the hypergeometric equation, 202, 277; solutions of, 277, 285, (relations between) 288; transformations of, 201</li>
+            <li><term>Periodic coefficients</term>, equations with (Floquet's theory of), 405</li>
+            <li><term>Periodic functions</term>, integrals involving, 112, 250. <em>See also</em> <term>Fourier series</term> <em>and</em> <term>Doubly periodic functions</term></li>
+            <li><term>Periodicity factors</term>, 456</li>
+            <li><term>Periodicity</term> of circular and exponential functions, 535<ndash/>537; of elliptic functions, 422, 427, 472, 493, 495, 496; of Theta-functions, 456</li>
+            <li><term>Periodic solutions</term> of Mathieu's equation, 400</li>
+            <li><term>Period-parallelogram</term>,<!-- a speck above the comma makes it look like a semicolon --> 423; fundamental, 423</li>
+            <li><term>Periods of elliptic functions</term>, 422; <em>qua</em> functions of the modulus, 477, 491, 492, 494, 514</li>
+            <li><term>Pincherle's functions</term> (modified Legendre functions), <em>329</em></li>
+            <li><term>Plana's expansion</term>, <em>145</em></li>
+            <li><term>Pochhammer's extension</term> of Eulerian integrals, 250</li>
+            <li><term>Point</term>, at infinity, 103; limit-, 13; representative, 9; singular, 188, 196</li>
+            <li><term>Poles of a function</term>, 102; at infinity, 104; irreducible set of, 423; number in a cell, 424; relations between zeros of elliptic functions and, 426; residues at, 425, 497; simple, 102</li>
+            <li><term>Polygon</term>, (fundamental) of automorphic functions, 448</li>
+            <li><term>Polynomials</term>, expressed as series of Legendre polynomials, 304; of Abel, 347; of Bernoulli, 126; of Legendre, <em>see</em> <term>Legendre polynomials</term>; of Sonine, 346</li>
+            <li><term>Popular conception</term> of an angle, 539; of continuity, 42</li>
+            <li><term>Positive integers</term>, 3</li>
+            <li><term>Power series</term>, 29; circle of convergence of, 30; continuity of, 57, (Abel's theorem) 57; expansions of functions in, <em>see under the names of special functions</em>; identically vanishing, 58; Maclaurin's expansion in, 94; radius of convergence of, 30; series derived from, 31; Taylor's expansion in, 93; uniformity of convergence of, 57</li>
+            <li><term>Principal</term> part of a function, 102; solution of a certain equation, 475; value of an integral, 75, 117; value of the argument of a complex number, 9, 538</li>
+            <li><term>Principle of convergence</term>, viii, 14</li>
+            <li><term>Pringsheim's theorem</term> on summation of double series, 28</li>
+            <li><term>Products</term> of Bessel functions, <em>372</em>, <em>373</em>, <em>376</em>, <em>378</em>, <em>421</em>; of hypergeometric functions, <em>292</em>. <em>See also</em> <term>Infinite products</term></li>
+        </ul>
+    </p>
+    <!-- Q -->
+    <p>
+        <ul marker="">
+            <li><term>Quarter periods</term> <m>K</m>, <m>iK'</m>, 472, 491, 492, 494. <em>See also</em> <term>Elliptic integrals</term></li>
+            <li><term>Quartic</term>, canonical form of, 506; integration problem connected with, 445, 505</li>
+            <li><term>Quasi-periodicity</term>, 438, 440, 456</li>
+            <li><term>Quotients</term> of elliptic functions (Glaisher's notation), 487, 504; of Theta-functions, 470</li>
+        </ul>
+    </p>
+    <!-- R -->
+    <p>
+        <ul marker="">
+            <li><term>Radius of convergence</term> of power series, 30</li>
+            <li><term>Rational functions</term>, 105; expansions in series of, 134</li>
+            <li><term>Rational</term> numbers, 3, 4; -real numbers, 5</li>
+            <li><term>Real functions</term> of real variables, 56</li>
+            <li><term>Reality</term> of characteristic numbers, 220</li>
+            <li><term>Real numbers</term>, rational and irrational, 5</li>
+            <li><term>Real part</term> (<m>R</m>) of a complex number, 9</li>
+            <li><term>Rearrangement</term> of convergent series, 25; of double series, 28; of infinite determinants, 37</li>
+            <li><term>Reciprocal functions</term>, Volterra's, 212</li>
+            <li><term>Reciprocals</term> of elliptic functions (Glaisher's notation), 487, 504</li>
+            <li><term>Recurrence formulae</term>, for Bessel functions, 353, <em>366</em>, 366, <em>367</em>; for confluent hypergeometric functions, <em>346</em>; for Gegenbauer's function, 324; for Legendre functions, 301, 303, 312; for Neumann's function, <em>368</em>; for parabolic cylinder functions, 344. <em>See also</em> <term>Contiguous hypergeometric functions</term></li>
+            <li><term>Region</term>, 44</li>
+            <!-- page 557 (PDF 569) -->
+            <li><term>Regular</term>, 83; distribution of discontinuities, 206; integrals of linear differential equations, 195, (of the third order) <em>204</em>; points (singularities) of linear differential equations, 191</li>
+            <li><term>Relations</term> between Bessel functions, 354, <em>364</em>; between confluent hypergeometric functions <m>W_{\pm k,m}(\pm z)</m> and <m>M_{k,\pm m}(z)</m>, 340; between contiguous hypergeometric functions, 288; between parabolic cylinder functions <m>D_n(\pm z)</m> and <m>D_{-n-1}(\pm iz)</m>, 342; between poles and zeros of elliptic functions, 426; between Riemann Zeta-functions <m>\zeta(s)</m> and <m>\zeta(1-s)</m>, 263. <em>See also</em> <term>Recurrence formulae</term></li>
+            <li><term>Remainder</term> after <m>n</m> terms of a series, 15; in Taylor's series, 95</li>
+            <li><term>Removable discontinuity</term>, 42</li>
+            <li><term>Repeated integrals</term>, 68, 75</li>
+            <li><term>Representative point</term>, 9</li>
+            <li><term>Residues</term>, 111<ndash/>124 (Chapter <xref ref="ch6" text="custom">vi</xref>), defined, 111; of elliptic functions, 425, 497</li>
+            <li><term>Riemann's</term> associated function, 177, 178; condition of integrability, 63; equations satisfied by analytic functions, <em>84</em>; hypothesis concerning <m>\zeta(s)</m>, 266; lemmas, 166, 178, 180; <m>P</m>-equation, 200, 277, 285, 288, (transformation of) 201, (and the hypergeometric equation) 202, <em>see also</em> <term>Hypergeometric functions</term>; theory of trigonometrical series, 177<ndash/>182; Zeta-function, <em>see</em> <term>Zeta-function (of Riemann)</term></li>
+            <li><term>Riesz'</term> method of <sq>summing</sq> series, 156</li>
+            <li><term>Right (<m>R</m>) class</term>, 4</li>
+            <li><term>Rodrigues' formula</term> for Legendre polynomials, 297; modified, for Gegenbauer's function, 323</li>
+            <li><term>Roots</term> of an equation, number of, <em>120</em>, (inside a contour) 119, <em>123</em>; of Weierstrassian elliptic functions (<m>e_1</m>, <m>e_2</m>, <m>e_3</m>), 436</li>
+        </ul>
+    </p>
+    <!-- S -->
+    <p>
+        <ul marker="">
+            <li><term>Saalschütz' integral</term> for the Gamma-function, 237</li>
+            <li><term>Schläfli's integral</term> for Bessel functions, 356, <em>366</em>; for Legendre polynomials and functions, 297, 298, 300; modified, for Gegenbauer's function, 323</li>
+            <li><term>Schlömilch's</term> expansion in series of Bessel coefficients, viii, 369; integral equation, 223</li>
+            <li><term>Schmidt's theorem</term>, 217</li>
+            <li><term>Schwarz' lemma</term>, 181</li>
+            <li><term>Second kind</term>, Bessel function of, (Hankel's) 363, (Neumann's) 365, (modified) 367; elliptic integral of [<m>E(u)</m>, <m>\mathrm{Z}(u)</m>], 510, (complete) 511; Eulerian integral of, 235, (extended) 238; integral equation of, 207, 215; Legendre function of, 310<ndash/>314, 319, 320</li>
+            <li><term>Second mean-value theorem</term>, 66</li>
+            <li><term>Second solution</term> of Bessel's equation, 363, 365, (modified) 367; of Legendre's equation, 310; of Mathieu's equation, 406, <em>420</em>; of the hypergeometric equation, 280, (confluent form) 337; of Weber's equation, 341</li>
+            <li><term>Section</term>, 4</li>
+            <li><term>Seiffert's spherical spiral</term>, 520</li>
+            <li><term>Sequences</term>, 11; decreasing, 12; increasing, 12</li>
+            <li><term>Series</term> (infinite series), 15; absolutely convergent, 18; change of order of terms in, 25; conditionally convergent, 18; convergence of, 15; differentiation of, 79, 92; divergence of, 15; geometric, 19; integration of, 78; methods of summing, 154<ndash/>156; multiplication of, 29, 58, <em>59</em>; of analytic functions, 91; of cosines, 171; of cotangents, 139; of inverse factorials, 142; of powers, <em>see</em> <term>Power series</term>; of rational functions, 134; of sines, 172; of variable terms, 44 (<em>see also</em> <term>Uniformity of convergence</term>); order of terms in, 24; remainder of, 15; representing particular functions, <em>see under the name of the function</em>; solutions of differential and integral equations in, 188<ndash/>196, 222; Taylor's, 93. <em>See also</em> <term>Asymptotic expansions</term>, <term>Convergence</term>, <term>Expansions</term>, <term>Fourier series</term>, <term>Trigonometrical series</term> <em>and</em> <term>Uniformity of convergence</term></li>
+            <li><term>Set, irreducible</term> (of zeros or poles), 423</li>
+            <li><term>Sigma-functions</term> of Weierstrass [<m>\sigma(z)</m>, <m>\sigma_1(z)</m>, <m>\sigma_2(z)</m>, <m>\sigma_3(z)</m>], 440, 441; addition formula for, 444, <em>451</em>, <em>453</em>; analogy with circular functions, 440; duplication formulae, <em>452</em>, <em>453</em>; four types of, 441; expression of elliptic functions by, 443; quasi-periodic properties, 440; singly infinite product for, <em>441</em>; three-term equation involving, <em>445</em>; Theta-functions connected with, <em>441</em>, 466, 480; triplication formula, <em>452</em></li>
+            <!-- page 558 (PDF 570) -->
+            <li><term>Signless integers</term>, 3</li>
+            <li><term>Simple</term> curve, 43; pole, 102; zero, 94</li>
+            <li><term>Simply-connected</term> region, 448</li>
+            <li><term>Sine</term>, product for, <em>137</em>. <em>See also</em> <term>Circular functions</term></li>
+            <li><term>Sine</term>-integral [<m>\mathrm{Si}(z)</m>], 346, -series (Fourier series), 172</li>
+            <li><term>Singly-periodic</term> functions, 422. <em>See also</em> <term>Circular functions</term></li>
+            <li><term>Singularities</term>, 83, 84, 103, 188, 191, 196; at infinity, 104; confluence of, 197, 331; equations with five, 197; equations with three, 200, <em>204</em>; equations with two, 202; equations with <m>r</m>, <em>203</em>; essential, 102, 104; irregular, 191, 196; regular, 191</li>
+            <li><term>Singular points</term> (singularities) of linear differential equations, 188, 196</li>
+            <li><term>Solid harmonics</term>, 385</li>
+            <li><term>Solution of Riemann's P-equation</term> by hypergeometric functions, 277, 282</li>
+            <li><term>Solutions of differential equations</term>, <em>see</em> Chapters <xref ref="ch10" text="custom">x</xref>, <xref ref="ch18" text="custom">xviii</xref>, <em>and under the names of special equations</em></li>
+            <li><term>Solutions of integral equations</term>, <em>see</em> Chapter <xref ref="ch11" text="custom">xi</xref></li>
+            <li><term>Sonine's polynomial</term> [<m>T_m^n(z)</m>], 346</li>
+            <li><term>Spherical harmonics</term>, <em>see</em> <term>Harmonics</term></li>
+            <li><term>Spherical spiral</term>, Seiffert's, 520</li>
+            <li><term>Spheroidal harmonics</term>, 396</li>
+            <li><term>Squares</term> of hypergeometric functions, <em>292</em>; of Jacobian elliptic functions (relations between), 485; of Theta-functions (relations between), 459</li>
+            <li><term>Statement of Fourier's theorem</term>, Dirichlet's, 167</li>
+            <li><term>Steadily</term> tending to zero, 17</li>
+            <li><term>Stieltjes' theory</term> of Mathieu's equation, 410</li>
+            <li><term>Stirling's series</term> for the Gamma-function, 245</li>
+            <li><term>Stokes' equation</term>, 198</li>
+            <li><term>Stolz' condition</term> for convergence of double series, 27</li>
+            <li><term>Strings</term>, vibrations of, 160</li>
+            <li><term>Successive substitutions</term>, method of, 215</li>
+            <li><term>Sum-formula</term> of Euler and Maclaurin, 128</li>
+            <li><term>Summability</term>, methods of, 154<ndash/>156; of Fourier series, 164; uniform, <em>156</em></li>
+            <li><term>Surface harmonic</term>, 385</li>
+            <li><term>Surface, modular</term>, 41</li>
+            <li><term>Surfaces, nearly spherical</term>, <em>326</em></li>
+            <li><term>Sylvester's theorem</term> concerning integrals of harmonics, <em>393</em></li>
+            <li><term>Symmetric nucleus</term>, 217, 222</li>
+        </ul>
+    </p>
+    <!-- T -->
+    <p>
+        <ul marker="">
+            <li><term>Tabulation</term> of Bessel functions, 370; of complete elliptic integrals, 511; of Gamma-functions, 247</li>
+            <li><term>Taylor's series</term>, 93; remainder in, 95</li>
+            <li><term>Teixeira's</term> extension of Burmann's theorem, 131</li>
+            <li><term>Telegraphy</term>, equation of, 380</li>
+            <li><term>Tests for convergence</term>, <em>see</em> <term>Infinite integrals</term>, <term>Infinite products</term> <em>and</em> <term>Series</term></li>
+            <li><term>Thermometric parameter</term>, 398</li>
+            <li><term>Theta-functions</term> [<m>\vartheta_1(z)</m>, <m>\vartheta_2(z)</m>, <m>\vartheta_3(z)</m>, <m>\vartheta_4(z)</m> or <m>\vartheta(z)</m>, <m>\Theta(u)</m>], 455<ndash/>483 (Chapter <xref ref="ch21" text="custom">xxi</xref>); abridged notation for products, 461, <em>462</em>; addition formulae, 460; connexion with Sigma-functions, <em>441</em>, 466, 480; duplication formulae, <em>481</em>; expression of elliptic functions by, 466; four types of, 456; fundamental formulae (Jacobi's), 460, <em>481</em>; infinite products for, 462, <em>466</em>, <em>481</em>; Jacobi's first notation, <m>\Theta(u)</m> and <m>\mathrm{H}(u)</m>, 472; multipliers, 456; notations, 457, 472, 480; parameters <m>q</m>, <m>\tau</m>, 456; partial differential equation satisfied by, 463; periodicity factors, 456; periods, 456; quotients of, 470; quotients yielding Jacobian elliptic functions, 471; relation <m>\vartheta_1' = \vartheta_2\vartheta_3\vartheta_4</m>, 463; squares of (relations between), 459; transformation of, (Jacobi's imaginary) <em>124</em>, 467, (Landen's) 469; triplication formulae for, <em>483</em>; with zero argument (<m>\vartheta_2</m>, <m>\vartheta_3</m>, <m>\vartheta_4</m>, <m>\vartheta_1'</m>), 457; zeros of, 458</li>
+            <li><term>Third kind</term> of elliptic integral, <m>\Pi(u, a)</m>, 515; a dynamical application of, 516</li>
+            <!-- page 559 (PDF 571) -->
+            <li><term>Third order</term>, linear differential equations of, <em>204</em>, <em>292</em>, 411, <em>421</em></li>
+            <li><term>Three kinds</term> of elliptic integrals, 507</li>
+            <li><term>Three-term equation</term> involving Sigma-functions, <em>445</em></li>
+            <li><term>Total fluctuation</term>, 57</li>
+            <li><term>Transcendental functions</term>, <em>see under the names of special functions</em></li>
+            <li><term>Transformations</term> of elliptic functions and Theta-functions, 501; Jacobi's imaginary, 467, 498, 499, 512; Landen's, 469, 500; of Riemann's <m>P</m>-equation, 201</li>
+            <li><term>Trigonometrical equations</term>, 537, 538</li>
+            <li><term>Trigonometrical integrals</term>, 112, <em>257</em>; and Gamma-functions, 250</li>
+            <li><term>Trigonometrical series</term>, 160<ndash/>187 (Chapter <xref ref="ch9" text="custom">ix</xref>); convergence of, 161; values of coefficients in, 163; Riemann's theory of, 177<ndash/>182. <em>See also</em> <term>Fourier series</term></li>
+            <li><term>Triplication formulae</term> for Jacobian elliptic functions and <m>E(u)</m>, <em>523</em>, <em>527</em>; for Sigma-functions, <em>452</em>; for Theta-functions, <em>483</em>; for Zeta-functions, <em>452</em></li>
+            <li><term>Twenty-four solutions</term> of the hypergeometric equation, 278; relations between, 279, 282, 284</li>
+            <li><term>Two-dimensional</term> continuum, 43</li>
+            <li><term>Two variables</term>, continuous functions of, 67; hypergeometric functions (Appell's) of, <em>294</em></li>
+        </ul>
+    </p>
+    <!-- U -->
+    <p>
+        <ul marker="">
+            <li><term>Unicursal</term>, 448</li>
+            <li><term>Uniformisation</term>, 447</li>
+            <li><term>Uniformising variable</term>, 448</li>
+            <li><term>Uniformity</term>, concept of, 52</li>
+            <li><term>Uniformity</term> of continuity, 54; of summability, <em>156</em></li>
+            <li><term>Uniformity of convergence</term>, 41<ndash/>60 (Chapter <xref ref="ch3" text="custom">iii</xref>), defined, 44; of Fourier series, 169; of infinite integrals, 70, 72, 73; of infinite products, 49; of power series, 57; of series, 44, (condition for) 45, (Hardy's test for) 50, (Weierstrass' <m>M</m>-test for) 49</li>
+            <li><term>Uniformly convergent</term> infinite integrals, properties of, 73; series of analytic functions, 91, (differentiation of) 92</li>
+            <li><term>Uniqueness</term> of an asymptotic expansion, 154; of solutions of linear differential equations, 190</li>
+            <li><term>Upper</term> bound, 55; integral, 61</li>
+            <li><term>Upper limit</term>, integral equation with variable, 207, 215; to the value of a complex integral, 78, 91</li>
+        </ul>
+    </p>
+    <!-- V -->
+    <p>
+        <ul marker="">
+            <li><term>Value</term>, absolute, <em>see</em> <term>Modulus</term>; of the argument of a complex number, 9, 538; of the coefficients in trigonometrical series, 163; of particular hypergeometric functions, 275, <em>287</em>, <em>292</em>, <em>295</em>; of Jacobian elliptic functions of <m>\tfrac{1}{2}K</m>, <m>\tfrac{1}{2}iK'</m>, <m>\tfrac{1}{2}(K+iK')</m>, <em>493</em>, <em>499</em>, <em>500</em>; of <m>K</m>, <m>K'</m> for special values of <m>k</m>, 514, 517, 518; of <m>\zeta(s)</m> for special values of <m>s</m>, 261, <em>263</em></li>
+            <li><term>Vanishing</term> of power series, 58</li>
+            <li><term>Variable</term>, uniformising, 448; terms (series of), <em>see</em> <term>Uniformity of convergence</term>; upper limit, integral equation with, 207, 215</li>
+            <li><term>Vibrations</term> of air in a sphere, 391; of circular membranes, 389; of elliptic membranes, 397, 398; of strings, 160</li>
+            <li><term>Volterra's</term> integral equation, 215; reciprocal functions, 212</li>
+        </ul>
+    </p>
+    <!-- W -->
+    <p>
+        <ul marker="">
+            <li><term>Wave motions, equation of</term>, 380; general solution, 390, <em>395</em>; solution involving Bessel functions, 390</li>
+            <li><term>Weber's equation</term>, 198, <em>203</em>, 336, 341. <em>See also</em> <term>Parabolic cylinder functions</term></li>
+            <li><term>Weierstrass'</term> factor theorem, 137; <m>M</m>-test for uniform convergence, 49; product for the Gamma-function, 229; theorem on limit points, 13</li>
+            <li><term>Weierstrassian elliptic function</term> [<m>\wp(z)</m>], 422<ndash/>454 (Chapter <xref ref="ch20" text="custom">xx</xref>), defined and constructed, 425, 426; addition theorem for, 433, (Abel's method) 435; analogy with circular functions, 431; definition of <m>\{\wp(z) - e_r\}^{\frac{1}{2}}</m>, <em>444</em>; differential equation for, 429; discriminant of, 437; duplication formula, 434; expression of elliptic functions by, 441; expression of <m>\wp(z) - \wp(y)</m> by Sigma-functions, <em>444</em>; half-periods, 437; homogeneity properties, <em>432</em>; integral formula for, 430; integration of irrational functions by, 445; invariants of, 430; inversion <!-- page 560 (PDF 572) -->problem for, 477; Jacobian elliptic functions and, 498; periodicity, 427; roots <m>e_1</m>, <m>e_2</m>, <m>e_3</m>, 436. <em>See also</em> <term>Sigma-functions</term> <em>and</em> <term>Zeta-function (of Weierstrass)</term></li>
+            <li><term>Whittaker's function</term> <m>W_{k,m}(z)</m>, <em>see</em> <term>Confluent hypergeometric functions</term></li>
+            <li><term>Wronski's expansion</term>, viii, <em>147</em></li>
+        </ul>
+    </p>
+    <!-- Z -->
+    <p>
+        <ul marker="">
+            <li><term>Zero argument, Theta-functions with</term>, 457; relation between, 463</li>
+            <li><term>Zero of a function</term>, 94; at infinity, 104; simple, 94</li>
+            <li><term>Zeros of a function</term> and poles (relation between), 426; connected with zeros of its derivate, 121, <em>123</em>; irreducible set of, 423; number of, in a cell, 424; order of, 94</li>
+            <li><term>Zeros of functions</term>, (Bessel's) 354, <em>360</em>, 371, <em>373</em>, (Legendre's) <em>297</em>, <em>310</em>, <em>329</em>, (parabolic cylinder) <em>348</em>, (Riemann's Zeta-), 262, <em>263</em>, 266, (Theta-) 458</li>
+            <li><term>Zeta-function</term>, <m>\mathrm{Z}(u)</m>, <term>(of Jacobi)</term>, 511; addition formula for, 511; connexion with <m>E(u)</m>, 511; Fourier series for, <em>513</em>; Jacobi's imaginary transformation of, 512. <em>See also</em> <term>Jacobian elliptic functions</term></li>
+            <li><term>Zeta-function</term>, <m>\zeta(s)</m>, <m>\zeta(s, a)</m>, <term>(of Riemann)</term> 259<ndash/>274 (Chapter <xref ref="ch13" text="custom">xiii</xref>), (generalised by Hurwitz) 259; Euler's product for, 265; Hermite's integral for, 263; Hurwitz' integral for, 262; inequalities satisfied by, 268, 269; logarithmic derivate of, <em>273</em>; Riemann's hypothesis concerning, 266; Riemann's integrals for, 260, 267; Riemann's relation connecting <m>\zeta(s)</m> and <m>\zeta(1-s)</m>, 263; values of, for special values of <m>s</m>, 261, <em>263</em>; zeros of, 262, <em>263</em>, 266</li>
+            <li><term>Zeta-function</term>, <m>\zeta(z)</m>, <term>(of Weierstrass)</term>, 438; addition formula, <em>439</em>; analogy with circular functions, 439; constants <m>\eta_1</m>, <m>\eta_2</m> connected with, 439; duplication formulae for, <em>452</em>; expression of elliptic functions by, 442; quasi-periodicity, 438; triplication formulae, <em>452</em>. <em>See also</em> <term>Weierstrassian elliptic functions</term></li>
+            <li><term>Zonal harmonics</term>, 296</li>
+        </ul>
+    </p>
+    <!-- The printer's imprint, set in small capitals below a rule at the foot of p. 560. -->
+    <p>
+        Cambridge: Printed by John Clay, M.A., at the University Press.
     </p>
 </appendix>
