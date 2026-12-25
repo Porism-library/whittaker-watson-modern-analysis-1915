@@ -41,7 +41,7 @@
         </p>
 
         <p>
-            Now <m>\int_\alpha \phi (z)\, dz = 0</m> by § 5·2<!-- XREF: ch5, § 5·2 -->; and (putting <m>z - a = \rho e^{i\theta}</m>) we have, if <m>r \neq 1</m>,
+            Now <m>\int_\alpha \phi (z)\, dz = 0</m> by <xref ref="ch5-section-cauchy-theorem" text="custom">§ 5·2</xref>; and (putting <m>z - a = \rho e^{i\theta}</m>) we have, if <m>r \neq 1</m>,
             <md>
                 <mrow>\int_\alpha \frac{dz}{(z - a)^r} = \int_0^{2\pi} \frac{\rho e^{i\theta} i\, d\theta}{\rho^r e^{ri\theta}} = \rho^{-r+1} \int_0^{2\pi} e^{(1-r) i\theta} i\, d\theta = \rho^{-r+1} \left[\frac{e^{(1-r) i\theta}}{1 - r}\right]_0^{2\pi} = 0.</mrow>
             </md>
@@ -70,7 +70,7 @@
         </p>
 
         <p>
-            Hence, by § 5·2 corollary 3<!-- XREF: ch5, § 5·2 corollary 3 -->,
+            Hence, by <xref ref="ch5-section-cauchy-theorem" text="custom">§ 5·2</xref> corollary 3,
             <md>
                 <mrow>\int_C f(z)\, dz \amp= \int_\alpha f(z)\, dz + \int_\beta f(z)\, dz + \ldots</mrow>
                 <mrow>\amp= 2\pi i a_{-1} + 2\pi i b_{-1} + \ldots.</mrow>
@@ -98,7 +98,7 @@
         </theorem>
 
         <p>
-            This is an extension of the theorem of § 5·21<!-- XREF: ch5, § 5·21 -->.
+            This is an extension of the theorem of <xref ref="ch5-section-integral-formula" text="custom">§ 5·21</xref>.
         </p>
 
         <!-- Original: unnumbered Note, headed "Note." in small capitals, small type, page 112 (PDF 124) -->
@@ -252,7 +252,7 @@
                 <mrow>\amp\lt \int_0^\pi (\epsilon/\pi)\, d\theta</mrow>
                 <mrow>\amp= \epsilon,</mrow>
             </md>
-            by § 4·62<!-- XREF: ch4, § 4·62 -->.
+            by <xref ref="ch4-section-upper-limit" text="custom">§ 4·62</xref>.
         </p>
 
         <p>
@@ -528,7 +528,7 @@
             It was assumed in §§ <xref ref="ch6-section-infinite-limits" text="custom">6·22</xref>, <xref ref="ch6-section-sines-cosines" text="custom">6·221</xref>, <xref ref="ch6-section-jordan" text="custom">6·222</xref> that the function <m>Q(x)</m> had no poles on the real
             axis; if the function has a finite number of <em>simple</em> poles on the real axis, we can obtain
             theorems corresponding to those already obtained, except that the integrals are all principal
-            values (§ 4·5<!-- XREF: ch4, § 4·5 -->) and <m>\Sigma R</m> has to be replaced by <m>\Sigma R + \frac{1}{2} \Sigma R_0</m>, where <m>\Sigma R_0</m> means the sum of
+            values (<xref ref="ch4-section-improper-integrals" text="custom">§ 4·5</xref>) and <m>\Sigma R</m> has to be replaced by <m>\Sigma R + \frac{1}{2} \Sigma R_0</m>, where <m>\Sigma R_0</m> means the sum of
             the residues at the poles on the real axis. To obtain this result we see that, instead of
             the former contour, we have to take as contour a circle of radius <m>\rho</m> and the portions of the
             real axis joining the points
@@ -870,7 +870,7 @@
                     <mrow>\amp= a_k z^k (1 + U),</mrow>
                 </md>
                 <!-- The bound a is the Latin italic a, like the a_k beside it (zoom p132b), and so in the footnote. -->
-                where <m>| U | \leqslant a \lt 1</m> on the contour, <m>a</m> being independent<!-- Original: footnote * --><fn><m>| U |</m> is a continuous function of <m>z</m> on <m>C</m>, and so <em>attains</em> its upper bound (§ 3·62<!-- XREF: ch3, § 3·62 -->). Hence its
+                where <m>| U | \leqslant a \lt 1</m> on the contour, <m>a</m> being independent<!-- Original: footnote * --><fn><m>| U |</m> is a continuous function of <m>z</m> on <m>C</m>, and so <em>attains</em> its upper bound (<xref ref="ch3-section-upper-bound" text="custom">§ 3·62</xref>). Hence its
                 upper bound <m>a</m> must be less than 1.</fn> of <m>z</m>.
             </p>
             <p>

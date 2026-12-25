@@ -120,7 +120,7 @@
             <md>
                 <mrow>z^{m + \frac{1}{2}} e^{-\frac{1}{2}z} {}_1F_1(m + \tfrac{1}{2};\ 2m + 1;\ z),</mrow>
             </md>
-            of which the second and third factors possess absolutely convergent expansions, is (§ 3·73<!-- XREF: ch3, § 3·73 -->)
+            of which the second and third factors possess absolutely convergent expansions, is (<xref ref="ch3-section-vanishing-power-series" text="custom">§ 3·73</xref>)
             <!-- "(n - m + 1/2)" in the numerators is as printed (zoom p345e). -->
             <md>
                 <mrow>\amp \frac{(\frac{1}{2} + m)(\frac{3}{2} + m) \ldots (n - m + \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} F(-n,\, -2m - n;\ -n + \tfrac{1}{2} - m;\ \tfrac{1}{2})</mrow>
@@ -173,13 +173,13 @@
         </p>
 
         <p>
-            Under these circumstances it follows from § 5·32<!-- XREF: ch5, § 5·32 --> that the integral is an
+            Under these circumstances it follows from <xref ref="ch5-section-infinite-integrals" text="custom">§ 5·32</xref> that the integral is an
             analytic function of <m>z</m>. To shew that it satisfies equation <xref ref="ch16-eq-B" text="custom">(B)</xref>, write
             <md>
                 <mrow>v = \int_{\infty}^{(0+)} (-t)^{-k - \frac{1}{2} + m} (1 + t/z)^{k - \frac{1}{2} + m} e^{-t} \, dt;</mrow>
             </md>
             <!-- page 334 (PDF 346) -->
-            and we have without difficulty<!-- Original: footnote * --><fn>The differentiations under the sign of integration are legitimate by § 4·44<!-- XREF: ch4, § 4·44 --> corollary.</fn>
+            and we have without difficulty<!-- Original: footnote * --><fn>The differentiations under the sign of integration are legitimate by <xref ref="ch4-section-uniform-theorems" text="custom">§ 4·44</xref> corollary.</fn>
             <md>
                 <mrow>\amp \frac{d^2 v}{dz^2} + \left(\frac{2k}{z} - 1\right) \frac{dv}{dz} + \frac{\frac{1}{4} - m^2 + k(k - 1)}{z^2} v</mrow>
                 <mrow>\amp \qquad = -\frac{(k - \frac{1}{2} + m)}{z^2} \int_{\infty}^{(0+)} \frac{d}{dt} \left\{t^{-k + \frac{1}{2} + m} \left(1 + \frac{t}{z}\right)^{k - \frac{3}{2} + m} e^{-t}\right\} dt</mrow>
@@ -358,7 +358,7 @@
         </p>
 
         <p>
-            For this purpose, we employ the result given in Chap. v, example 6<!-- XREF: ch5, Miscellaneous Examples, example 6 -->, that
+            For this purpose, we employ the result given in Chap. v, <xref ref="ch5-example-6" text="custom">example 6</xref>, that
             <md>
                 <mrow>\left(1 + \frac{t}{z}\right)^{\lambda} = 1 + \frac{\lambda}{1} \frac{t}{z} + \ldots + \frac{\lambda(\lambda - 1) \ldots (\lambda - n + 1)}{n\,!} \frac{t^n}{z^n} + R_n(t, z),</mrow>
             </md>
@@ -863,7 +863,7 @@
         <!-- The sign in "|arg(-t)| <= pi" is the slanted \leqslant (close-up of PDF 355). -->
         <p>
             Consider <m>\displaystyle\int_{\infty}^{(0+)} e^{-zt - \frac{1}{2}t^2} (-t)^{-n-1} \, dt</m>, where <m>|\arg(-t)| \leqslant \pi</m>; it represents a one-valued
-            analytic function of <m>z</m> throughout the <m>z</m>-plane (§ 5·32<!-- XREF: ch5, § 5·32 -->) and further
+            analytic function of <m>z</m> throughout the <m>z</m>-plane (<xref ref="ch5-section-infinite-integrals" text="custom">§ 5·32</xref>) and further
             <md>
                 <mrow>\left\{\frac{d^2}{dz^2} - z \frac{d}{dz} + n\right\} \int_{\infty}^{(0+)} e^{-zt - \frac{1}{2}t^2} (-t)^{-n-1} \, dt = \int_{\infty}^{(0+)} \frac{d}{dt} \{e^{-zt - \frac{1}{2}t^2} (-t)^{-n}\} \, dt = 0,</mrow>
             </md>

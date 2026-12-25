@@ -28,7 +28,7 @@
             </md>
             can be expanded by Laurent's theorem in a series of positive and negative
             powers of <m>t</m>. If the coefficient of <m>t^n</m>, where <m>n</m> is any integer positive or
-            negative, be denoted by <m>J_n(z)</m>, it follows, from § 5·6<!-- XREF: ch5, § 5·6 -->, that
+            negative, be denoted by <m>J_n(z)</m>, it follows, from <xref ref="ch5-section-laurent" text="custom">§ 5·6</xref>, that
             <md>
                 <mrow>J_n(z) = \frac{1}{2\pi i} \int^{(0+)} u^{-n-1} e^{\frac{1}{2} z \left(u - \frac{1}{u}\right)} \, du.</mrow>
             </md>
@@ -42,14 +42,14 @@
             since the contour is any one which encircles the origin once counter-clockwise,
             we may take it to be the circle <m>|t| = 1</m>; as the integrand can be expanded
             in a series of powers of <m>z</m> uniformly convergent on this contour, it follows
-            from § 4·7<!-- XREF: ch4, § 4·7 --> that
+            from <xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref> that
             <md>
                 <mrow>J_n(z) = \frac{1}{2\pi i} \sum_{r=0}^{\infty} \frac{(-)^r}{r\,!} \left(\frac{1}{2} z\right)^{n+2r} \int^{(0+)} t^{-n-r-1} e^t \, dt.</mrow>
             </md>
         </p>
 
         <p>
-            Now the residue of the integrand at <m>t = 0</m> is <m>\{(n + r)\,!\}^{-1}</m> by § 6·1<!-- XREF: ch6, § 6·1 -->, when
+            Now the residue of the integrand at <m>t = 0</m> is <m>\{(n + r)\,!\}^{-1}</m> by <xref ref="ch6-section-residues" text="custom">§ 6·1</xref>, when
             <m>n + r</m> is a positive integer or zero; when <m>n + r</m> is a negative integer the
             residue is zero.
             <!-- page 350 (PDF 362) -->
@@ -112,7 +112,7 @@
                 <md>
                     <mrow>e^{\frac{1}{2} z \left(u - \frac{1}{u}\right)} \frac{2b\left(\frac{1}{u^2} + \frac{1}{u^4}\right)}{\left(1 - \frac{2a}{u} - \frac{1}{u^2}\right)^2 + \frac{4b^2}{u^2}} = \sum_{n=1}^{\infty} e^{\frac{1}{2} z \left(u - \frac{1}{u}\right)} A_n u^{-n-1},</mrow>
                 </md>
-                the series on the right converging uniformly on the contour; and so, using § 4·7<!-- XREF: ch4, § 4·7 --> and
+                the series on the right converging uniformly on the contour; and so, using <xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref> and
                 replacing the integrals by Bessel coefficients, we have
                 <md>
                     <mrow>\amp \frac{1}{2\pi i} \int_D e^{\frac{1}{2} z \left(u - \frac{1}{u}\right)} \frac{2b\left(\frac{1}{u^2} + \frac{1}{u^4}\right)}{\left(1 - \frac{2a}{u} - \frac{1}{u^2}\right)^2 + \frac{4b^2}{u^2}} \, du = \frac{1}{2\pi i} \int_D e^{\frac{1}{2} z \left(u - \frac{1}{u}\right)} \left(\frac{A_1}{u^2} + \frac{A_2}{u^3} + \frac{A_3}{u^4} + \ldots\right) du</mrow>
@@ -125,7 +125,7 @@
                     <mrow>\sum_{n=1}^{\infty} A_n J_n(z) = \frac{1}{2\pi i} \int \frac{e^{z(t + a)} \, b \, dt}{t^2 + b^2},</mrow>
                 </md>
                 the contour being the ellipse just specified, which contains the zeros of <m>t^2 + b^2</m>. Evaluating
-                the integral by § 6·1<!-- XREF: ch6, § 6·1 -->, we have the required result.]
+                the integral by <xref ref="ch6-section-residues" text="custom">§ 6·1</xref>, we have the required result.]
             </p>
         </example>
 
@@ -192,7 +192,7 @@
         </p>
 
         <p>
-            For we find on performing the differentiations (§ 4·2<!-- XREF: ch4, § 4·2 -->) that
+            For we find on performing the differentiations (<xref ref="ch4-section-differentiation" text="custom">§ 4·2</xref>) that
             <md>
                 <mrow>\amp \frac{d^2 J_n(z)}{dz^2} + \frac{1}{z} \frac{dJ_n(z)}{dz} + \left(1 - \frac{n^2}{z^2}\right) J_n(z)</mrow>
                 <mrow>\amp \qquad = \frac{1}{2\pi i} \left(\frac{1}{2} z\right)^n \int^{(0+)} t^{-n-1} \left\{1 - \frac{n + 1}{t} + \frac{z^2}{4t^2}\right\} \exp\left(t - \frac{z^2}{4t}\right) dt</mrow>
@@ -293,8 +293,8 @@
         <p>
             To express this integral as a power series, we observe that it is an
             analytic function of <m>z</m>; and we may obtain the coefficients in the Taylor's
-            series in powers of <m>z</m> by differentiating under the sign of integration (§§ 5·32<!-- XREF: ch5, § 5·32 -->
-            and 4·44<!-- XREF: ch4, § 4·44 -->). Hence we deduce that
+            series in powers of <m>z</m> by differentiating under the sign of integration (<xref ref="ch5-section-infinite-integrals" text="custom">§§ 5·32</xref>
+            and <xref ref="ch4-section-uniform-theorems" text="custom">4·44</xref>). Hence we deduce that
             <md>
                 <mrow>J_n(z) \amp = \frac{z^n}{2^{n+1} \pi i} \sum_{r=0}^{\infty} \frac{(-)^r z^{2r}}{2^{2r} r\,!} \int_{-\infty}^{(0+)} e^t t^{-n-r-1} \, dt</mrow>
                 <mrow>\amp = \sum_{r=0}^{\infty} \frac{(-)^r z^{n+2r}}{2^{n+2r} r\,!\, \Gamma(n + r + 1)},</mrow>
@@ -365,7 +365,7 @@
 
         <!-- page 354 (PDF 366) -->
         <p>
-            Next we have, by § 4·44<!-- XREF: ch4, § 4·44 -->,
+            Next we have, by <xref ref="ch4-section-uniform-theorems" text="custom">§ 4·44</xref>,
             <md>
                 <mrow>\frac{d}{dz} \{z^{-n} J_n(z)\} \amp = \frac{1}{2^{n+1} \pi i} \frac{d}{dz} \int_{-\infty}^{(0+)} t^{-n-1} \exp\left(t - \frac{z^2}{4t}\right) dt</mrow>
                 <mrow>\amp = -\frac{z}{2^{n+2} \pi i} \int_{-\infty}^{(0+)} t^{-n-2} \exp\left(t - \frac{z^2}{4t}\right) dt</mrow>
@@ -488,7 +488,7 @@
             </md>
             it follows from Rolle's theorem<!-- Original: footnote * --><fn>This is proved in Burnside and Panton's <pubtitle>Theory of Equations</pubtitle> (i. p. 157) for polynomials.
             It may be deduced for any functions with continuous differential coefficients by using the First
-            Mean Value Theorem (§ 4·14<!-- XREF: ch4, § 4·14 -->).</fn> that between each consecutive pair of zeros
+            Mean Value Theorem (<xref ref="ch4-section-mean-value" text="custom">§ 4·14</xref>).</fn> that between each consecutive pair of zeros
             of <m>z^{-n} J_n(z)</m> there is at least one zero of <m>z^{-n} J_{n+1}(z)</m>.
         </p>
 
@@ -509,7 +509,7 @@
             </md>
             and it is easily verified by induction on differentiating this equation that if
             both <m>y</m> and <m>\dfrac{dy}{dz}</m> vanish for any value of <m>z</m>, all differential coefficients of <m>y</m> vanish,
-            and <m>y</m> is zero by § 5·4<!-- XREF: ch5, § 5·4 -->.
+            and <m>y</m> is zero by <xref ref="ch5-section-taylor" text="custom">§ 5·4</xref>.
         </p>
 
         <p>
@@ -842,7 +842,7 @@
             <md>
                 <mrow>\sum_{r=0}^{\infty} \frac{(-)^r (zt)^{2r}}{(2r)\,!} (t^2 - 1)^{n - \frac{1}{2}}</mrow>
             </md>
-            converges uniformly on the contour, we have (§ 4·7<!-- XREF: ch4, § 4·7 -->)
+            converges uniformly on the contour, we have (<xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>)
             <md>
                 <mrow>y = \sum_{r=0}^{\infty} \frac{(-)^r z^{n+2r}}{(2r)\,!} \int_A^{(1+, -1-)} t^{2r} (t^2 - 1)^{n - \frac{1}{2}} \, dt.</mrow>
             </md>
@@ -868,7 +868,7 @@
         <!-- page 360 (PDF 372) -->
         <p>
             Since the initial and final expressions are analytic functions of <m>n</m> for all
-            values of <m>n</m>, it follows from § 5·5<!-- XREF: ch5, § 5·5 --> that this equation, proved when
+            values of <m>n</m>, it follows from <xref ref="ch5-section-continuation" text="custom">§ 5·5</xref> that this equation, proved when
             <md>
                 <mrow>R\left(n + \frac{1}{2}\right) \gt 0,</mrow>
             </md>
@@ -924,7 +924,7 @@
                 <md>
                     <mrow>J_n(z) = \frac{z^n}{2^n \Gamma(n + \frac{1}{2}) \Gamma(\frac{1}{2})} \int_0^{\pi} \cos(z\cos\phi) \sin^{2n}\phi \, d\phi,</mrow>
                 </md>
-                when <m>R(n) \gt 0</m>, by expanding in powers of <m>z</m> and integrating (§ 4·7<!-- XREF: ch4, § 4·7 -->) term-by-term.
+                when <m>R(n) \gt 0</m>, by expanding in powers of <m>z</m> and integrating (<xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>) term-by-term.
             </p>
         </example>
 
@@ -1005,7 +1005,7 @@
             </md>
             this is a continuous function of <m>\delta</m> and the series of which this is the <m>(r + 1)</m>th term is
             easily seen to converge uniformly in a range of values of <m>\delta</m> including the point <m>\delta = 0</m>; so,
-            by § 3·32<!-- XREF: ch3, § 3·32 -->, we have
+            by <xref ref="ch3-section-discontinuity" text="custom">§ 3·32</xref>, we have
             <!-- "(1/2 z)^r" in the numerator of the sum is as printed (zooms p373c, p373g), although the term above has (1/2 z)^{2r}. -->
             <md>
                 <mrow>\lim_{n \to \infty} \left[n^{-m} P_n^m\left(1 - \frac{z^2}{2n^2}\right)\right] \amp = \frac{z^m}{2^m \,.\, m\,!} \sum_{r=0}^{\infty} \frac{(-)^r \left(\frac{1}{2}z\right)^r}{(m + 1)(m + 2) \ldots (m + r)\, r\,!}</mrow>
@@ -1267,7 +1267,7 @@
             To obtain a convenient series for small values of <m>|z|</m>, we observe that, since
             the ascending series for <m>J_{\pm(n+\epsilon)}(z)</m> are uniformly convergent series of analytic
             functions<!-- Original: footnote † --><fn>The proof of this is left to the reader.</fn> of <m>\epsilon</m>, each term may be expanded in powers of <m>\epsilon</m> and this double
-            series may then be rearranged in powers of <m>\epsilon</m> (§§ 5·3<!-- XREF: ch5, § 5·3 -->, 5·4<!-- XREF: ch5, § 5·4 -->).
+            series may then be rearranged in powers of <m>\epsilon</m> (<xref ref="ch5-section-uniform-series" text="custom">§§ 5·3</xref>, <xref ref="ch5-section-taylor" text="custom">5·4</xref>).
         </p>
 
         <!-- page 365 (PDF 377) -->
@@ -1598,7 +1598,7 @@
                 <mrow>\sum_{n=N+1}^{M} O_n(t) J_n(z) \quad \text{and} \quad \sum_{n=N+1}^{M} \int_0^{\infty} \left|\left\{\frac{x \pm (x^2 + t^2)^{\frac{1}{2}}}{t}\right\}^n J_n(z)\right| e^{-x} \, dx</mrow>
             </md>
             tend to zero as <m>N \to \infty</m>, it is not very difficult to see that the interchange of summation
-            and integration is justifiable (cf. § 4·7<!-- XREF: ch4, § 4·7 -->).
+            and integration is justifiable (cf. <xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>).
         </p>
 
         <p>
@@ -1618,7 +1618,7 @@
                 <mrow>\amp = \frac{1}{2\pi i} \int f(t) \left\{O_0(t) J_0(z) + 2 \sum_{n=1}^{\infty} O_n(t) J_n(z)\right\} dt</mrow>
                 <mrow>\amp = J_0(z) f(0) + \sum_{n=1}^{\infty} \frac{J_n(z)}{\pi i} \int O_n(t) f(t) \, dt,</mrow>
             </md>
-            by § 4·7<!-- XREF: ch4, § 4·7 -->, the paths of integration being the circle <m>|t| = 1</m>; and this establishes
+            by <xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>, the paths of integration being the circle <m>|t| = 1</m>; and this establishes
             the validity of Neumann's expansion when <m>|z| \lt 1</m> and <m>f(t)</m> is analytic when
             <m>|t| \leqslant 1</m>.
         </p>
@@ -1702,7 +1702,7 @@
                 <mrow>f(x) \amp = \frac{2}{\pi} \int_0^{\frac{1}{2}\pi} d\phi \left\{\frac{1}{\pi} \int_0^{\pi} F(u) \, du + \frac{2}{\pi} \sum_{n=1}^{\infty} \int_0^{\pi} \cos nu \cos(nx\sin\phi) F(u) \, du\right\}</mrow>
                 <mrow>\amp = \frac{1}{\pi} \int_0^{\pi} F(u) \, du + \frac{2}{\pi} \sum_{n=1}^{\infty} \int_0^{\pi} \cos nu \, F(u) J_0(nx) \, du,</mrow>
             </md>
-            the interchange of summation and integration being permissible by §§ 4·7<!-- XREF: ch4, § 4·7 --> and 9·24<!-- XREF: ch9, § 9·24 -->.
+            the interchange of summation and integration being permissible by <xref ref="ch4-section-infinite-series" text="custom">§§ 4·7</xref> and <xref ref="ch9-section-uniformity" text="custom">9·24</xref>.
         </p>
 
         <p>
@@ -2112,7 +2112,7 @@
         <exercise xml:id="ch17-example-20">
             <statement>
                 <p>
-                    Let <m>x^{\frac{1}{2}} f(x)</m> satisfy Dirichlet's conditions (§ 9·22<!-- XREF: ch9, § 9·22 -->) in the range <m>0 \leqslant x \leqslant 1</m>; let <m>H</m> be
+                    Let <m>x^{\frac{1}{2}} f(x)</m> satisfy Dirichlet's conditions (<xref ref="ch9-section-lebesgue-lemma" text="custom">§ 9·22</xref>) in the range <m>0 \leqslant x \leqslant 1</m>; let <m>H</m> be
                     a real constant and let <m>n \geqslant 0</m>.
                 </p>
 

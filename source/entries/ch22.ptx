@@ -455,7 +455,7 @@
                     <mrow>y^2 = (1 - x^2)(1 - k^2 x^2)</mrow>
                 </md>
                 can be expressed in the form <m>(\sn u, \cn u \dn u)</m>, obtain the addition-theorem for <m>\sn u</m> by
-                Abel's method (§ 20·312<!-- XREF: ch20, § 20·312 -->).
+                Abel's method (<xref ref="ch20-section-abel-method" text="custom">§ 20·312</xref>).
             </p>
 
             <!-- page 490 (PDF 502) -->
@@ -463,7 +463,7 @@
                 [Consider the intersections of the given curve with the variable curve <m>y = 1 + mx + nx^2</m>;
                 one is <m>(0, 1)</m>; let the others have parameters <m>u_1</m>, <m>u_2</m>, <m>u_3</m>, of which <m>u_1</m>, <m>u_2</m> may be chosen
                 arbitrarily by suitable choice of <m>m</m> and <m>n</m>. Shew that <m>u_1 + u_2 + u_3</m> is constant, by the
-                method of § 20·312<!-- XREF: ch20, § 20·312 -->, and deduce that this constant is zero by taking
+                method of <xref ref="ch20-section-abel-method" text="custom">§ 20·312</xref>, and deduce that this constant is zero by taking
                 <md>
                     <mrow>m = 0, \quad n = -\tfrac{1}{2}(1 + k^2).</mrow>
                 </md>
@@ -673,8 +673,8 @@
 
         <p>
             When <m>|k| \lt 1</m>, the integrand may be expanded in a series of powers of <m>k</m>,
-            the series converging uniformly with regard to <m>\phi</m> (by § 3·34<!-- XREF: ch3, § 3·34 -->, since <m>\sin^{2n}\phi \leqslant 1</m>);
-            integrating term-by-term (§ 4·7<!-- XREF: ch4, § 4·7 -->), we at once get
+            the series converging uniformly with regard to <m>\phi</m> (by <xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref>, since <m>\sin^{2n}\phi \leqslant 1</m>);
+            integrating term-by-term (<xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>), we at once get
             <md>
                 <mrow>K = \frac{1}{2}\pi F\left(\frac{1}{2}, \frac{1}{2}; 1; k^2\right) = \frac{1}{2}\pi F\left(\frac{1}{2}, \frac{1}{2}; 1; c\right),</mrow>
             </md>
@@ -705,7 +705,7 @@
             Taking <m>u = \frac{1}{2}\pi\vartheta_3^2</m> in § 21·61<!-- XREF: ch21, § 21·61 -->, we see at once that <m>\sn(\frac{1}{2}\pi\vartheta_3^2) = 1</m> and so <m>\cn(\frac{1}{2}\pi\vartheta_3^2) = 0</m>.
             Consequently, <m>1 - \sn u</m> has a <em>double</em> zero at <m>\frac{1}{2}\pi\vartheta_3^2</m>. Therefore, since the number of poles
             of <m>\sn u</m> in the cell with corners <m>0</m>, <m>2\pi\vartheta_3^2</m>, <m>\pi(\tau + 1)\vartheta_3^2</m>, <m>\pi(\tau - 1)\vartheta_3^2</m> is two, it follows from
-            § 20·13<!-- XREF: ch20, § 20·13 --> that the <em>only</em> zeros of <m>1 - \sn u</m> are at the points <m>u = \frac{1}{2}\pi(4m + 1 + 2n\tau)\vartheta_3^2</m>, where
+            <xref ref="ch20-section-order" text="custom">§ 20·13</xref> that the <em>only</em> zeros of <m>1 - \sn u</m> are at the points <m>u = \frac{1}{2}\pi(4m + 1 + 2n\tau)\vartheta_3^2</m>, where
             <m>m</m> and <m>n</m> are integers. Therefore, with the definition of § <xref ref="ch22-section-constant-k" text="custom">22·3</xref>,
             <md>
                 <mrow>K = \tfrac{1}{2}\pi(4m + 1 + 2n\tau)\vartheta_3^2.</mrow>
@@ -1159,7 +1159,7 @@
         <p>
             It may be observed that <m>\sn u</m> is the only function of <m>u</m> satisfying this description; for
             if <m>\phi(u)</m> were another such function, <m>\sn u - \phi(u)</m> would have no singularities and would be
-            a doubly-periodic function; hence (§ 20·12<!-- XREF: ch20, § 20·12 -->) it would be a constant, and this constant
+            a doubly-periodic function; hence (<xref ref="ch20-section-simple-properties" text="custom">§ 20·12</xref>) it would be a constant, and this constant
             vanishes, as may be seen by putting <m>u = 0</m>; so that <m>\phi(u) \equiv \sn u</m>.
         </p>
 
@@ -1675,8 +1675,8 @@
         <p>
             <!-- The footnote mark * is printed on the heading ("elliptic functions*"). -->
             If<!-- Original: footnote * --><fn>These results are substantially due to Jacobi, <pubtitle>Werke</pubtitle>, i. p. 157.</fn> <m>u \equiv 2Kx/\pi</m>, <m>\sn u</m> is an odd periodic function of <m>x</m> (with period <m>2\pi</m>), which
-            obviously satisfies Dirichlet's conditions (§ 9·22<!-- XREF: ch9, § 9·22 -->) for real values of <m>x</m>; and
-            therefore (§ 9·31<!-- XREF: ch9, § 9·31 -->) we may expand <m>\sn u</m> as a Fourier sine-series in sines of
+            obviously satisfies Dirichlet's conditions (<xref ref="ch9-section-lebesgue-lemma" text="custom">§ 9·22</xref>) for real values of <m>x</m>; and
+            therefore (<xref ref="ch9-section-cosine-sine" text="custom">§ 9·31</xref>) we may expand <m>\sn u</m> as a Fourier sine-series in sines of
             multiples of <m>x</m>, thus
             <md>
                 <mrow>\sn u = \sum_{n=1}^{\infty} b_n \sin nx,</mrow>
@@ -1882,7 +1882,7 @@
             We shall now give a brief outline of the important theorem that every
             elliptic integral can be evaluated by the aid of Theta-functions, combined
             <!-- page 506 (PDF 518) -->
-            with the elementary functions of analysis; it has already been seen (§ 20·6<!-- XREF: ch20, § 20·6 -->)
+            with the elementary functions of analysis; it has already been seen (<xref ref="ch20-section-integration-quartic" text="custom">§ 20·6</xref>)
             that this process can be carried out in the special case of <m>\int w^{-1} \, dx</m>, since
             the Weierstrassian elliptic functions can easily be expressed in terms of
             Theta-functions and their derivates (§ 21·73<!-- XREF: ch21, § 21·73 -->).
@@ -2164,7 +2164,7 @@
         <!-- Original: Example 5 (of § 22·72) -->
         <example xml:id="ch22-example-three-kinds-5">
             <p>
-                By means of § 20·6<!-- XREF: ch20, § 20·6 --> shew that, if <m>\alpha</m> and <m>\beta</m> are positive,
+                By means of <xref ref="ch20-section-integration-quartic" text="custom">§ 20·6</xref> shew that, if <m>\alpha</m> and <m>\beta</m> are positive,
                 <md>
                     <mrow>\int_{-\alpha}^{\alpha} \{(\alpha^2 - x^2)(x^2 + \beta^2)\}^{-\frac{1}{2}} \, dx = \int_{e_1}^{\infty} (4s^3 - g_2 s - g_3)^{-\frac{1}{2}} \, ds,</mrow>
                 </md>
@@ -2235,7 +2235,7 @@
             Further, since <m>\dn^2 u</m> is an even function with double poles at the points
             <m>2mK + (2n + 1) iK</m>, the residue at each pole being zero, it is easy to see that
             <m>E(u)</m> is an odd one-valued<!-- Original: footnote † --><fn>Since the residues of <m>\dn^2 u</m> are zero, the integral defining <m>E(u)</m> is independent of the path
-            chosen (§ 6·1<!-- XREF: ch6, § 6·1 -->).</fn> function of <m>u</m> with simple poles at the poles
+            chosen (<xref ref="ch6-section-residues" text="custom">§ 6·1</xref>).</fn> function of <m>u</m> with simple poles at the poles
             of <m>\dn u</m>.
         </p>
 
@@ -2468,7 +2468,7 @@
             <!-- The sign in "u ≠ 0" is printed as an equals sign with a vertical stroke through it; written \neq. -->
             Since we may take <m>u \neq 0</m>, the result stated follows at once from this
             equation; it is the analogue of the relation <m>\eta_1 \omega_2 - \eta_2 \omega_1 = \frac{1}{2}\pi i</m> which arose in
-            the Weierstrassian theory (§ 20·411<!-- XREF: ch20, § 20·411 -->).
+            the Weierstrassian theory (<xref ref="ch20-section-eta-relation" text="custom">§ 20·411</xref>).
         </p>
 
         <!-- Small type in the original (the examples) -->
@@ -2532,7 +2532,7 @@
 
         <p>
             If, in the formulae <m>E = \int_0^{\frac{1}{2}\pi} (1 - k^2 \sin^2\phi)^{\frac{1}{2}} \, d\phi</m>, we differentiate under the
-            sign of integration (§ 4·2<!-- XREF: ch4, § 4·2 -->), we have
+            sign of integration (<xref ref="ch4-section-differentiation" text="custom">§ 4·2</xref>), we have
             <md>
                 <mrow>\frac{dE}{dk} = -\int_0^{\frac{1}{2}\pi} k \sin^2\phi (1 - k^2 \sin^2\phi)^{-\frac{1}{2}} \, d\phi = \frac{E - K}{k}.</mrow>
             </md>
@@ -2611,7 +2611,7 @@
         <p>
             It is not possible to determine <m>\lim\limits_{k \to 0} K'</m> in the same way because
             <m>(1 - k'^2 \sin^2\phi)^{-\frac{1}{2}}</m> is discontinuous at <m>\phi = 0</m>, <m>k = 0</m>; but it follows from
-            example 21 of Chapter <xref ref="ch14" text="custom">xiv</xref><!-- XREF: ch14, Miscellaneous Example 21 --> (p. 293<!-- XREF: ch14, Miscellaneous Examples, page 293 (PDF 305), Example 21 -->) that, when <m>|\arg k| \lt \pi</m>,
+            example 21 of Chapter <xref ref="ch14" text="custom">xiv</xref><!-- XREF: ch14, Miscellaneous Example 21 --> (<xref ref="ch14-example-21" text="custom">p. 293</xref>) that, when <m>|\arg k| \lt \pi</m>,
             <md>
                 <mrow>\lim_{k \to 0} \{K' - \log(4/k)\} = 0.</mrow>
             </md>
@@ -2884,7 +2884,7 @@
         <example xml:id="ch22-example-lemniscate-1">
             <p>
                 Express <m>K_0</m> in terms of Gamma-functions by using Kummer's formula
-                (see Chapter <xref ref="ch14" text="custom">xiv</xref>, example 12<!-- XREF: ch14, Miscellaneous Example 12 -->, p. 292<!-- XREF: ch14, Miscellaneous Examples, page 292 (PDF 304), Example 12 -->).
+                (see Chapter <xref ref="ch14" text="custom">xiv</xref>, <xref ref="ch14-example-12" text="custom">example 12</xref>, <xref ref="ch14-example-12" text="custom">p. 292</xref>).
             </p>
         </example>
 
@@ -3523,7 +3523,7 @@
         <exercise xml:id="ch22-example-21">
             <statement>
                 <p>
-                    By applying Abel's method (§ 20·312<!-- XREF: ch20, § 20·312 -->) to the intersections of the twisted curve
+                    By applying Abel's method (<xref ref="ch20-section-abel-method" text="custom">§ 20·312</xref>) to the intersections of the twisted curve
                     <m>x^2 + y^2 = 1</m>, <m>z^2 + k^2 x^2 = 1</m> with the variable plane <m>lx + my + nz = 1</m>, shew that, if
                     <md>
                         <mrow>u_1 + u_2 + u_3 + u_4 = 0,</mrow>

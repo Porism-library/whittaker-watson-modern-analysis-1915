@@ -53,7 +53,7 @@
         <p>
             Since the series <m>\sum\limits_{n=N+1}^{\infty} \{N^2/(2n^2)\}</m> converges, it follows that, when <m>|z| \leqslant \frac{1}{2} N</m>,
             <m>\sum\limits_{n=N+1}^{\infty} \left\{\log\left(1 + \dfrac{z}{n}\right) - \dfrac{z}{n}\right\}</m> is an absolutely and uniformly convergent series
-            of analytic functions, and so it is an analytic function (§ 5·3<!-- XREF: ch5, § 5·3 -->); consequently
+            of analytic functions, and so it is an analytic function (<xref ref="ch5-section-uniform-series" text="custom">§ 5·3</xref>); consequently
             its exponential <m>\prod\limits_{n=N+1}^{\infty} \left\{\left(1 + \dfrac{z}{n}\right) e^{-\frac{z}{n}}\right\}</m> is an analytic function, and
             so <m>z e^{\gamma z} \prod\limits_{n=1}^{\infty} \left\{\left(1 + \dfrac{z}{n}\right) e^{-\frac{z}{n}}\right\}</m> is an analytic function when <m>|z| \leqslant \frac{1}{2} N</m>, where <m>N</m> is
             any integer; that is to say, the product is analytic for all finite values of <m>z</m>.
@@ -90,7 +90,7 @@
                 <md>
                     <mrow>\frac{1}{\Gamma(z)} = z e^{\gamma z} \prod_{1}^{\infty} \left\{\left(1 + \frac{z}{n}\right) e^{-\frac{z}{n}}\right\}</mrow>
                 </md>
-                by § 4·7<!-- XREF: ch4, § 4·7 -->, and put <m>z = 1</m> after the differentiations have been performed.]
+                by <xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>, and put <m>z = 1</m> after the differentiations have been performed.]
             </p>
         </example>
 
@@ -256,7 +256,7 @@
 
         <p>
             In order that the infinite product may be absolutely convergent, it is
-            therefore necessary further (§ 2·7<!-- XREF: ch2, § 2·7 -->) that
+            therefore necessary further (<xref ref="ch2-section-infinite-products" text="custom">§ 2·7</xref>) that
             <md>
                 <mrow>a_1 + \ldots + a_k - b_1 - \ldots - b_k = 0.</mrow>
             </md>
@@ -326,7 +326,7 @@
                 <mrow>\Gamma(z) \Gamma(-z) \amp = -\frac{1}{z^2} \prod_{n=1}^{\infty} \left\{\left(1 + \frac{z}{n}\right) e^{-\frac{z}{n}}\right\}^{-1} \prod_{n=1}^{\infty} \left\{\left(1 - \frac{z}{n}\right) e^{\frac{z}{n}}\right\}^{-1}</mrow>
                 <mrow>\amp = \frac{-\pi}{z \sin \pi z},</mrow>
             </md>
-            by § 7·5 example 1<!-- XREF: ch7, § 7·5 example 1 -->. Since, by § <xref ref="ch12-section-difference-equation" text="custom">12·12</xref>,
+            by <xref ref="ch7-section-infinite-products" text="custom">§ 7·5</xref> example 1. Since, by § <xref ref="ch12-section-difference-equation" text="custom">12·12</xref>,
             <md>
                 <mrow>\Gamma(1-z) = -z \Gamma(-z)</mrow>
             </md>
@@ -446,7 +446,7 @@
             <md>
                 <mrow>\{\Gamma(z+1)\}^{-1} = e^{\gamma z} \prod_{1}^{\infty} \left\{\left(1 + \frac{z}{n}\right) e^{-\frac{z}{n}}\right\}.</mrow>
             </md>
-            Differentiating logarithmically (§ 4·7<!-- XREF: ch4, § 4·7 -->), this gives
+            Differentiating logarithmically (<xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>), this gives
             <md>
                 <mrow>\frac{d \log \Gamma(z+1)}{dz} = -\gamma + \frac{z}{1(z+1)} + \frac{z}{2(z+2)} + \frac{z}{3(z+3)} + \ldots.</mrow>
             </md>
@@ -471,7 +471,7 @@
         <p>
             The infinite integral <m>\int_0^{\infty} e^{-t} t^{z-1}\, dt</m> represents an analytic function of <m>z</m> when<!-- Original: footnote * --><fn>If the real part of <m>z</m> is not positive the integral does not converge on account of the singularity
             of the integrand at <m>t = 0</m>.</fn>
-            the real part of <m>z</m> is positive (§ 5·32<!-- XREF: ch5, § 5·32 -->); it is called the <em>Eulerian Integral of the
+            the real part of <m>z</m> is positive (<xref ref="ch5-section-infinite-integrals" text="custom">§ 5·32</xref>); it is called the <em>Eulerian Integral of the
             Second Kind</em><!-- Original: footnote † --><fn>The name was given by Legendre; see § <xref ref="ch12-section-eulerian-first-kind" text="custom">12·4</xref> for the Eulerian Integral of the First Kind.</fn>. It will now be shewn that, when <m>R(z) \gt 0</m>, the integral is
             equal to <m>\Gamma(z)</m>. Denoting the real part of <m>z</m> by <m>x</m>, we have <m>x \gt 0</m>. Now, if<!-- Original: footnote ‡ --><fn>The many-valued function <m>t^{z-1}</m> is made precise by the equation <m>t^{z-1} = e^{(z-1) \log t}</m>, <m>\log t</m> being
             purely real.</fn>
@@ -739,7 +739,7 @@
         </p>
 
         <p>
-            The integrand is not analytic inside <m>D</m>, but, by § 5·2 corollary 1<!-- XREF: ch5, § 5·2 corollary 1 -->, the path
+            The integrand is not analytic inside <m>D</m>, but, by <xref ref="ch5-section-cauchy-theorem" text="custom">§ 5·2</xref> corollary 1, the path
             of integration may be deformed (without affecting the value of the integral)
             into the path of integration which starts from <m>\rho</m>, proceeds along the real axis
             to <m>\delta</m>, describes a circle of radius <m>\delta</m> counter-clockwise round the origin and
@@ -804,7 +804,7 @@
             Now, since the contour <m>C</m> does not pass through the point <m>t = 0</m>, there
             is no need longer to stipulate that the real part of <m>z</m> is positive; and
             <m>\int_C (-t)^{z-1} e^{-t}\, dt</m> is a one-valued analytic function of <m>z</m> for all values of <m>z</m>.
-            <em>Hence, by § 5·5<!-- XREF: ch5, § 5·5 -->, the equation, just proved when the real part of <m>z</m> is positive,
+            <em>Hence, by <xref ref="ch5-section-continuation" text="custom">§ 5·5</xref>, the equation, just proved when the real part of <m>z</m> is positive,
             persists for all values of <m>z</m> with the exception of the values <m>0, \pm 1, \pm 2, \ldots</m>.</em>
         </p>
 
@@ -1035,7 +1035,7 @@
         </p>
 
         <p>
-            Now, by § 6·222 example 6<!-- XREF: ch6, § 6·222 example 6 -->, we have
+            Now, by <xref ref="ch6-section-jordan" text="custom">§ 6·222</xref> example 6, we have
             <md>
                 <mrow>\log z = \int_0^{\infty} \frac{e^{-t} - e^{-tz}}{t}\, dt,</mrow>
             </md>
@@ -1053,7 +1053,7 @@
             The integrand in the last integral is continuous as <m>t \to 0</m>; and since
             <m>\dfrac{1}{2} - \dfrac{1}{t} + \dfrac{1}{e^t - 1}</m> is bounded as <m>t \to \infty</m>, it follows without difficulty that the
             integral converges uniformly when the real part of <m>z</m> is positive; we may
-            consequently integrate from 1 to <m>z</m> under the sign of integration (§ 4·44<!-- XREF: ch4, § 4·44 -->) and
+            consequently integrate from 1 to <m>z</m> under the sign of integration (<xref ref="ch4-section-uniform-theorems" text="custom">§ 4·44</xref>) and
             we get<!-- Original: footnote † --><fn><m>\operatorname{Log} \Gamma(z+1)</m> means the sum of the principal values of the logarithms in the factors of
             the Weierstrassian product.</fn>
             <md>
@@ -1062,7 +1062,7 @@
         </p>
 
         <p>
-            Since <m>\left\{\dfrac{1}{2} - \dfrac{1}{t} + \dfrac{1}{e^t - 1}\right\} \dfrac{1}{t}</m> is continuous as <m>t \to 0</m> by § 7·2<!-- XREF: ch7, § 7·2 -->, and since
+            Since <m>\left\{\dfrac{1}{2} - \dfrac{1}{t} + \dfrac{1}{e^t - 1}\right\} \dfrac{1}{t}</m> is continuous as <m>t \to 0</m> by <xref ref="ch7-section-bernoullian" text="custom">§ 7·2</xref>, and since
             <md>
                 <mrow>\log \Gamma(z+1) = \log z + \log \Gamma(z),</mrow>
             </md>
@@ -1220,7 +1220,7 @@
         <p>
             Since <m>\left|\dfrac{2z}{z^2 + t^2}\right|</m> does not exceed <m>K</m> (where <m>K</m> depends only on <m>\delta</m>) when the
             real part of <m>z</m> exceeds <m>\delta</m>, the integral converges uniformly and we may
-            integrate under the integral sign (§ 4·44<!-- XREF: ch4, § 4·44 -->) from 1 to <m>z</m>.
+            integrate under the integral sign (<xref ref="ch4-section-uniform-theorems" text="custom">§ 4·44</xref>) from 1 to <m>z</m>.
         </p>
 
         <p>
@@ -1292,7 +1292,7 @@
         <p>
             We can now obtain an expansion which represents the function <m>\log \Gamma(z)</m>
             <!-- The page shows "values of  z ," with wide spaces on both sides of z, where the modulus bars have failed to print; read as |z|. -->
-            asymptotically (§ 8·2<!-- XREF: ch8, § 8·2 -->) for large values of <m>|z|</m>, and which is used in the
+            asymptotically (<xref ref="ch8-section-definition" text="custom">§ 8·2</xref>) for large values of <m>|z|</m>, and which is used in the
             calculation of the Gamma-function.
         </p>
 
@@ -1314,7 +1314,7 @@
                 <!-- As printed: the denominator of the last term is z^{n-1}. -->
                 <mrow>\arctan(t/z) = \frac{t}{z} - \frac{1}{3} \frac{t^3}{z^3} + \frac{1}{5} \frac{t^5}{z^5} - \ldots + \frac{(-)^{n-1}}{2n-1} \frac{t^{2n-1}}{z^{2n-1}} + \frac{(-)^n}{z^{n-1}} \int_0^t \frac{u^{2n}\, du}{u^2 + z^2}.</mrow>
             </md>
-            Substituting and remembering (§ 7·2<!-- XREF: ch7, § 7·2 -->) that
+            Substituting and remembering (<xref ref="ch7-section-bernoullian" text="custom">§ 7·2</xref>) that
             <md>
                 <mrow>\int_0^{\infty} \frac{t^{2n-1}\, dt}{e^{2\pi t} - 1} = \frac{B_n}{4n},</mrow>
             </md>
@@ -1368,9 +1368,9 @@
             <md>
                 <mrow>\frac{B_1}{1 \,.\, 2 \,.\, z} - \frac{B_2}{3 \,.\, 4 \,.\, z^3} + \frac{B_3}{5 \,.\, 6 \,.\, z^5} - \ldots</mrow>
             </md>
-            is the asymptotic expansion<!-- Original: footnote † --><fn>The development is asymptotic; for if it converged when <m>|z| \geqslant \rho</m>, we could find <m>K</m>, by § 2·6<!-- XREF: ch2, § 2·6 -->,
+            is the asymptotic expansion<!-- Original: footnote † --><fn>The development is asymptotic; for if it converged when <m>|z| \geqslant \rho</m>, we could find <m>K</m>, by <xref ref="ch2-section-power-series" text="custom">§ 2·6</xref>,
             such that <m>B_n \lt (2n-1) 2nK\rho^{2n}</m>; and then the series <m>\sum\limits_{n=1}^{\infty} \dfrac{(-)^{n-1} B_n t^{2n}}{(2n)!}</m> would define an integral
-            function; this is contrary to § 7·2<!-- XREF: ch7, § 7·2 -->.</fn> (§ 8·2<!-- XREF: ch8, § 8·2 -->) of <m>\phi(z)</m>.
+            function; this is contrary to <xref ref="ch7-section-bernoullian" text="custom">§ 7·2</xref>.</fn> (<xref ref="ch8-section-definition" text="custom">§ 8·2</xref>) of <m>\phi(z)</m>.
         </p>
 
         <p>
@@ -1481,7 +1481,7 @@
         <!-- page 248 (PDF 260) -->
         <p>
             With these stipulations, it is easily seen that <m>B(p, q)</m> exists, as a (possibly
-            improper) integral (§ 4·5 example 2<!-- XREF: ch4, § 4·5 example 2 -->).
+            improper) integral (<xref ref="ch4-section-improper-integrals" text="custom">§ 4·5</xref> example 2).
         </p>
 
         <p>
@@ -1606,7 +1606,7 @@
         </p>
 
         <p>
-            Changing to polar<!-- Original: footnote * --><fn>It is easily proved by the methods of § 4·11<!-- XREF: ch4, § 4·11 --> that the areas <m>A_{m, \mu}</m> of § 4·3<!-- XREF: ch4, § 4·3 --> need not be rectangles
+            Changing to polar<!-- Original: footnote * --><fn>It is easily proved by the methods of <xref ref="ch4-section-upper-lower" text="custom">§ 4·11</xref> that the areas <m>A_{m, \mu}</m> of <xref ref="ch4-section-double-integrals" text="custom">§ 4·3</xref> need not be rectangles
             provided only that their greatest diameters can be made arbitrarily small by taking the
             number of areas sufficiently large; so the areas may be taken to be the regions bounded
             by radii vectores and circular arcs.</fn> coordinates (<m>x = r \cos \theta</m>, <m>y = r \sin \theta</m>), we have
@@ -1834,7 +1834,7 @@
         </p>
 
         <p>
-            Changing the order of integration (§ 4·51<!-- XREF: ch4, § 4·51 -->), the integral becomes
+            Changing the order of integration (<xref ref="ch4-section-inversion" text="custom">§ 4·51</xref>), the integral becomes
             <md>
                 <mrow>\int_0^1 \int_0^{(1-\lambda)v} f(\lambda + T/v) (1 - v)^{\alpha-1} v^{-\alpha-1} T^{\alpha+\beta-1}\, dT\, dv.</mrow>
             </md>

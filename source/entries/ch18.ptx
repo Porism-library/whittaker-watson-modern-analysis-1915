@@ -222,7 +222,7 @@
             </md>
             <!-- page 382 (PDF 394) -->
             where <m>a</m> is some positive constant<!-- Original: footnote * --><fn>The functions of applied mathematics satisfy this condition.</fn>. If this expansion exists, <m>V</m> is said to
-            be analytic at <m>(x_0, y_0, z_0)</m>. It can be proved by the methods of §§ 3·7<!-- XREF: ch3, § 3·7 -->, 4·7<!-- XREF: ch4, § 4·7 -->
+            be analytic at <m>(x_0, y_0, z_0)</m>. It can be proved by the methods of <xref ref="ch3-section-power-series" text="custom">§§ 3·7</xref>, <xref ref="ch4-section-infinite-series" text="custom">4·7</xref>
             that the series converges uniformly throughout the domain indicated and
             may be differentiated term-by-term with regard to <m>X</m>, <m>Y</m> or <m>Z</m> any number of
             times at points inside the domain.
@@ -234,7 +234,7 @@
             <md>
                 <mrow>\frac{\partial^2 V}{\partial X^2} + \frac{\partial^2 V}{\partial Y^2} + \frac{\partial^2 V}{\partial Z^2} = 0,</mrow>
             </md>
-            and equate to zero (§ 3·73<!-- XREF: ch3, § 3·73 -->) the coefficients of the various powers of <m>X</m>, <m>Y</m>
+            and equate to zero (<xref ref="ch3-section-vanishing-power-series" text="custom">§ 3·73</xref>) the coefficients of the various powers of <m>X</m>, <m>Y</m>
             and <m>Z</m>, we get an infinite set of linear relations between the coefficients,
             of which
             <md>
@@ -270,7 +270,7 @@
         </p>
 
         <p>
-            Now by Fourier's rule<!-- Original: footnote ‡ --><fn><m>2\pi</m> must be written for <m>\pi</m> in the coefficient of <m>g_0(X, Y, Z)</m>.</fn> (§ 9·12<!-- XREF: ch9, § 9·12 -->)
+            Now by Fourier's rule<!-- Original: footnote ‡ --><fn><m>2\pi</m> must be written for <m>\pi</m> in the coefficient of <m>g_0(X, Y, Z)</m>.</fn> (<xref ref="ch9-section-coefficients" text="custom">§ 9·12</xref>)
             <md>
                 <mrow>\pi g_m(X, Y, Z) \amp = \int_{-\pi}^{\pi} (Z + iX \cos u + iY \sin u)^n \cos mu \, du,</mrow>
                 <mrow>\pi h_m(X, Y, Z) \amp = \int_{-\pi}^{\pi} (Z + iX \cos u + iY \sin u)^n \sin mu \, du,</mrow>
@@ -288,7 +288,7 @@
             Now it is readily verified that, if the terms of degree <m>n</m> in the expression
             assumed for <m>V</m> be written in this form, the series of terms under the integral
             sign converges uniformly if <m>|X|^2 + |Y|^2 + |Z|^2</m> be sufficiently small, and so
-            (§ 4·7<!-- XREF: ch4, § 4·7 -->) we may write
+            (<xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>) we may write
             <md>
                 <mrow>V = \int_{-\pi}^{\pi} \sum_{n=0}^{\infty} (Z + iX \cos u + iY \sin u)^n f_n(u) \, du.</mrow>
             </md>
@@ -444,7 +444,7 @@
             <md>
                 <mrow>(\cos\theta + i \sin\theta \cos\psi)^n \sin m\psi</mrow>
             </md>
-            is an odd function of <m>\psi</m>. Therefore (§ 15·61<!-- XREF: ch15, § 15·61 -->), with Ferrers' definition of the
+            is an odd function of <m>\psi</m>. Therefore (<xref ref="ch15-section-associated-laplace" text="custom">§ 15·61</xref>), with Ferrers' definition of the
             associated Legendre function,
             <md>
                 <mrow>\int_{-\pi}^{\pi} (z + ix \cos u + iy \sin u)^n \cos mu \, du = \frac{2\pi i^m \,.\, n\,!}{(n + m)\,!} r^n P_n^m(\cos\theta) \cos m\phi.</mrow>
@@ -515,7 +515,7 @@
                 <mrow>V(r, \theta, \phi) = \sum_{n=0}^{\infty} r^n \Bigl\{A_n P_n(\cos\theta) \amp</mrow>
                 <mrow>\amp + \sum_{m=1}^{n} \left(A_n^{(m)} \cos m\phi + B_n^{(m)} \sin m\phi\right) P_n^m(\cos\theta)\Bigr\};</mrow>
             </md>
-            and, from § 3·7<!-- XREF: ch3, § 3·7 -->, it is evident that if it converges for a given value of <m>r</m>,
+            and, from <xref ref="ch3-section-power-series" text="custom">§ 3·7</xref>, it is evident that if it converges for a given value of <m>r</m>,
             say <m>a</m>, for all values of <m>\theta</m> and <m>\phi</m> such that <m>0 \leqslant \theta \leqslant \pi</m>, <m>0 \leqslant \phi \leqslant 2\pi</m>, it converges
             absolutely and uniformly when <m>r \lt a</m>.
         </p>
@@ -545,7 +545,7 @@
             <md>
                 <mrow>P_n^m(\cos\theta) \genfrac{}{}{0pt}{}{\cos}{\sin} m\phi,</mrow>
             </md>
-            integrating term-by-term (§ 4·7<!-- XREF: ch4, § 4·7 -->) and using the results of §§ 15·14<!-- XREF: ch15, § 15·14 -->, 15·51<!-- XREF: ch15, § 15·51 --> on
+            integrating term-by-term (<xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>) and using the results of <xref ref="ch15-section-integral-properties" text="custom">§§ 15·14</xref>, <xref ref="ch15-section-associated-integral-properties" text="custom">15·51</xref> on
             the integral properties of Legendre functions, we find that
             <md>
                 <mrow>\int_{-\pi}^{\pi} \int_0^{\pi} f(\theta', \phi') P_n^m(\cos\theta') \cos m\phi' \sin\theta' \, d\theta' \, d\phi' \amp = \pi a^n \frac{2}{2n + 1} \,.\, \frac{(n + m)\,!}{(n - m)\,!} A_n^{(m)},</mrow>
@@ -566,7 +566,7 @@
         <p>
             The series which is here integrated term-by-term converges uniformly
             when <m>r \lt a</m>, since the expression under the integral sign is a bounded
-            function of <m>\theta</m>, <m>\theta'</m>, <m>\phi</m>, <m>\phi'</m>, and so (§ 4·7<!-- XREF: ch4, § 4·7 -->)
+            function of <m>\theta</m>, <m>\theta'</m>, <m>\phi</m>, <m>\phi'</m>, and so (<xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>)
             <md>
                 <mrow>4\pi V(r, \theta, \phi) = \int_{-\pi}^{\pi} \int_0^{\pi} f(\theta', \phi') \sum_{n=0}^{\infty} (2n + 1) \left(\frac{r}{a}\right)^n \Bigl\{P_n(\cos\theta) P_n(\cos\theta') \amp</mrow>
                 <mrow>\amp + 2 \sum_{m=1}^{n} \frac{(n - m)\,!}{(n + m)\,!} P_n^m(\cos\theta) P_n^m(\cos\theta') \cos m(\phi - \phi')\Bigr\} \sin\theta' \, d\theta' \, d\phi'.</mrow>
@@ -585,8 +585,8 @@
         </p>
 
         <p>
-            If, in this formula, we make use of the result of example 23<!-- XREF: ch15, Miscellaneous Examples, example 23 --> of Chapter <xref ref="ch15" text="custom">xv</xref>
-            (p. 326<!-- XREF: ch15, Miscellaneous Examples, page 326 (PDF 338), example 23 -->), we get
+            If, in this formula, we make use of the result of <xref ref="ch15-example-23" text="custom">example 23</xref> of Chapter <xref ref="ch15" text="custom">xv</xref>
+            (<xref ref="ch15-example-23" text="custom">p. 326</xref>), we get
             <md>
                 <mrow>4\pi V(r, \theta, \phi) = \int_{-\pi}^{\pi} \int_0^{\pi} f(\theta', \phi') \frac{a(a^2 - r^2) \sin\theta' \, d\theta' \, d\phi'}{(r^2 - 2ar \cos\theta_1' + a^2)^{\frac{3}{2}}},</mrow>
             </md>
@@ -649,8 +649,8 @@
         </p>
 
         <p>
-            We have thus obtained a physical proof of a theorem proved elsewhere<!-- Original: footnote * --><fn>The absence of the factor <m>(-)^m</m> which occurs in § 15·7<!-- XREF: ch15, § 15·7 --> is due to the fact that the functions
-            now employed are Ferrers' associated functions.</fn> (§ 15·7<!-- XREF: ch15, § 15·7 -->) by
+            We have thus obtained a physical proof of a theorem proved elsewhere<!-- Original: footnote * --><fn>The absence of the factor <m>(-)^m</m> which occurs in <xref ref="ch15-section-addition-theorem" text="custom">§ 15·7</xref> is due to the fact that the functions
+            now employed are Ferrers' associated functions.</fn> (<xref ref="ch15-section-addition-theorem" text="custom">§ 15·7</xref>) by
             purely analytical reasoning.]
         </p>
 
@@ -761,7 +761,7 @@
         </p>
 
         <p>
-            This equation to determine <m>k</m> has an infinite number of real roots (§ 17·3 example 3<!-- XREF: ch17, § 17·3, example 3 -->),
+            This equation to determine <m>k</m> has an infinite number of real roots (<xref ref="ch17-section-hankel-contour" text="custom">§ 17·3</xref> example 3),
             <m>k_1, k_2, k_3, \ldots</m> say. A possible type of vibration is then given by
             <md>
                 <mrow>V = J_m(k_r \rho) \cos m\phi \cos ck_r t. \qquad (r = 1, 2, 3, \ldots)</mrow>
@@ -885,8 +885,8 @@
                 <mrow>\amp = 2\pi e^{ikct} A_n(\theta, \phi) \int_{-1}^{1} e^{ikr\mu} P_n(\mu) \, d\mu</mrow>
                 <mrow>\amp = 2\pi e^{ikct} A_n(\theta, \phi) \int_{-1}^{1} e^{ikr\mu} \frac{1}{2^n \,.\, n\,!} \frac{d^n}{d\mu^n} (\mu^2 - 1)^n \, d\mu,</mrow>
             </md>
-            by Rodrigues' formula (§ 15·11<!-- XREF: ch15, § 15·11 -->); on integrating by parts <m>n</m> times and using
-            Hankel's integral (§ 17·3 corollary<!-- XREF: ch17, § 17·3, corollary -->), we obtain the equation
+            by Rodrigues' formula (<xref ref="ch15-section-rodrigues-formula" text="custom">§ 15·11</xref>); on integrating by parts <m>n</m> times and using
+            Hankel's integral (<xref ref="ch17-section-hankel-contour" text="custom">§ 17·3</xref> corollary), we obtain the equation
             <md>
                 <mrow>V \amp = \frac{2\pi}{2^n \,.\, n\,!} e^{ikct} A_n(\theta, \phi) (ikr)^n \int_{-1}^{1} e^{ikr\mu} (1 - \mu^2)^n \, d\mu</mrow>
                 <mrow>\amp = (2\pi)^{\frac{3}{2}} i^n e^{ikct} (kr)^{-\frac{1}{2}} J_{n+\frac{1}{2}}(kr) A_n(\theta, \phi),</mrow>
@@ -939,7 +939,7 @@
         </p>
 
         <p>
-            This equation determines <m>k</m>; on using § 17·24<!-- XREF: ch17, § 17·24 -->, we see that it may be written in
+            This equation determines <m>k</m>; on using <xref ref="ch17-section-half-odd-order" text="custom">§ 17·24</xref>, we see that it may be written in
             the form
             <md>
                 <mrow>\tan ka = f_n(ka),</mrow>

@@ -13,7 +13,7 @@
             Consider the expression <m>(1 - 2zh + h^2)^{-\frac{1}{2}}</m>; when <m>|2zh - h^2| \lt 1</m>, it can be
             expanded in a series of ascending powers of <m>2zh - h^2</m>. If, in addition,
             <m>|2zh| + |h|^2 \lt 1</m>, these powers can be multiplied out and the resulting series
-            rearranged in any manner (§ 2·52<!-- XREF: ch2, § 2·52 -->) since the expansion of <m>[1 - \{|2zh| + |h|^2\}]^{-\frac{1}{2}}</m>
+            rearranged in any manner (<xref ref="ch2-section-absolute-double" text="custom">§ 2·52</xref>) since the expansion of <m>[1 - \{|2zh| + |h|^2\}]^{-\frac{1}{2}}</m>
             in powers of <m>|2zh| + |h|^2</m> then converges absolutely. In particular, if we
             rearrange in powers of <m>h</m>, we get
             <md>
@@ -135,7 +135,7 @@
 
         <p>
             <!-- The footnote mark † is printed on the heading ("Schläfli's†"). -->
-            From<!-- Original: footnote † (on the heading) --><fn>Schläfli, <pubtitle>Ueber die zwei Heine'schen Kugelfunctionen</pubtitle>, Bern, 1881.</fn> the result of § <xref ref="ch15-section-rodrigues-formula" text="custom">15·11</xref> combined with § 5·22<!-- XREF: ch5, § 5·22 -->, it follows at once that
+            From<!-- Original: footnote † (on the heading) --><fn>Schläfli, <pubtitle>Ueber die zwei Heine'schen Kugelfunctionen</pubtitle>, Bern, 1881.</fn> the result of § <xref ref="ch15-section-rodrigues-formula" text="custom">15·11</xref> combined with <xref ref="ch5-section-derivates" text="custom">§ 5·22</xref>, it follows at once that
             <md>
                 <mrow>P_n(z) = \frac{1}{2\pi i} \int_C \frac{(t^2 - 1)^n}{2^n (t - z)^{n+1}} \, dt,</mrow>
             </md>
@@ -160,7 +160,7 @@
 
         <p>
             For, substituting Schläfli's integral in the left-hand side, we have,
-            by § 5·22<!-- XREF: ch5, § 5·22 -->,
+            by <xref ref="ch5-section-derivates" text="custom">§ 5·22</xref>,
             <md>
                 <mrow>(1 - z^2) \amp \frac{d^2 P_n(z)}{dz^2} - 2z \frac{dP_n(z)}{dz} + n(n+1) P_n(z)</mrow>
                 <mrow>\amp = \frac{(n+1)}{2\pi i} \int_C \frac{(t^2 - 1)^n \, dt}{2^n (t - z)^{n+3}} \{-(n+2)(t^2 - 1) + 2(n+1) t (t - z)\}</mrow>
@@ -419,7 +419,7 @@
 
         <!-- Small type in the original -->
         <p>
-            It follows, by § 5·31<!-- XREF: ch5, § 5·31 -->, that <m>P_n(z)</m> is analytic throughout the cut plane.
+            It follows, by <xref ref="ch5-section-integrals" text="custom">§ 5·31</xref>, that <m>P_n(z)</m> is analytic throughout the cut plane.
         </p>
     </section>
 
@@ -469,7 +469,7 @@
         </p>
 
         <p>
-            Differentiating<!-- Original: footnote * --><fn>The process of differentiating under the sign of integration is readily justified by § 4·2<!-- XREF: ch4, § 4·2 -->.</fn>, we get
+            Differentiating<!-- Original: footnote * --><fn>The process of differentiating under the sign of integration is readily justified by <xref ref="ch4-section-differentiation" text="custom">§ 4·2</xref>.</fn>, we get
             <md>
                 <mrow>P'_{n+1}(z) - zP'_n(z) - P_n(z) = nP_n(z),</mrow>
             </md>
@@ -819,13 +819,13 @@
 
         <p>
             Substituting this result in Schläfli's integral, and integrating term-by-term
-            (§ 4·7<!-- XREF: ch4, § 4·7 -->), we get
+            (<xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>), we get
             <md>
                 <mrow>P_n(z) \amp = \sum_{r=0}^{\infty} \frac{(z - 1)^r}{2^{n+1} \pi i} \frac{(n + 1)(n + 2) \ldots (n + r)}{r!} \int_A^{(1+, z+)} \frac{(t^2 - 1)^n}{(t - 1)^{n+1+r}} \, dt</mrow>
                 <mrow>\amp = \sum_{r=0}^{\infty} \frac{(z - 1)^r \,.\, (n + 1)(n + 2) \ldots (n + r)}{2^n \,.\, (r!)^2} \left[\frac{d^r}{dt^r} (t + 1)^n\right]_{t=1},</mrow>
             </md>
             <!-- page 306 (PDF 318) -->
-            by § 5·22<!-- XREF: ch5, § 5·22 -->. Since <m>\arg(t + 1) = 0</m> when <m>t = 1</m>, we get
+            by <xref ref="ch5-section-derivates" text="custom">§ 5·22</xref>. Since <m>\arg(t + 1) = 0</m> when <m>t = 1</m>, we get
             <md>
                 <mrow>\left[\frac{d^r}{dt^r} (t + 1)^n\right]_{t=1} = 2^{n-r} n(n - 1) \ldots (n - r + 1),</mrow>
             </md>
@@ -1030,7 +1030,7 @@
                 <md>
                     <mrow>\sum_{n=0}^{\infty} h^n \int_0^{\pi} \{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n \, d\phi,</mrow>
                 </md>
-                and using § 6·21<!-- XREF: ch6, § 6·21 --> example 1<!-- XREF: ch6, § 6·21, example 1 -->.
+                and using <xref ref="ch6-section-periodic" text="custom">§ 6·21</xref> example 1<!-- XREF: ch6, § 6·21, example 1 -->.
             </p>
         </example>
 
@@ -1137,7 +1137,7 @@
             difficulties. The reader will easily modify the analysis given to cover this case.</fn> into that arc of the circle <m>|h| = 1</m> which passes
             through <m>h = 1</m>, and joins the points <m>h = e^{-i\theta}</m>, <m>h = e^{i\theta}</m>, since the integrand is analytic throughout
             the region between this arc and its chord<!-- Original: footnote † --><fn>The integrand is not analytic at the ends of the arc but behaves like <m>(h - e^{\pm i\theta})^{-\frac{1}{2}}</m> near
-            them; but if the region be indented (§ 6·23<!-- XREF: ch6, § 6·23 -->) at <m>e^{\pm i\theta}</m> and the radii of the indentations be made to
+            them; but if the region be indented (<xref ref="ch6-section-principal-values" text="custom">§ 6·23</xref>) at <m>e^{\pm i\theta}</m> and the radii of the indentations be made to
             tend to zero, we see that the deformation is legitimate.</fn>.
         </p>
 
@@ -1294,7 +1294,7 @@
 
         <p>
             The proof given above applies only when the real part of <m>(n + 1)</m> is positive
-            (see § 4·5<!-- XREF: ch4, § 4·5 -->); but a similar process can be applied to the integral
+            (see <xref ref="ch4-section-improper-integrals" text="custom">§ 4·5</xref>); but a similar process can be applied to the integral
             <md>
                 <mrow>Q_n(z) = \frac{1}{4i \sin n\pi} \int_D \frac{1}{2^n} (t^2 - 1)^n (z - t)^{-n-1} \, dt,</mrow>
             </md>
@@ -1576,7 +1576,7 @@
             </md>
             represents an analytic function, even when <m>|z|</m> is not greater than unity, provided that <m>z</m> is
             not a real number between <m>-1</m> and <m>+1</m>, it follows that, with this exception, the result is
-            true (§ 5·5<!-- XREF: ch5, § 5·5 -->) for all values of <m>z</m>.
+            true (<xref ref="ch5-section-continuation" text="custom">§ 5·5</xref>) for all values of <m>z</m>.
         </p>
 
         <!-- page 315 (PDF 327) -->
@@ -1775,7 +1775,7 @@
 
         <p>
             This theorem bears the same relation to Neumann's expansion as Fourier's theorem
-            bears to the expansion of § 9·11<!-- XREF: ch9, § 9·11 -->.
+            bears to the expansion of <xref ref="ch9-section-region-of-convergence" text="custom">§ 9·11</xref>.
         </p>
 
         <p>
@@ -2074,7 +2074,7 @@
         <p>
             <!-- The footnote mark * is printed on the heading ("polynomials*"). -->
             Let<!-- Original: footnote * (on the heading) --><fn>Legendre, <pubtitle>Calc. Int.</pubtitle> t. ii. pp. 262<ndash/>269. An investigation of the theorem based on physical
-            reasoning will be given subsequently (§ 18·4<!-- XREF: ch18, § 18·4 -->).</fn> <m>z = xx' - (x^2 - 1)^{\frac{1}{2}} (x'^2 - 1)^{\frac{1}{2}} \cos\omega</m>, where <m>x</m>, <m>x'</m>, <m>\omega</m> are unrestricted complex numbers.
+            reasoning will be given subsequently (<xref ref="ch18-section-sphere-boundary" text="custom">§ 18·4</xref>).</fn> <m>z = xx' - (x^2 - 1)^{\frac{1}{2}} (x'^2 - 1)^{\frac{1}{2}} \cos\omega</m>, where <m>x</m>, <m>x'</m>, <m>\omega</m> are unrestricted complex numbers.
             <!-- page 321 (PDF 333) -->
             Then we shall shew that
             <md>
@@ -2088,7 +2088,7 @@
             <md>
                 <mrow>\sum_{n=0}^{\infty} h^n \frac{\{x + (x^2 - 1)^{\frac{1}{2}} \cos(\omega - \phi)\}^n}{\{x' + (x'^2 - 1)^{\frac{1}{2}} \cos\phi\}^{n+1}}</mrow>
             </md>
-            converges uniformly with regard to <m>\phi</m>, and so (§ 4·7<!-- XREF: ch4, § 4·7 -->)
+            converges uniformly with regard to <m>\phi</m>, and so (<xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>)
             <md>
                 <mrow>\sum_{n=0}^{\infty} h^n \int_{-\pi}^{\pi} \frac{\{x + (x^2 - 1)^{\frac{1}{2}} \cos(\omega - \phi)\}^n}{\{x' + (x'^2 - 1)^{\frac{1}{2}} \cos\phi\}^{n+1}} \, d\phi \amp = \int_{-\pi}^{\pi} \sum_{n=0}^{\infty} \frac{h^n \{x + (x^2 - 1)^{\frac{1}{2}} \cos(\omega - \phi)\}^n}{\{x' + (x'^2 - 1)^{\frac{1}{2}} \cos\phi\}^{n+1}} \, d\phi</mrow>
                 <mrow>\amp = \int_{-\pi}^{\pi} \frac{d\phi}{x' + (x'^2 - 1)^{\frac{1}{2}} \cos\phi - h \{x + (x^2 - 1)^{\frac{1}{2}} \cos(\omega - \phi)\}}.</mrow>
@@ -2096,7 +2096,7 @@
         </p>
 
         <p>
-            Now, by a slight modification of example 1 of § 6·21<!-- XREF: ch6, § 6·21, example 1 -->, it follows that
+            Now, by a slight modification of example 1 of <xref ref="ch6-section-periodic" text="custom">§ 6·21</xref>, it follows that
             <md>
                 <mrow>\int_{-\pi}^{\pi} \frac{d\phi}{A + B \cos\phi + C \sin\phi} = \frac{2\pi}{(A^2 - B^2 - C^2)^{\frac{1}{2}}},</mrow>
             </md>
@@ -2123,7 +2123,7 @@
         <p>
             Now <m>P_n(z)</m> is a polynomial of degree <m>n</m> in <m>\cos\omega</m>, and can consequently be expressed in
             the form <m>\frac{1}{2} A_0 + \displaystyle\sum_{m=1}^{n} A_m \cos m\omega</m>, where the coefficients <m>A_0</m>, <m>A_1 \ldots A_n</m> are independent of <m>\omega</m>;
-            to determine them, we use Fourier's rule (§ 9·12<!-- XREF: ch9, § 9·12 -->), and we get
+            to determine them, we use Fourier's rule (<xref ref="ch9-section-coefficients" text="custom">§ 9·12</xref>), and we get
             <!-- In the last line the inner lower limit is printed as pi with no minus sign (zoom p333c), and the exponent of the denominator is n + 1: the upright stroke of the + is thin but clear on the full-size photograph. -->
             <md>
                 <mrow>A_m \amp = \frac{1}{\pi} \int_{-\pi}^{\pi} P_n(z) \cos m\omega \, d\omega</mrow>

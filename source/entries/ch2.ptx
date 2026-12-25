@@ -317,7 +317,7 @@
                 <!-- The opening bar of | G - x_{n+q} | is not printed on PDF 26 (nothing shows at 600 dpi); it is supplied, since the modulus needs it and the line repeats the moduli of the display above. -->
                 <mrow>| G - x_{n+q} | + | x_{n+q} - x_n | + | x_n - x_{n+r} | + | x_{n+r} - H | \lt 4\epsilon.</mrow>
             </md>
-            But, by § 1·4<!-- XREF: ch1, § 1·4 -->, the sum on the left is greater than or equal to <m>| G - H |</m>.
+            But, by <xref ref="ch1-section-modulus" text="custom">§ 1·4</xref>, the sum on the left is greater than or equal to <m>| G - H |</m>.
             Therefore
             <md>
                 <mrow>G - H \lt 4\epsilon.</mrow>
@@ -434,7 +434,7 @@
             (ii) Given an expression <m>S</m>, it may be possible to obtain a development
             <m>S = \sum\limits_{m=1}^{n} u_m + R_n</m>, valid for all values of <m>n</m>; and, from the definition of a limit,
             it follows that, if we can prove that <m>R_n \to 0</m>, then the series <m>\sum\limits_{m=1}^{\infty} u_m</m> converges
-            and its sum is <m>S</m>. An example of this problem occurs in § 5·4<!-- XREF: ch5, § 5·4 -->.
+            and its sum is <m>S</m>. An example of this problem occurs in <xref ref="ch5-section-taylor" text="custom">§ 5·4</xref>.
         </p>
 
         <!-- Small type in the original, from here to the end of § 2·3 -->
@@ -495,7 +495,7 @@
             <md>
                 <mrow>| s_{n-1} | (f_{n-1} - f_n) \leqslant A (f_{n-1} - f_n); \text{ also } | s_m | f_m \leqslant Af_m,</mrow>
             </md>
-            and so, summing and using § 1·4<!-- XREF: ch1, § 1·4 -->, we get
+            and so, summing and using <xref ref="ch1-section-modulus" text="custom">§ 1·4</xref>, we get
             <md>
                 <mrow>\left| \sum_{n=1}^{m} a_n f_n \right| \leqslant Af_1.</mrow>
             </md>
@@ -1820,7 +1820,7 @@
             <md>
                 <mrow>\left(1 - \frac{z^2}{\pi^2}\right) \left(1 - \frac{z^2}{2^2 \pi^2}\right) \left(1 - \frac{z^2}{3^2 \pi^2}\right) \ldots,</mrow>
             </md>
-            which, as will be proved later (§ 7·5<!-- XREF: ch7, § 7·5 -->), represents the function <m>z^{-1} \sin z</m>.
+            which, as will be proved later (<xref ref="ch7-section-infinite-products" text="custom">§ 7·5</xref>), represents the function <m>z^{-1} \sin z</m>.
         </p>
 
         <p>
@@ -1878,7 +1878,7 @@
             The infinite product in this last form is therefore again absolutely
             convergent, the adjunction of the factors <m>e^{\pm \frac{z}{n\pi}}</m> having changed the convergence
             from conditional to absolute. This result is a particular case of
-            the first part of the factor theorem of Weierstrass (§ 7·6<!-- XREF: ch7, § 7·6 -->).
+            the first part of the factor theorem of Weierstrass (<xref ref="ch7-section-weierstrass-factor" text="custom">§ 7·6</xref>).
         </p>
 
         <!-- Small type in the original, from here to the end of § 2·71 -->

@@ -14,7 +14,7 @@
             The reader will be already familiar with the term <em>elementary function</em>, as
             used (in text-books on Algebra, Trigonometry, and the Differential Calculus)
             to denote certain analytical expressions<!-- Original: footnote * --><fn>The reader will observe that this is not the sense in which the term function is defined
-            (§ 3·1<!-- XREF: ch3, § 3·1 -->) in this work. Thus e.g. <m>x - iy</m> and <m>| z |</m> are <em>functions</em> of <m>z</m> <m>({}= x + iy)</m> in the sense of § 3·1<!-- XREF: ch3, § 3·1 -->,
+            (<xref ref="ch3-section-dependence" text="custom">§ 3·1</xref>) in this work. Thus e.g. <m>x - iy</m> and <m>| z |</m> are <em>functions</em> of <m>z</m> <m>({}= x + iy)</m> in the sense of <xref ref="ch3-section-dependence" text="custom">§ 3·1</xref>,
             but are not elementary functions of the type under consideration.</fn> depending on a variable <m>z</m>, the
             symbols involved therein being those of elementary algebra together with
             exponentials, logarithms and the trigonometrical functions; examples of such
@@ -42,7 +42,7 @@
                 <mrow>\amp= e^z \left\{1 + \frac{z - z'}{2!} + \frac{(z - z')^2}{3!} + \ldots\right\};</mrow>
             </md>
             and since the last series in brackets is uniformly convergent for all values of
-            <m>z</m>, it follows (§ 3·7<!-- XREF: ch3, § 3·7 -->) that, as <m>z' \to z</m>, the quotient
+            <m>z</m>, it follows (<xref ref="ch3-section-power-series" text="custom">§ 3·7</xref>) that, as <m>z' \to z</m>, the quotient
             <md>
                 <mrow>\frac{f(z') - f(z)}{z' - z}</mrow>
             </md>
@@ -217,7 +217,7 @@
         </p>
 
         <p>
-            Applying the two-dimensional form of the theorem of § 3·6<!-- XREF: ch3, § 3·6 -->, we see that
+            Applying the two-dimensional form of the theorem of <xref ref="ch3-section-heine-borel" text="custom">§ 3·6</xref>, we see that
             the region formed by the continuum and its boundary can be divided into
             a <em>finite</em> number of parts (squares with sides parallel to the axes and their
             <!-- page 85 (PDF 97) -->
@@ -287,7 +287,7 @@
             each of the paths of integration being taken counter-clockwise; in the
             complete sum each side of each square appears twice as a path of integration,
             and the integrals along it are taken in opposite directions and consequently
-            cancel<!-- Original: footnote § --><fn>See § 4·6, example<!-- XREF: ch4, § 4·6, example -->.</fn>; the only parts of the sum which survive are the integrals of <m>f(z)</m>
+            cancel<!-- Original: footnote § --><fn>See <xref ref="ch4-section-complex-integration" text="custom">§ 4·6</xref>, example.</fn>; the only parts of the sum which survive are the integrals of <m>f(z)</m>
             <!-- page 86 (PDF 98) -->
             taken along a number of arcs which together make up <m>C</m>, each arc being
             taken in the same sense as in <m>\displaystyle\int_{(C)} f(z)\, dz</m>; these integrals therefore just make
@@ -307,7 +307,7 @@
             <md>
                 <mrow>\int_{(C_n)} dz = [z]_{C_n} = 0, \quad \int_{(C_n)} z\, dz = \left[\frac{1}{2} z^2\right]_{C_n} = 0,</mrow>
             </md>
-            by the examples of § 4·6<!-- XREF: ch4, § 4·6, examples -->, since the end points of <m>C_n</m> coincide.
+            by the examples of <xref ref="ch4-section-complex-integration" text="custom">§ 4·6</xref>, since the end points of <m>C_n</m> coincide.
         </p>
 
         <p>
@@ -315,7 +315,7 @@
         </p>
 
         <p>
-            Then, using § 4·62<!-- XREF: ch4, § 4·62 -->,
+            Then, using <xref ref="ch4-section-upper-limit" text="custom">§ 4·62</xref>,
             <md>
                 <mrow>\left| \int_{(C_n)} f(z)\, dz \right| \amp= \left| \int_{(C_n)} (z - z_1) v\, dz \right| \leqslant \int_{(C_n)} | (z - z_1) v\, dz |</mrow>
                 <mrow>\amp\lt \epsilon l_n \sqrt{2} \cdot \int_{C_n} | dz | = \epsilon l_n \sqrt{2} \cdot 4 l_n = 4 \epsilon A_n \sqrt{2}.</mrow>
@@ -501,7 +501,7 @@
             <md>
                 <mrow>\int_\gamma dz = \int_0^{2\pi} ire^{i\theta}\, d\theta = 0;</mrow>
             </md>
-            also, by § 4·62<!-- XREF: ch4, § 4·62 -->,
+            also, by <xref ref="ch4-section-upper-limit" text="custom">§ 4·62</xref>,
             <md>
                 <mrow>\left| \int_\gamma v\, dz \right| \leqslant \epsilon \cdot 2\pi r.</mrow>
             </md>
@@ -645,7 +645,7 @@
 
         <p>
             Let <m>f(z)</m> be analytic on and inside a circle <m>C</m> with centre <m>a</m> and radius <m>r</m>.
-            Let <m>M</m> be the upper bound of <m>f(z)</m> on the circle. Then, by § 4·62<!-- XREF: ch4, § 4·62 -->,
+            Let <m>M</m> be the upper bound of <m>f(z)</m> on the circle. Then, by <xref ref="ch4-section-upper-limit" text="custom">§ 4·62</xref>,
             <md>
                 <mrow>| f^{(n)}(a) | \amp\leqslant \frac{n!}{2\pi} \int_C \frac{M}{r^{n+1}} | dz |</mrow>
                 <mrow>\amp\leqslant \frac{M \cdot n!}{r^n}.</mrow>
@@ -692,7 +692,7 @@
                 <mrow>\amp= \sum_{n=0}^{\infty} \left\{\frac{1}{2\pi i} \int_C \frac{f_n (z)}{z - a}\, dz\right\},</mrow>
             </md>
             by<!-- Original: footnote * --><fn>Since <m>| z - a |^{-1}</m> is bounded when <m>a</m> is fixed and <m>z</m> is on <m>C</m> the uniformity of the convergence
-            of <m>\sum\limits_{n=0}^{\infty} f_n (z)/(z - a)</m> follows from that of <m>\sum\limits_{n=0}^{\infty} f_n (z)</m>.</fn> § 4·7<!-- XREF: ch4, § 4·7 -->. But this last series, by § <xref ref="ch5-section-integral-formula" text="custom">5·21</xref>, is <m>\sum\limits_{n=0}^{\infty} f_n (a)</m>; the series under
+            of <m>\sum\limits_{n=0}^{\infty} f_n (z)/(z - a)</m> follows from that of <m>\sum\limits_{n=0}^{\infty} f_n (z)</m>.</fn> <xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>. But this last series, by § <xref ref="ch5-section-integral-formula" text="custom">5·21</xref>, is <m>\sum\limits_{n=0}^{\infty} f_n (a)</m>; the series under
             consideration therefore converges at all points inside <m>C</m>; let its sum inside
             <m>C</m> (as well as on <m>C</m>) be called <m>\Phi (z)</m>. Then the function is analytic if it
             has a unique differential coefficient at all points inside <m>C</m>.
@@ -720,7 +720,7 @@
 
         <p>
             <!-- Small type in the original. -->
-            Thus <m>\sum\limits_{n=1}^{\infty} (-)^n \dfrac{\cos nx}{n^2}</m> converges uniformly for real values of <m>x</m> (§ 3·34<!-- XREF: ch3, § 3·34 -->). But the derived
+            Thus <m>\sum\limits_{n=1}^{\infty} (-)^n \dfrac{\cos nx}{n^2}</m> converges uniformly for real values of <m>x</m> (<xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref>). But the derived
             series <m>\sum\limits_{n=1}^{\infty} (-)^{n-1} \dfrac{\sin nz}{n}</m> converges non-uniformly near <m>z = (2m + 1) \pi</m>, (<m>m</m> any integer); and
             the derived series of this, viz. <m>\sum\limits_{n=1}^{\infty} (-)^{n-1} \cos nz</m>, does not converge at all.
         </p>
@@ -729,7 +729,7 @@
         <corollary xml:id="ch5-corollary-power-series">
             <statement>
                 <p>
-                    By § 3·7<!-- XREF: ch3, § 3·7 -->, the sum of a power series is analytic inside its circle of convergence.
+                    By <xref ref="ch3-section-power-series" text="custom">§ 3·7</xref>, the sum of a power series is analytic inside its circle of convergence.
                 </p>
             </statement>
         </corollary>
@@ -758,7 +758,7 @@
         </p>
 
         <p>
-            Then <m>\displaystyle\int_a^b f(t, z)\, dt</m> is an analytic function of <m>z</m>. For, by § 4·2<!-- XREF: ch4, § 4·2 -->, it has the
+            Then <m>\displaystyle\int_a^b f(t, z)\, dt</m> is an analytic function of <m>z</m>. For, by <xref ref="ch4-section-differentiation" text="custom">§ 4·2</xref>, it has the
             unique derivate <m>\displaystyle\int_a^b \frac{\partial f(t, z)}{\partial z}\, dt</m>.
         </p>
     </section>
@@ -768,7 +768,7 @@
         <title>Analytic functions represented by infinite integrals</title>
 
         <p>
-            From § 4·44 (II) corollary<!-- XREF: ch4, § 4·44 (II) corollary -->, it follows that <m>\displaystyle\int_a^\infty f(t, z)\, dt</m> is an analytic
+            From <xref ref="ch4-section-uniform-theorems" text="custom">§ 4·44</xref> (II) corollary, it follows that <m>\displaystyle\int_a^\infty f(t, z)\, dt</m> is an analytic
             function of <m>z</m> at all points of a region <m>S</m> if (i) the integral converges, (ii) <m>f(t, z)</m>
             is an analytic function of <m>z</m> when <m>t</m> is on the path of integration and <m>z</m> is on <m>S</m>,
             (iii) <m>\dfrac{\partial f(t, z)}{\partial z}</m> is a continuous function of both variables, (iv) <m>\displaystyle\int_a^\infty \frac{\partial f(t, z)}{\partial z}\, dt</m>
@@ -785,7 +785,7 @@
             A case of very great importance is afforded by the integral <m>\displaystyle\int_0^\infty e^{-tz} f(t)\, dt</m>,
             where <m>f(t)</m> is continuous and <m>| f(t) | \lt Ke^{rt}</m> where <m>K</m>, <m>r</m> are independent of <m>t</m>;
             it is obvious from the conditions stated that the integral is an analytic
-            function of <m>z</m> when <m>R(z) \geqslant r_1 \gt r</m>. [Condition (iv) is satisfied, by § 4·431 (I)<!-- XREF: ch4, § 4·431 (I) -->,
+            function of <m>z</m> when <m>R(z) \geqslant r_1 \gt r</m>. [Condition (iv) is satisfied, by <xref ref="ch4-section-uniformity-tests" text="custom">§ 4·431</xref> (I),
             since <m>\displaystyle\int_0^\infty te^{(r - r_1) t}\, dt</m> converges.]
         </p>
     </section>
@@ -811,11 +811,11 @@
 
         <p>
             But when <m>z</m> is on <m>C</m>, the modulus of <m>\dfrac{f(z)}{z - a - h}</m> is continuous, and so,
-            by § 3·61 cor. (ii)<!-- XREF: ch3, § 3·61 cor. (ii) -->, will not exceed some finite number <m>M</m>.
+            by <xref ref="ch3-section-uniform-continuity" text="custom">§ 3·61</xref> cor. (ii), will not exceed some finite number <m>M</m>.
         </p>
 
         <p>
-            Therefore, by § 4·62<!-- XREF: ch4, § 4·62 -->,
+            Therefore, by <xref ref="ch4-section-upper-limit" text="custom">§ 4·62</xref>,
             <md>
                 <mrow>\left| \frac{1}{2\pi i} \int_C \frac{f(z)\, dz \cdot h^{n+1}}{(z - a)^{n+1} (z - a - h)} \right| \leqslant \frac{M \cdot 2\pi R}{2\pi} \left(\frac{| h |}{R}\right)^{n+1},</mrow>
             </md>
@@ -1063,7 +1063,7 @@
                 <mrow>f(a + h) - f(a) = hf' (a + \theta h)</mrow>
             </md>
             if <m>f'(x)</m> is continuous when <m>a \leqslant x \leqslant a + h</m>; this result is usually known as the <em>First
-            Mean Value Theorem</em> (see also § 4·14<!-- XREF: ch4, § 4·14 -->).
+            Mean Value Theorem</em> (see also <xref ref="ch4-section-mean-value" text="custom">§ 4·14</xref>).
         </p>
 
         <p>
@@ -1153,7 +1153,7 @@
             circles and also inside the curve <m>PBQB'P</m>; let <m>S</m>, <m>S_1</m>, <m>{S_1}'</m> be the power series with <m>P</m>, <m>P_1</m>,
             <m>{P_1}'</m> as origins; then<!-- Original: footnote || --><fn>Since each is equal to <m>S</m>.</fn> <m>S_1 \equiv {S_1}'</m> over a certain domain which will contain <m>P_1</m>, if <m>{P_1}'</m> be taken
             sufficiently near <m>P_1</m>; and hence <m>S_1</m> will be the continuation of <m>{S_1}'</m>; for if <m>T_1</m> were the
-            continuation of <m>{S_1}'</m>, we have <m>T_1 \equiv S_1</m> over a domain containing <m>P_1</m>, and so (§ 3·73<!-- XREF: ch3, § 3·73 -->)
+            continuation of <m>{S_1}'</m>, we have <m>T_1 \equiv S_1</m> over a domain containing <m>P_1</m>, and so (<xref ref="ch3-section-vanishing-power-series" text="custom">§ 3·73</xref>)
             corresponding coefficients in <m>S_1</m> and <m>T_1</m> are the same. By carrying out such a process a
             sufficient number of times, we deform the path <m>PBQ</m> into the path <m>PB'Q</m> if no singular
             point is inside <m>PBQB'P</m>. The reader will convince himself by drawing a figure that
@@ -1785,7 +1785,7 @@
                 <mrow>f(z') - f(z) = \frac{1}{2\pi i} \int_C \left\{\frac{1}{\zeta - z'} - \frac{1}{\zeta - z}\right\} f(\zeta)\, d\zeta;</mrow>
             </md>
             take <m>C</m> to be a circle whose centre is <m>z</m> and whose radius is <m>\rho \geqslant 2 | z' - z |</m>; on
-            <m>C</m> write <m>\zeta = z + \rho e^{i\theta}</m>; since <m>| \zeta - z' | \geqslant \frac{1}{2} \rho</m> when <m>\zeta</m> is on <m>C</m> it follows from § 4·62<!-- XREF: ch4, § 4·62 -->
+            <m>C</m> write <m>\zeta = z + \rho e^{i\theta}</m>; since <m>| \zeta - z' | \geqslant \frac{1}{2} \rho</m> when <m>\zeta</m> is on <m>C</m> it follows from <xref ref="ch4-section-upper-limit" text="custom">§ 4·62</xref>
             that
             <md>
                 <mrow>| f(z') - f(z) | \amp= \left| \frac{1}{2\pi} \int_C \frac{z' - z}{(\zeta - z')(\zeta - z)} f(\zeta)\, d\zeta \right|</mrow>
@@ -1857,7 +1857,7 @@
         </p>
 
         <p>
-            It is evident from Liouville's theorem (combined with § 3·61 corollary (ii)<!-- XREF: ch3, § 3·61 corollary (ii) -->)
+            It is evident from Liouville's theorem (combined with <xref ref="ch3-section-uniform-continuity" text="custom">§ 3·61</xref> corollary (ii))
             that a function which is analytic everywhere (including <m>\infty</m>) is merely a
             constant. Functions which are analytic everywhere <em>except at</em> <m>\infty</m> are of
             considerable importance; they are known as <em>integral functions</em><!-- Original: footnote * --><fn>French, <foreign>fonction entière</foreign>; German, <foreign>ganze Funktion</foreign>.</fn>. Examples
@@ -1911,7 +1911,7 @@
             <!-- Small type in the original. -->
             Thus we cannot apply Cauchy's Theorem to such a function as <m>z^{\frac{3}{2}}</m> when the path of
             integration is a circle surrounding the origin; but it is permissible to apply it to one of
-            the branches of <m>z^{\frac{3}{2}}</m> when the path of integration is like that shewn in § 6·24<!-- XREF: ch6, § 6·24 -->, for throughout
+            the branches of <m>z^{\frac{3}{2}}</m> when the path of integration is like that shewn in <xref ref="ch6-section-x-power" text="custom">§ 6·24</xref>, for throughout
             the contour and its interior the function has a single definite value.
         </p>
 

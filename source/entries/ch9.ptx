@@ -149,11 +149,11 @@
                 <md>
                     <mrow>f(z) = -\frac{1}{2} i \left(e^{iz} - \frac{1}{2} e^{2iz} + \frac{1}{3} e^{3iz} - \ldots\right) + \frac{1}{2} i \left(e^{-iz} - \frac{1}{2} e^{-2iz} + \frac{1}{3} e^{-3iz} - \ldots\right)</mrow>
                 </md>
-                we notice that the first series converges<!-- Original: footnote * --><fn>The series <em>do converge</em> if <m>y = 0</m>, see § 2·31 example 2<!-- XREF: ch2, § 2·31 example 2 -->.</fn> only if <m>y \geqslant 0</m>, and the second only if <m>y \leqslant 0</m>.
+                we notice that the first series converges<!-- Original: footnote * --><fn>The series <em>do converge</em> if <m>y = 0</m>, see <xref ref="ch2-section-dirichlet-test" text="custom">§ 2·31</xref> example 2.</fn> only if <m>y \geqslant 0</m>, and the second only if <m>y \leqslant 0</m>.
             </p>
 
             <p>
-                Writing <m>x</m> in place of <m>z</m> (<m>x</m> being real), we see that by Abel's theorem (§ 3·71<!-- XREF: ch3, § 3·71 -->),
+                Writing <m>x</m> in place of <m>z</m> (<m>x</m> being real), we see that by Abel's theorem (<xref ref="ch3-section-abel-continuity" text="custom">§ 3·71</xref>),
                 <md>
                     <mrow>f(x) \amp= \lim_{r \to 1} \left(r \sin x - \frac{1}{2} r^2 \sin 2x + \frac{1}{3} r^3 \sin 3x - \ldots\right)</mrow>
                     <mrow>\amp= \lim_{r \to 1} \left\{-\frac{1}{2} i \left(r e^{ix} - \frac{1}{2} r^2 e^{2ix} + \frac{1}{3} r^3 e^{3ix} - \ldots\right)\right.</mrow>
@@ -171,7 +171,7 @@
 
             <p>
                 <!-- The upper limit of the sum is printed faint and broken (it looks like a small x); it is read as the infinity sign. -->
-                Now <m>\sum\limits_{n=1}^{\infty} \dfrac{(-)^{n-1} \sin nx}{n}</m> converges uniformly (§ 3·35 example 1<!-- XREF: ch3, § 3·35 example 1 -->) and is therefore continuous
+                Now <m>\sum\limits_{n=1}^{\infty} \dfrac{(-)^{n-1} \sin nx}{n}</m> converges uniformly (<xref ref="ch3-section-hardy-tests" text="custom">§ 3·35</xref> example 1) and is therefore continuous
                 in the range <m>-\pi + \delta \leqslant x \leqslant \pi - \delta</m>, where <m>\delta</m> is any positive constant.
             </p>
 
@@ -226,7 +226,7 @@
 
             <!-- page 163 (PDF 175) -->
             <p>
-                The series converges only when <m>x</m> is real; by § 3·34<!-- XREF: ch3, § 3·34 --> the convergence is then absolute
+                The series converges only when <m>x</m> is real; by <xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref> the convergence is then absolute
                 and uniform.
             </p>
 
@@ -235,7 +235,7 @@
                 <md>
                     <mrow>\tfrac{1}{2} x = \sin x - \tfrac{1}{2} \sin 2x + \tfrac{1}{3} \sin 3x - \ldots \qquad (-\pi + \delta \leqslant x \leqslant \pi - \delta, \ \delta \gt 0),</mrow>
                 </md>
-                and this series converges uniformly, we may integrate term-by-term from <m>0</m> to <m>x</m> (§ 4·7<!-- XREF: ch4, § 4·7 -->),
+                and this series converges uniformly, we may integrate term-by-term from <m>0</m> to <m>x</m> (<xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>),
                 and consequently
                 <md>
                     <mrow>\frac{1}{4} x^2 = \sum_{n=1}^{\infty} \frac{(-)^{n-1} (1 - \cos nx)}{n^2} \qquad (-\pi + \delta \leqslant x \leqslant \pi - \delta).</mrow>
@@ -257,7 +257,7 @@
             </p>
 
             <p>
-                To determine <m>C</m>, integrate each side of the equation (§ 4·7<!-- XREF: ch4, § 4·7 -->) between the limits <m>-\pi</m>, <m>\pi</m>;
+                To determine <m>C</m>, integrate each side of the equation (<xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>) between the limits <m>-\pi</m>, <m>\pi</m>;
                 and we get
                 <md>
                     <mrow>2 \pi C - \frac{1}{6} \pi^3 = 0.</mrow>
@@ -297,7 +297,7 @@
                 <mrow>\int_{-\pi}^{\pi} \sin mx \sin nx\, dx \begin{cases} = 0 \amp (m \neq n), \\ = \pi \amp (m = n \neq 0), \end{cases} \qquad \int_{-\pi}^{\pi} dx = 2\pi,</mrow>
             </md>
             we find, on multiplying the equation <m>\frac{1}{2} c_0 + \sum\limits_{n=1}^{\infty} (c_n \cos nx + d_n \sin nx) = f(x)</m>
-            by<!-- Original: footnote * --><fn>Multiplying by these factors does not destroy the uniformity of the convergence.</fn> <m>\cos nx</m> or by <m>\sin nx</m> and integrating term-by-term (§ 4·7<!-- XREF: ch4, § 4·7 -->),
+            by<!-- Original: footnote * --><fn>Multiplying by these factors does not destroy the uniformity of the convergence.</fn> <m>\cos nx</m> or by <m>\sin nx</m> and integrating term-by-term (<xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>),
             <md>
                 <mrow>\pi c_n = \int_{-\pi}^{\pi} f(x) \cos nx\, dx, \quad \pi d_n = \int_{-\pi}^{\pi} f(x) \sin nx\, dx.</mrow>
             </md>
@@ -324,7 +324,7 @@
             <statement>
                 <p>
                     <!-- The footnote mark * is printed on "theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-                    The Fourier series<!-- Original: footnote * (on the heading) --><fn><pubtitle>Math. Annalen</pubtitle>, Bd. lviii. pp. 51<ndash/>69.</fn> of a function <m>f(x)</m> is summable<!-- Original: footnote † --><fn>See § 8·43<!-- XREF: ch8, § 8·43 -->.</fn> <m>(C1)</m> at all points <m>x</m>
+                    The Fourier series<!-- Original: footnote * (on the heading) --><fn><pubtitle>Math. Annalen</pubtitle>, Bd. lviii. pp. 51<ndash/>69.</fn> of a function <m>f(x)</m> is summable<!-- Original: footnote † --><fn>See <xref ref="ch8-section-cesaro" text="custom">§ 8·43</xref>.</fn> <m>(C1)</m> at all points <m>x</m>
                     at which the limits <m>f(x + 0)</m>, <m>f(x - 0)</m> exist. And its sum <m>(C1)</m> is
                     <md>
                         <mrow>\tfrac{1}{2} \{f(x + 0) + f(x - 0)\}.</mrow>
@@ -475,7 +475,7 @@
             <statement>
                 <p>
                     Let <m>f(x)</m> be continuous in the range <m>a \leqslant x \leqslant b</m>. Since continuity implies
-                    uniform continuity (§ 3·61<!-- XREF: ch3, § 3·61 -->), the choice of <m>\delta</m>, corresponding to any value of <m>x</m> in this range,
+                    uniform continuity (<xref ref="ch3-section-uniform-continuity" text="custom">§ 3·61</xref>), the choice of <m>\delta</m>, corresponding to any value of <m>x</m> in this range,
                     is independent of <m>x</m>, and the upper bound of <m>f(x + 0)</m> is independent of <m>x</m>. Therefore the
                     upper bounds of <m>|I_1|</m>, <m>|I_3|</m> and <m>|I_4|</m> are independent of <m>x</m>, <em>and consequently</em> <m>\dfrac{1}{m} \left\{A_0 + \sum\limits_{n=1}^{m-1} S_n(x)\right\}</m>
                     <em>tends to the limit <m>f(x)</m> uniformly throughout the interval <m>a \leqslant x \leqslant b</m>.</em>
@@ -500,7 +500,7 @@
         </lemma>
 
         <p>
-            For, by § 3·64 example 2<!-- XREF: ch3, § 3·64 example 2 -->, we may write
+            For, by <xref ref="ch3-section-fluctuation" text="custom">§ 3·64</xref> example 2, we may write
             <md>
                 <mrow>\psi(\theta) = \phi_1(\theta) - \phi_2(\theta),</mrow>
             </md>
@@ -509,7 +509,7 @@
         </p>
 
         <p>
-            Then, by the second mean-value theorem (§ 4·14<!-- XREF: ch4, § 4·14 -->), we can find <m>\xi</m> such that
+            Then, by the second mean-value theorem (<xref ref="ch4-section-mean-value" text="custom">§ 4·14</xref>), we can find <m>\xi</m> such that
             <m>a \leqslant \xi \leqslant b</m> and
             <md>
                 <mrow>\left| \int_a^b \phi_1(\theta) \sin (\lambda\theta)\, d\theta \right| \amp= \left| \phi_1(b) \int_{\xi}^b \sin (\lambda\theta)\, d\theta \right|</mrow>
@@ -623,7 +623,7 @@
                     <md>
                         <mrow>\pi a_n = \int_{-\pi}^{\pi} f(t) \cos nt\, dt, \quad \pi b_n = \int_{-\pi}^{\pi} f(t) \sin nt\, dt,</mrow>
                     </md>
-                    the series <m>\frac{1}{2} a_0 + \sum\limits_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx)</m> is convergent and has the sum<!-- Original: footnote § --><fn>The limits <m>f(x \pm 0)</m> exist by § 3·64 example 3<!-- XREF: ch3, § 3·64 example 3 -->.</fn>
+                    the series <m>\frac{1}{2} a_0 + \sum\limits_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx)</m> is convergent and has the sum<!-- Original: footnote § --><fn>The limits <m>f(x \pm 0)</m> exist by <xref ref="ch3-section-fluctuation" text="custom">§ 3·64</xref> example 3.</fn>
                     <md>
                         <mrow>\tfrac{1}{2} \{f(x + 0) + f(x - 0)\}.</mrow>
                     </md>
@@ -640,7 +640,7 @@
                 <mrow>\tfrac{1}{2} a_0 + \sum (a_n \cos nx + b_n \sin nx)</mrow>
             </md>
             is summable <m>(C1)</m> and its sum <m>(C1)</m> is <m>\frac{1}{2} \{f(x + 0) + f(x - 0)\}</m>. <em>Therefore, by
-            Hardy's convergence theorem</em> (§ 8·5<!-- XREF: ch8, § 8·5 -->), <m>\frac{1}{2} a_0 + \sum\limits_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx)</m> <em>is convergent
+            Hardy's convergence theorem</em> (<xref ref="ch8-section-hardy" text="custom">§ 8·5</xref>), <m>\frac{1}{2} a_0 + \sum\limits_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx)</m> <em>is convergent
             and its sum is <m>\frac{1}{2} \{f(x + 0) + f(x - 0)\}</m>.</em>
         </p>
 
@@ -809,7 +809,7 @@
             <md>
                 <mrow>|a_n' \cos nx + b_n' \sin nx| \leqslant (a_n'^2 + b_n'^2)^{\frac{1}{2}},</mrow>
             </md>
-            which is independent of <m>x</m> and is <m>O(1/n)</m> by <xref ref="ch9-section-riemann-lemma" text="custom">§ 9·21</xref>, it follows from § 8·5 corollary<!-- XREF: ch8, § 8·5 corollary --> that
+            which is independent of <m>x</m> and is <m>O(1/n)</m> by <xref ref="ch9-section-riemann-lemma" text="custom">§ 9·21</xref>, it follows from <xref ref="ch8-section-hardy" text="custom">§ 8·5</xref> corollary that
             <md>
                 <mrow>\tfrac{1}{2} a_0' + \sum_{n=1}^{\infty} (a_n' \cos nx + b_n' \sin nx)</mrow>
             </md>
@@ -833,7 +833,7 @@
                 <mrow>\left. \int_{i_r} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x - 2\theta)\, d\theta \right| \lt N (2m + 1)^{-1},</mrow>
             </md>
             where <m>N</m> is four times the fluctuation of <m>f(x - 2\theta) \cosec \theta</m> in the range <m>i_r</m>; and it follows
-            from § 3·64 example 4<!-- XREF: ch3, § 3·64 example 4 --> that
+            from <xref ref="ch3-section-fluctuation" text="custom">§ 3·64</xref> example 4 that
             <md>
                 <mrow>N \leqslant N_0 \cosec \delta,</mrow>
             </md>
@@ -1079,7 +1079,7 @@
             the interval <m>(-\pi, \pi)</m> can be divided into a finite number of ranges
             <m>(-\pi, k_1)</m>, <m>(k_1, k_2) \ldots (k_n, \pi)</m> such that throughout each range <m>f(x)</m> and all its
             differential coefficients are continuous and have limited total fluctuation and
-            have limits on the right and on the left (§ 3·2<!-- XREF: ch3, § 3·2 -->) at the end points of these
+            have limits on the right and on the left (<xref ref="ch3-section-continuity-real" text="custom">§ 3·2</xref>) at the end points of these
             ranges.
         </p>
 
@@ -1151,7 +1151,7 @@
 
         <p>
             Hence if <m>A_m = 0</m>, <m>B_m = 0</m>, the Fourier series for <m>f(x)</m> converges absolutely
-            and uniformly, by § 3·34<!-- XREF: ch3, § 3·34 -->.
+            and uniformly, by <xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref>.
         </p>
 
         <p>
@@ -1266,7 +1266,7 @@
                     <!-- The footnote mark † is printed on "Liapounoff" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
                     Let<!-- Original: footnote † (on the heading) --><fn><pubtitle>Math. Annalen</pubtitle>, lvii. (1903), p. 426. Liapounoff discovered the theorem in 1896.</fn> <m>f(x)</m> be bounded and satisfy Dirichlet's conditions (<xref ref="ch9-section-lebesgue-lemma" text="custom">§ 9·22</xref>), so that
                     its Fourier constants <m>a_n</m>, <m>b_n</m> exist. Then <m>\frac{1}{2} a_0^2 + \sum\limits_{n=1}^{\infty} (a_n^2 + b_n^2)</m> converges to the
-                    sum<!-- Original: footnote ‡ --><fn>This integral converges, by § 4·12 example 1<!-- XREF: ch4, § 4·12 example 1 -->.</fn> <m>\dfrac{1}{\pi} \int_{-\pi}^{\pi} \{f(x)\}^2\, dx</m>.
+                    sum<!-- Original: footnote ‡ --><fn>This integral converges, by <xref ref="ch4-section-riemann-condition" text="custom">§ 4·12</xref> example 1.</fn> <m>\dfrac{1}{\pi} \int_{-\pi}^{\pi} \{f(x)\}^2\, dx</m>.
                 </p>
             </statement>
         </theorem>
@@ -1487,9 +1487,9 @@
         <p>
             Assuming that the series defining <m>f(x)</m> converges at all points of a certain
             interval of the real axis, we have just seen that <m>a_n \to 0</m>, <m>b_n \to 0</m>. Then, for all
-            real values of <m>x</m>, <m>|a_n \cos nx + b_n \sin nx| \leqslant (a_n^2 + b_n^2)^{\frac{1}{2}} \to 0</m>, and so, by § 3·34<!-- XREF: ch3, § 3·34 -->, the
+            real values of <m>x</m>, <m>|a_n \cos nx + b_n \sin nx| \leqslant (a_n^2 + b_n^2)^{\frac{1}{2}} \to 0</m>, and so, by <xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref>, the
             series <m>\frac{1}{2} A_0 x^2 - \sum\limits_{n=1}^{\infty} n^{-2} A_n(x) = F(x)</m>, converges absolutely and uniformly for all
-            real values of <m>x</m>; therefore, (§ 3·32<!-- XREF: ch3, § 3·32 -->), <m>F(x)</m> is continuous for all real values of <m>x</m>.
+            real values of <m>x</m>; therefore, (<xref ref="ch3-section-discontinuity" text="custom">§ 3·32</xref>), <m>F(x)</m> is continuous for all real values of <m>x</m>.
         </p>
     </section>
 
@@ -1523,14 +1523,14 @@
         <p>
             It will now be shewn that this series converges uniformly with regard to
             <m>\alpha</m> for all values of <m>\alpha</m>, provided that <m>\sum\limits_{n=1}^{\infty} A_n(x)</m> converges. The result required
-            is then an immediate consequence of § 3·32<!-- XREF: ch3, § 3·32 -->: for, if <m>f_n(\alpha) = \left(\dfrac{\sin n\alpha}{n\alpha}\right)^2</m>, <m>(\alpha \neq 0)</m>,
+            is then an immediate consequence of <xref ref="ch3-section-discontinuity" text="custom">§ 3·32</xref>: for, if <m>f_n(\alpha) = \left(\dfrac{\sin n\alpha}{n\alpha}\right)^2</m>, <m>(\alpha \neq 0)</m>,
             and <m>f_n(0) = 1</m>, then <m>f_n(\alpha)</m> is continuous for all values of <m>\alpha</m>, and so <m>G(x, \alpha)</m> is a
-            continuous function of <m>\alpha</m>, and therefore, by § 3·2<!-- XREF: ch3, § 3·2 -->, <m>G(x, 0) = \lim\limits_{\alpha \to 0} G(x, \alpha)</m>.
+            continuous function of <m>\alpha</m>, and therefore, by <xref ref="ch3-section-continuity-real" text="custom">§ 3·2</xref>, <m>G(x, 0) = \lim\limits_{\alpha \to 0} G(x, \alpha)</m>.
         </p>
 
         <p>
             To prove that the series defining <m>G(x, \alpha)</m> converges uniformly, we employ
-            the test given in § 3·35 example 2<!-- XREF: ch3, § 3·35 example 2 -->. The expression corresponding to <m>\omega_n(x)</m>
+            the test given in <xref ref="ch3-section-hardy-tests" text="custom">§ 3·35</xref> example 2. The expression corresponding to <m>\omega_n(x)</m>
             is <m>f_n(\alpha)</m>, and it is obvious that <m>|f_n(\alpha)| \leqslant 1</m>; it is therefore sufficient to shew
             that <m>\sum\limits_{n=1}^{\infty} |f_{n+1}(\alpha) - f_n(\alpha)| \lt K</m>, where <m>K</m> is independent of <m>\alpha</m>.
         </p>
@@ -1610,7 +1610,7 @@
                 <mrow>\amp A_0(x) \alpha + \sum_{n=1}^{\infty} \frac{\sin^2 n\alpha}{n^2 \alpha} A_n(x)</mrow>
                 <mrow>\amp\quad = A_0(x) \alpha + \tfrac{1}{2} (\pi - \alpha) A_1(x) + \sum_{n=1}^{\infty} \left\{\tfrac{1}{2} (\pi - \alpha) - \sum_{m=1}^{n} \frac{\sin^2 m\alpha}{m^2 \alpha}\right\} \{A_{n+1}(x) - A_n(x)\},</mrow>
             </md>
-            it follows from § 3·35 example 2<!-- XREF: ch3, § 3·35 example 2 -->, that this series converges uniformly with
+            it follows from <xref ref="ch3-section-hardy-tests" text="custom">§ 3·35</xref> example 2, that this series converges uniformly with
             regard to <m>\alpha</m> for all values of <m>\alpha \geqslant 0</m><!-- Original: footnote * --><fn>If we define <m>g_n(\alpha)</m> by the equations <m>g_n(\alpha) = \frac{1}{2} (\pi - \alpha) - \sum\limits_{m=1}^{n} \dfrac{\sin^2 m\alpha}{m^2 \alpha}</m>, <m>(\alpha \neq 0)</m>, and <m>g_n(0) = \frac{1}{2} \pi</m>,
             then <m>g_n(\alpha)</m> is continuous when <m>\alpha \geqslant 0</m>, and <m>g_{n+1}(\alpha) \leqslant g_n(\alpha)</m>.<!-- a / alpha: the small-type letter of this footnote is read as the alpha of the text (conventions.md, a / alpha). --></fn>.
         </p>
@@ -1621,7 +1621,7 @@
                 <mrow>\amp\lim_{\alpha \to +0} \tfrac{1}{4} \alpha^{-1} \{F(x + 2\alpha) + F(x - 2\alpha) - 2F(x)\}</mrow>
                 <mrow>\amp\quad = \lim_{\alpha \to +0} \left[A_0(x) \alpha + \tfrac{1}{2} (\pi - \alpha) A_1(x) + \sum_{n=1}^{\infty} g_n(\alpha) \{A_{n+1}(x) - A_n(x)\}\right],</mrow>
             </md>
-            and this limit is the value of the function when <m>\alpha = 0</m>, by § 3·32<!-- XREF: ch3, § 3·32 -->; and this
+            and this limit is the value of the function when <m>\alpha = 0</m>, by <xref ref="ch3-section-discontinuity" text="custom">§ 3·32</xref>; and this
             value is zero since <m>\lim\limits_{n \to \infty} A_n(x) = 0</m>. By symmetry we see that <m>\lim\limits_{\alpha \to +0} = \lim\limits_{\alpha \to -0}</m>.
         </p>
     </section>
@@ -1718,7 +1718,7 @@
         </p>
 
         <p>
-            Since <m>\phi(x)</m> is continuous it attains its upper bound (§ 3·62<!-- XREF: ch3, § 3·62 -->), and this upper bound is
+            Since <m>\phi(x)</m> is continuous it attains its upper bound (<xref ref="ch3-section-upper-bound" text="custom">§ 3·62</xref>), and this upper bound is
             positive since <m>\phi(c) \gt 0</m>. Let <m>\phi(x)</m> attain its upper bound at <m>c_1</m>, so that <m>c_1 \neq \xi_1</m>, <m>c_1 \neq \xi_2</m>.
         </p>
 
@@ -1859,7 +1859,7 @@
             <md>
                 <mrow>\int_{\beta}^{\infty} |f(t)|\, dt \lt \tfrac{1}{2} \epsilon/\lambda;</mrow>
             </md>
-            writing <m>\cos u (t - x) . f(t) = \phi(t, u)</m>, we have<!-- Original: footnote † --><fn>The equation <m>\int_0^{\beta} \int_0^{\lambda} = \int_0^{\lambda} \int_0^{\beta}</m> is easily justified by § 4·3<!-- XREF: ch4, § 4·3 -->, by considering the ranges within
+            writing <m>\cos u (t - x) . f(t) = \phi(t, u)</m>, we have<!-- Original: footnote † --><fn>The equation <m>\int_0^{\beta} \int_0^{\lambda} = \int_0^{\lambda} \int_0^{\beta}</m> is easily justified by <xref ref="ch4-section-double-integrals" text="custom">§ 4·3</xref>, by considering the ranges within
             which <m>f(x)</m> is continuous.</fn>
             <md>
                 <mrow>\amp\left| \int_0^{\infty} \left\{\int_0^{\lambda} \phi(t, u)\, du\right\} dt - \int_0^{\lambda} \left\{\int_0^{\infty} \phi(t, u)\, dt\right\} du \right|</mrow>

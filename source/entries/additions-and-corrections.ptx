@@ -18,7 +18,7 @@
         we can always find a <em>greater</em> suffix <m>n_{r+1}</m>,
         such that <m>| x_n - l | \geqslant \epsilon</m> when <m>n = n_{r+1}</m>;
         the sequence <m>x_{n_0}, x_{n_1}, \dots</m> then has a limit-point
-        (§ 2·21)<!-- XREF: § 2·21, in ch2 -->
+        (<xref ref="ch2-section-bolzano-weierstrass" text="custom">§ 2·21</xref>)
         other than <m>l</m>; and this is evidently inconsistent with <m>(x_n)</m>
         having <m>l</m> as its only limit-point.
     </p>
@@ -34,18 +34,18 @@
         <em>for</em> <sq>Raout</sq> <em>read</em> <sq>Ravut.</sq>
     </p>
     <p>
-        Page 147, example 13.<!-- XREF: page 147 (PDF 159), example 13, ch7 -->
+        Page 147, <xref ref="ch7-example-13" text="custom">example 13</xref>.
         Demonstrations of Wronski's expansion have been given by Cayley,
         <pubtitle>Quarterly Journal</pubtitle>, XII. (1873), and Transon,
         <pubtitle>Nouv. Ann. de Math.</pubtitle> XIII. (1874).
     </p>
     <p>
-        Page 186, example 15,<!-- XREF: page 186 (PDF 198), example 15, ch9 -->
+        Page 186, <xref ref="ch9-misc-example-15" text="custom">example 15</xref>,
         <em>for</em> <m>\sum_{n=1}^{\infty} \frac{1}{6n - 3} \sin (6n - 3) x</m>
         <em>read</em> <m>\sum_{n=1}^{\infty} \frac{1}{2n - 1} \sin (6n - 3) x</m>.
     </p>
     <p>
-        Page 186, example 16.<!-- XREF: page 186 (PDF 198), example 16, ch9 -->
+        Page 186, <xref ref="ch9-misc-example-16" text="custom">example 16</xref>.
         The value of <m>f(x)</m> in the range
         <!-- The numerator of the first fraction is worn on PDF 12 (only part of a curved stroke shows); read as 2. -->
         <m>(\frac{2}{3}\pi, \pi)</m> should be <m>-\frac{1}{3}\pi</m>, not <m>\frac{1}{3}\pi</m>.

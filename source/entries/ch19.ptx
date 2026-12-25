@@ -248,7 +248,7 @@
             </theorem>
             <p>
                 This result is suggested by the solution of Laplace's
-                equation given in § 18·3<!-- XREF: ch18, § 18·3 -->.
+                equation given in <xref ref="ch18-section-general-solution-laplace" text="custom">§ 18·3</xref>.
             </p>
             <!-- page 401 (PDF 413) -->
             <p>
@@ -263,7 +263,7 @@
                 <md>
                     <mrow>\int_{-\pi}^{\pi} f(h \cosh\xi \cos\eta \cos\theta + h \sinh\xi \sin\eta \sin\theta + iz, \theta) \, d\theta,</mrow>
                 </md>
-                given in § 18·3<!-- XREF: ch18, § 18·3 -->, it is natural to expect that<!-- Original: footnote * --><fn>The constant <m>F(0)</m> is inserted to simplify the algebra.</fn>
+                given in <xref ref="ch18-section-general-solution-laplace" text="custom">§ 18·3</xref>, it is natural to expect that<!-- Original: footnote * --><fn>The constant <m>F(0)</m> is inserted to simplify the algebra.</fn>
                 <md>
                     <mrow>f(v, \theta) \equiv F(0) e^{mv} \phi(\theta),</mrow>
                 </md>
@@ -287,7 +287,7 @@
         <subsection xml:id="ch19-sec-19-22">
             <title>Proof that the even Mathieu functions satisfy the integral equation</title>
             <p>
-                It is readily verified (§ 5·31<!-- XREF: ch5, § 5·31 -->) that, if <m>\phi(\theta)</m> be analytic in the range <m>(-\pi, \pi)</m>
+                It is readily verified (<xref ref="ch5-section-integrals" text="custom">§ 5·31</xref>) that, if <m>\phi(\theta)</m> be analytic in the range <m>(-\pi, \pi)</m>
                 and if <m>G(\eta)</m> be <em>defined</em> by the equation
                 <md>
                     <mrow>G(\eta) = \int_{-\pi}^{\pi} e^{mh \cos\eta \cos\theta} \phi(\theta) \, d\theta,</mrow>
@@ -338,7 +338,7 @@
                 which is the result stated in <xref ref="ch19-sec-19-21" text="custom">§ 19·21</xref>.
             </p>
             <p>
-                From § 11·23<!-- XREF: ch11, § 11·23 -->, it is known that this integral equation has a solution only
+                From <xref ref="ch11-section-homogeneous" text="custom">§ 11·23</xref>, it is known that this integral equation has a solution only
                 when <m>\lambda</m> has one of the <sq>characteristic values.</sq> It will be shewn in <xref ref="ch19-sec-19-3" text="custom">§ 19·3</xref> that
                 for such values of <m>\lambda</m>, the integral equation affords a simple means of
                 constructing the even Mathieu functions.
@@ -508,7 +508,7 @@
             <title>The integral formulae for the Mathieu functions</title>
             <p>
                 Since all the Mathieu functions satisfy a homogeneous integral equation
-                with a symmetrical nucleus (<xref ref="ch19-ex-19-22-3" text="custom">§ 19·22 example 3</xref>), it follows (§ 11·61<!-- XREF: ch11, § 11·61 -->) that
+                with a symmetrical nucleus (<xref ref="ch19-ex-19-22-3" text="custom">§ 19·22 example 3</xref>), it follows (<xref ref="ch11-section-orthogonal-homogeneous" text="custom">§ 11·61</xref>) that
                 <md>
                     <mrow>\int_{-\pi}^{\pi} \mathit{ce}_m(z, q) \mathit{ce}_n(z, q) \, dz = 0 \qquad (m \neq n),</mrow>
                     <mrow>\int_{-\pi}^{\pi} \mathit{se}_m(z, q) \mathit{se}_n(z, q) \, dz = 0 \qquad (m \neq n),</mrow>
@@ -557,7 +557,7 @@
                 the general solution of particular equations of this type has long been
                 perceived by astronomers, by inference from the circumstances in which the
                 equations arise. These inferences have been confirmed by the following
-                analytical investigation which was published in 1883 by Floquet<!-- Original: footnote * --><fn><pubtitle>Ann. de l'École Normale</pubtitle> (2), xiii. p. 47. Floquet's analysis is a natural sequel to Picard's theory of differential equations with doubly-periodic (§ 20·1<!-- XREF: ch20, § 20·1 -->) coefficients, and to the theory of the fundamental equation due to Fuchs and Hamburger.</fn>.
+                analytical investigation which was published in 1883 by Floquet<!-- Original: footnote * --><fn><pubtitle>Ann. de l'École Normale</pubtitle> (2), xiii. p. 47. Floquet's analysis is a natural sequel to Picard's theory of differential equations with doubly-periodic (<xref ref="ch20-section-doubly-periodic" text="custom">§ 20·1</xref>) coefficients, and to the theory of the fundamental equation due to Fuchs and Hamburger.</fn>.
             </p>
             <p>
                 Let <m>g(z)</m>, <m>h(z)</m> be a fundamental system of solutions of Mathieu's equation
@@ -685,7 +685,7 @@
                 (II) The case when <m>z</m> is a complex variable and <m>J(z)</m> is analytic in a
                 strip of the plane (containing the real axis), whose sides are parallel to the
                 real axis. The expansion of <m>J(z)</m> in the Fourier series <m>\theta_0 + 2 \sum_{n=1}^{\infty} \theta_n \cos 2nz</m>
-                is then valid (§ 9·11<!-- XREF: ch9, § 9·11 -->) throughout the interior of the strip, and, as before,
+                is then valid (<xref ref="ch9-section-region-of-convergence" text="custom">§ 9·11</xref>) throughout the interior of the strip, and, as before,
                 <m>\sum_{n=0}^{\infty} \theta_n</m> converges absolutely.
             </p>
             <p>
@@ -697,7 +697,7 @@
             </p>
             <!-- small type -->
             <p>
-                [In case (II) this is the solution analytic in the strip (§§ 10·2<!-- XREF: ch10, § 10·2 -->, <xref ref="ch19-sec-19-4" text="custom">19·4</xref>); in case (I) it will
+                [In case (II) this is the solution analytic in the strip (<xref ref="ch10-section-solution-ordinary-point" text="custom">§§ 10·2</xref>, <xref ref="ch19-sec-19-4" text="custom">19·4</xref>); in case (I) it will
                 have to be shewn ultimately (see <xref ref="ch19-note-19-42" text="custom">the note at the end of § 19·42</xref>) that the values of <m>b_n</m>
                 which will be determined are such as to make <m>\sum_{n=-\infty}^{\infty} n^2 b_n</m> absolutely convergent, in order to
                 justify the processes which we shall now carry out.]
@@ -710,7 +710,7 @@
             </p>
             <p>
                 Multiplying out the absolutely convergent series and equating coefficients
-                of powers of <m>e^{2iz}</m> to zero (§§ 9·6<ndash/>9·632<!-- XREF: ch9, §§ 9·6–9·632 -->), we obtain the system of equations
+                of powers of <m>e^{2iz}</m> to zero (<xref ref="ch9-section-riemann-theory" text="custom">§§ 9·6</xref><ndash/><xref ref="ch9-section-proof-riemann-theorem" text="custom">9·632</xref>), we obtain the system of equations
                 <md>
                     <mrow>(\mu + 2ni)^2 b_n + \sum_{m=-\infty}^{\infty} \theta_m b_{n-m} = 0 \qquad (n = \ldots, -2, -1, 0, 1, 2, \ldots).</mrow>
                 </md>
@@ -751,7 +751,7 @@
                 </md>
             </p>
             <p>
-                Adopting the notation of § 2·8<!-- XREF: ch2, § 2·8 -->, we write
+                Adopting the notation of <xref ref="ch2-section-infinite-determinants" text="custom">§ 2·8</xref>, we write
                 <md>
                     <mrow>\Delta(i\mu) \equiv [A_{m,n}],</mrow>
                 </md>
@@ -762,7 +762,7 @@
             </p>
             <p>
                 The determinant <m>[A_{m,n}]</m> is only <em>conditionally</em> convergent, since the product
-                of the principal diagonal elements does not converge absolutely (§§ 2·81, 2·7<!-- XREF: ch2, §§ 2·81, 2·7 -->).
+                of the principal diagonal elements does not converge absolutely (<xref ref="ch2-section-determinant-convergence" text="custom">§§ 2·81</xref>, <xref ref="ch2-section-infinite-products" text="custom">2·7</xref>).
                 We can, however, obtain an <em>absolutely</em> convergent determinant, <m>\Delta_1(i\mu)</m>, by
                 dividing the linear equations of <xref ref="ch19-sec-19-41" text="custom">§ 19·41</xref> by <m>\theta_0 - (i\mu - 2n)^2</m> instead of dividing
                 by <m>\theta_0 - 4n^2</m>. We write this determinant <m>\Delta_1(i\mu)</m> in the form <m>[B_{m,n}]</m>, where
@@ -777,7 +777,7 @@
             </p>
             <!-- page 409 (PDF 421) -->
             <p>
-                From the definition of an infinite determinant (§ 2·8<!-- XREF: ch2, § 2·8 -->) it follows that
+                From the definition of an infinite determinant (<xref ref="ch2-section-infinite-determinants" text="custom">§ 2·8</xref>) it follows that
                 <md>
                     <mrow>\Delta(i\mu) = \Delta_1(i\mu) \lim_{p \to \infty} \prod_{n=-p}^{p} \left\{\frac{\theta_0 - (i\mu - 2n)^2}{\theta_0 - 4n^2}\right\},</mrow>
                 </md>
@@ -789,7 +789,7 @@
             <p>
                 Now, if the determinant <m>\Delta_1(i\mu)</m> be written out in full, it is easy to see
                 (i) that <m>\Delta_1(i\mu)</m> is an even periodic function of <m>\mu</m> with period <m>2i</m>, (ii) that <m>\Delta_1(i\mu)</m>
-                is an analytic function (cf. §§ 2·81, 3·34, 5·3<!-- XREF: ch2, § 2·81; ch3, § 3·34; ch5, § 5·3 -->) of <m>\mu</m> (except at its obvious simple
+                is an analytic function (cf. <xref ref="ch2-section-determinant-convergence" text="custom">§§ 2·81</xref>, <xref ref="ch3-section-weierstrass-test" text="custom">3·34</xref>, <xref ref="ch5-section-uniform-series" text="custom">5·3</xref>) of <m>\mu</m> (except at its obvious simple
                 poles), which tends to unity as the real part of <m>\mu</m> tends to <m>\pm\infty</m>.
             </p>
             <p>
@@ -808,7 +808,7 @@
             <p>
                 The function <m>D(\mu)</m> is therefore a periodic function of <m>\mu</m> (with period <m>2i</m>)
                 which has no poles, and which is obviously bounded as <m>R(\mu) \to \pm\infty</m>. The
-                conditions postulated in Liouville's theorem (§ 5·63<!-- XREF: ch5, § 5·63 -->) are satisfied, and so <m>D(\mu)</m>
+                conditions postulated in Liouville's theorem (<xref ref="ch5-section-liouville" text="custom">§ 5·63</xref>) are satisfied, and so <m>D(\mu)</m>
                 is a constant; making <m>\mu \to +\infty</m>, we see that this constant is unity.
             </p>
             <p>
@@ -855,7 +855,7 @@
             <!-- small type -->
             <p xml:id="ch19-note-19-42">
                 [In case (I) of <xref ref="ch19-sec-19-41" text="custom">§ 19·41</xref>, the convergence of <m>\Sigma |b_n|</m> follows from the rearrangement theorem
-                of § 2·82<!-- XREF: ch2, § 2·82 -->; for <m>\Sigma n^2 |b_n|</m> is equal to <m>|b_0| \sum_{m=-\infty}^{\infty} |C_{m,0}| \div |C_{0,0}|</m>, where <m>C_{m,n}</m> is the cofactor of <m>B_{m,n}</m>
+                of <xref ref="ch2-section-rearrangement" text="custom">§ 2·82</xref>; for <m>\Sigma n^2 |b_n|</m> is equal to <m>|b_0| \sum_{m=-\infty}^{\infty} |C_{m,0}| \div |C_{0,0}|</m>, where <m>C_{m,n}</m> is the cofactor of <m>B_{m,n}</m>
                 in <m>\Delta_1(i\mu)</m>; and <m>\Sigma |C_{m,0}|</m> is the determinant obtained by replacing the elements of the row
                 through the origin by numbers whose moduli are bounded.]
             </p>
@@ -1021,7 +1021,7 @@
             </p>
             <p>
                 The limit of this, as <m>m \to \infty</m>, is a convergent determinant of von Koch's
-                type (by the example of § 2·82<!-- XREF: ch2, § 2·82, the example -->); and since
+                type (by the example of <xref ref="ch2-section-rearrangement" text="custom">§ 2·82</xref>); and since
                 <md>
                     <mrow>\sum_{r=n}^{\infty} \left|\frac{v_{r+1}}{u_r u_{r+1}}\right| \to 0 \text{ as } n \to \infty,</mrow>
                 </md>
@@ -1127,7 +1127,7 @@
                         It will now be
                         shewn that <m>\mathit{ce}_N(z, q)</m> and <m>\mathit{se}_N(z, q)</m> are integral functions of <m>z</m> and that the
                         coefficients in their expansions as Fourier series are power series in <m>q</m> which
-                        converge absolutely when <m>|q|</m> is sufficiently small<!-- Original: footnote * --><fn>The essential part of this theorem is the <em>convergence of the series which occur in the coefficients</em>; it is already known (§§ 10·2, 10·21<!-- XREF: ch10, §§ 10·2, 10·21 -->) that solutions of Mathieu's equation are integral functions of <m>z</m>, and (in the case of <em>periodic</em> solutions) the existence of the Fourier expansion follows from § 9·11<!-- XREF: ch9, § 9·11 -->.</fn>.
+                        converge absolutely when <m>|q|</m> is sufficiently small<!-- Original: footnote * --><fn>The essential part of this theorem is the <em>convergence of the series which occur in the coefficients</em>; it is already known (<xref ref="ch10-section-solution-ordinary-point" text="custom">§§ 10·2</xref>, <xref ref="ch10-section-uniqueness" text="custom">10·21</xref>) that solutions of Mathieu's equation are integral functions of <m>z</m>, and (in the case of <em>periodic</em> solutions) the existence of the Fourier expansion follows from <xref ref="ch9-section-region-of-convergence" text="custom">§ 9·11</xref>.</fn>.
                     </p>
                 </statement>
             </theorem>
@@ -1214,7 +1214,7 @@
             <p>
                 Therefore, if <m>U(z) = \sum_{m=0}^{\infty} U_m(z)</m> be a uniformly convergent series of analytic
                 functions throughout a two-dimensional region in the <m>z</m>-plane, we have
-                (§ 5·3<!-- XREF: ch5, § 5·3 -->)
+                (<xref ref="ch5-section-uniform-series" text="custom">§ 5·3</xref>)
                 <md>
                     <mrow>\frac{d^2 U(z)}{dz^2} + (a + 16q \cos 2z) U(z) = \psi(a, q) \cos Nz,</mrow>
                 </md>
@@ -1301,7 +1301,7 @@
                 <md>
                     <mrow>A_r \Delta_0 = (-)^r w_1 w_2 \ldots w_r \Delta_r,</mrow>
                 </md>
-                where <m>\Delta_r</m> is the infinite determinant of von Koch's type (§ 2·82<!-- XREF: ch2, § 2·82 -->)
+                where <m>\Delta_r</m> is the infinite determinant of von Koch's type (<xref ref="ch2-section-rearrangement" text="custom">§ 2·82</xref>)
                 <md>
                     <mrow>\Delta_r = \begin{vmatrix}
                         1\ , \amp w_{r+1}, \amp 0\ , \amp 0\ , \amp \cdots \\
@@ -1312,7 +1312,7 @@
                 </md>
             </p>
             <p>
-                The determinant converges absolutely (§ 2·82 example<!-- XREF: ch2, § 2·82, the example -->) if no denominator vanishes;
+                The determinant converges absolutely (<xref ref="ch2-section-rearrangement" text="custom">§ 2·82</xref> example) if no denominator vanishes;
                 and <m>\Delta_r \to 1</m> as <m>r \to \infty</m> (cf. <xref ref="ch19-sec-19-52" text="custom">§ 19·52</xref>). If <m>p</m> and <m>q</m> be given such values that <m>\Delta_0 \neq 0</m>,
                 <m>2p \neq r(r + N)</m>, where <m>r = 1, 2, 3, \ldots</m>, the series
                 <md>
@@ -1368,9 +1368,9 @@
                 <md>
                     <mrow>\frac{1}{2\pi i} \int \frac{p}{\Psi(N^2 + 8p, q)} \frac{\partial \Psi(N^2 + 8p, q)}{\partial p} \, dp</mrow>
                 </md>
-                in ascending powers of <m>q</m> (cf. § 7·31<!-- XREF: ch7, § 7·31 -->), the contour being a small circle in the <m>p</m>-plane, with
+                in ascending powers of <m>q</m> (cf. <xref ref="ch7-section-teixeira" text="custom">§ 7·31</xref>), the contour being a small circle in the <m>p</m>-plane, with
                 centre at the origin, and <m>|q|</m> being so small that <m>\Psi(N^2 + 8p, q)</m> has only one zero inside the
-                contour. Then it follows, just as in § 7·31<!-- XREF: ch7, § 7·31 -->, that, for sufficiently small values of <m>|q|</m>,
+                contour. Then it follows, just as in <xref ref="ch7-section-teixeira" text="custom">§ 7·31</xref>, that, for sufficiently small values of <m>|q|</m>,
                 we may expand <m>p</m> as a power series in <m>q</m> commencing<!-- Original: footnote * --><fn>If <m>N = 1</m> this result has to be modified, since there is an additional term <m>q</m> on the right and the term <m>q^2/(N - 1)</m> does not appear.</fn> with a term in <m>q^2</m>; and if <m>|q|</m>
                 be sufficiently small <m>D_0</m> and <m>\Delta_0</m> will not vanish, since both are equal to 1 when <m>q = 0</m>.
             </p>
@@ -1512,7 +1512,7 @@
                 <mrow>e^{i\xi} \xi^{-\frac{1}{2}} \left(1 + \frac{a_1}{\xi} + \frac{a_2}{\xi^2} + \ldots\right), \quad e^{-i\xi} \xi^{-\frac{1}{2}} \left(1 - \frac{a_1}{\xi} + \frac{a_2}{\xi^2} - \ldots\right)</mrow>
             </md>
             are formal solutions of Mathieu's equation, reducing to the well-known asymptotic
-            solutions of Bessel's equation (§ 17·5<!-- XREF: ch17, § 17·5 -->) when <m>k \to 0</m>. The formulae which connect them
+            solutions of Bessel's equation (<xref ref="ch17-section-asymptotic" text="custom">§ 17·5</xref>) when <m>k \to 0</m>. The formulae which connect them
             with the solutions <m>e^{\pm\mu z} \phi(\pm z)</m> have not yet been published.
         </p>
     </section>

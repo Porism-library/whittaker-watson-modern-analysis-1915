@@ -14,7 +14,7 @@
             <md>
                 <mrow>\zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n^s}</mrow>
             </md>
-            is a uniformly convergent series of analytic functions (§§ 2·33, 3·34<!-- XREF: ch2, § 2·33; ch3, § 3·34 -->) in any
+            is a uniformly convergent series of analytic functions (<xref ref="ch2-section-geometric-series" text="custom">§§ 2·33</xref>, <xref ref="ch3-section-weierstrass-test" text="custom">3·34</xref>) in any
             domain in which <m>\sigma \geqslant 1 + \delta</m>; and consequently the series is an analytic function
             of <m>s</m> in such a domain. The function is called the <em>Zeta-function</em>; although
             it was known to Euler<!-- Original: footnote † --><fn><pubtitle>Commentationes Acad. Sci. Imp. Petropolitanae</pubtitle>, Vol. ix. (1737), pp. 160<ndash/>188.</fn>, its most remarkable properties were not discovered
@@ -183,7 +183,7 @@
         </p>
 
         <p>
-            To obtain this coefficient we differentiate the expansion (§ 7·2<!-- XREF: ch7, § 7·2 -->)
+            To obtain this coefficient we differentiate the expansion (<xref ref="ch7-section-bernoullian" text="custom">§ 7·2</xref>)
             <md>
                 <mrow>-z \frac{e^{-az} - 1}{e^{-z} - 1} = \sum_{n=1}^{\infty} \frac{(-)^n \phi_n(a) z^n}{n!}</mrow>
             </md>
@@ -192,7 +192,7 @@
 
         <!-- Small type in the original (this paragraph) -->
         <p>
-            (This is obviously legitimate, by § 4·7<!-- XREF: ch4, § 4·7 -->, when <m>|z| \lt 2\pi</m>, since <m>\dfrac{z^2 e^{-az}}{e^{-z} - 1}</m> can be expanded
+            (This is obviously legitimate, by <xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref>, when <m>|z| \lt 2\pi</m>, since <m>\dfrac{z^2 e^{-az}}{e^{-z} - 1}</m> can be expanded
             into a power series in <m>z</m> uniformly convergent with respect to <m>a</m>.)
         </p>
 
@@ -217,7 +217,7 @@
         </p>
 
         <p>
-            Hence, by § 7·2<!-- XREF: ch7, § 7·2 -->,
+            Hence, by <xref ref="ch7-section-bernoullian" text="custom">§ 7·2</xref>,
             <md>
                 <mrow>\zeta(-2m) = 0, \quad \zeta(1 - 2m) = (-)^m B_m/(2m) \qquad (m = 1, 2, 3, \ldots),</mrow>
                 <mrow>\zeta(0) = -\tfrac{1}{2}.</mrow>
@@ -312,7 +312,7 @@
         <p>
             Since both sides of this equation are analytic functions of <m>s</m>, save for isolated
             values of <m>s</m> at which they have poles, this equation, proved when <m>\sigma \lt 0</m>,
-            persists (by § 5·5<!-- XREF: ch5, § 5·5 -->) for all values of <m>s</m> save those isolated values.
+            persists (by <xref ref="ch5-section-continuation" text="custom">§ 5·5</xref>) for all values of <m>s</m> save those isolated values.
         </p>
 
         <!-- Small type in the original (the examples) -->
@@ -401,7 +401,7 @@
 
         <!-- Small type in the original (from here to "the first integral converges uniformly") -->
         <p>
-            To prove this, it is sufficient (§ 5·31<!-- XREF: ch5, § 5·31 -->) to shew that the integral obtained by differentiating
+            To prove this, it is sufficient (<xref ref="ch5-section-integrals" text="custom">§ 5·31</xref>) to shew that the integral obtained by differentiating
             under the sign of integration converges uniformly; that is to say we have to prove that
             <md>
                 <mrow>\amp \int_0^{\infty} \left[-\tfrac{1}{2} \log(a^2 + y^2) (a^2 + y^2)^{-\frac{1}{2}s} \sin\left(s \operatorname{arc\,tan} \frac{y}{a}\right)\right] \frac{dy}{e^{2\pi y} - 1}</mrow>
@@ -417,7 +417,7 @@
                 <mrow>\frac{\Delta}{a} \int_0^{\infty} (a^2 + y^2)^{\frac{1}{2}\Delta} \frac{y\, dy}{e^{2\pi y} - 1}</mrow>
             </md>
             <!-- The upper limit of this integral is a small worn sign that looks like x; read as the book's small infinity, which the sense requires. -->
-            converges, the second integral converges uniformly by § 4·431 (I)<!-- XREF: ch4, § 4·431 (I) -->.
+            converges, the second integral converges uniformly by <xref ref="ch4-section-uniformity-tests" text="custom">§ 4·431</xref> (I).
         </p>
 
         <p>
@@ -430,7 +430,7 @@
         </p>
 
         <p>
-            Consequently Hermite's formula is valid (§ 5·5<!-- XREF: ch5, § 5·5 -->) for all values of <m>s</m>, and
+            Consequently Hermite's formula is valid (<xref ref="ch5-section-continuation" text="custom">§ 5·5</xref>) for all values of <m>s</m>, and
             it is legitimate to differentiate under the sign of integration, and the
             differentiated integral is a continuous function of <m>s</m>.
         </p>
@@ -607,7 +607,7 @@
         </p>
 
         <p>
-            Now, if <m>\varpi(x) = \sum\limits_{n=1}^{\infty} e^{-n^2 \pi x}</m>, since, by example 17 of Chapter vi (p. 124)<!-- XREF: ch6, Miscellaneous Example 17, page 124 (PDF 136) -->,
+            Now, if <m>\varpi(x) = \sum\limits_{n=1}^{\infty} e^{-n^2 \pi x}</m>, since, by <xref ref="ch6-example-17" text="custom">example 17</xref> of Chapter vi (p. 124),
             <m>1 + 2\varpi(x) = x^{-\frac{1}{2}} \{1 + 2\varpi(1/x)\}</m>, we have <m>\lim\limits_{x \to 0} x^{\frac{1}{2}} \varpi(x) = 1</m>; and hence
             <!-- A reader has pencilled "/2" after the printed 1 (making 1/2); the pencil mark is not transcribed. -->
             <m>\displaystyle\int_0^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, dx</m> converges when <m>\sigma \gt 1</m>.
@@ -651,14 +651,14 @@
 
         <p>
             Now the integral on the right represents an analytic function of <m>s</m> for <em>all</em>
-            values of <m>s</m>, by § 5·32<!-- XREF: ch5, § 5·32 -->, since on the path of integration
+            values of <m>s</m>, by <xref ref="ch5-section-infinite-integrals" text="custom">§ 5·32</xref>, since on the path of integration
             <md>
                 <mrow>\varpi(x) \lt e^{-\pi x} \sum_{n=0}^{\infty} e^{-m\pi x} \lt e^{-\pi x} (1 - e^{-\pi})^{-1}.</mrow>
             </md>
         </p>
 
         <p>
-            Consequently, by § 5·5<!-- XREF: ch5, § 5·5 -->, the above equation, proved when <m>\sigma \gt 2</m>, persists for
+            Consequently, by <xref ref="ch5-section-continuation" text="custom">§ 5·5</xref>, the above equation, proved when <m>\sigma \gt 2</m>, persists for
             all values of <m>s</m>.
         </p>
 
@@ -679,7 +679,7 @@
             <md>
                 <mrow>\int_1^{\infty} x^{-\frac{3}{4}} \varpi(x) \left\{\frac{1}{2} \log x\right\}^n \cos\left(\frac{1}{2} t \log x + \frac{1}{2} n\pi\right) dx</mrow>
             </md>
-            satisfies the test of § 4·44 corollary<!-- XREF: ch4, Corollary of § 4·44 -->, we may differentiate any number of times
+            satisfies the test of <xref ref="ch4-section-uniform-theorems" text="custom">§ 4·44</xref> corollary, we may differentiate any number of times
             under the sign of integration, and then put <m>t = 0</m>. Hence, by Taylor's
             theorem, we have for all values<!-- Original: footnote * --><fn>In this particular piece of analysis it is convenient to regard <m>t</m> as a complex variable,
             defined by the equation <m>s = \frac{1}{2} + it</m>; and then <m>\xi(t)</m> is an integral function of <m>t</m>.</fn> of <m>t</m>
@@ -727,7 +727,7 @@
         <p>
             Therefore the series <m>\sum\limits_{n=N}^{\infty} f_n(s)</m> is a uniformly convergent series of analytic functions
             when <m>\sigma \gt 0</m>; so that <m>\sum\limits_{n=N}^{\infty} f_n(s)</m> is an analytic function when <m>\sigma \gt 0</m>; and consequently, by
-            § 5·5<!-- XREF: ch5, § 5·5 -->, the function <m>\zeta(s, a)</m> may be defined when <m>\sigma \gt 0</m> by the series
+            <xref ref="ch5-section-continuation" text="custom">§ 5·5</xref>, the function <m>\zeta(s, a)</m> may be defined when <m>\sigma \gt 0</m> by the series
             <md>
                 <mrow>\zeta(s, a) = \sum_{n=0}^{N} (a + n)^{-s} - \frac{1}{(1 - s)(N + a)^{s-1}} - \sum_{n=N}^{\infty} f_n(s).</mrow>
             </md>
@@ -744,7 +744,7 @@
 
         <!-- page 269 (PDF 281) -->
         <p>
-            Using the Maclaurin-Cauchy sum formula (§ 4·43<!-- XREF: ch4, § 4·43 -->), we get
+            Using the Maclaurin-Cauchy sum formula (<xref ref="ch4-section-convergence-tests" text="custom">§ 4·43</xref>), we get
             <md>
                 <mrow>|\zeta(s, a)| \lt a^{-\sigma} + \int_0^{[t]} (a + x)^{-\sigma}\, dx + |t|^{-1} ([t] + a)^{1-\sigma} + |s| \int_{[t]-1}^{\infty} (x + a)^{-\sigma-1}\, dx.</mrow>
             </md>
@@ -950,7 +950,7 @@
         </p>
 
         <p>
-            Hence, by § 5·5<!-- XREF: ch5, § 5·5 -->, the above equation, proved when <m>|z| \lt 1</m>, persists for all
+            Hence, by <xref ref="ch5-section-continuation" text="custom">§ 5·5</xref>, the above equation, proved when <m>|z| \lt 1</m>, persists for all
             values of <m>|z|</m> when <m>|\arg z| \leqslant \pi - \delta</m>.
         </p>
 

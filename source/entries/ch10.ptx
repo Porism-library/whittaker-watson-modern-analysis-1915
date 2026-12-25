@@ -70,7 +70,7 @@
 
         <!-- page 189 (PDF 201) -->
         <p>
-            It is easily seen (§ 5·22<!-- XREF: ch5, § 5·22 -->) that an ordinary point of equation <xref ref="ch10-eq-A" text="custom">(A)</xref> is also
+            It is easily seen (<xref ref="ch5-section-derivates" text="custom">§ 5·22</xref>) that an ordinary point of equation <xref ref="ch10-eq-A" text="custom">(A)</xref> is also
             an ordinary point of equation <xref ref="ch10-eq-B" text="custom">(B)</xref>.
         </p>
 
@@ -108,13 +108,13 @@
         </p>
 
         <p>
-            Also, since <m>| v_n(z) | \leqslant \dfrac{\mu M^n r_b^{2n}}{n!}</m> when <m>z</m> is in <m>S_b</m> and <m>\sum\limits_{n=0}^{\infty} \mu M^n r_b^{2n}/(n!)</m> converges, it follows (§ 3·34<!-- XREF: ch3, § 3·34 -->) that <m>v(z) = \sum\limits_{n=0}^{\infty} v_n(z)</m> is a series of analytic functions
+            Also, since <m>| v_n(z) | \leqslant \dfrac{\mu M^n r_b^{2n}}{n!}</m> when <m>z</m> is in <m>S_b</m> and <m>\sum\limits_{n=0}^{\infty} \mu M^n r_b^{2n}/(n!)</m> converges, it follows (<xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref>) that <m>v(z) = \sum\limits_{n=0}^{\infty} v_n(z)</m> is a series of analytic functions
             uniformly convergent in <m>S_b</m>; while, from the definition of <m>v_n(z)</m>,
             <md>
                 <mrow>\frac{d}{dz} v_n(z) \amp= -\int_b^z J(\zeta) v_{n-1}(\zeta)\, d\zeta, \qquad (n = 1, 2, 3, \ldots)</mrow>
                 <mrow>\frac{d^2}{dz^2} v_n(z) \amp= -J(z) v_{n-1}(z),</mrow>
             </md>
-            it follows (§ 5·3<!-- XREF: ch5, § 5·3 -->) that
+            it follows (<xref ref="ch5-section-uniform-series" text="custom">§ 5·3</xref>) that
             <md>
                 <mrow>\frac{d^2v(z)}{dz^2} \amp= \frac{d^2v_0(z)}{dz^2} + \sum_{n=1}^{\infty} \frac{d^2v_n(z)}{dz^2}</mrow>
                 <mrow>\amp= -J(z) v(z).</mrow>
@@ -177,7 +177,7 @@
             method of obtaining the solution in the form of a Taylor's series is to assume
             <!-- As printed: a full stop, not a comma, before "substitute". -->
             <m>u(z) = \sum\limits_{n=0}^{\infty} A_n (z - b)^n</m>. substitute this series in the differential equation and
-            equate coefficients of successive powers of <m>z - b</m> to zero (§ 3·73<!-- XREF: ch3, § 3·73 -->) to determine
+            equate coefficients of successive powers of <m>z - b</m> to zero (<xref ref="ch3-section-vanishing-power-series" text="custom">§ 3·73</xref>) to determine
             in order the values of <m>A_2</m>, <m>A_3</m>, <m>\ldots</m> in terms of <m>A_0</m>, <m>A_1</m>.
         </p>
 
@@ -191,10 +191,10 @@
         </p>
 
         <p>
-            From the general theory of analytic continuation (§ 5·5<!-- XREF: ch5, § 5·5 -->) it follows that
+            From the general theory of analytic continuation (<xref ref="ch5-section-continuation" text="custom">§ 5·5</xref>) it follows that
             the solution obtained is analytic at all points of <m>S</m> except at singularities
             of the differential equation. The solution however is <em>not</em>, in general,
-            <sq>analytic throughout <m>S</m></sq> (§ 5·2 cor. 2, footnote<!-- XREF: ch5, § 5·2, corollary 2, footnote -->), except at these points, as it
+            <sq>analytic throughout <m>S</m></sq> (<xref ref="ch5-section-cauchy-theorem" text="custom">§ 5·2</xref> cor. 2, footnote), except at these points, as it
             may not be one-valued; i.e. it may not return to the same value when <m>z</m>
             describes a circuit surrounding one or more singularities of the equation.
         </p>
@@ -363,7 +363,7 @@
         </p>
 
         <p>
-            Now, by § 5·23<!-- XREF: ch5, § 5·23 -->, we can find a positive number <m>M</m> such that
+            Now, by <xref ref="ch5-section-cauchy-inequality" text="custom">§ 5·23</xref>, we can find a positive number <m>M</m> such that
             <md>
                 <mrow>| p_n | \lt Mr^{-n}, \quad | q_n | \lt Mr^{-n}, \quad | \rho_1 p_n + q_n | \lt Mr^{-n},</mrow>
             </md>
@@ -485,7 +485,7 @@
             <md>
                 <mrow>A w_1(z) + B [g_s w_1(z) \log(z - c) + \overline{w}(z)],</mrow>
             </md>
-            where, by § 2·53<!-- XREF: ch2, § 2·53 -->,
+            where, by <xref ref="ch2-section-multiplication" text="custom">§ 2·53</xref>,
             <md>
                 <mrow>\overline{w}(z) = (z - c)^{\rho_2} \left\{-\frac{1}{s} + \sum_{n=1}^{\infty} h_n (z - c)^n\right\},</mrow>
             </md>
@@ -574,7 +574,7 @@
                 <md>
                     <mrow>z(1 - z) \frac{d^2u}{dz^2} + \{c - (a + b + 1) z\} \frac{du}{dz} - abu = 0</mrow>
                 </md>
-                is satisfied by the hypergeometric series of § 2·38<!-- XREF: ch2, § 2·38 -->.
+                is satisfied by the hypergeometric series of <xref ref="ch2-section-hypergeometric" text="custom">§ 2·38</xref>.
             </p>
             <p>
                 Obtain the complete solution of the equation when <m>c = 1</m>.
@@ -602,7 +602,7 @@
             </md>
             we see that the conditions that the point <m>z = \infty</m> should be (i) an ordinary
             point, (ii) a regular point, are (i) that <m>2z - z^2 p(z)</m>, <m>z^4 q(z)</m> should be analytic
-            at infinity (§ 5·62<!-- XREF: ch5, § 5·62 -->) and (ii) that <m>zp(z)</m>, <m>z^2 q(z)</m> should be analytic at infinity.
+            at infinity (<xref ref="ch5-section-infinity" text="custom">§ 5·62</xref>) and (ii) that <m>zp(z)</m>, <m>z^2 q(z)</m> should be analytic at infinity.
         </p>
 
         <!-- Original: Example 1 (of § 10·4) -->
@@ -845,7 +845,7 @@
                     <mrow>\frac{d^2u}{d\zeta^2} + \left(\frac{\frac{1}{2}}{\zeta} + \frac{\frac{1}{2}}{\zeta - 1}\right) \frac{du}{d\zeta} + \frac{(a - 16q + 32q\zeta) u}{4\zeta(\zeta - 1)} = 0,</mrow>
                 </md>
                 (where <m>a</m> and <m>q</m> are constants) by taking <m>a_1 = 0</m>, <m>a_2 = 1</m>, and making <m>a_3 = a_4 \to \infty</m>. Derive
-                Mathieu's equation (§ 19·1<!-- XREF: ch19, § 19·1 -->)
+                Mathieu's equation (<xref ref="ch19-sec-19-1" text="custom">§ 19·1</xref>)
                 <md>
                     <mrow>\frac{d^2u}{dz^2} + (a + 16q \cos 2z) u = 0</mrow>
                 </md>
@@ -1335,7 +1335,7 @@
                     where <m>C</m> is a determinate constant.
                 </p>
                 <p>
-                    (Lindemann; see § 19·5<!-- XREF: ch19, § 19·5 -->.)
+                    (Lindemann; see <xref ref="ch19-sec-19-5" text="custom">§ 19·5</xref>.)
                 </p>
             </statement>
         </exercise>

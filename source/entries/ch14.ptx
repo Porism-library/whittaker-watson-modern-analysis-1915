@@ -10,11 +10,11 @@
         <title>The hypergeometric series</title>
 
         <p>
-            We have already (§ 2·38<!-- XREF: ch2, § 2·38 -->) considered the <em>hypergeometric series</em><!-- Original: footnote * --><fn>The name was given by Wallis in 1655.</fn>
+            We have already (<xref ref="ch2-section-hypergeometric" text="custom">§ 2·38</xref>) considered the <em>hypergeometric series</em><!-- Original: footnote * --><fn>The name was given by Wallis in 1655.</fn>
             <md>
                 <mrow>1 + \frac{a \,.\, b}{1 \,.\, c} z + \frac{a(a+1) b(b+1)}{1 \,.\, 2 \,.\, c(c+1)} z^2 + \frac{a(a+1)(a+2) b(b+1)(b+2)}{1 \,.\, 2 \,.\, 3 \,.\, c(c+1)(c+2)} z^3 + \ldots</mrow>
             </md>
-            from the point of view of its convergence. It follows from § 2·38<!-- XREF: ch2, § 2·38 --> and § 5·3<!-- XREF: ch5, § 5·3 -->
+            from the point of view of its convergence. It follows from <xref ref="ch2-section-hypergeometric" text="custom">§ 2·38</xref> and <xref ref="ch5-section-uniform-series" text="custom">§ 5·3</xref>
             that the series defines a function which is analytic when <m>|z| \lt 1</m>.
         </p>
 
@@ -70,13 +70,13 @@
         </p>
 
         <p>
-            Now make <m>x \to 1</m>. By § 3·71<!-- XREF: ch3, § 3·71 -->, the right-hand side tends to zero if
+            Now make <m>x \to 1</m>. By <xref ref="ch3-section-abel-continuity" text="custom">§ 3·71</xref>, the right-hand side tends to zero if
             <m>1 + \sum_{n=1}^{\infty} (u_n - u_{n-1})</m> converges to zero, i.e. if <m>u_n \to 0</m>, which is the case when
             <m>R(c - a - b) \gt 0</m>.
         </p>
 
         <p>
-            Also, by the theorems of § 2·38<!-- XREF: ch2, § 2·38 --> and § 3·71<!-- XREF: ch3, § 3·71 -->, the left-hand side tends to
+            Also, by the theorems of <xref ref="ch2-section-hypergeometric" text="custom">§ 2·38</xref> and <xref ref="ch3-section-abel-continuity" text="custom">§ 3·71</xref>, the left-hand side tends to
             <m>c(a + b - c) F(a, b; c; 1) + (c - a)(c - b) F(a, b; c + 1; 1)</m> under the same
             condition.
         </p>
@@ -298,7 +298,7 @@
                 <mrow>y_{21} \amp = (-x)^{-B} F(A, A - C + 1; A - B + 1; x^{-1}),</mrow>
                 <mrow>y_{22} \amp = (-x)^{-A} F(B, B - C + 1; B - A + 1; x^{-1}).</mrow>
             </md>
-            If <m>|\arg(1 - x)| \lt \pi</m>, it is easy to see from § 2·53<!-- XREF: ch2, § 2·53 --> that, when <m>|x| \lt 1</m>, the
+            If <m>|\arg(1 - x)| \lt \pi</m>, it is easy to see from <xref ref="ch2-section-multiplication" text="custom">§ 2·53</xref> that, when <m>|x| \lt 1</m>, the
             relations connecting <m>y_1</m>, <m>y_2</m>, <m>y_3</m>, <m>y_4</m> must be <m>y_1 = y_3</m>, <m>y_2 = y_4</m>, by considering the
             form of the expansions near <m>x = 0</m> of the series involved.
         </p>
@@ -313,7 +313,7 @@
 
         <p>
             In particular, we observe that <m>u_1</m>, <m>u_3</m>, <m>u_{13}</m>, <m>u_{15}</m> are constant multiples of
-            a function which (by §§ 5·4, 2·53<!-- XREF: ch5, § 5·4; ch2, § 2·53 -->) can be expanded in the form
+            a function which (by <xref ref="ch5-section-taylor" text="custom">§§ 5·4</xref>, <xref ref="ch2-section-multiplication" text="custom">2·53</xref>) can be expanded in the form
             <md>
                 <mrow>(z - a)^{\alpha} \left\{1 + \sum_{n=1}^{\infty} e_n (z - a)^n\right\}</mrow>
             </md>
@@ -356,7 +356,7 @@
             <md>
                 <mrow>O \left[|s|^{a+b-c-1} \exp\{-\arg(-z) \,.\, I(s) - \pi |I(s)|\}\right]</mrow>
             </md>
-            as <m>s \to \infty</m> on the contour, and hence it is easily seen (§ 5·32<!-- XREF: ch5, § 5·32 -->) that the integrand
+            as <m>s \to \infty</m> on the contour, and hence it is easily seen (<xref ref="ch5-section-infinite-integrals" text="custom">§ 5·32</xref>) that the integrand
             is an analytic function of <m>z</m> throughout the domain defined by the
             inequality <m>|\arg z| \leqslant \pi - \delta</m>, where <m>\delta</m> is any positive number.
         </p>
@@ -537,7 +537,7 @@
         <p>
             Hence the original integral converges; and <m>\int_C \to 0</m> as <m>\rho \to \infty</m>, when <m>R(\alpha + \beta + \gamma + \delta - 1) \lt 0</m>.
             Thus, as in § <xref ref="ch14-section-barnes-integrals" text="custom">14·5</xref>, the integral involved in <m>I</m> is <m>2\pi i</m> times the sum of the residues of the
-            integrand at the poles of <m>\Gamma(\gamma - s) \Gamma(\delta - s)</m>; evaluating these residues we get<!-- Original: footnote † --><fn>These two series converge (§ 2·38<!-- XREF: ch2, § 2·38 -->).</fn>
+            integrand at the poles of <m>\Gamma(\gamma - s) \Gamma(\delta - s)</m>; evaluating these residues we get<!-- Original: footnote † --><fn>These two series converge (<xref ref="ch2-section-hypergeometric" text="custom">§ 2·38</xref>).</fn>
             <md>
                 <mrow>I = \sum_{n=0}^{\infty} \frac{\Gamma(\alpha + \gamma + n) \Gamma(\beta + \gamma + n)}{\Gamma(n + 1) \Gamma(1 + \gamma - \delta + n)} \frac{\pi}{\sin(\delta - \gamma)\pi} + \sum_{n=0}^{\infty} \frac{\Gamma(\alpha + \delta + n) \Gamma(\beta + \delta + n)}{\Gamma(n + 1) \Gamma(1 + \delta - \gamma + n)} \frac{\pi}{\sin(\gamma - \delta)\pi}.</mrow>
             </md>
@@ -610,7 +610,7 @@
 
         <p>
             If <m>k</m> be so chosen that the lower bound of the distance between the <m>s</m> contour and the
-            <m>t</m> contour is positive (not zero), it may be shewn that the order of integration<!-- Original: footnote * --><fn>Methods similar to those of § 4·51<!-- XREF: ch4, § 4·51 --> may be used, or it may be proved without much difficulty
+            <m>t</m> contour is positive (not zero), it may be shewn that the order of integration<!-- Original: footnote * --><fn>Methods similar to those of <xref ref="ch4-section-inversion" text="custom">§ 4·51</xref> may be used, or it may be proved without much difficulty
             that conditions established by Bromwich, <pubtitle>Infinite Series</pubtitle>, § 177, are satisfied.</fn> may be
             interchanged.
         </p>
@@ -708,7 +708,7 @@
         <p>
             <!-- page 286 (PDF 298) -->
             For on substituting this value of <m>I</m> in the differential equation, the
-            condition<!-- Original: footnote * --><fn>The differentiations under the sign of integration are legitimate (§ 4·2<!-- XREF: ch4, § 4·2 -->) if the path <m>C</m> does
+            condition<!-- Original: footnote * --><fn>The differentiations under the sign of integration are legitimate (<xref ref="ch4-section-differentiation" text="custom">§ 4·2</xref>) if the path <m>C</m> does
             not depend on <m>z</m> and does not pass through the points <m>a</m>, <m>b</m>, <m>c</m>, <m>z</m>; if <m>C</m> be an infinite contour or if
             <m>C</m> passes through the points <m>a</m>, <m>b</m>, <m>c</m> or <m>z</m>, further conditions are necessary.</fn> that the equation should be satisfied becomes
             <md>
@@ -833,7 +833,7 @@
                 <md>
                     <mrow>\frac{\Gamma(b) \Gamma(c - b)}{\Gamma(c)} F(a, b; c; z).</mrow>
                 </md>
-                This can be proved by expanding<!-- Original: footnote † --><fn>The justification of this process by § 4·7<!-- XREF: ch4, § 4·7 --> is left to the reader.</fn> <m>(1 - uz)^{-a}</m> in ascending powers of <m>z</m> when <m>|z| \lt 1</m> and
+                This can be proved by expanding<!-- Original: footnote † --><fn>The justification of this process by <xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref> is left to the reader.</fn> <m>(1 - uz)^{-a}</m> in ascending powers of <m>z</m> when <m>|z| \lt 1</m> and
                 using § <xref ref="ch12-section-beta-gamma" text="custom">12·41</xref>.
             </p>
         </example>
