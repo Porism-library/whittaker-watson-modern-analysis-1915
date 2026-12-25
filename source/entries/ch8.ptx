@@ -158,8 +158,8 @@
             </md>
             where
             <md>
-                <!-- UNREADABLE: PDF page 164, the exponent of k in A_n is damaged (zooms p164c, p164d): a heavy italic n with a stroke through it, and above it a faint n and a short vertical mark. Supplied as n-1, which the expansion above and the last term of S_n(x) below require. -->
-                <mrow>A_n = (-)^{n-1} \sum_{k=1}^{\infty} k^{n-1} c^k.</mrow>
+                <!-- Misprint in the original, kept as printed: k^n, where the expansion above requires k^{n-1}. In the scanned copy a reader struck through the printed n and wrote n-1 above it by hand (full-size photograph, zooms p164f, p164h). -->
+                <mrow>A_n = (-)^{n-1} \sum_{k=1}^{\infty} k^{n} c^k.</mrow>
             </md>
             But this procedure is not legitimate, and in fact <m>\sum\limits_{n=1}^{\infty} A_n x^{-n}</m> diverges. We can, however,
             shew that it is an asymptotic expansion of <m>f(x)</m>.
