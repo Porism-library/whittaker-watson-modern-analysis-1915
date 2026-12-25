@@ -1,0 +1,25 @@
+entry: ch8
+decisions:
+  - pdf_page: 163
+    pdf_pages: [163, 164, 165, 166, 171]
+    where: "every \\sim in the entry (first at § 8·2, f(z) ~ Σ A_n z^{-n})"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints a plain tilde, and § 8·2 defines it as the sign for 'is an asymptotic expansion of'. \\sim is the right LaTeX for it. It is not a lookalike that the conventions write another way, so no new rule is needed."
+  - pdf_page: 164
+    where: "§ 8·21, display 'A_n = (-)^{n-1} Σ k^{n-1} c^k'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The full-size photograph settles it (zooms p164f, p164h). The exponent is printed as a plain italic n, the same in shape and blackness as the printed n in 'Now Σ k^n c^k' (p164j) and in the exponent of x in the line above (p164f). The '1' in the printed (-)^{n-1} on the same line is roman, black and serifed. The marks above the exponent are handwriting in lighter grey ink: a cursive n-1 and a stroke through the printed n, a reader's correction in this copy. So the book prints k^n. That is a misprint, because the expansion of 1/(x+k) gives k^{n-1}. The entry had k^{n-1}, the corrected reading. It now keeps k^n as printed, with a misprint comment. The UNREADABLE comment and READING 1 are gone, and no reader note is needed."
+  - pdf_page: 167
+    where: "§ 8·43, display after 'it follows from Abel's inequality (§ 2·301) that'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page does lack the closing bar before < and the fraction bar in (n+1)/ν. These are print failures, not readings. Both are required by the sense: the opening bar is printed, and every other term is a fraction. Supplying them leaves the mathematics unchanged, and the existing comment records that they were supplied. A faint or missing mark like this is not a question, and no change is needed."
+summary: "The checks' \\sim is the tilde that the book defines in § 8·2: rejected. The missing bars in the Abel display on PDF 167 are print failures, rightly supplied with a comment: rejected. The full-size photograph of PDF 164 shows that A_n prints k^n, with a reader's handwritten n-1 above it. The entry had k^{n-1}; it now keeps the printed k^n as a misprint, with a comment. There are no open questions."
