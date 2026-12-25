@@ -722,15 +722,15 @@
         </p>
 
         <p>
-            If <m>m</m> is a positive integer, since <m>\int_0^a (1 - k^2 \sin^2\phi)^{-\frac{1}{2}} \, d\phi</m> is a continuous function of <m>a</m> and
-            so passes through all values between 0 and <m>K</m> as <m>a</m> increases from 0 to <m>\frac{1}{2}\pi</m>, we can find
-            a value of <m>a</m> <em>less</em> than <m>\frac{1}{2}\pi</m>, such that
+            If <m>m</m> is a positive integer, since <m>\int_0^\alpha (1 - k^2 \sin^2\phi)^{-\frac{1}{2}} \, d\phi</m> is a continuous function of <m>\alpha</m> and
+            so passes through all values between 0 and <m>K</m> as <m>\alpha</m> increases from 0 to <m>\frac{1}{2}\pi</m>, we can find
+            a value of <m>\alpha</m> <em>less</em> than <m>\frac{1}{2}\pi</m>, such that
             <md>
-                <mrow>K/(4m + 1) = \tfrac{1}{2}\pi\vartheta_3^2 = \int_0^a (1 - k^2 \sin^2\phi)^{-\frac{1}{2}} \, d\phi;</mrow>
+                <mrow>K/(4m + 1) = \tfrac{1}{2}\pi\vartheta_3^2 = \int_0^\alpha (1 - k^2 \sin^2\phi)^{-\frac{1}{2}} \, d\phi;</mrow>
             </md>
             and so
             <md>
-                <mrow>\sn(\tfrac{1}{2}\pi\vartheta_3^2) = \sin a \lt 1,</mrow>
+                <mrow>\sn(\tfrac{1}{2}\pi\vartheta_3^2) = \sin \alpha \lt 1,</mrow>
             </md>
             which is untrue, since
             <md>
@@ -1217,9 +1217,9 @@
             </md>
             and so
             <md>
-                <mrow>e_2 + (e_1 - e_2) \operatorname{ns}^2 \left\{u (e_1 - e_2)^{\frac{1}{2}}, \sqrt{\frac{e_3 - e_2}{e_1 - e_2}}\right\} = \wp(u + a; g_2, g_3),</mrow>
+                <mrow>e_2 + (e_1 - e_2) \operatorname{ns}^2 \left\{u (e_1 - e_2)^{\frac{1}{2}}, \sqrt{\frac{e_3 - e_2}{e_1 - e_2}}\right\} = \wp(u + \alpha; g_2, g_3),</mrow>
             </md>
-            where <m>a</m> is a constant. Making <m>u \to 0</m>, we see that <m>a</m> is a period, and so
+            where <m>\alpha</m> is a constant. Making <m>u \to 0</m>, we see that <m>\alpha</m> is a period, and so
             <md>
                 <mrow>\wp(u; g_2, g_3) = e_2 + (e_1 - e_2) \operatorname{ns}^2 \{u (e_1 - e_2)^{\frac{1}{2}}\},</mrow>
             </md>
