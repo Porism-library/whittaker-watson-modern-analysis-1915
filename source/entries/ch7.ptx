@@ -2,7 +2,2101 @@
 <!-- Original: VII. The expansion of functions in infinite series -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The expansion of functions in infinite series</title>
-    <p>
-        Not yet transcribed (printed pages 125-149).
-    </p>
+    <!-- page 125 (PDF 137) -->
+    <!-- The book's sections 7·1, 7·2, 7·21, ..., 7·82 are all sections here, numbered by PreTeXt in sequence (7·21 is 7.3, and so on); every reference to them is an xref carrying the printed label. -->
+    <!-- Examples, notes and other passages in small type in the original are marked with a comment where they are not examples. -->
+    <!-- Several "=" signs in the small type print only one bar (the lower limits n=1 on PDF 137, 142, 156 and the z=a of PDF 142); they are read as "=", with a comment at each. -->
+
+    <!-- Original: § 7·1 -->
+    <section xml:id="ch7-section-darboux">
+        <title>A formula due to Darboux</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "Darboux" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            Let <m>f(z)</m> be<!-- Original: footnote * (on the heading) --><fn><pubtitle>Liouville's Journal</pubtitle> (3), ii. (1876), p. 271.</fn> analytic at all points of the straight line joining <m>a</m> to <m>z</m>, and
+            let <m>\phi(t)</m> be any polynomial of degree <m>n</m> in <m>t</m>.
+        </p>
+
+        <p>
+            Then if <m>0 \leqslant t \leqslant 1</m>, we have by differentiation
+            <md>
+                <mrow>\amp\frac{d}{dt} \sum_{m=1}^{n} (-)^m (z - a)^m \phi^{(n-m)}(t) f^{(m)}(a + t(z - a))</mrow>
+                <mrow>\amp\qquad = -(z - a) \phi^{(n)}(t) f'(a + t(z - a)) + (-)^n (z - a)^{n+1} \phi(t) f^{(n+1)}(a + t(z - a)).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Noting that <m>\phi^{(n)}(t)</m> is constant <m>= \phi^{(n)}(0)</m>, and integrating between the
+            limits 0 and 1 of <m>t</m>, we get
+            <md>
+                <!-- The minus sign inside the braces has a speck above it (zoom p137b); it is a minus. -->
+                <mrow>\amp\phi^{(n)}(0) \{f(z) - f(a)\}</mrow>
+                <mrow>\amp\qquad = \sum_{m=1}^{n} (-)^{m-1} (z - a)^m \{\phi^{(n-m)}(1) f^{(m)}(z) - \phi^{(n-m)}(0) f^{(m)}(a)\}</mrow>
+                <mrow>\amp\qquad\qquad + (-)^n (z - a)^{n+1} \int_0^1 \phi(t) f^{(n+1)}(a + t(z - a))\, dt,</mrow>
+            </md>
+            which is the formula in question.
+        </p>
+
+        <p>
+            Taylor's series may be obtained as a special case of this by writing
+            <m>\phi(t) = (t - 1)^n</m> and making <m>n \to \infty</m>.
+        </p>
+
+        <!-- Original: unnumbered Example (of § 7·1), page 125 (PDF 137) -->
+        <example xml:id="ch7-example-darboux">
+            <p>
+                By substituting <m>2n</m> for <m>n</m> in the formula of Darboux, and taking <m>\phi(t) = t^n (t - 1)^n</m>,
+                obtain the expansion (supposed convergent)
+                <md>
+                    <!-- The lower limit prints as "n-1": the "=" has lost one bar (zooms p137e, p137f; the same happens on PDF 142 and 156). Read as n=1. -->
+                    <mrow>f(z) - f(a) = \sum_{n=1}^{\infty} \frac{(-)^{n-1} (z - a)^n}{2^n n!} \{f^{(n)}(z) + (-)^{n-1} f^{(n)}(a)\},</mrow>
+                </md>
+                and find the expression for the remainder after <m>n</m> terms in this series.
+            </p>
+        </example>
+    </section>
+
+    <!-- page 126 (PDF 138) -->
+    <!-- Original: § 7·2 -->
+    <section xml:id="ch7-section-bernoullian">
+        <title>The Bernoullian numbers and the Bernoullian polynomials</title>
+
+        <p>
+            The function <m>\frac{1}{2} z \cot \frac{1}{2} z</m> is analytic when <m>| z | \lt 2\pi</m>, and since it is an even
+            function of <m>z</m> it can be expanded into a Taylor's series thus
+            <md>
+                <mrow>\tfrac{1}{2} z \cot \tfrac{1}{2} z = 1 - B_1 \frac{z^2}{2!} - B_2 \frac{z^4}{4!} - B_3 \frac{z^6}{6!} - \ldots;</mrow>
+            </md>
+            then <m>B_n</m> is called the <m>n</m>th <em>Bernoullian number</em><!-- Original: footnote * --><fn>These numbers were introduced by Jakob Bernoulli in his <pubtitle>Ars Conjectandi</pubtitle>.</fn>. It is found that<!-- Original: footnote † --><fn>Tables of the first sixty-two Bernoullian numbers have been given by Adams, <pubtitle>Brit. Ass. Rep.</pubtitle> 1877.</fn>
+            <md>
+                <mrow>B_1 = \frac{1}{6}, \ B_2 = \frac{1}{30}, \ B_3 = \frac{1}{42}, \ B_4 = \frac{1}{30}, \ B_5 = \frac{5}{66}, \ \ldots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            These numbers can be expressed as definite integrals as follows:
+        </p>
+
+        <p>
+            We have, by example 2 (p. 122)<!-- XREF: ch6, Miscellaneous Examples, Example 2, page 122 (PDF 134) --> of Chapter <xref ref="ch6" text="custom">VI</xref>,
+            <md>
+                <mrow>\int_0^\infty \frac{\sin px\, dx}{e^{\pi x} - 1} \amp= -\frac{1}{2p} + \frac{i}{2} \cot ip</mrow>
+                <mrow>\amp= -\frac{1}{2p} + \frac{1}{2p} \left\{1 + B_1 \frac{(2p)^2}{2!} - B_2 \frac{(2p)^4}{4!} + \ldots\right\}.</mrow>
+            </md>
+            Since
+            <md>
+                <mrow>\int_0^\infty \frac{x^n \sin \left(px + \frac{1}{2} n\pi\right)}{e^{\pi x} - 1}\, dx</mrow>
+            </md>
+            converges uniformly (by de la Vallée Poussin's test) near <m>p = 0</m> we may, by
+            § <xref ref="ch4-section-uniform-theorems" text="custom">4·44</xref> <xref ref="ch4-corollary-uniform-differentiation" text="custom">corollary</xref>, differentiate both sides of this equation any number of
+            times and then put <m>p = 0</m>; doing so and writing <m>2t</m> for <m>x</m>, we obtain
+            <md>
+                <mrow>B_n = 4n \int_0^\infty \frac{t^{2n-1}\, dt}{e^{2\pi t} - 1}.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original. -->
+        <p>
+            A proof of this result, depending on contour integration, is given by Carda, <pubtitle>Monatshefte
+            für Math. und Phys.</pubtitle> v. (1894), pp. 321<ndash/>4.
+        </p>
+
+        <!-- Original: unnumbered Example (of § 7·2), page 126 (PDF 138) -->
+        <example xml:id="ch7-example-bernoulli-integral">
+            <p>
+                Shew that
+                <md>
+                    <mrow>B_n = \frac{2n}{\pi^{2n} (2^{2n} - 1)} \int_0^\infty \frac{x^{2n-1}\, dx}{\sinh x} \gt 0.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <p>
+            Now consider the function <m>\displaystyle t \frac{e^{zt} - 1}{e^t - 1}</m>, which may be expanded into a
+            Maclaurin series in powers of <m>t</m> valid when <m>| t | \lt 2\pi</m>.
+        </p>
+
+        <p>
+            The <em>Bernoullian polynomial</em><!-- Original: footnote ‡ --><fn>The name was given by Raabe, <pubtitle>Journal für Math.</pubtitle> Bd. xlii. (1851), p. 348.</fn> <em>of order <m>n</m></em> is defined to be the coefficient of
+            <m>\dfrac{t^n}{n!}</m> in this expansion. It is denoted by <m>\phi_n(z)</m>, so that
+            <md>
+                <!-- Original: (1) -->
+                <!-- The label is printed after a dotted leader, followed by a full stop: "........(1)." -->
+                <mrow xml:id="ch7-eq-1">t \frac{e^{zt} - 1}{e^t - 1} = \sum_{n=1}^{\infty} \frac{\phi_n(z)\, t^n}{n!} \tag{1}</mrow>
+            </md>
+        </p>
+
+        <!-- page 127 (PDF 139) -->
+        <p>
+            This polynomial possesses several important properties. Writing <m>(z + 1)</m>
+            for <m>z</m> in the preceding equation and subtracting the two results, we have
+            <md>
+                <mrow>te^{zt} = \sum_{n=1}^{\infty} \{\phi_n(z + 1) - \phi_n(z)\} \frac{t^n}{n!}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            On equating coefficients of <m>t^n</m> on both sides of this equation we obtain
+            <md>
+                <mrow>nz^{n-1} = \phi_n(z + 1) - \phi_n(z),</mrow>
+            </md>
+            which is a difference-equation satisfied by the function <m>\phi_n(z)</m>.
+        </p>
+
+        <p>
+            An explicit expression for the Bernoullian polynomials can be obtained
+            as follows. We have
+            <md>
+                <mrow>e^{zt} - 1 = zt + \frac{z^2 t^2}{2!} + \frac{z^3 t^3}{3!} + \ldots,</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\frac{t}{e^t - 1} \amp= \frac{t}{2i} \cot \frac{t}{2i} - \frac{t}{2}</mrow>
+                <mrow>\amp= 1 - \frac{t}{2} + \frac{B_1 t^2}{2!} - \frac{B_2 t^4}{4!} + \ldots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>\sum_{n=1}^{\infty} \frac{\phi_n(z)\, t^n}{n!} = \left\{zt + \frac{z^2 t^2}{2!} + \frac{z^3 t^3}{3!} + \ldots\right\} \left\{1 - \frac{t}{2} + \frac{B_1 t^2}{2!} - \frac{B_2 t^4}{4!} + \ldots\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            From this, by equating coefficients of <m>t^n</m> (§ <xref ref="ch3-section-vanishing-power-series" text="custom">3·73</xref>), we have
+            <md>
+                <mrow>\phi_n(z) = z^n - \frac{1}{2} nz^{n-1} + {}_nC_2 B_1 z^{n-2} - {}_nC_4 B_2 z^{n-4} + {}_nC_6 B_3 z^{n-6} - \ldots,</mrow>
+            </md>
+            the last term being that in <m>z</m> or <m>z^2</m> and <m>{}_nC_2</m>, <m>{}_nC_4</m>, <m>\ldots</m> being the binomial
+            coefficients; this is the Maclaurin series for the <m>n</m>th Bernoullian polynomial.
+        </p>
+
+        <!-- Original: unnumbered Example (of § 7·2), page 127 (PDF 139) -->
+        <example xml:id="ch7-example-bernoulli-symmetry">
+            <p>
+                Shew that, when <m>n \gt 1</m>,
+                <md>
+                    <mrow>\phi_n(z) = (-)^n \phi_n(1 - z).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 7·21 -->
+    <section xml:id="ch7-section-euler-maclaurin">
+        <title>The Euler-Maclaurin expansion</title>
+
+        <p>
+            In the formula of Darboux (§ <xref ref="ch7-section-darboux" text="custom">7·1</xref>) write <m>\phi_n(t)</m> for <m>\phi(t)</m>, where <m>\phi_n(t)</m> is the
+            <m>n</m>th Bernoullian polynomial.
+        </p>
+
+        <p>
+            Differentiating the equation
+            <md>
+                <mrow>\phi_n(t + 1) - \phi_n(t) = nt^{n-1}</mrow>
+            </md>
+            <m>n - k</m> times, we have
+            <md>
+                <mrow>\phi_n{}^{(n-k)}(t + 1) - \phi_n{}^{(n-k)}(t) = n (n - 1) \ldots kt^{k-1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Putting <m>t = 0</m> in this, we have <m>\phi_n{}^{(n-k)}(1) = \phi_n{}^{(n-k)}(0)</m>.
+        </p>
+
+        <p>
+            Now, from the Maclaurin series for <m>\phi_n(z)</m>, we have if <m>k \gt 0</m>
+            <md>
+                <mrow>\phi_n{}^{(n-2k-1)}(0) = 0, \quad \phi_n{}^{(n-2k)}(0) = \frac{n!}{(2k)!} (-)^{k-1} B_k,</mrow>
+                <mrow>\phi_n{}^{(n-1)}(0) = -\frac{1}{2} \cdot n!, \quad \phi_n{}^{(n)}(0) = n!.</mrow>
+            </md>
+        </p>
+
+        <!-- page 128 (PDF 140) -->
+        <p>
+            Substituting the values of <m>\phi_n{}^{(n-k)}(1)</m> and <m>\phi_n{}^{(n-k)}(0)</m> thus obtained in
+            Darboux's result, we find what is usually<!-- Original: footnote * --><fn>A history of the formula is given by Barnes, <pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. iii.
+            p. 253. It was discovered by Euler (1732), and rediscovered by Maclaurin (1742).</fn> known as the <em>Euler-Maclaurin
+            sum formula</em>,
+            <md>
+                <mrow>(z - a) f'(a) \amp= f(z) - f(a) - \frac{z - a}{2} \{f'(z) - f'(a)\}</mrow>
+                <mrow>\amp\qquad + \sum_{m=1}^{n-1} \frac{(-)^{m-1} B_m (z - a)^{2m}}{(2m)!} \{f^{(2m)}(z) - f^{(2m)}(a)\}</mrow>
+                <mrow>\amp\qquad - \frac{(z - a)^{2n+1}}{(2n)!} \int_0^1 \phi_{2n}(t) f^{(2n+1)} \{a + (z - a) t\}\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In certain cases the last term tends to zero as <m>n \to \infty</m>, and we can thus
+            obtain an infinite series for <m>f(z) - f(a)</m>.
+        </p>
+
+        <p>
+            Writing <m>\omega</m> for <m>z - a</m> and <m>\phi(x)</m> for <m>f'(x)</m>, the last formula becomes
+            <md>
+                <mrow>\int_a^{a+\omega} \phi(x)\, dx \amp= \frac{1}{2} \omega \{\phi(a) + \phi(a + \omega)\}</mrow>
+                <mrow>\amp\qquad + \sum_{m=1}^{n-1} \frac{(-)^m B_m \omega^{2m}}{(2m)!} \{\phi^{(2m-1)}(a + \omega) - \phi^{(2m-1)}(a)\}</mrow>
+                <mrow>\amp\qquad - \frac{\omega^{2n+1}}{(2n)!} \int_0^1 \phi_{2n}(t) \phi^{(2n)}(a + \omega t)\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Writing <m>a + \omega</m>, <m>a + 2\omega</m>, <m>\ldots</m> <m>a + (r - 1) \omega</m> for <m>a</m> in this result and adding up,
+            we get
+            <md>
+                <mrow>\int_a^{a+r\omega} \phi(x)\, dx \amp= \omega \left\{\frac{1}{2} \phi(a) + \phi(a + \omega) + \phi(a + 2\omega) + \ldots + \frac{1}{2} \phi(a + r\omega)\right\}</mrow>
+                <mrow>\amp\qquad + \sum_{m=1}^{n-1} \frac{(-)^m B_m \omega^{2m}}{(2m)!} \{\phi^{(2m-1)}(a + r\omega) - \phi^{(2m-1)}(a)\} + R_n,</mrow>
+            </md>
+            where
+            <md>
+                <mrow>R_n = -\frac{\omega^{2n+1}}{(2n)!} \int_0^1 \phi_{2n}(t) \left\{\sum_{m=0}^{r-1} \phi^{(2n)}(a + m\omega + \omega t)\right\} dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This last formula is of the utmost importance in connexion with the
+            numerical evaluation of definite integrals and also in the higher theory of the
+            Gamma function. It is valid if <m>\phi(x)</m> is analytic at all points of the straight
+            line joining <m>a</m> to <m>a + r\omega</m>.
+        </p>
+
+        <!-- Original: Example 1 (of § 7·21) -->
+        <example xml:id="ch7-example-euler-maclaurin-1">
+            <p>
+                If <m>f(z)</m> be an odd function of <m>z</m>, shew that
+                <md>
+                    <!-- The denominator of the last term prints "2n !", with no brackets (zoom p140f). -->
+                    <mrow>zf'(z) \amp= f(z) + \frac{B_1}{2!} (2z)^2 f''(z) + \ldots + (-)^n \frac{B_{n-1} (2z)^{2n-2}}{(2n - 2)!} f^{(2n-2)}(z)</mrow>
+                    <mrow>\amp\qquad - \frac{2^{2n} z^{2n+1}}{2n\, !} \int_0^1 \phi_{2n}(t) f^{(2n+1)}(-z + 2zt)\, dt,</mrow>
+                </md>
+                <!-- As printed: the subscript of phi in "where phi_kappa(t)" is an x-height letter shaped like kappa (zoom p140h), not the n of "order n". -->
+                where <m>\phi_\kappa(t)</m> is the Bernoullian polynomial of order <m>n</m>.
+            </p>
+        </example>
+
+        <!-- page 129 (PDF 141) -->
+        <!-- Original: Example 2 (of § 7·21) -->
+        <example xml:id="ch7-example-euler-maclaurin-2">
+            <p>
+                Shew, by integrating by parts, that the remainder after <m>n</m> terms of the
+                expansion of <m>\frac{1}{2} z \cot \frac{1}{2} z</m> may be written in the form
+                <md>
+                    <mrow>\frac{(-)^{n+1} z^{2n+1}}{(2n)! \sin z} \int_0^1 \phi_{2n}(t) \cos (zt)\, dt.</mrow>
+                </md>
+            </p>
+            <p>
+                (Math. Trip. 1904.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 7·3 -->
+    <section xml:id="ch7-section-burmann">
+        <title>Burmann's theorem</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            We shall next<!-- Original: footnote * (on the heading) --><fn><pubtitle>Mémoires de l'Institut</pubtitle>, ii. p. 13.</fn> consider several theorems which have for their object <em>the
+            expansion of one function in powers of another function</em>.
+        </p>
+
+        <p>
+            Let <m>\phi(z)</m> be a function of <m>z</m> which is analytic in a closed region <m>S</m> of which
+            <m>a</m> is an interior point; and let
+            <md>
+                <mrow>\phi(a) = b.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Suppose also that <m>\phi'(a) \neq 0</m>. Then Taylor's theorem furnishes the
+            expansion
+            <md>
+                <mrow>\phi(z) - b = \phi'(a) (z - a) + \frac{\phi''(a)}{2!} (z - a)^2 + \ldots,</mrow>
+            </md>
+            and if it is legitimate to revert this series we obtain
+            <md>
+                <mrow>z - a = \frac{1}{\phi'(a)} \{\phi(z) - b\} - \frac{1}{2} \frac{\phi''(a)}{\{\phi'(a)\}^3} \{\phi(z) - b\}^2 + \ldots,</mrow>
+            </md>
+            which expresses <m>z</m> as an analytic function of the variable <m>\{\phi(z) - b\}</m>, for
+            sufficiently small values of <m>| z - a |</m>. If then <m>f(z)</m> be analytic near <m>z = a</m>, it
+            follows that <m>f(z)</m> is an analytic function of <m>\{\phi(z) - b\}</m> when <m>| z - a |</m> is sufficiently
+            small, and so there will be an expansion of the form
+            <md>
+                <mrow>f(z) = f(a) + a_1 \{\phi(z) - b\} + \frac{a_2}{2!} \{\phi(z) - b\}^2 + \frac{a_3}{3!} \{\phi(z) - b\}^3 + \ldots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The actual coefficients in the expansion are given by the following
+            theorem, which is generally known as <em>Burmann's theorem</em>.
+        </p>
+
+        <!-- Original: unnumbered theorem (Burmann's theorem), set in italics without a heading, page 129 (PDF 141) -->
+        <theorem xml:id="ch7-theorem-burmann">
+            <statement>
+                <p>
+                    Let <m>\psi(z)</m> be a function of <m>z</m> defined by the equation
+                    <md>
+                        <mrow>\psi(z) = \frac{z - a}{\phi(z) - b};</mrow>
+                    </md>
+                    then an analytic function <m>f(z)</m> can, in a certain domain of values of <m>z</m>, be
+                    expanded in the form
+                    <md>
+                        <mrow>f(z) = f(a) + \sum_{m=1}^{n-1} \frac{\{\phi(z) - b\}^m}{m!} \frac{d^{m-1}}{da^{m-1}} [f'(a) \{\psi(a)\}^m] + R_n,</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>R_n = \frac{1}{2\pi i} \int_a^z \int_\gamma \left[\frac{\phi(z) - b}{\phi(t) - b}\right]^{n-1} \frac{f'(t) \phi'(z)\, dt\, dz}{\phi(t) - \phi(z)},</mrow>
+                    </md>
+                    and <m>\gamma</m> is a contour in the <m>t</m>-plane, enclosing the points <m>a</m> and <m>z</m> and such that, if
+                    <m>\zeta</m> be any point inside it, the equation <m>\phi(t) = \phi(\zeta)</m> has no roots on or inside the
+                    contour except<!-- Original: footnote † --><fn>It is assumed that such a contour can be chosen if <m>| z - a |</m> be sufficiently small; see § <xref ref="ch7-section-teixeira" text="custom">7·31</xref>.</fn> a simple root <m>t = \zeta</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 130 (PDF 142) -->
+        <p>
+            To prove this, we have
+            <md>
+                <mrow>f(z) - f(a) \amp= \int_a^z f'(\zeta)\, d\zeta = \frac{1}{2\pi i} \int_a^z \int_\gamma \frac{f'(t) \phi'(\zeta)\, dt\, d\zeta}{\phi(t) - \phi(\zeta)}</mrow>
+                <mrow>\amp= \frac{1}{2\pi i} \int_a^z \int_\gamma \frac{f'(t) \phi'(\zeta)\, dt\, d\zeta}{\phi(t) - b} \left[\sum_{m=0}^{n-2} \left\{\frac{\phi(\zeta) - b}{\phi(t) - b}\right\}^m \right.</mrow>
+                <mrow>\amp\qquad \left. + \frac{\{\phi(\zeta) - b\}^{n-1}}{\{\phi(t) - b\}^{n-2} \{\phi(t) - \phi(\zeta)\}}\right].</mrow>
+            </md>
+        </p>
+
+        <p>
+            But, by § <xref ref="ch4-section-double-integrals" text="custom">4·3</xref>,
+            <md>
+                <mrow>\amp\frac{1}{2\pi i} \int_a^z \int_\gamma \left[\frac{\phi(\zeta) - b}{\phi(t) - b}\right]^m \frac{f'(t) \phi'(\zeta)\, dt\, d\zeta}{\phi(t) - b} = \frac{\{\phi(z) - b\}^{m+1}}{2\pi i (m + 1)} \int_\gamma \frac{f'(t)\, dt}{\{\phi(t) - b\}^{m+1}}</mrow>
+                <mrow>\amp\qquad = \frac{\{\phi(z) - b\}^{m+1}}{2\pi i (m + 1)} \int_\gamma \frac{f'(t) \{\psi(t)\}^{m+1}\, dt}{(t - a)^{m+1}} = \frac{\{\phi(z) - b\}^{m+1}}{(m + 1)!} \frac{d^m}{da^m} [f'(a) \{\psi(a)\}^{m+1}].</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore, writing <m>m - 1</m> for <m>m</m>,
+            <md>
+                <mrow>f(z) \amp= f(a) + \sum_{m=1}^{m=n-1} \frac{\{\phi(z) - b\}^m}{m!} \frac{d^{m-1}}{da^{m-1}} [f'(a) \{\psi(a)\}^m]</mrow>
+                <mrow>\amp\qquad + \frac{1}{2\pi i} \int_a^z \int_\gamma \left[\frac{\phi(\zeta) - b}{\phi(t) - b}\right]^{n-1} \frac{f'(t) \phi'(\zeta)\, dt\, d\zeta}{\phi(t) - \phi(\zeta)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If the last integral tends to zero as <m>n \to \infty</m>, we may write the right-hand
+            side of this equation as an infinite series.
+        </p>
+
+        <!-- Original: Example 1 (of § 7·3) -->
+        <example xml:id="ch7-example-burmann-1">
+            <p>
+                Prove that
+                <md>
+                    <!-- The lower limit n=1 is printed faint, with the "=" broken (zoom p142c). -->
+                    <mrow>z = a + \sum_{n=1}^{\infty} \frac{(-)^{n-1} C_n (z - a)^n e^{n (z^2 - a^2)}}{n!},</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>C_n = (2na)^{n-1} - \frac{n (n - 1) (n - 2)}{1!} (2na)^{n-3} + \frac{n^2 (n - 1) (n - 2) (n - 3) (n - 4)}{2!} (2na)^{n-5} - \ldots.</mrow>
+                </md>
+            </p>
+            <p>
+                To obtain this expansion, write
+                <md>
+                    <mrow>f(z) = z, \quad \phi(z) - b = (z - a) e^{z^2 - a^2}, \quad \psi(z) = e^{a^2 - z^2},</mrow>
+                </md>
+                in the above expression of Burmann's theorem; we thus have
+                <md>
+                    <mrow>z = a + \sum_{n=1}^{\infty} \frac{1}{n!} (z - a)^n e^{n (z^2 - a^2)} \left\{\frac{d^{n-1}}{dz^{n-1}} e^{n (a^2 - z^2)}\right\}_{z=a}.</mrow>
+                </md>
+            </p>
+            <p>
+                But
+                <md>
+                    <!-- The subscript z=a on the left prints with a one-barred "=" (zoom p142d). -->
+                    <mrow>\left\{\frac{d^{n-1}}{dz^{n-1}} e^{n (a^2 - z^2)}\right\}_{z=a} \amp= \left\{\frac{d^{n-1}}{dt^{n-1}} e^{-n (2at + t^2)}\right\}_{t=0} \qquad \text{(putting } z = a + t\text{)}</mrow>
+                    <mrow>\amp= (n - 1)! \times \text{the coefficient of } t^{n-1} \text{ in the expansion of } e^{-nt (2a + t)}</mrow>
+                    <mrow>\amp= (n - 1)! \times \text{the coefficient of } t^{n-1} \text{ in } \sum_{r=0}^{\infty} \frac{(-)^r n^r t^r (2a + t)^r}{r!}</mrow>
+                    <mrow>\amp= (n - 1)! \times \sum_{r=0}^{n-1} \frac{(-)^r n^r (2a)^{2r-n+1}}{(n - 1 - r)! (2r - n + 1)!}.</mrow>
+                </md>
+            </p>
+            <p>
+                The highest value of <m>r</m> which gives a term in the summation is <m>r = n - 1</m>. Arranging
+                therefore the summation in descending indices <m>r</m>, beginning with <m>r = n - 1</m>, we have
+                <md>
+                    <mrow>\left\{\frac{d^{n-1}}{dz^{n-1}} e^{n (a^2 - z^2)}\right\}_{z=a} \amp= (-)^{n-1} \left\{(2na)^{n-1} - \frac{n (n - 1) (n - 2)}{1!} (2na)^{n-3} + \ldots\right\}</mrow>
+                    <mrow>\amp= (-)^{n-1} C_n,</mrow>
+                </md>
+                which gives the required result.
+            </p>
+        </example>
+
+        <!-- page 131 (PDF 143) -->
+        <!-- Original: Example 2 (of § 7·3) -->
+        <example xml:id="ch7-example-burmann-2">
+            <p>
+                Obtain the expansion
+                <md>
+                    <mrow>z^2 = \sin^2 z + \frac{2}{3} \cdot \frac{1}{2} \sin^4 z + \frac{2 \cdot 4}{3 \cdot 5} \cdot \frac{1}{3} \sin^6 z + \ldots.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 7·3) -->
+        <example xml:id="ch7-example-burmann-3">
+            <p>
+                Let a line <m>p</m> be drawn through the origin in the <m>z</m>-plane, perpendicular to
+                the line which joins the origin to any point <m>a</m>. If <m>z</m> be any point on the <m>z</m>-plane which is
+                on the same side of the line <m>p</m> as the point <m>a</m> is, shew that
+                <md>
+                    <mrow>\log z = \log a + 2 \sum_{m=1}^{\infty} \frac{1}{2m + 1} \left(\frac{z - a}{z + a}\right)^{2m+1}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 7·31 -->
+    <section xml:id="ch7-section-teixeira">
+        <title>Teixeira's extended form of Burmann's theorem</title>
+
+        <p>
+            In the last section we have not investigated closely the conditions of
+            convergence of Burmann's series, for the reason that a much more general
+            form of the theorem will next be stated; this generalisation bears the same
+            relation to the theorem just given that Laurent's theorem bears to Taylor's
+            theorem: viz., in the last paragraph we were concerned only with the
+            expansion of a function in <em>positive</em> powers of another function, whereas we
+            shall now discuss the expansion of a function in <em>positive and negative</em> powers
+            of the second function.
+        </p>
+
+        <p>
+            The general statement of the theorem is due to Teixeira<!-- Original: footnote * --><fn><pubtitle>Crelle's Journal</pubtitle>, cxxii. (1900), pp. 97<ndash/>123.</fn>, whose exposition we shall follow in this section.
+        </p>
+
+        <p>
+            Suppose (i) that <m>f(z)</m> is a function of <m>z</m> analytic in a ring-shaped region <m>A</m>,
+            bounded by an outer curve <m>C</m> and an inner curve <m>c</m>; (ii) that <m>\theta(z)</m> is a function
+            analytic on and inside <m>C</m>, and has only one zero <m>a</m> within this contour, the zero
+            being a simple one; (iii) that <m>x</m> is a given point within <m>A</m>; (iv) that for all
+            points <m>z</m> of <m>C</m> we have
+            <md>
+                <mrow>| \theta(x) | \lt | \theta(z) |,</mrow>
+            </md>
+            and for all points <m>z</m> of <m>c</m> we have
+            <md>
+                <mrow>| \theta(x) | \gt | \theta(z) |.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The equation
+            <md>
+                <mrow>\theta(z) - \theta(x) = 0</mrow>
+            </md>
+            has, in this case, a single root <m>z = x</m> in the interior of <m>C</m>, as is seen from the
+            equation<!-- Original: footnote † --><fn>The expansion is justified by § <xref ref="ch4-section-infinite-series" text="custom">4·7</xref>, since <m>\displaystyle\sum_{n=1}^{\infty} \left\{\frac{\theta(x)}{\theta(z)}\right\}^n</m> converges uniformly when <m>z</m> is on <m>C</m>.</fn>
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_C \frac{\theta'(z)\, dz}{\theta(z) - \theta(x)} \amp= \frac{1}{2\pi i} \left[\int_C \frac{\theta'(z)}{\theta(z)}\, dz + \theta(x) \int_C \frac{\theta'(z)}{\{\theta(z)\}^2}\, dz + \ldots\right]</mrow>
+                <mrow>\amp= \frac{1}{2\pi i} \int_C \frac{\theta'(z)\, dz}{\theta(z)},</mrow>
+            </md>
+            of which the left-hand and right-hand members represent respectively the
+            number of roots of the equation considered (§ 6·31<!-- XREF: ch6, § 6·31 -->) and the number of the
+            roots of the equation <m>\theta(z) = 0</m> contained within <m>C</m>.
+        </p>
+
+        <!-- page 132 (PDF 144) -->
+        <p>
+            Cauchy's theorem therefore gives
+            <md>
+                <mrow>f(x) = \frac{1}{2\pi i} \left[\int_C \frac{f(z) \theta'(z)\, dz}{\theta(z) - \theta(x)} - \int_c \frac{f(z) \theta'(z)\, dz}{\theta(z) - \theta(x)}\right].</mrow>
+            </md>
+        </p>
+
+        <p>
+            The integrals in this formula can, as in Laurent's theorem, be expanded
+            in powers of <m>\theta(x)</m>, by the formulae
+            <md>
+                <mrow>\int_C \frac{f(z) \theta'(z)\, dz}{\theta(z) - \theta(x)} \amp= \sum_{n=0}^{\infty} \{\theta(x)\}^n \int_C \frac{f(z) \theta'(z)\, dz}{\{\theta(z)\}^{n+1}},</mrow>
+                <mrow>\int_c \frac{f(z) \theta'(z)\, dz}{\theta(z) - \theta(x)} \amp= -\sum_{n=1}^{\infty} \frac{1}{\{\theta(x)\}^n} \int_c f(z) \{\theta(z)\}^{n-1} \theta'(z)\, dz.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We thus have the formula
+            <md>
+                <mrow>f(x) = \sum_{n=0}^{\infty} A_n \{\theta(x)\}^n + \sum_{n=1}^{\infty} \frac{B_n}{\{\theta(x)\}^n},</mrow>
+            </md>
+            where
+            <md>
+                <mrow>A_n = \frac{1}{2\pi i} \int_C \frac{f(z) \theta'(z)\, dz}{\{\theta(z)\}^{n+1}}, \quad B_n = \frac{1}{2\pi i} \int_c f(z) \{\theta(z)\}^{n-1} \theta'(z)\, dz.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original. -->
+        <p>
+            Integrating by parts we get, if <m>n \neq 0</m>,
+            <md>
+                <mrow>A_n = \frac{1}{2\pi in} \int_C \frac{f'(z)}{\{\theta(z)\}^n}\, dz, \quad B_n = \frac{-1}{2\pi in} \int_c \{\theta(z)\}^n f'(z)\, dz.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This gives a development of <m>f(x)</m> in positive and negative powers of
+            <m>\theta(x)</m>, valid for all points <m>x</m> within the ring-shaped space <m>A</m>.
+        </p>
+
+        <p>
+            If the zeros and poles of <m>f(z)</m> and <m>\theta(z)</m> inside <m>C</m> are known, <m>A_n</m> and <m>B_n</m> can
+            be evaluated by § 5·22<!-- XREF: ch5, § 5·22 --> or by § 6·1<!-- XREF: ch6, § 6·1 -->.
+        </p>
+
+        <!-- Original: Example 1 (of § 7·31) -->
+        <example xml:id="ch7-example-teixeira-1">
+            <p>
+                Shew that, if <m>| x | \lt 1</m>, then
+                <md>
+                    <mrow>x = \frac{1}{2} \left(\frac{2x}{1 + x^2}\right) + \frac{1}{2 \cdot 4} \left(\frac{2x}{1 + x^2}\right)^3 + \frac{1 \cdot 3}{2 \cdot 4 \cdot 6} \left(\frac{2x}{1 + x^2}\right)^5 + \ldots.</mrow>
+                </md>
+            </p>
+            <p>
+                Shew that, when <m>| x | \gt 1</m>, the second member represents <m>x^{-1}</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 7·31) -->
+        <example xml:id="ch7-example-teixeira-2">
+            <p>
+                If <m>S_{2n}^{(m)}</m> denote the sum of all combinations of the numbers
+                <md>
+                    <mrow>2^2, 4^2, 6^2, \ldots (2n - 2)^2,</mrow>
+                </md>
+                taken <m>m</m> together, shew that
+                <md>
+                    <mrow>\frac{1}{z} = \frac{1}{\sin z} + \sum_{n=0}^{\infty} \frac{(-)^{n+1}}{(2n + 2)!} \left\{\frac{1}{2n + 3} - \frac{S_{2(n+1)}^{(1)}}{2n + 1} + \ldots + \frac{(-)^n S_{2(n+1)}^{(n)}}{3}\right\} (\sin z)^{2n+1},</mrow>
+                </md>
+                the expansion being valid for all values of <m>z</m> represented by points within the oval whose
+                equation is <m>| \sin z | = 1</m> and which contains the point <m>z = 0</m>.
+            </p>
+            <p>
+                (Teixeira.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 7·32 -->
+    <section xml:id="ch7-section-lagrange">
+        <title>Lagrange's theorem</title>
+
+        <p>
+            Suppose now that the function <m>f(z)</m> of § <xref ref="ch7-section-teixeira" text="custom">7·31</xref> is analytic at all points in
+            the interior of <m>C</m>, and let <m>\theta(x) = (x - a) \theta_1(x)</m>. Then <m>\theta_1(x)</m> is analytic and
+            not zero on or inside <m>C</m> and the contour <m>c</m> can be dispensed with; therefore
+            the formulae which give <m>A_n</m> and <m>B_n</m> now become, by § 5·22<!-- XREF: ch5, § 5·22 --> and § 6·1<!-- XREF: ch6, § 6·1 -->,
+            <md>
+                <mrow>A_n \amp= \frac{1}{2\pi in} \int_C \frac{f'(z)\, dz}{(z - a)^n \{\theta_1(z)\}^n} = \frac{1}{n!} \frac{d^{n-1}}{da^{n-1}} \left\{\frac{f'(a)}{\theta_1{}^n(a)}\right\} \qquad (n \geqslant 1),</mrow>
+                <mrow>A_0 \amp= \frac{1}{2\pi i} \int_C \frac{f(z) \theta'(z)}{\theta_1(z)} \frac{dz}{z - a} = f(a),</mrow>
+                <mrow>B_n \amp= 0.</mrow>
+            </md>
+        </p>
+
+        <!-- page 133 (PDF 145) -->
+        <p>
+            The theorem of the last section accordingly takes the following form, if
+            we write <m>\theta_1(z) = 1/\phi(z)</m>:
+        </p>
+
+        <!-- Original: unnumbered theorem (Lagrange's theorem), set in italics without a heading, page 133 (PDF 145) -->
+        <theorem xml:id="ch7-theorem-lagrange">
+            <statement>
+                <p>
+                    Let <m>f(z)</m> and <m>\phi(z)</m> be functions of <m>z</m> analytic on and inside a contour <m>C</m>
+                    surrounding a point <m>a</m>, and if <m>t</m> be such that the inequality
+                    <md>
+                        <mrow>| t\phi(z) | \lt | z - a |</mrow>
+                    </md>
+                    is satisfied at all points <m>z</m> on the perimeter of <m>C</m>; then the equation
+                    <md>
+                        <mrow>\zeta = a + t\phi(\zeta),</mrow>
+                    </md>
+                    regarded as an equation in <m>\zeta</m>, has one root in the interior of <m>C</m>; and further
+                    any function of <m>\zeta</m> analytic on and inside <m>C</m> can be expanded as a power series
+                    in <m>t</m> by the formula
+                    <md>
+                        <mrow>f(\zeta) = f(a) + \sum_{n=1}^{\infty} \frac{t^n}{n!} \frac{d^{n-1}}{da^{n-1}} [f'(a) \{\phi(a)\}^n].</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This result was published by Lagrange<!-- Original: footnote * --><fn><pubtitle>Mém. de l'Acad. de Berlin</pubtitle>, t. xxiv.; <pubtitle>Oeuvres</pubtitle>, t. ii. p. 25.</fn> in 1770.
+        </p>
+
+        <!-- Original: Example 1 (of § 7·32) -->
+        <example xml:id="ch7-example-lagrange-1">
+            <p>
+                <!-- alpha and a: the parameter of the equation (in |alpha|, alpha/z, 4 alpha, alpha^n) is the heavy squat small-type alpha; the point a (in z - a, |a|, a/2, a^2, a^{2n-1}) is the thin Latin a with a stem (zooms p145a, p145b, p145e, p145f, p145g). The fraction in "|alpha| < 1/2 |a|" has a curved denominator, read as 2 (zoom p145c); the 1/4 of Example 2 has a clear 4 (p145d). -->
+                Within the contour surrounding <m>a</m> defined by the inequality <m>| z (z - a) | \gt | \alpha |</m>,
+                where <m>| \alpha | \lt \frac{1}{2} | a |</m>, the equation
+                <md>
+                    <mrow>z - a - \frac{\alpha}{z} = 0</mrow>
+                </md>
+                has one root <m>\zeta</m>, the expansion of which is given by Lagrange's theorem in the form
+                <md>
+                    <mrow>\zeta = a + \sum_{n=1}^{\infty} \frac{(-)^{n-1} (2n - 2)!}{n! (n - 1)! a^{2n-1}} \alpha^n.</mrow>
+                </md>
+            </p>
+            <p>
+                Now, from the elementary theory of quadratic equations, we know that the equation
+                <md>
+                    <mrow>z - a - \frac{\alpha}{z} = 0</mrow>
+                </md>
+                has two roots, namely <m>\displaystyle\frac{a}{2} \left\{1 + \sqrt{1 + \frac{4\alpha}{a^2}}\right\}</m> and <m>\displaystyle\frac{a}{2} \left\{1 - \sqrt{1 + \frac{4\alpha}{a^2}}\right\}</m>; and our expansion <em>represents the former</em><!-- Original: footnote † --><fn>The latter is outside the given contour.</fn> <em>of these only</em><mdash/>an example of the need for care in the discussion of
+                these series.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 7·32) -->
+        <example xml:id="ch7-example-lagrange-2">
+            <p>
+                If <m>y</m> be that one of the roots of the equation
+                <md>
+                    <mrow>y = 1 + zy^2</mrow>
+                </md>
+                which tends to 1 when <m>z \to 0</m>, shew that
+                <md>
+                    <mrow>y^n \amp= 1 + nz + \frac{n (n + 3)}{2!} z^2 + \frac{n (n + 4) (n + 5)}{3!} z^3</mrow>
+                    <mrow>\amp\qquad + \frac{n (n + 5) (n + 6) (n + 7)}{4!} z^4 + \frac{n (n + 6) (n + 7) (n + 8) (n + 9)}{5!} z^5 + \ldots</mrow>
+                </md>
+                so long as <m>| z | \lt \frac{1}{4}</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 7·32) -->
+        <example xml:id="ch7-example-lagrange-3">
+            <p>
+                If <m>x</m> be that one of the roots of the equation
+                <md>
+                    <mrow>x = 1 + yx^a</mrow>
+                </md>
+                which tends to 1 when <m>y \to 0</m>, shew that
+                <md>
+                    <mrow>\log x = y + \frac{2a - 1}{2} y^2 + \frac{(3a - 1) (3a - 2)}{2 \cdot 3} y^3 + \ldots,</mrow>
+                </md>
+                the expansion being valid so long as
+                <md>
+                    <mrow>| y | \lt | (a - 1)^{a-1} a^{-a} |.</mrow>
+                </md>
+            </p>
+            <p>
+                (McClintock.)
+            </p>
+        </example>
+    </section>
+
+    <!-- page 134 (PDF 146) -->
+    <!-- Original: § 7·4 -->
+    <section xml:id="ch7-section-rational-fractions">
+        <title>The expansion of a class of functions in rational fractions</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "fractions" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            Consider a function<!-- Original: footnote * (on the heading) --><fn>Mittag-Leffler, <pubtitle>Acta Soc. Fennicae</pubtitle>, Vol. xi. p. 273.</fn> <m>f(z)</m>, whose only singularities in the finite part
+            of the plane are simple poles <m>a_1, a_2, a_3, \ldots</m>, where <m>| a_1 | \leqslant | a_2 | \leqslant | a_3 | \leqslant \ldots</m>: let
+            <m>b_1, b_2, b_3, \ldots</m> be the residues at these poles, and let it be possible to choose a
+            sequence of circles <m>C_m</m> (the radius of <m>C_m</m> being <m>R_m</m>) with centre at <m>O</m>, not
+            passing through any poles, such that <m>| f(z) |</m> is bounded on <m>C_m</m>. (The function
+            <m>\cosec z</m> may be cited as an example of the class of functions considered, and
+            we take <m>R_m = (m + \frac{1}{2}) \pi</m>.) Suppose further that <m>R_m \to \infty</m> as <m>m \to \infty</m> and that
+            the upper bound<!-- Original: footnote † --><fn>Which is a function of <m>m</m>.</fn> of <m>f(z)</m> on <m>C_m</m> is itself bounded as<!-- Original: footnote ‡ --><fn>Of course <m>R_m</m> need not (and frequently must not) tend to infinity continuously; e.g. in the
+            example taken <m>R_m = (m + \frac{1}{2}) \pi</m>, where <m>m</m> assumes only integer values.</fn> <m>m \to \infty</m>; so that for all
+            points on the circle <m>C_m</m>, <m>| f(z) | \lt M</m>, where <m>M</m> is independent of <m>m</m>.
+        </p>
+
+        <p>
+            Then, if <m>x</m> be not a pole of <m>f(z)</m>, since the only poles of the integrand are
+            the poles of <m>f(z)</m> and the point <m>z = x</m>, we have, by § 6·1<!-- XREF: ch6, § 6·1 -->,
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_{C_m} \frac{f(z)}{z - x}\, dz = f(x) + \sum_r \frac{b_r}{a_r - x},</mrow>
+            </md>
+            where the summation extends over all poles in the interior of <m>C_m</m>.
+        </p>
+
+        <p>
+            But
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_{C_m} \frac{f(z)}{z - x}\, dz \amp= \frac{1}{2\pi i} \int_{C_m} \frac{f(z)\, dz}{z} + \frac{x}{2\pi i} \int_{C_m} \frac{f(z)}{z (z - x)}\, dz</mrow>
+                <mrow>\amp= f(0) + \sum_r \frac{b_r}{a_r} + \frac{x}{2\pi i} \int_{C_m} \frac{f(z)\, dz}{z (z - x)},</mrow>
+            </md>
+            if we suppose the function <m>f(z)</m> to be analytic at the origin.
+        </p>
+
+        <p>
+            Now as <m>m \to \infty</m>, <m>\displaystyle\int_{C_m} \frac{f(z)\, dz}{z (z - x)}</m> is <m>O(R_m{}^{-1})</m>, and so tends to zero as <m>m</m> tends
+            to infinity.
+        </p>
+
+        <p>
+            Therefore, making <m>m \to \infty</m>, we have
+            <md>
+                <mrow>0 = f(x) - f(0) + \sum_{n=1}^{\infty} b_n \left(\frac{1}{a_n - x} - \frac{1}{a_n}\right) - \lim_{m \to \infty} \frac{x}{2\pi i} \int_{C_m} \frac{f(z)\, dz}{z (z - x)},</mrow>
+            </md>
+            i.e.
+            <md>
+                <mrow>f(x) = f(0) + \sum_{n=1}^{\infty} b_n \left\{\frac{1}{x - a_n} + \frac{1}{a_n}\right\},</mrow>
+            </md>
+            which is an expansion of <m>f(x)</m> in rational fractions of <m>x</m>; and the summation
+            extends over <em>all</em> the poles of <m>f(x)</m>.
+        </p>
+
+        <!-- Small type in the original, from "If |a_n| < |a_{n+1}|" to "somewhat more complicated expansion." (PDF 146-147) -->
+        <p>
+            If <m>| a_n | \lt | a_{n+1} |</m> this series converges uniformly throughout the region given by
+            <m>| x | \leqslant a</m>, where <m>a</m> is any constant (except near the points <m>a_n</m>). For if <m>R_m</m> be the radius
+            of the circle which encloses the points <m>| a_1 |</m>, <m>\ldots</m> <m>| a_n |</m>, the modulus of the remainder of the
+            terms of the series after the first <m>n</m> is
+            <md>
+                <mrow>\left| \frac{x}{2\pi i} \int_{C_m} \frac{f(z)\, dz}{z (z - x)} \right| \lt \frac{Ma}{R_m - a},</mrow>
+            </md>
+            by § <xref ref="ch4-section-upper-limit" text="custom">4·62</xref>; and, given <m>\epsilon</m>, we can choose <m>n</m> <em>independent</em> of <m>x</m> such that <m>Ma/(R_m - a) \lt \epsilon</m>.
+        </p>
+
+        <!-- page 135 (PDF 147) -->
+        <p>
+            The convergence is obviously still uniform even if <m>| a_n | \leqslant | a_{n+1} |</m> provided the terms of
+            the series are grouped so as to combine the terms corresponding to poles of equal moduli.
+        </p>
+
+        <p>
+            If instead of the condition <m>| f(z) | \lt M</m> we have the condition <m>| z^{-p} f(z) | \lt M</m>, where <m>M</m> is
+            independent of <m>m</m> when <m>z</m> is on <m>C_m</m>, and <m>p</m> is a positive integer, then we should have to
+            expand <m>\displaystyle\int_C \frac{f(z)\, dz}{z - x}</m> by writing
+            <md>
+                <mrow>\frac{1}{z - x} = \frac{1}{z} + \frac{x}{z^2} + \ldots + \frac{x^{p+1}}{z^{p+1} (z - x)},</mrow>
+            </md>
+            and should obtain a similar but somewhat more complicated expansion.
+        </p>
+
+        <!-- Original: Example 1 (of § 7·4) -->
+        <example xml:id="ch7-example-rational-1">
+            <p>
+                Prove that
+                <md>
+                    <mrow>\cosec z = \frac{1}{z} + \sum (-)^n \left(\frac{1}{z - n\pi} + \frac{1}{n\pi}\right),</mrow>
+                </md>
+                the summation extending to all positive and negative values of <m>n</m>.
+            </p>
+            <p>
+                To obtain this result, let <m>\cosec z - \dfrac{1}{z} = f(z)</m>. The singularities of this function are at the
+                points <m>z = n\pi</m>, where <m>n</m> is any positive or negative integer.
+            </p>
+            <p>
+                The residue of <m>f(z)</m> at the singularity <m>n\pi</m> is therefore <m>(-)^n</m>, and the reader will easily
+                see that <m>| f(z) |</m> is bounded on the circle <m>| z | = (n + \frac{1}{2}) \pi</m> as <m>n \to \infty</m>.
+            </p>
+            <p>
+                Applying now the general theorem
+                <md>
+                    <mrow>f(z) = f(0) + \sum c_n \left[\frac{1}{z - a_n} + \frac{1}{a_n}\right],</mrow>
+                </md>
+                where <m>c_n</m> is the residue at the singularity <m>a_n</m>, we have
+                <md>
+                    <mrow>f(z) = f(0) + \sum (-)^n \left\{\frac{1}{z - n\pi} + \frac{1}{n\pi}\right\}.</mrow>
+                </md>
+                But
+                <md>
+                    <mrow>f(0) = \lim_{z \to 0} \frac{z - \sin z}{z \sin z} = 0.</mrow>
+                </md>
+                Therefore
+                <md>
+                    <mrow>\cosec z = \frac{1}{z} + \sum (-)^n \left[\frac{1}{z - n\pi} + \frac{1}{n\pi}\right],</mrow>
+                </md>
+                which is the required result.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 7·4) -->
+        <example xml:id="ch7-example-rational-2">
+            <p>
+                If <m>0 \lt a \lt 1</m>, shew that
+                <md>
+                    <mrow>\frac{e^{az}}{e^z - 1} = \frac{1}{z} + \sum_{n=1}^{\infty} \frac{2z \cos 2na\pi - 4n\pi \sin 2na\pi}{z^2 + 4n^2 \pi^2}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 7·4) -->
+        <example xml:id="ch7-example-rational-3">
+            <p>
+                Prove that
+                <md>
+                    <mrow>\frac{1}{2\pi x^2 (\cosh x - \cos x)} \amp= \frac{1}{2\pi x^4} - \frac{1}{e^\pi - e^{-\pi}} \frac{1}{\pi^4 + \frac{1}{4} x^4} + \frac{2}{e^{2\pi} - e^{-2\pi}} \frac{1}{(2\pi)^4 + \frac{1}{4} x^4}</mrow>
+                    <mrow>\amp\qquad - \frac{3}{e^{3\pi} - e^{-3\pi}} \frac{1}{(3\pi)^4 + \frac{1}{4} x^4} + \ldots.</mrow>
+                </md>
+            </p>
+            <p>
+                The general term of the series on the right is
+                <md>
+                    <mrow>\frac{(-)^r r}{(e^{r\pi} - e^{-r\pi}) \{(r\pi)^4 + \frac{1}{4} x^4\}},</mrow>
+                </md>
+                which is the residue at each of the four singularities <m>r</m>, <m>-r</m>, <m>ri</m>, <m>-ri</m> of the function
+                <md>
+                    <mrow>\frac{\pi z}{(\pi^4 z^4 + \frac{1}{4} x^4) (e^{\pi z} - e^{-\pi z}) \sin \pi z}.</mrow>
+                </md>
+            </p>
+            <!-- page 136 (PDF 148) -->
+            <p>
+                The singularities of this latter function which are not of the type <m>r</m>, <m>-r</m>, <m>ri</m>, <m>-ri</m> are
+                at the five points
+                <md>
+                    <mrow>0, \ \frac{(\pm 1 \pm i) x}{2\pi}.</mrow>
+                </md>
+                At <m>z = 0</m> the residue is
+                <md>
+                    <mrow>\frac{2}{\pi x^4};</mrow>
+                </md>
+                at each of the four points <m>z = \dfrac{(\pm 1 \pm i) x}{2\pi}</m>, the residue is
+                <md>
+                    <mrow>\{2\pi x^2 (\cos x - \cosh x)\}^{-1}.</mrow>
+                </md>
+            </p>
+            <p>
+                Therefore
+                <md>
+                    <!-- As printed: the first factor of the denominator of the integrand is "pi^4 z^2 - 1/4 x^4" (zoom p148c), where the function on p. 135 has pi^4 z^4 + 1/4 x^4; and the sum has (-1)^r where p. 135 has (-)^r. -->
+                    <mrow>\amp 4 \sum_{r=1}^{\infty} \frac{(-1)^r r}{e^{r\pi} - e^{-r\pi}} \frac{1}{(r\pi)^4 + \frac{1}{4} x^4} + \frac{2}{\pi x^4} - \frac{2}{\pi x^2 (\cosh x - \cos x)}</mrow>
+                    <mrow>\amp\qquad = \frac{1}{2\pi i} \lim_{n \to \infty} \int_C \frac{\pi z\, dz}{(\pi^4 z^2 - \frac{1}{4} x^4) (e^{\pi z} - e^{-\pi z}) \sin \pi z},</mrow>
+                </md>
+                where <m>C</m> is the circle whose radius is <m>n + \dfrac{1}{2}</m>, (<m>n</m> an integer), and whose centre is the origin.
+                But, at points on <m>C</m>, this integrand is <m>O(| z |^{-3})</m>; the limit of the integral round <m>C</m> is therefore
+                zero.
+            </p>
+            <p>
+                From the last equation the required result is now obvious.
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 7·4) -->
+        <example xml:id="ch7-example-rational-4">
+            <p>
+                Prove that <m>\displaystyle\sec x = 4\pi \left(\frac{1}{\pi^2 - 4x^2} - \frac{3}{9\pi^2 - 4x^2} + \frac{5}{25\pi^2 - 4x^2} - \ldots\right)</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 5 (of § 7·4) -->
+        <example xml:id="ch7-example-rational-5">
+            <p>
+                Prove that <m>\displaystyle\cosech x = \frac{1}{x} - 2x \left(\frac{1}{\pi^2 + x^2} - \frac{1}{4\pi^2 + x^2} + \frac{1}{9\pi^2 + x^2} - \ldots\right)</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 6 (of § 7·4) -->
+        <example xml:id="ch7-example-rational-6">
+            <p>
+                Prove that <m>\displaystyle\operatorname{sech} x = 4\pi \left(\frac{1}{\pi^2 + 4x^2} - \frac{3}{9\pi^2 + 4x^2} + \frac{5}{25\pi^2 + 4x^2} - \ldots\right)</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 7 (of § 7·4) -->
+        <example xml:id="ch7-example-rational-7">
+            <p>
+                Prove that <m>\displaystyle\coth x = \frac{1}{x} + 2x \left(\frac{1}{\pi^2 + x^2} + \frac{1}{4\pi^2 + x^2} + \frac{1}{9\pi^2 + x^2} + \ldots\right)</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 8 (of § 7·4) -->
+        <example xml:id="ch7-example-rational-8">
+            <p>
+                Prove that <m>\displaystyle\sum_{m=-\infty}^{\infty} \sum_{n=-\infty}^{\infty} \frac{1}{(m^2 + a^2) (n^2 + b^2)} = \frac{\pi^2}{ab} \coth \pi a \coth \pi b</m>.
+            </p>
+            <p>
+                (Math. Trip. 1899.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 7·5 -->
+    <section xml:id="ch7-section-infinite-products">
+        <title>The expansion of a class of functions as infinite products</title>
+
+        <p>
+            The theorem of the last article can be applied to the expansion of
+            a certain class of functions as infinite products.
+        </p>
+
+        <p>
+            For let <m>f(z)</m> be a function which has simple zeros at the points<!-- Original: footnote * --><fn>These being the only zeros of <m>f(z)</m>; and <m>a_n \neq 0</m>.</fn>
+            <m>a_1, a_2, a_3, \ldots</m>, where <m>\lim\limits_{n \to \infty} | a_n |</m> is infinite; and let <m>f(z)</m> be analytic for all values
+            of <m>z</m>.
+        </p>
+
+        <p>
+            Then <m>f'(z)</m> is analytic for all values of <m>z</m> (§ 5·22<!-- XREF: ch5, § 5·22 -->), and so <m>\dfrac{f'(z)}{f(z)}</m> can have
+            singularities only at the points <m>a_1, a_2, a_3, \ldots</m>.
+        </p>
+
+        <p>
+            Consequently, by Taylor's theorem,
+            <md>
+                <mrow>f(z) = (z - a_r) f'(a_r) + \frac{(z - a_r)^2}{2} f''(a_r) + \ldots</mrow>
+            </md>
+            and
+            <md>
+                <mrow>f'(z) = f'(a_r) + (z - a_r) f''(a_r) + \ldots.</mrow>
+            </md>
+        </p>
+
+        <!-- page 137 (PDF 149) -->
+        <p>
+            It follows immediately that at each of the points <m>a_r</m>, the function <m>\dfrac{f'(z)}{f(z)}</m>
+            has a simple pole, with residue <m>+1</m>.
+        </p>
+
+        <p>
+            If then we can find a sequence of circles <m>C_m</m> of the nature described in
+            § <xref ref="ch7-section-rational-fractions" text="custom">7·4</xref>, such that <m>\dfrac{f'(z)}{f(z)}</m> is bounded on <m>C_m</m> as <m>m \to \infty</m>, it follows, from the
+            expansion given in § <xref ref="ch7-section-rational-fractions" text="custom">7·4</xref>, that
+            <md>
+                <mrow>\frac{f'(z)}{f(z)} = \frac{f'(0)}{f(0)} + \sum_{n=1}^{n=\infty} \left\{\frac{1}{z - a_n} + \frac{1}{a_n}\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since this series converges uniformly when the terms are suitably grouped
+            (§ <xref ref="ch7-section-rational-fractions" text="custom">7·4</xref>), we may integrate term-by-term (§ <xref ref="ch4-section-infinite-series" text="custom">4·7</xref>). Doing so, and taking the
+            exponential of each side, we get
+            <md>
+                <mrow>f(z) = ce^{\frac{f'(0)}{f(0)} z} \prod_{n=1}^{n=\infty} \left\{\left(1 - \frac{z}{a_n}\right) e^{\frac{z}{a_n}}\right\},</mrow>
+            </md>
+            where <m>c</m> is independent of <m>z</m>.
+        </p>
+
+        <p>
+            Putting <m>z = 0</m>, we see that <m>f(0) = c</m>, and thus the general result becomes
+            <md>
+                <mrow>f(z) = f(0) e^{\frac{f'(0)}{f(0)} z} \prod_{n=1}^{n=\infty} \left\{\left(1 - \frac{z}{a_n}\right) e^{\frac{z}{a_n}}\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This furnishes the expansion, in the form of an infinite product, of any
+            function <m>f(z)</m> which fulfils the conditions stated.
+        </p>
+
+        <!-- Original: Example 1 (of § 7·5) -->
+        <example xml:id="ch7-example-products-1">
+            <p>
+                Consider the function <m>f(z) = \dfrac{\sin z}{z}</m>, which has simple zeros at the points
+                <m>r\pi</m>, where <m>r</m> is any positive or negative integer.
+            </p>
+            <p>
+                In this case we have
+                <md>
+                    <mrow>f(0) = 1, \quad f'(0) = 0,</mrow>
+                </md>
+                and so the theorem gives immediately
+                <md>
+                    <mrow>\frac{\sin z}{z} = \prod_{n=1}^{\infty} \left\{\left(1 - \frac{z}{n\pi}\right) e^{\frac{z}{n\pi}}\right\} \left\{\left(1 + \frac{z}{n\pi}\right) e^{-\frac{z}{n\pi}}\right\};</mrow>
+                </md>
+                for it is easily seen that the condition concerning the behaviour of <m>\dfrac{f'(z)}{f(z)}</m> as <m>| z | \to \infty</m> is
+                fulfilled.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 7·5) -->
+        <example xml:id="ch7-example-products-2">
+            <p>
+                Prove that
+                <md>
+                    <mrow>\amp\left\{1 + \left(\frac{k}{x}\right)^2\right\} \left\{1 + \left(\frac{k}{2\pi - x}\right)^2\right\} \left\{1 + \left(\frac{k}{2\pi + x}\right)^2\right\} \left\{1 + \left(\frac{k}{4\pi - x}\right)^2\right\} \left\{1 + \left(\frac{k}{4\pi + x}\right)^2\right\} \ldots\ldots</mrow>
+                    <mrow>\amp\qquad = \frac{\cosh k - \cos x}{1 - \cos x}.</mrow>
+                </md>
+            </p>
+            <p>
+                (Trinity, 1899.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 7·6 -->
+    <section xml:id="ch7-section-weierstrass-factor">
+        <title>The factor theorem of Weierstrass</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "Weierstrass" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            The theorem of<!-- Original: footnote * (on the heading) --><fn><pubtitle>Math. Werke</pubtitle>, Bd. ii. pp. 77<ndash/>124.</fn> § <xref ref="ch7-section-infinite-products" text="custom">7·5</xref> is very similar to a more general theorem in which
+            the character of the function <m>f(z)</m>, as <m>| z | \to \infty</m>, is not so narrowly restricted.
+        </p>
+
+        <!-- page 138 (PDF 150) -->
+        <p>
+            Let <m>f(z)</m> be a function of <m>z</m> with no essential singularities (except at <sq>the
+            point infinity</sq>); and let the zeros and poles of <m>f(z)</m> be at <m>a_1, a_2, a_3, \ldots</m>, where
+            <m>0 \lt | a_1 | \leqslant | a_2 | \leqslant | a_3 | \ldots</m>. Let the zero<!-- Original: footnote * --><fn>We here regard a pole as being a zero of negative order.</fn> at <m>a_n</m> be of (integer) order <m>m_n</m>.
+        </p>
+
+        <p>
+            <!-- As printed: the opening bar of |a_n| is not printed, at the end of the line above or the start of this one (zooms p150e, p150f). -->
+            If the number of zeros and poles is unlimited, it is necessary that
+            <m>a_n | \to \infty</m>, as <m>n \to \infty</m>; for if not, the points <m>a_n</m> would have a limit point<!-- Original: footnote † --><fn>From the two-dimensional analogue of § <xref ref="ch2-section-bolzano-weierstrass" text="custom">2·21</xref>.</fn>,
+            which would be an essential singularity of <m>f(z)</m>.
+        </p>
+
+        <p>
+            We proceed to shew first of all that it is possible to find polynomials
+            <m>g_n(z)</m> such that
+            <md>
+                <mrow>\prod_{n=1}^{\infty} \left[\left\{\left(1 - \frac{z}{a_n}\right) e^{g_n(z)}\right\}^{m_n}\right]</mrow>
+            </md>
+            converges for all<!-- Original: footnote ‡ --><fn>Provided that <m>z</m> is not at one of the points <m>a_n</m> for which <m>m_n</m> is negative.</fn> finite values of <m>z</m>.
+        </p>
+
+        <p>
+            Let <m>K</m> be any constant, and let <m>| z | \lt K</m>; then, since <m>| a_n | \to \infty</m>, we can
+            find <m>N</m> such that, when <m>n \gt N</m>, <m>| a_n | \gt 2K</m>.
+        </p>
+
+        <p>
+            <!-- The mark ‡ is printed a second time here, after "convergence"; the page has one footnote ‡, attached above to "for all‡ finite values of z", whose words it concerns. -->
+            The first <m>N</m> factors of the product do not affect its convergence; consider
+            any value of <m>n \gt N</m>, and let
+            <md>
+                <mrow>g_n(z) = \frac{z}{a_n} + \frac{1}{2} \left(\frac{z}{a_n}\right)^2 + \ldots + \frac{1}{k_n - 1} \left(\frac{z}{a_n}\right)^{k_n-1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Then
+            <md>
+                <!-- As printed: the left-hand side has no modulus bars (zoom p150b); in the second line the bars round z/a_n are faint (p150c). -->
+                <mrow>-\sum_{m=1}^{\infty} \frac{1}{m} \left(\frac{z}{a_n}\right)^m + g_n(z) \amp= \left| \sum_{m=k_n}^{\infty} \frac{1}{m} \left(\frac{z}{a_n}\right)^m \right|</mrow>
+                <mrow>\amp\lt \left| \frac{z}{a_n} \right|^{k_n} \sum_{m=0}^{\infty} \left| \frac{z}{a_n} \right|^m</mrow>
+                <mrow>\amp\lt 2 | (Ka_n{}^{-1})^{k_n} |,</mrow>
+            </md>
+            since <m>| za_n{}^{-1} | \lt \dfrac{1}{2}</m>.
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>\left\{\left(1 - \frac{z}{a_n}\right) e^{g_n(z)}\right\}^{m_n} = e^{u_n(z)},</mrow>
+            </md>
+            where
+            <md>
+                <mrow>| u_n(z) | \leqslant 2 | m_n (Ka_n{}^{-1})^{k_n} |.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now <m>m_n</m> and <m>a_n</m> are given, but <m>k_n</m> is at our disposal; since <m>Ka_n{}^{-1} \lt 1</m>, we
+            choose <m>k_n</m> to be the smallest number such that <m>2 | m_n (Ka_n{}^{-1})^{k_n} | \lt b_n</m> where
+            <m>\sum\limits_{n=1}^{\infty} b_n</m> is any convergent series<!-- Original: footnote § --><fn>E.g. we might take <m>b_n = 2^{-n}</m>.</fn> of positive terms.
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>\prod_{n=N+1}^{\infty} \left[\left\{\left(1 - \frac{z}{a_n}\right) e^{g_n(z)}\right\}^{m_n}\right] = \prod_{n=N+1}^{\infty} e^{u_n(z)}</mrow>
+            </md>
+            where <m>| u_n(z) | \lt b_n</m>; and therefore, since <m>b_n</m> is independent of <m>z</m>, the product
+            converges absolutely and uniformly when <m>| z | \lt K</m>, except near the points <m>a_n</m>.
+        </p>
+
+        <!-- page 139 (PDF 151) -->
+        <p>
+            Now let
+            <md>
+                <mrow>F(z) = \prod_{n=1}^{\infty} \left[\left\{\left(1 - \frac{z}{a_n}\right) e^{g_n(z)}\right\}^{m_n}\right].</mrow>
+            </md>
+            Then if <m>f(z) \div F(z) = G_1(z)</m>, <m>G_1(z)</m> is an integral function (§ 5·64<!-- XREF: ch5, § 5·64 -->) of <m>z</m>
+            and has no zeros.
+        </p>
+
+        <p>
+            It follows that <m>\dfrac{1}{G_1(z)} \dfrac{d}{dz} G_1(z)</m> is analytic for all finite values of <m>z</m>; and
+            so, by Taylor's theorem, this function can be expressed as a series <m>\sum\limits_{n=1}^{\infty} nb_n z^{n-1}</m>
+            converging everywhere; integrating, it follows that
+            <md>
+                <mrow>G_1(z) = ce^{G(z)}</mrow>
+            </md>
+            where <m>G(z) = \sum\limits_{n=1}^{\infty} b_n z^n</m> and <m>c</m> is a constant; this series converges everywhere,
+            and so <m>G(z)</m> is an integral function.
+        </p>
+
+        <p>
+            Therefore, finally,
+            <md>
+                <mrow>f(z) = f(0) e^{G(z)} \prod_{n=1}^{\infty} \left[\left\{\left(1 - \frac{z}{a_n}\right) e^{g_n(z)}\right\}^{m_n}\right]</mrow>
+            </md>
+            where <m>G(z)</m> is some integral function such that <m>G(0) = 0</m>.
+        </p>
+
+        <!-- Original: [Note. ...], a bracketed note in small type, headed "Note" in small capitals, page 139 (PDF 151). The brackets that enclose it are kept. -->
+        <note xml:id="ch7-note-weierstrass">
+            <p>
+                [The presence of the arbitrary element <m>G(z)</m> which occurs in this formula for
+                <m>f(z)</m> is due to the lack of conditions as to the behaviour of <m>f(z)</m> as <m>| z | \to \infty</m>.]
+            </p>
+        </note>
+
+        <!-- Original: unnumbered "Corollary.", small type, page 139 (PDF 151) -->
+        <corollary xml:id="ch7-corollary-weierstrass">
+            <statement>
+                <p>
+                    If <m>m_n = 1</m>, it is sufficient to take <m>k_n = n</m>, by § <xref ref="ch2-section-dalembert-test" text="custom">2·36</xref>.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 7·7 -->
+    <section xml:id="ch7-section-cotangents">
+        <title>The expansion of a class of periodic functions in a series of cotangents</title>
+
+        <p>
+            Let <m>f(z)</m> be a periodic function of <m>z</m>, analytic except at a certain number
+            of simple poles; for convenience, let <m>\pi</m> be the period of <m>f(z)</m> so that
+            <m>f(z) = f(z + \pi)</m>.
+        </p>
+
+        <p>
+            Let <m>z = x + iy</m> and let <m>f(z) \to l</m> uniformly with respect to <m>x</m> as <m>y \to +\infty</m>,
+            when <m>0 \leqslant x \leqslant \pi</m>; similarly let <m>f(z) \to l'</m> uniformly as <m>y \to -\infty</m>.
+        </p>
+
+        <p>
+            Let the poles of <m>f(z)</m> in the strip <m>0 \lt x \leqslant \pi</m> be at <m>a_1, a_2, \ldots a_n</m>; and let the
+            residues at them be <m>c_1, c_2, \ldots c_n</m>.
+        </p>
+
+        <p>
+            Further, let <m>ABCD</m> be a rectangle whose corners are<!-- Original: footnote * --><fn>If any of the poles are on <m>x = \pi</m>, shift the rectangle slightly to the right; <m>\rho</m>, <m>\rho'</m> are to be
+            taken so large that <m>a_1, a_2, \ldots a_n</m> are inside the rectangle.</fn> <m>-i\rho</m>, <m>\pi - i\rho</m>,
+            <m>\pi + i\rho'</m> and <m>i\rho'</m> in order.
+        </p>
+
+        <p>
+            Consider
+            <md>
+                <mrow>\frac{1}{2\pi i} \int f(t) \cot (t - z)\, dt</mrow>
+            </md>
+            taken round this rectangle; the residue of the integrand at <m>a_r</m> is <m>c_r \cot (a_r - z)</m>,
+            and the residue at <m>z</m> is <m>f(z)</m>.
+        </p>
+
+        <p>
+            Also the integrals along <m>DA</m> and <m>CB</m> cancel on account of the periodicity
+            of the integrand; and as <m>\rho \to \infty</m>, the integrand on <m>AB</m> tends uniformly to <m>l'i</m>,
+            while as <m>\rho' \to \infty</m> the integrand on <m>CD</m> tends uniformly to <m>-li</m>; therefore
+            <md>
+                <mrow>\frac{1}{2} (l' - l) = f(z) + \sum_{r=1}^{n} c_r \cot (a_r - z).</mrow>
+            </md>
+        </p>
+
+        <!-- page 140 (PDF 152) -->
+        <p>
+            That is to say, we have the expansion
+            <md>
+                <mrow>f(z) = \frac{1}{2} (l' - l) + \sum_{r=1}^{n} c_r \cot (z - a_r).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Example 1 (of § 7·7) -->
+        <example xml:id="ch7-example-cotangents-1">
+            <p>
+                <md>
+                    <mrow>\cot (x - a_1) \cot (x - a_2) \ldots \cot (x - a_n) \amp= \sideset{}{'}\sum_{r=1}^{n} \cot (a_r - a_1) \ldots {*} \ldots \cot (a_r - a_n) \cot (x - a_r) + (-)^{\frac{1}{2} n},</mrow>
+                    <mrow>\text{or}\qquad \amp= \sideset{}{'}\sum_{r=1}^{n} \cot (a_r - a_1) \ldots {*} \ldots \cot (a_r - a_n) \cot (x - a_r),</mrow>
+                </md>
+                according as <m>n</m> is even or odd; the * means that the factor <m>\cot (a_r - a_r)</m> is omitted from the
+                product.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 7·7) -->
+        <example xml:id="ch7-example-cotangents-2">
+            <p>
+                Prove that
+                <md>
+                    <mrow>\frac{\sin (x - b_1) \sin (x - b_2) \ldots \sin (x - b_n)}{\sin (x - a_1) \sin (x - a_2) \ldots \sin (x - a_n)} \amp= \frac{\sin (a_1 - b_1) \ldots \sin (a_1 - b_n)}{\sin (a_1 - a_2) \ldots \sin (a_1 - a_n)} \cot (x - a_1)</mrow>
+                    <mrow>\amp\qquad + \frac{\sin (a_2 - b_1) \ldots \sin (a_2 - b_n)}{\sin (a_2 - a_1) \ldots \sin (a_2 - a_n)} \cot (x - a_2)</mrow>
+                    <mrow>\amp\qquad + \ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots</mrow>
+                    <mrow>\amp\qquad + \cos (a_1 + a_2 + \ldots + a_n - b_1 - b_2 - \ldots - b_n).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 7·8 -->
+    <section xml:id="ch7-section-borel-integral">
+        <title>Borel's integral</title>
+
+        <p>
+            <!-- The footnote mark † is printed on "integral" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            Let<!-- Original: footnote † (on the heading) --><fn><pubtitle>Leçons sur les séries divergentes</pubtitle>, Ch. iii. See also the memoirs cited on p. 94 of that
+            work.</fn> <m>f(z) = \sum\limits_{n=0}^{\infty} a_n z^n</m> be analytic when <m>| z | \leqslant r</m>, so that, by § 5·23<!-- XREF: ch5, § 5·23 -->, <m>| a_n r^n | \lt M</m>,
+            where <m>M</m> is independent of <m>n</m>.
+        </p>
+
+        <p>
+            Hence if <m>\phi(z) = \sum\limits_{n=0}^{\infty} \dfrac{a_n z^n}{n!}</m>, <m>\phi(z)</m> is an integral function, and
+            <md>
+                <mrow>| \phi(z) | \lt \sum_{n=0}^{\infty} \frac{M | z^n |}{r^n \cdot n!} = Me^{| z |/r},</mrow>
+            </md>
+            and similarly <m>| \phi^{(n)}(z) | \lt Me^{| z |/r}/r^n</m>.
+        </p>
+
+        <p>
+            Now consider <m>f_1(z) = \displaystyle\int_0^\infty e^{-t} \phi(zt)\, dt</m>; this integral is an analytic function
+            of <m>z</m> when <m>| z | \lt r</m>, by § 5·32<!-- XREF: ch5, § 5·32 -->.
+        </p>
+
+        <p>
+            Also, on integrating by parts,
+            <md>
+                <mrow>f_1(z) \amp= \left[-e^{-t} \phi(zt)\right]_0^\infty + z \int_0^\infty e^{-t} \phi'(zt)\, dt</mrow>
+                <mrow>\amp= \sum_{m=0}^{n} z^m \left[-e^{-t} \phi^{(m)}(zt)\right]_0^\infty + z^{n+1} \int_0^\infty e^{-t} \phi^{(n+1)}(zt)\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But <m>\lim\limits_{t \to 0} e^{-t} \phi^{(m)}(zt) = a_m</m>; and, when <m>| z | \lt r</m>, <m>\lim\limits_{t \to \infty} e^{-t} \phi^{(m)}(t) = 0</m>.
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>f_1(z) = \sum_{m=0}^{n} a_m z^m + R_n,</mrow>
+            </md>
+            <!-- page 141 (PDF 153) -->
+            where
+            <md>
+                <mrow>| R_n | \amp\leqslant | z^{n+1} | \int_0^\infty e^{-t} \cdot Me^{| zt |/r} r^{-n-1}\, dt</mrow>
+                <mrow>\amp\lt | zr^{-1} |^{n+1} M \{1 - | z | r^{-1}\}^{-1} \to 0, \text{ as } n \to \infty.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered theorem, set in italics without a heading, page 141 (PDF 153) -->
+        <theorem xml:id="ch7-theorem-borel">
+            <statement>
+                <p>
+                    Consequently when <m>| z | \lt r</m>,
+                    <md>
+                        <mrow>f_1(z) = \sum_{m=0}^{\infty} a_m z^m = f(z);</mrow>
+                    </md>
+                    and so
+                    <md>
+                        <mrow>f(z) = \int_0^\infty e^{-t} \phi(zt)\, dt,</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            where <m>\phi(z) = \sum\limits_{n=0}^{\infty} \dfrac{a_n z^n}{n!}</m>; <m>\phi(z)</m> is called <em>Borel's function</em> associated with <m>\sum\limits_{n=0}^{\infty} a_n z^n</m>.
+        </p>
+
+        <!-- Small type in the original. -->
+        <p>
+            If <m>S = \sum\limits_{n=0}^{\infty} a_n</m> and <m>\phi(z) = \sum\limits_{n=0}^{\infty} \dfrac{a_n z^n}{n!}</m> and if we can establish the relation <m>S = \displaystyle\int_0^\infty e^{-t} \phi(t)\, dt</m>,
+            the series <m>S</m> is said (§ 8·41<!-- XREF: ch8, § 8·41 -->) to be <sq><em>summable</em> (<m>B</m>)</sq>; so that the theorem just proved
+            shews that a Taylor's series representing an analytic function is summable (<m>B</m>).
+        </p>
+    </section>
+
+    <!-- Original: § 7·81 -->
+    <!-- The whole of § 7·81, from "It can now be shewn" to "This is the result stated above." (PDF 153-154), is in small type in the original. -->
+    <section xml:id="ch7-section-borel-continuation">
+        <title>Borel's integral and analytic continuation</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "integral" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            It can now<!-- Original: footnote * (on the heading) --><fn>Borel, <pubtitle>Leçons sur les séries divergentes</pubtitle>, pp. 122<ndash/>129.</fn> be shewn that Borel's integral represents an analytic function in a more
+            extended region than the interior of the circle <m>| z | = r</m>.
+        </p>
+
+        <!-- Original: unnumbered figure with no caption, page 141 (PDF 153) -->
+        <figure xml:id="ch7-figure-borel-polygon">
+            <caption/>
+            <image source="ch7-figure-1" width="55%">
+                <description>
+                    <p>
+                        A circle with centre O. Straight lines run from O to five points, marked by dots, on or outside the circle; through each point a line is drawn perpendicular to the line joining it to O. Four of these perpendiculars bound a polygon that contains the circle and the origin. The fifth point lies beyond the polygon, and the short line through it forms no side.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            This extended region is obtained as follows: take the singularities <m>a, b, c, \ldots</m> of <m>f(z)</m> and
+            through each of them draw a line perpendicular to the line joining that singularity to the
+            origin. The lines so drawn will divide the plane into regions of which one is a polygon
+            with the origin inside it.
+        </p>
+
+        <!-- Original: unnumbered theorem, set in italics without a heading, page 141 (PDF 153). The parenthesis "(which, by § 5·5 ... continuations)" is in roman type in the original. -->
+        <theorem xml:id="ch7-theorem-borel-continuation">
+            <statement>
+                <p>
+                    Then Borel's integral represents an analytic function (which, by § 5·5<!-- XREF: ch5, § 5·5 --> and § <xref ref="ch7-section-borel-integral" text="custom">7·8</xref>, is
+                    obviously that defined by <m>f(z)</m> and its continuations) throughout the interior of this
+                    polygon.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The reader will observe that this is the first actual formula obtained for the
+            analytic continuation of a function, except the trivial one of § 5·5, example<!-- XREF: ch5, § 5·5, example -->.
+        </p>
+
+        <!-- page 142 (PDF 154) -->
+        <p>
+            For, take any point <m>P</m> with affix <m>\zeta</m> inside the polygon; then the circle on <m>OP</m> as
+            diameter has no singularity on or inside it<!-- Original: footnote * --><fn>The reader will easily verify this by considering the figure; for if there were such a
+            singularity the side of the polygon corresponding to it would pass between <m>O</m> and <m>P</m>; i.e. <m>P</m> would
+            be outside the polygon.</fn>; and consequently we can draw a slightly
+            larger concentric circle<!-- Original: footnote † --><fn>The difference of the radii of the circles being, say, <m>\delta</m>.</fn> <m>C</m> with no singularity on or inside it. Then, by § 5·4<!-- XREF: ch5, § 5·4 -->,
+            <md>
+                <mrow>a_n = \frac{1}{2\pi i} \int_C \frac{f(z)}{z^{n+1}}\, dz,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\phi(\zeta t) = \frac{1}{2\pi i} \sum_{n=0}^{\infty} \frac{\zeta^n t^n}{n!} \int_C \frac{f(z)}{z^{n+1}}\, dz;</mrow>
+            </md>
+            but <m>\displaystyle\sum_{n=0}^{\infty} \frac{\zeta^n t^n}{n!} \frac{f(z)}{z^{n+1}}</m> converges uniformly (§ <xref ref="ch3-section-weierstrass-test" text="custom">3·34</xref>) on <m>C</m> since <m>f(z)</m> is bounded and <m>| z | \geqslant \delta \gt 0</m>
+            where <m>\delta</m> is independent of <m>z</m>.
+        </p>
+
+        <p>
+            Therefore, by § <xref ref="ch4-section-infinite-series" text="custom">4·7</xref>,
+            <md>
+                <mrow>\phi(\zeta t) = \frac{1}{2\pi i} \int_C z^{-1} f(z) \exp (\zeta tz^{-1})\, dz,</mrow>
+            </md>
+            and so, when <m>t</m> is real, <m>| \phi(\zeta t) | \lt F(\zeta) e^{\lambda t}</m>, where <m>F(\zeta)</m> is bounded in any closed region lying
+            wholly <em>inside</em> the polygon and is independent of <m>t</m>; and <m>\lambda</m> is the greatest value of the
+            real part of <m>\zeta/z</m> on <m>C</m>.
+        </p>
+
+        <p>
+            If we draw the circle traced out by the point <m>z/\zeta</m>, we see that the real part of <m>\zeta/z</m> is
+            greatest when <m>z</m> is at the extremity of the diameter through <m>\zeta</m>, and so the value of <m>\lambda</m> is
+            <m>| \zeta | \cdot \{| \zeta | + \delta\}^{-1} \lt 1</m>.
+        </p>
+
+        <p>
+            We can get a similar inequality for <m>\phi'(\zeta t)</m> and hence, by § 5·32<!-- XREF: ch5, § 5·32 -->, <m>\displaystyle\int_0^\infty e^{-t} \phi(\zeta t)\, dt</m> is
+            analytic at <m>\zeta</m> and is obviously a one-valued function of <m>\zeta</m>.
+        </p>
+
+        <p>
+            This is the result stated above.
+        </p>
+    </section>
+
+    <!-- Original: § 7·82 -->
+    <section xml:id="ch7-section-inverse-factorials">
+        <title>Expansions in series of inverse factorials</title>
+
+        <p>
+            A mode of development of functions, which, although first investigated
+            by Schlömilch<!-- Original: footnote ‡ --><fn><pubtitle>Compendium der höheren Analysis</pubtitle>.</fn> as long ago as 1863, has only recently been recognised as
+            being of considerable importance<!-- Original: footnote § --><fn>By Kluyver, Nielsen and Pincherle. See <pubtitle>Comptes Rendus</pubtitle>, Vols. 133, 134, <pubtitle>Annales de l'Ecole
+            norm. sup.</pubtitle>, Sér. 3, Vols. 19, 21, 23, and <pubtitle>Palermo Rendiconti</pubtitle>, Vol. 34.</fn> is that of expansion in a series of inverse
+            factorials.
+        </p>
+
+        <p>
+            To obtain such an expansion of a function analytic when <m>| z | \gt r</m>, we let
+            the function be <m>f(z) = \sum\limits_{n=0}^{\infty} a_n z^{-n}</m>, and use the formula <m>f(z) = \displaystyle\int_0^\infty ze^{-tz} \phi(t)\, dt</m>,
+            where <m>\phi(t) = \sum\limits_{n=0}^{\infty} a_n t^n/(n!)</m>; this result may be obtained in the same way as
+            that of § <xref ref="ch7-section-borel-integral" text="custom">7·8</xref>. Modify this by writing <m>e^{-t} = 1 - \xi</m>, <m>\phi(t) = F(\xi)</m>; then
+            <md>
+                <mrow>f(z) = \int_0^1 z (1 - \xi)^{z-1} F(\xi)\, d\xi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now if <m>t = u + iv</m> and if <m>t</m> be confined to the strip <m>-\pi \lt v \lt \pi</m>, <m>t</m> is a one-valued function of <m>\xi</m> and <m>F(\xi)</m> is an analytic function of <m>\xi</m>; and <m>\xi</m> is restricted
+            <!-- page 143 (PDF 155) -->
+            so that <m>-\pi \lt \arg (1 - \xi) \lt \pi</m>. Also the interior of the circle
+            <!-- As printed: the closing bar of |xi| is not printed (zoom p155a). -->
+            <m>| \xi = 1</m> corresponds
+            to the interior of the curve traced out by the point <m>t = -\log \left(2 \cos \frac{1}{2} \theta\right) + \frac{1}{2} i\theta</m>,
+            (writing <m>\xi = \exp \{i (\theta + \pi)\}</m>); and inside this curve
+            <md>
+                <mrow>| t | - R(t) \leqslant [\{R(t)\}^2 + \pi^2]^{\frac{1}{2}} - R(t) \to 0,</mrow>
+            </md>
+            as <m>R(t) \to \infty</m>.
+        </p>
+
+        <p>
+            It follows that, when <m>| \xi | \leqslant 1</m>, <m>| F(\xi) | \lt Me^{r | t |} \lt M_1 | e^{rt} |</m>, where <m>M_1</m> is independent of <m>t</m>; and so <m>F(\xi) \lt M_1 | (1 - \xi)^{-r} |</m>.
+        </p>
+
+        <p>
+            Now suppose that <m>0 \leqslant \xi \lt 1</m>; then, by § 5·23<!-- XREF: ch5, § 5·23 -->, <m>| F^{(n)}(\xi) | \lt M_2 \cdot n! \rho^{-n}</m>, where
+            <m>M_2</m> is the upper bound of <m>| F(z) |</m> on a circle with centre <m>\xi</m> and radius
+            <m>\rho \lt 1 - \xi</m>.
+        </p>
+
+        <p>
+            Taking <m>\rho = \dfrac{n}{n + 1} (1 - \xi)</m> and observing that<!-- Original: footnote * --><fn><m>(1 + x^{-1})^x</m> increases with <m>x</m>; for <m>\dfrac{1}{1 - y} \gt e^y</m>, when <m>y \lt 1</m>, and so <m>\log \left(\dfrac{1}{1 - y}\right) \gt y</m>. That is to
+            say, putting <m>y^{-1} = 1 + x</m>, <m>\dfrac{d}{dx} x \log (1 + x^{-1}) = \log (1 + x^{-1}) - \dfrac{1}{1 + x} \gt 0</m>.</fn> <m>(1 + n^{-1})^n \lt e</m> we find that
+            <md>
+                <mrow>| F^{(n)}(\xi) | \amp\lt M_1 \left[1 - \left\{\xi + \frac{n}{n + 1} \xi\right\}\right]^{-r} \cdot n! \left\{\frac{n (1 - \xi)}{n + 1}\right\}^{-n}</mrow>
+                <mrow>\amp\lt M_1 e (n + 1)^r \cdot n! (1 - \xi)^{-r-n}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Remembering that, by § <xref ref="ch4-section-improper-integrals" text="custom">4·5</xref>, <m>\displaystyle\int_0^1</m> means <m>\displaystyle\lim_{\epsilon \to +0} \int_0^{1-\epsilon}</m>, we have, by repeated
+            integrations by parts,
+            <md>
+                <mrow>f(z) \amp= \lim_{\epsilon \to +0} \left[-(1 - \xi)^z F(\xi)\right]_0^{1-\epsilon} + \int_0^{1-\epsilon} (1 - \xi)^z F'(\xi)\, d\xi</mrow>
+                <mrow>\amp= \lim_{\epsilon \to +0} \left[-(1 - \xi)^z F(\xi)\right]_0^{1-\epsilon} + \frac{1}{z + 1} \left[-(1 - \xi)^{z+1} F'(\xi)\right]_0^{1-\epsilon}</mrow>
+                <mrow>\amp\qquad + \frac{1}{z + 1} \int_0^{1-\epsilon} (1 - \xi)^{z+1} F''(\xi)\, d\xi</mrow>
+                <mrow>\amp= \ldots\ldots\ldots</mrow>
+                <mrow>\amp= b_0 + \frac{b_1}{z + 1} + \frac{b_2}{(z + 1) (z + 2)} + \ldots + \frac{b_n}{(z + 1) (z + 2) \ldots (z + n)} + R_n,</mrow>
+            </md>
+            where
+            <md>
+                <mrow>b_n \amp= \lim_{\epsilon \to 0} \left[-(1 - \xi)^{z+n} F^{(n)}(\xi)\right]_0^{1-\epsilon}</mrow>
+                <mrow>\amp= F^n(0),</mrow>
+            </md>
+            if the real part of <m>z + n - r - n \gt 0</m>, i.e. if <m>R(z) \gt r</m>; further
+            <md>
+                <mrow>| R_n | \amp\leqslant \frac{1}{| (z + 1) (z + 2) \ldots (z + n) |} \lim_{\epsilon \to 0} \int_0^{1-\epsilon} | (1 - \xi)^{z+n} F^{(n+1)}(\xi) |\, d\xi</mrow>
+                <mrow>\amp\lt \frac{M_1 e (n + 2)^r \cdot n!}{| (z + 1) (z + 2) \ldots (z + n) | \cdot R(z - r)}</mrow>
+                <mrow>\amp\lt \frac{M_1 e (n + 2)^r \cdot n!}{(r + 1 + \delta) (r + 2 + \delta) \ldots (r + n + \delta) \cdot \delta},</mrow>
+            </md>
+            where <m>\delta = R(z - r)</m>.
+        </p>
+
+        <!-- page 144 (PDF 156) -->
+        <p>
+            Now
+            <md>
+                <mrow>\prod_{m=1}^{n} \left\{\left(1 + \frac{r + \delta}{m}\right) e^{-\frac{r + \delta}{m}}\right\}</mrow>
+            </md>
+            tends to a limit (§ <xref ref="ch2-section-product-examples" text="custom">2·71</xref>) as <m>n \to \infty</m>, and so <m>| R_n | \to 0</m> if <m>(n + 2)^r e^{-(r + \delta) \sum_1^n 1/m}</m> tends
+            to zero; but
+            <md>
+                <mrow>\sum_{m=1}^{n} 1/m \gt \int_1^{n+1} \frac{dx}{x} = \log (n + 1),</mrow>
+            </md>
+            by § <xref ref="ch4-section-convergence-tests" text="custom">4·43</xref> (ii), and <m>(n + 2)^r (n + 1)^{-r-\delta} \to 0</m> when <m>\delta \gt 0</m>; therefore <m>R_n \to 0</m> as
+            <m>n \to \infty</m>, and so when <m>R(z) \gt r</m> we have the convergent expansion
+            <md>
+                <mrow>f(z) = b_0 + \frac{b_1}{z + 1} + \frac{b_2}{(z + 1) (z + 2)} + \ldots + \frac{b_n}{(z + 1) (z + 2) \ldots (z + n)} + \ldots.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Example 1 (of § 7·82) -->
+        <example xml:id="ch7-example-factorials-1">
+            <p>
+                Obtain the same expansion by using the results
+                <md>
+                    <mrow>\frac{1}{(z + 1) (z + 2) \ldots (z + n + 1)} \amp= \frac{1}{n!} \int_0^1 u^n (1 - u)^z\, du,</mrow>
+                    <mrow>\int_C \frac{f(t)\, dt}{z - t} \amp= \int_C dt \int_0^1 f(t) (1 - u)^{z-t-1}\, du.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 7·82) -->
+        <example xml:id="ch7-example-factorials-2">
+            <p>
+                Obtain the expansion
+                <md>
+                    <mrow>\log \left(1 + \frac{1}{z}\right) = \frac{1}{z} - \frac{a_1}{z (z + 1)} + \frac{a_2}{z (z + 1) (z + 2)} - \ldots\ldots,</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>a_n = \int_0^1 t (1 - t) (2 - t) \ldots (n - 1 - t)\, dt,</mrow>
+                </md>
+                and discuss the region in which it converges.
+            </p>
+            <p>
+                (Schlömilch.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: unnumbered "References.", page 144 (PDF 156) -->
+    <!-- Small capitals in the authors' names and in the roman numerals are set in ordinary case. -->
+    <references xml:id="ch7-references">
+        <title>References</title>
+
+        <biblio type="raw" xml:id="ch7-biblio-goursat">E. Goursat, <pubtitle>Cours d'Analyse</pubtitle>, Chs. xv, xvi.</biblio>
+        <biblio type="raw" xml:id="ch7-biblio-borel">E. Borel, <pubtitle>Leçons sur les séries divergentes</pubtitle>.</biblio>
+        <!-- The original puts a footnote mark * on "Bromwich", with the footnote at the foot of p. 144. PreTeXt allows no fn in a biblio, so the footnote's text is a note at the end of the entry. -->
+        <biblio type="raw" xml:id="ch7-biblio-bromwich">T. J. I'A. Bromwich, <pubtitle>Theory of Infinite Series</pubtitle>, Chs. viii, x, xi. <note><p>The expansions considered by Bromwich are obtained by elementary methods, i.e. without
+        the use of Cauchy's theorem.</p></note></biblio>
+        <biblio type="raw" xml:id="ch7-biblio-schlomilch">O. Schlömilch, <pubtitle>Compendium der höheren Analysis</pubtitle>, ii (Dresden, 1874).</biblio>
+    </references>
+
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 144 (PDF 156) -->
+    <exercises xml:id="ch7-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch7-example-1">
+            <statement>
+                <p>
+                    If <m>y - x - \phi(y) = 0</m>, where <m>\phi</m> is a given function of its argument, obtain the
+                    expansion
+                    <md>
+                        <mrow>f(y) = f(x) + \sum_{m=1}^{\infty} \frac{1}{m!} \{\phi(x)\}^m \left(\frac{1}{1 - \phi'(x)} \frac{d}{dx}\right)^m f(x),</mrow>
+                    </md>
+                    where <m>f</m> denotes any analytic function of its argument, and discuss the range of its
+                    validity.
+                </p>
+                <p>
+                    (Levi-Cività.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch7-example-2">
+            <statement>
+                <p>
+                    Obtain (from Darboux's formula or otherwise) the expansion
+                    <md>
+                        <!-- The lower limit n=1 prints with a one-barred "=" (zoom p156c). -->
+                        <mrow>f(z) - f(a) = \sum_{n=1}^{\infty} \frac{(-)^{n-1} (z - a)^n}{n! (1 - r)^n} \{f^{(n)}(z) - r^n f^{(n)}(a)\};</mrow>
+                    </md>
+                    find the remainder after <m>n</m> terms, and discuss the convergence of the series.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 145 (PDF 157) -->
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch7-example-3">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>f(x + h) - f(x) \amp= \sum_{m=1}^{n} (-)^{m-1} \frac{1 \cdot 3 \cdot 5 \ldots (2m - 1)}{(m!)^2} \frac{h^m}{2^m} \{f^{(m)}(x + h) - (-)^m f^{(m)}(x)\}</mrow>
+                        <mrow>\amp\qquad + (-)^n h^{n+1} \int_0^1 \gamma_n(t) f^{(n+1)}(x + ht)\, dt,</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>\gamma_n(x) = \frac{x^{n+\frac{1}{2}} (1 - x)^{n+\frac{1}{2}}}{(n!)^2} \frac{d^n}{dx^n} \{x^{-\frac{1}{2}} (1 - x)^{-\frac{1}{2}}\} = \frac{1}{\pi n!} \int_0^1 (x - z)^n z^{-\frac{1}{2}} (1 - z)^{-\frac{1}{2}}\, dz,</mrow>
+                    </md>
+                    and shew that <m>\gamma_n(x)</m> is the coefficient of <m>n! t^n</m> in the expansion of <m>\{(1 - tx) (1 + t - tx)\}^{-\frac{1}{2}}</m> in
+                    ascending powers of <m>t</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch7-example-4">
+            <statement>
+                <p>
+                    By taking
+                    <md>
+                        <mrow>\phi(x + 1) = \frac{1}{n!} \left[\frac{d^n}{du^n} \left\{\frac{(1 - r) e^{xu}}{1 - re^{-u}}\right\}\right]_{u=0}</mrow>
+                    </md>
+                    in the formula of Darboux, shew that
+                    <md>
+                        <mrow>f(x + h) - f(x) \amp= -\sum_{m=1}^{n} a_m \frac{h^m}{m!} \left\{f^{(m)}(x + h) - \frac{1}{r} f^{(m)}(x)\right\}</mrow>
+                        <mrow>\amp\qquad + (-)^n h^{n+1} \int_0^1 \phi(t) f^{(n+1)}(x + ht)\, dt,</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>\frac{1 - r}{1 - re^{-u}} = 1 - a_1 \frac{u}{1} + a_2 \frac{u^2}{2!} - a_3 \frac{u^3}{3!} + \ldots.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 5 -->
+        <exercise xml:id="ch7-example-5">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>f(z) - f(a) \amp= \sum_{m=1}^{n} (-)^{m-1} \frac{2B_m (2^{2m} - 1) (z - a)^{2m-1}}{2m!} \{f^{(2m-1)}(a) + f^{(2m-1)}(z)\}</mrow>
+                        <mrow>\amp\qquad + \frac{(z - a)^{2n+1}}{2n!} \int_0^1 \psi_{2n}(t) f^{(2n+1)} \{a + t (z - a)\}\, dt,</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>\psi_n(t) = \frac{2}{n + 1} \left[\frac{d^{n+1}}{du^{n+1}} \left(\frac{ue^{tu}}{e^u + 1}\right)\right]_{u=0}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 6 -->
+        <exercise xml:id="ch7-example-6">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>f(z_2) - f(z_1) \amp= C_1 (z_2 - z_1) f'(z_2) + C_2 (z_2 - z_1)^2 f''(z_1) - C_3 (z_2 - z_1)^3 f'''(z_2)</mrow>
+                        <mrow>\amp\qquad - C_4 (z_2 - z_1)^4 f^{\text{iv}}(z_1) + \ldots + (-)^n (z_2 - z_1)^{n+1} \int_0^1 \left\{\frac{d^n}{du^n} (e^{tu} \operatorname{sech} u)\right\}_{u=0} f^{(n+1)}(z_1 + tz_2 - tz_1)\, dt;</mrow>
+                    </md>
+                    in the series plus signs and minus signs occur in pairs, and the last term before the
+                    integral is that involving <m>(z_2 - z_1)^n</m>; also <m>C_n</m> is the coefficient of <m>z^n</m> in the expansion of
+                    <m>\cot \left(\dfrac{\pi}{4} - \dfrac{z}{2}\right)</m> in ascending powers of <m>z</m>.
+                </p>
+                <p>
+                    (Trinity, 1899.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 7 -->
+        <exercise xml:id="ch7-example-7">
+            <statement>
+                <p>
+                    If <m>x_1</m> and <m>x_2</m> are integers, and <m>\phi(z)</m> is a function which is analytic and bounded for
+                    all values of <m>z</m> such that <m>x_1 \leqslant R(z) \leqslant x_2</m>, shew (by integrating
+                    <md>
+                        <mrow>\int \frac{\phi(z)\, dz}{e^{\pm 2\pi iz} - 1}</mrow>
+                    </md>
+                    round indented rectangles whose corners are <m>x_1</m>, <m>x_2</m>, <m>x_2 \pm \infty i</m>, <m>x_1 \pm \infty i</m>) that
+                    <md>
+                        <mrow>\amp\tfrac{1}{2} \phi(x_1) + \phi(x_1 + 1) + \phi(x_1 + 2) + \ldots + \phi(x_2 - 1) + \tfrac{1}{2} \phi(x_2)</mrow>
+                        <mrow>\amp\qquad = \int_{x_1}^{x_2} \phi(z)\, dz + \frac{1}{i} \int_0^\infty \frac{\phi(x_2 + iy) - \phi(x_1 + iy) - \phi(x_2 - iy) + \phi(x_1 - iy)}{e^{2\pi y} - 1}\, dy.</mrow>
+                    </md>
+                </p>
+                <!-- page 146 (PDF 158) -->
+                <p>
+                    Hence by applying the theorem
+                    <md>
+                        <mrow>4n \int_0^\infty \frac{y^{2n-1}}{e^{2\pi y} - 1}\, dy = B_n,</mrow>
+                    </md>
+                    where <m>B_1</m>, <m>B_2</m>, <m>\ldots</m> are Bernoulli's numbers, shew that
+                    <md>
+                        <mrow>\phi(1) + \phi(2) + \ldots + \phi(n) = C + \tfrac{1}{2} \phi(n) + \int^n \phi(z)\, dz + \sum_{r=1}^{\infty} \frac{(-)^{r-1} B_r}{2r!} \phi^{(2r-1)}(n),</mrow>
+                    </md>
+                    (where <m>C</m> is a constant not involving <m>n</m>) provided that the last series converges.
+                </p>
+                <p>
+                    (Plana.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 8 -->
+        <exercise xml:id="ch7-example-8">
+            <statement>
+                <p>
+                    Obtain the expansion
+                    <md>
+                        <mrow>u = \frac{x}{2} + \sum_{n=2}^{\infty} (-)^{n-1} \frac{1 \cdot 3 \ldots (2n - 3)}{n!} \frac{x^n}{2^n}</mrow>
+                    </md>
+                    for one root of the equation <m>x = 2u + u^2</m>, and shew that it converges so long as <m>| x | \lt 1</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 9 -->
+        <exercise xml:id="ch7-example-9">
+            <statement>
+                <p>
+                    If <m>S_{2n+1}^{(m)}</m> denote the sum of all combinations of the numbers
+                    <md>
+                        <mrow>1^2, \ 3^2, \ 5^2, \ \ldots (2n - 1)^2,</mrow>
+                    </md>
+                    taken <m>m</m> together, shew that
+                    <md>
+                        <mrow>\frac{\cos z}{z} = \frac{1}{\sin z} + \sum_{n=0}^{\infty} \frac{(-)^{n+1}}{(2n + 2)!} \left\{\frac{2^{2(n+1)}}{2n + 3} - S_{2(n+1)}^{(1)} \frac{2^{2n}}{2n + 1} + \ldots + (-)^n S_{2(n+1)}^{(n)} \frac{2^2}{3}\right\} \sin^{2n+1} z.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Teixeira.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 10 -->
+        <exercise xml:id="ch7-example-10">
+            <statement>
+                <p>
+                    If the function <m>f(z)</m> is analytic in the interior of that one of the ovals whose
+                    equation is <m>| \sin z | = C</m> (where <m>C \leqslant 1</m>), which includes the origin, shew that <m>f(z)</m> can, for all
+                    points <m>z</m> within this oval, be expanded in the form
+                    <md>
+                        <mrow>f(z) \amp= f(0) + \sum_{n=1}^{\infty} \frac{f^{(2n)}(0) + S_{2n}^{(1)} f^{(2n-2)}(0) + \ldots + S_{2n}^{(n-1)} f^{(2)}(0)}{2n!} \sin^{2n} z</mrow>
+                        <mrow>\amp\qquad + \sum_{n=0}^{\infty} \frac{f^{(2n+1)}(0) + S_{2n+1}^{(1)} f^{(2n-1)}(0) + \ldots + S_{2n+1}^{(n)} f'(0)}{(2n + 1)!} \sin^{2n+1} z,</mrow>
+                    </md>
+                    where <m>S_{2n}^{(m)}</m> is the sum of all combinations of the numbers
+                    <md>
+                        <mrow>2^2, \ 4^2, \ 6^2, \ \ldots (2n - 2)^2,</mrow>
+                    </md>
+                    taken <m>m</m> together, and <m>S_{2n+1}^{(m)}</m> denotes the sum of all combinations of the numbers
+                    <md>
+                        <mrow>1^2, \ 3^2, \ 5^2, \ \ldots (2n - 1)^2,</mrow>
+                    </md>
+                    taken <m>m</m> together.
+                </p>
+                <p>
+                    (Teixeira.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 11 -->
+        <exercise xml:id="ch7-example-11">
+            <statement>
+                <p>
+                    Shew that the two series
+                    <md>
+                        <mrow>2z + \frac{2z^3}{3^2} + \frac{2z^5}{5^2} + \ldots,</mrow>
+                    </md>
+                    and
+                    <md>
+                        <mrow>\frac{2z}{1 - z^2} - \frac{2}{1 \cdot 3^2} \left(\frac{2z}{1 - z^2}\right)^3 + \frac{2 \cdot 4}{3 \cdot 5^2} \left(\frac{2z}{1 - z^2}\right)^5 - \ldots</mrow>
+                    </md>
+                    represent the same function in a certain region of the <m>z</m> plane, and can be transformed
+                    into each other by Burmann's theorem.
+                </p>
+                <p>
+                    (Kapteyn.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 12 -->
+        <exercise xml:id="ch7-example-12">
+            <statement>
+                <p>
+                    If a function <m>f(z)</m> is periodic, of period <m>2\pi</m>, and is analytic at all points in the
+                    infinite strip of the plane, included between the two branches of the curve <m>| \sin z | = C</m>
+                    (where <m>C \gt 1</m>), shew that at all points in the strip it can be expanded in an infinite series
+                    of the form
+                    <md>
+                        <mrow>f(z) \amp= A_0 + A_1 \sin z + \ldots + A_n \sin^n z + \ldots\ldots</mrow>
+                        <mrow>\amp\qquad + \cos z (B_1 + B_2 \sin z + \ldots + B_n \sin^{n-1} z + \ldots);</mrow>
+                    </md>
+                    and find the coefficients <m>A_n</m> and <m>B_n</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 147 (PDF 159) -->
+        <!-- Original: Example 13 -->
+        <exercise xml:id="ch7-example-13">
+            <statement>
+                <p>
+                    If <m>\phi</m> and <m>f</m> be connected by the equation
+                    <md>
+                        <mrow>\phi(x) + \lambda f(x) = 0,</mrow>
+                    </md>
+                    of which one root is <m>a</m>, shew that
+                    <md>
+                        <mrow>F(x) = F - \frac{\lambda}{1} \frac{1}{\phi'} fF' + \frac{\lambda^2}{1!\, 2!} \frac{1}{\phi'^3} \begin{vmatrix} \phi' \amp f^2 F' \\ \phi'' \amp (f^2 F')' \end{vmatrix} - \frac{\lambda^3}{1!\, 2!\, 3!} \frac{1}{\phi'^6} \begin{vmatrix} \phi' \amp (\phi^2)' \amp (f^3 F') \\ \phi'' \amp (\phi^2)'' \amp (f^3 F')' \\ \phi''' \amp (\phi^2)''' \amp (f^3 F')'' \end{vmatrix} + \ldots,</mrow>
+                    </md>
+                    the general term being <m>\displaystyle(-)^m \frac{\lambda^m}{1!\, 2! \ldots m! (\phi')^{\frac{1}{2} m (m + 1)}}</m> multiplied by a determinant in which
+                    the elements of the first row are <m>\phi'</m>, <m>(\phi^2)'</m>, <m>(\phi^3)'</m>, <m>\ldots</m>, <m>(\phi^{m-1})'</m>, <m>(f^m F')</m> and each row is the
+                    differential coefficient of the preceding one; and <m>F</m>, <m>f</m>, <m>F'</m>, <m>\ldots</m> denote
+                    <md>
+                        <mrow>F(a), \ f(a), \ \frac{dF(a)}{da}, \ \ldots.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Wronski, <pubtitle>Philosophie de la Technie</pubtitle>, Section ii. p. 381.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 14 -->
+        <exercise xml:id="ch7-example-14">
+            <statement>
+                <p>
+                    If the function <m>W(a, b, x)</m> be defined by the series
+                    <md>
+                        <mrow>W(a, b, x) = x + \frac{a - b}{2!} x^2 + \frac{(a - b) (a - 2b)}{3!} x^3 + \ldots,</mrow>
+                    </md>
+                    which converges so long as
+                    <md>
+                        <mrow>| x | \lt \frac{1}{| b |},</mrow>
+                    </md>
+                    shew that
+                    <md>
+                        <mrow>\frac{d}{dx} W(a, b, x) = 1 + (a - b) W(a - b, b, x);</mrow>
+                    </md>
+                    and shew that if
+                    <md>
+                        <mrow>y = W(a, b, x),</mrow>
+                    </md>
+                    then
+                    <md>
+                        <mrow>x = W(b, a, y).</mrow>
+                    </md>
+                </p>
+                <p>
+                    Examples of this function are
+                    <md>
+                        <mrow>W(1, 0, x) \amp= e^x - 1,</mrow>
+                        <mrow>W(0, 1, x) \amp= \log (1 + x),</mrow>
+                        <mrow>W(a, 1, x) \amp= \frac{(1 + x)^a - 1}{a}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Ježek.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 15 -->
+        <exercise xml:id="ch7-example-15">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\frac{1}{\sum\limits_{n=0}^{\infty} a_n x^n} = \frac{1}{a_0} + \sum_1^{\infty} \frac{(-)^n x^n}{n!\, a_0{}^{n+1}} G_n,</mrow>
+                    </md>
+                    where
+                    <md>
+                        <!-- The determinant's fourth row is a row of dots across the whole width, and its last two rows are dotted from the first element to the last (PDF 159); they are set with \cdots in each column. -->
+                        <mrow>G_n = \begin{vmatrix} 2a_1 \amp a_0 \amp 0 \amp 0 \amp \ldots \amp 0 \\ 4a_2 \amp 3a_1 \amp 2a_0 \amp 0 \amp \ldots \amp 0 \\ 6a_3 \amp 5a_2 \amp 4a_1 \amp 3a_0 \amp \ldots \amp 0 \\ \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots \\ (2n - 2) a_{n-1} \amp \cdots \amp \cdots \amp \cdots \amp \cdots \amp (n - 1) a_0 \\ na_n \amp (n - 1) a_{n-1} \amp \cdots \amp \cdots \amp \cdots \amp a_1 \end{vmatrix},</mrow>
+                    </md>
+                    and obtain a similar expression for
+                    <md>
+                        <mrow>\left\{\sum_{n=0}^{\infty} a_n x^n\right\}^{\frac{1}{2}}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Mangeot, <pubtitle>Ann. de l'École norm. sup.</pubtitle> (3) xiv.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 16 -->
+        <exercise xml:id="ch7-example-16">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\frac{1}{\sum\limits_0^n a_r x^r} = -\sum_{r=0}^{\infty} \frac{1}{r + 1} \frac{\partial S_{r+1}}{\partial a_1} x^r,</mrow>
+                    </md>
+                    <!-- page 148 (PDF 160) -->
+                    where <m>S_r</m> is the sum of the <m>r</m>th powers of the reciprocals of the roots of the equation
+                    <md>
+                        <mrow>\sum_{r=0}^{n} a_r x^r = 0.</mrow>
+                    </md>
+                </p>
+                <p>
+                    <!-- The o of "Memorie" carries a blot (zoom p160h). -->
+                    (Gambioli, <pubtitle>Bologna Memorie</pubtitle>, 1892.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 17 -->
+        <exercise xml:id="ch7-example-17">
+            <statement>
+                <p>
+                    If <m>f_n(z)</m> denote the <m>n</m>th derivate of <m>f(z)</m>, and if <m>f_{-n}(z)</m> denote that one of the <m>n</m>th
+                    integrals of <m>f(z)</m> which has an <m>n</m>-ple zero at <m>z = 0</m>, shew that
+                    <md>
+                        <mrow>f(z + x) g(z + x) = \sum_{n=-\infty}^{\infty} f_n(z) g_{-n}(x);</mrow>
+                    </md>
+                    and obtain Taylor's series from this result, by putting <m>g(z) = 1</m>.
+                </p>
+                <p>
+                    (Guichard.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 18 -->
+        <exercise xml:id="ch7-example-18">
+            <statement>
+                <p>
+                    <!-- nu: pointed at the foot, with no curl at the top right, unlike the Latin v of "-pi < v < pi" on PDF 154 (zooms p160nu, p154v). A short faint mark after the first sigma (zoom p160g) is taken for a speck, not a prime. -->
+                    Shew that, if <m>x</m> be not an integer,
+                    <md>
+                        <mrow>\sum_{m=-\nu}^{\nu} \sum_{n=-\nu}^{\nu} \frac{2x + m + n}{(x + m)^2 (x + n)^2} \to 0</mrow>
+                    </md>
+                    as <m>\nu \to \infty</m>, provided that all terms for which <m>m = n</m> are omitted from the summation.
+                </p>
+                <p>
+                    (Math. Trip. 1895.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 19 -->
+        <exercise xml:id="ch7-example-19">
+            <statement>
+                <p>
+                    Sum the series
+                    <md>
+                        <mrow>\sum_{n=-q}^{p} \left(\frac{1}{(-)^n x - a - n} + \frac{1}{n}\right),</mrow>
+                    </md>
+                    where the value <m>n = 0</m> is omitted, and <m>p</m>, <m>q</m> are positive integers to be increased without
+                    limit.
+                </p>
+                <p>
+                    (Math. Trip. 1896.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 20 -->
+        <exercise xml:id="ch7-example-20">
+            <statement>
+                <p>
+                    If <m>F(x) = e^{\int_0^x x\pi \cot (x\pi)\, dx}</m>, shew that
+                    <md>
+                        <mrow>F(x) = e^x \frac{\prod\limits_{n=1}^{n=\infty} \left\{\left(1 - \frac{x}{n}\right)^n e^{x + \frac{1}{2} \frac{x^2}{n}}\right\}}{\prod\limits_{n=1}^{n=\infty} \left\{\left(1 + \frac{x}{n}\right)^n e^{-x + \frac{1}{2} \frac{x^2}{n}}\right\}},</mrow>
+                    </md>
+                    and that the function thus defined satisfies the relations
+                    <md>
+                        <mrow>F(-x) = \frac{1}{F(x)}, \quad F(x) F(1 - x) = 2 \sin x\pi.</mrow>
+                    </md>
+                    Further, if
+                    <md>
+                        <mrow>\psi(z) = z + \frac{z^2}{2^2} + \frac{z^3}{3^2} + \ldots = -\int_0^z \log (1 - t) \frac{dt}{t},</mrow>
+                    </md>
+                    shew that
+                    <md>
+                        <mrow>F(x) = e^{\frac{1}{2} \pi ix^2 - \frac{1}{2\pi i} \psi(1 - e^{-2\pi ix})}</mrow>
+                    </md>
+                    when
+                    <md>
+                        <mrow>| 1 - e^{-2\pi ix} | \lt 1.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Trinity, 1898.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 21 -->
+        <exercise xml:id="ch7-example-21">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <!-- alpha and a: the letter in the exponents e^{-alpha_g}, e^{-2 alpha_g} is the heavy squat small-type alpha, beside beta_g (zoom p160d); the letter defined in "a_g = k sin ..." is the thin Latin a with a stem (zoom p160e). Kept as printed. -->
+                        <mrow>\amp\left[1 + \left(\frac{k}{x}\right)^n\right] \left[1 + \left(\frac{k}{2\pi - x}\right)^n\right] \left[1 + \left(\frac{k}{2\pi + x}\right)^n\right] \left[1 + \left(\frac{k}{4\pi - x}\right)^n\right] \left[1 + \left(\frac{k}{4\pi + x}\right)^n\right] \ldots\ldots</mrow>
+                        <mrow>\amp\qquad = \frac{\prod\limits_1^{\frac{n}{2}} \{1 - 2e^{-\alpha_g} \cos (x + \beta_g) + e^{-2\alpha_g}\}^{\frac{1}{2}} \{1 - 2e^{-\alpha_g} \cos (x - \beta_g) + e^{-2\alpha_g}\}^{\frac{1}{2}}}{2^{\frac{n}{2}} (1 - \cos x)^{\frac{n}{2}} e^{-k \cos \frac{\pi}{n}}},</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>a_g = k \sin \frac{2g - 1}{n} \pi, \quad \beta_g = k \cos \frac{2g - 1}{n} \pi,</mrow>
+                    </md>
+                    and
+                    <md>
+                        <mrow>0 \lt x \lt 2\pi.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Mildner.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 22 -->
+        <exercise xml:id="ch7-example-22">
+            <statement>
+                <p>
+                    If <m>| x | \lt 1</m> and <m>a</m> is not a positive integer, shew that
+                    <md>
+                        <mrow>\sum_{n=1}^{\infty} \frac{x^n}{n - a} = \frac{2\pi ix^a}{1 - e^{2a\pi i}} + \frac{x}{1 - e^{2a\pi i}} \int_C \frac{t^{a-1} - x^{a-1}}{t - x}\, dt,</mrow>
+                    </md>
+                    where <m>C</m> is a contour in the <m>t</m>-plane enclosing the points <m>0</m>, <m>x</m>.
+                </p>
+                <p>
+                    (Lerch.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 149 (PDF 161) -->
+        <!-- Original: Example 23 -->
+        <exercise xml:id="ch7-example-23">
+            <statement>
+                <p>
+                    If <m>\phi_1(z)</m>, <m>\phi_2(z)</m>, <m>\ldots</m> are any polynomials in <m>z</m>, and if <m>F(z)</m> be any integrable
+                    function, and if <m>\psi_1(z)</m>, <m>\psi_2(z)</m>, <m>\ldots</m> be polynomials defined by the equations
+                    <md>
+                        <mrow>\int_a^b F(x) \frac{\phi_1(z) - \phi_1(x)}{z - x}\, dx \amp= \psi_1(z),</mrow>
+                        <mrow>\int_a^b F(x) \phi_1(x) \frac{\phi_2(z) - \phi_2(x)}{z - x}\, dx \amp= \psi_2(z),</mrow>
+                        <mrow>\int_a^b F(x) \phi_1(x) \phi_2(x) \ldots \phi_{m-1}(x) \frac{\phi_m(z) - \phi_m(x)}{z - x}\, dx \amp= \psi_m(z),</mrow>
+                    </md>
+                    shew that
+                    <md>
+                        <mrow>\int_a^b \frac{F(x)\, dx}{z - x} \amp= \frac{\psi_1(z)}{\phi_1(z)} + \frac{\psi_2(z)}{\phi_1(z) \phi_2(z)} + \frac{\psi_3(z)}{\phi_1(z) \phi_2(z) \phi_3(z)} + \ldots\ldots</mrow>
+                        <mrow>\amp\qquad + \frac{\psi_m(z)}{\phi_1(z) \phi_2(z) \ldots \phi_m(z)} + \frac{1}{\phi_1(z) \phi_2(z) \ldots \phi_m(z)} \int_a^b F(x) \phi_1(x) \phi_2(x) \ldots \phi_m(x) \frac{dx}{z - x}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 24 -->
+        <exercise xml:id="ch7-example-24">
+            <statement>
+                <p>
+                    A system of functions <m>p_0(z)</m>, <m>p_1(z)</m>, <m>p_2(z)</m>, <m>\ldots</m> is defined by the equations
+                    <md>
+                        <mrow>p_0(z) = 1, \quad p_{n+1}(z) = (z^2 + a_n z + b_n) p_n(z),</mrow>
+                    </md>
+                    where <m>a_n</m> and <m>b_n</m> are given functions of <m>n</m>, which tend respectively to the limits 0 and <m>-1</m>
+                    as <m>n \to \infty</m>.
+                </p>
+                <p>
+                    Shew that the region of convergence of a series of the form
+                    <md>
+                        <mrow>\sum e_n p_n(z),</mrow>
+                    </md>
+                    where <m>e_1</m>, <m>e_2</m>, <m>\ldots</m> are independent of <m>z</m>, is a Cassini's oval with the foci <m>+1</m>, <m>-1</m>.
+                </p>
+                <p>
+                    Shew that every function <m>f(z)</m>, which is analytic on and inside the oval, can, for points
+                    inside the oval, be expanded in a series
+                    <md>
+                        <mrow>f(z) = \sum (c_n + zc_n') p_n(z),</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>c_n = \frac{1}{2\pi i} \int (a_n + z) q_n(z) f(z)\, dz, \quad c_n' = \frac{1}{2\pi i} \int q_n(z) f(z)\, dz,</mrow>
+                    </md>
+                    the integrals being taken round the boundary of the region, and the functions <m>q_n(z)</m> being
+                    defined by the equations
+                    <md>
+                        <mrow>q_0(z) = \frac{1}{z^2 + a_0 z + b_0}, \quad q_{n+1}(z) = \frac{1}{z^2 + a_{n+1} z + b_{n+1}} q_n(z).</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Pincherle.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 25 -->
+        <exercise xml:id="ch7-example-25">
+            <statement>
+                <p>
+                    Let <m>C</m> be a contour enclosing the point <m>a</m>, and let <m>\phi(z)</m> and <m>f(z)</m> be analytic when
+                    <m>z</m> is on or inside <m>C</m>. Let <m>| t |</m> be so small that
+                    <md>
+                        <mrow>| t\phi(z) | \lt | z - a |</mrow>
+                    </md>
+                    when <m>z</m> is on the periphery of <m>C</m>.
+                </p>
+                <p>
+                    By expanding
+                    <md>
+                        <mrow>\frac{1}{2\pi i} \int_C f(z) \frac{1 - t\phi'(z)}{z - a - t\phi(z)}\, dz</mrow>
+                    </md>
+                    in ascending powers of <m>t</m>, shew that it is equal to
+                    <md>
+                        <mrow>f(a) + \sum_{n=1}^{\infty} \frac{t^n}{n!} \frac{d^{n-1}}{da^{n-1}} [f'(a) \{\phi(a)\}^n].</mrow>
+                    </md>
+                    Hence, by using §§ 6·3, 6·31<!-- XREF: ch6, §§ 6·3, 6·31 -->, obtain Lagrange's theorem.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
