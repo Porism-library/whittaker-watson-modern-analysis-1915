@@ -1,0 +1,65 @@
+entry: ch2
+decisions:
+  - pdf_page: 26
+    where: "§ 2·22, (I), display after 'Then' (sum of four moduli < 4ε)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "A modulus bar that did not print does not change the sense. The standing rule is to keep the sensible reading with a comment saying what the page shows, and the file already does that."
+  - pdf_page: 28
+    where: "§ 2·301 Abel's inequality, display of the sums"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The missing modulus bars are a printing failure that does not change the sense. They are supplied, with a comment, as the standing rule asks."
+  - pdf_page: 28
+    where: "§ 2·3, small-type historical note ('convergent and divergent')"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "Zoomed: 'convergent and divergent' are roman, like the words around them. The em was removed."
+  - pdf_page: 35
+    where: "§ 2·36 Example 3 ('| z | < 1')"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The closing modulus bar did not print. It is supplied, with a comment, as the standing rule asks for marks whose reading does not change the sense."
+  - pdf_page: 38
+    where: "§ 2·41, display after 'Therefore'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The closing bar of |S_n − S| did not print. It is supplied, with a comment, as the standing rule asks."
+  - pdf_page: 40
+    where: "§ 2·52 Example 1, Σ|u_{μ,ν}| < t and the display of |b_i|"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The modulus bars are faint or did not print. They are supplied, with a comment, as the standing rule asks; the sense is unambiguous."
+  - pdf_page: 43
+    where: "§ 2·61, display (M/r_1) Σ n|z|^{n−1}/r_1^{n−1}"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The fraction rule and the modulus bar did not print. They are supplied, with a comment, as the standing rule asks."
+  - pdf_page: 45
+    where: "§ 2·7 Example 2, product of sin(z/n)/(z/n)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "Zoomed: the last factor, sin ¼z over ¼z, also shows no fraction rule. The rule is still supplied, as the sense needs, and the existing comment now names that factor as well. Only the comment changed."
+  - pdf_page: 51
+    where: "Miscellaneous Example 11, general term"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "Zoomed: a multiplication point is printed between q^{n−ν} and x^{½ν(ν+1)}. It is now written \\,.\\, as elsewhere in the entry."
+summary: "Three findings fixed: a stray italic on PDF 28, a dropped multiplication point on PDF 51, and a missing comment on the unprinted fraction rule on PDF 45. Six findings about modulus and fraction rules that did not print are rejected: the standing rule keeps the sensible reading with a comment, and the file does that."

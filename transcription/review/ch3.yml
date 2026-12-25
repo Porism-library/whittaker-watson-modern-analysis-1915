@@ -1,0 +1,17 @@
+entry: ch3
+decisions:
+  - pdf_page: 61
+    where: "§ 3·341, display defining uniform convergence of a product"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The zoom shows the opening bar and a blank gap before '<' where the closing bar should be: it failed to print, it is not the author's misprint. The meaning is not in doubt, and the file already supplies the bar with a comment saying so, which is the standing practice for a mark that did not print."
+  - pdf_page: 67
+    where: "§ 3·61, sentence after the display |f(ξ) − f(ξ + ζ)| < ε"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the page clearly prints 'independent of ζ'. The sense wants ξ, so this is a misprint. The transcription had corrected it silently; it now keeps ζ as printed, with a comment."
+summary: "Two findings checked on the scan. The ζ misprint in § 3·61, which had been silently corrected, is now kept as printed with a comment. The closing modulus bar in § 3·341 failed to print and was already supplied with a comment, so that finding is rejected."
