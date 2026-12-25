@@ -695,7 +695,7 @@
             integer.
         </p>
 
-        <!-- In the first integral of the three-line display the minus sign of the lower limit -π is faint (zoom p400c); in the second and third lines the v of "cos v" in the exponent is worn and looks like r (zoom p400d, 600 dpi); read as v, the variable of integration. -->
+        <!-- In the first integral of the three-line display the minus sign of the lower limit -π is faint (zoom p400c); in the second and third lines the exponent prints "cos r" (same r shape in both lines, unlike the v of line 1; zoom p400exp4): a misprint for cos v, the variable of integration, kept as printed. -->
         <p>
             Taking cylindrical-polar coordinates <m>(\rho, \phi, z)</m> defined by the equations
             <md>
@@ -704,8 +704,8 @@
             the above solution becomes
             <md>
                 <mrow>e^{kz} \int_{-\pi}^{\pi} e^{ik\rho \cos(u - \phi)} \cos mu \, du \amp = e^{kz} \int_{-\pi}^{\pi} e^{ik\rho \cos v} \cos m(v + \phi) \,.\, dv</mrow>
-                <mrow>\amp = 2e^{kz} \int_0^{\pi} e^{ik\rho \cos v} \cos mv \cos m\phi \, dv</mrow>
-                <mrow>\amp = 2e^{kz} \cos(m\phi) \int_0^{\pi} e^{ik\rho \cos v} \cos mv \, dv,</mrow>
+                <mrow>\amp = 2e^{kz} \int_0^{\pi} e^{ik\rho \cos r} \cos mv \cos m\phi \, dv</mrow>
+                <mrow>\amp = 2e^{kz} \cos(m\phi) \int_0^{\pi} e^{ik\rho \cos r} \cos mv \, dv,</mrow>
             </md>
             <!-- page 389 (PDF 401) -->
             and so, using § <xref ref="ch17-section-bessel-coefficients" text="custom">17·1</xref> <xref ref="ch17-example-bessel-coefficients-3" text="custom">example 3</xref>, <em>we see that <m>2\pi i^m e^{kz} \cos(m\phi) \,.\, J_m(k\rho)</m> is a
