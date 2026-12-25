@@ -928,7 +928,7 @@
                 the form
                 <md>
                     <!-- Original: label (A), at the right margin after dotted leaders -->
-                    <mrow xml:id="ch5-eq-A">1 + hP_1 (z) + h^2 P_2 (z) + h^3 P_3 (z) + \ldots \tag{A}</mrow>
+                    <mrow xml:id="ch5-eq-A">1 + hP_1 (z) + h^2 P_2 (z) + h^3 P_3 (z) + \ldots, \tag{A}</mrow>
                 </md>
                 (where <m>P_n (z)</m> is easily seen to be a polynomial of degree <m>n</m> in <m>z</m>), then this series converges
                 so long as <m>z</m> is in the interior of an ellipse whose foci are the points <m>z = 1</m> and <m>z = -1</m>, and
