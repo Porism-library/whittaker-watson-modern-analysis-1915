@@ -2,7 +2,1752 @@
 <!-- Original: XIX. Mathieu functions -->
 <chapter xml:id="ch19" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Mathieu functions</title>
-    <p>
-        Not yet transcribed (printed pages 397-421).
-    </p>
+    <!-- page 397 (PDF 409) -->
+
+    <!-- Original: § 19·1 -->
+    <section xml:id="ch19-sec-19-1">
+        <title>The differential equation of Mathieu</title>
+        <introduction>
+            <p>
+                The preceding five chapters have been occupied with the discussion of
+                functions which belong to what may be generally described as the
+                hypergeometric type, and many simple properties of these functions are now well
+                known.
+            </p>
+            <p>
+                In the present chapter we enter upon a region of Analysis which lies
+                beyond this, and which is, as yet, only very imperfectly explored.
+            </p>
+            <p>
+                The functions which occur in Mathematical Physics and which come
+                next in order of complication to functions of hypergeometric type are
+                called <em>Mathieu functions</em>; these functions are also known as <em>the functions
+                associated with the elliptic cylinder</em>. They arise from the equation of
+                two-dimensional wave motion, namely
+                <md>
+                    <mrow>\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} = \frac{1}{c^2} \frac{\partial^2 V}{\partial t^2}.</mrow>
+                </md>
+            </p>
+            <!-- small type begins -->
+            <p>
+                This partial differential equation occurs in the theory of the propagation of
+                electromagnetic waves; if the electric vector in the wave-front is parallel to <m>OZ</m> and if <m>E</m> denotes
+                the electric force, while <m>(H_x, H_y, 0)</m> are the components of magnetic force, Maxwell's
+                fundamental equations are
+                <md>
+                    <mrow>\frac{1}{c^2} \frac{\partial E}{\partial t} = \frac{\partial H_y}{\partial x} - \frac{\partial H_x}{\partial y}, \quad \frac{\partial H_x}{\partial t} = -\frac{\partial E}{\partial y}, \quad \frac{\partial H_y}{\partial t} = \frac{\partial E}{\partial x},</mrow>
+                </md>
+                <m>c</m> denoting the velocity of light; and these equations give at once
+                <md>
+                    <mrow>\frac{1}{c^2} \frac{\partial^2 E}{\partial t^2} = \frac{\partial^2 E}{\partial x^2} + \frac{\partial^2 E}{\partial y^2}.</mrow>
+                </md>
+            </p>
+            <p>
+                In the case of the scattering of waves, propagated parallel to <m>OX</m>, incident on an
+                elliptic cylinder for which <m>OX</m> and <m>OY</m> are axes of a principal section, the boundary
+                condition is that <m>E</m> should vanish at the surface of the cylinder.
+            </p>
+            <p>
+                The same partial differential equation occurs in connexion with the vibrations of
+                a uniform plane membrane, the dependent variable being the displacement perpendicular
+                to the membrane; if the membrane be in the shape of an ellipse with a rigid boundary,
+                the boundary condition is the same as in the electromagnetic problem just discussed.
+            </p>
+            <!-- small type ends -->
+            <!-- page 398 (PDF 410) -->
+            <p>
+                The differential equation was discussed by Mathieu<!-- Original: footnote * --><fn><pubtitle>Liouville's Journal</pubtitle>, sér. 2, t. xiii. p. 137.</fn> in 1868 in connexion
+                with the problem of vibrations of an elliptic membrane in the following
+                manner:
+            </p>
+            <p>
+                Suppose that the membrane, in the plane <m>XOY</m>, is vibrating with
+                frequency <m>p</m>. Then writing <m>V = u(x, y) \cos(pt + \epsilon)</m>, the equation becomes
+                <md>
+                    <mrow>\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} + \frac{p^2}{c^2} u = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Let the foci of the elliptic membrane be <m>(\pm h, 0, 0)</m>, and introduce new
+                real variables<!-- Original: footnote † --><fn>The introduction of these variables is due to Lamé, who called <m>\xi</m> the <em>thermometric parameter</em>. They are more usually known as <em>confocal coordinates</em>. See Lamé, <pubtitle>Sur les fonctions inverses des transcendantes</pubtitle>, 1ère Leçon.</fn> <m>\xi, \eta</m> defined by the complex equation
+                <md>
+                    <mrow>x + iy = h \cosh(\xi + i\eta),</mrow>
+                </md>
+                so that
+                <md>
+                    <mrow>x = h \cosh\xi \cos\eta, \quad y = h \sinh\xi \sin\eta.</mrow>
+                </md>
+            </p>
+            <p>
+                The curves, on which <m>\xi</m> or <m>\eta</m> is constant, are evidently ellipses or
+                hyperbolas confocal with the boundary; if we take <m>\xi \geqslant 0</m> and <m>-\pi \lt \eta \leqslant \pi</m>, to each
+                point <m>(x, y, 0)</m> of the plane corresponds one and only one<!-- Original: footnote ‡ --><fn>This may be seen most easily by considering the ellipses obtained by giving <m>\xi</m> various positive values. If the ellipse be drawn through a definite point <m>(\xi, \eta)</m> of the plane, <m>\eta</m> is the eccentric angle of that point on the ellipse.</fn> value of <m>(\xi, \eta)</m>.
+            </p>
+            <p>
+                The differential equation for <m>u</m> transforms into<!-- Original: footnote § --><fn>A proof of this result, due to Lamé, is given in numerous text-books; see p. 394, footnote<!-- XREF: ch18, page 394 (PDF 406), the footnote to Miscellaneous Examples 10, 11, 12 and 14 (Lamé's result on Laplace's equation in orthogonal coordinates) -->.</fn>
+                <md>
+                    <mrow>\frac{\partial^2 u}{\partial \xi^2} + \frac{\partial^2 u}{\partial \eta^2} + \frac{h^2 p^2}{c^2} (\cosh^2\xi - \cos^2\eta) u = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                If we assume a solution of this equation of the form
+                <md>
+                    <mrow>u = F(\xi) G(\eta),</mrow>
+                </md>
+                where the factors are functions of <m>\xi</m> only and of <m>\eta</m> only respectively, we see
+                that
+                <md>
+                    <mrow>\left\{\frac{1}{F(\xi)} \frac{d^2 F(\xi)}{d\xi^2} + \frac{h^2 p^2}{c^2} \cosh^2\xi\right\} = -\left\{\frac{1}{G(\eta)} \frac{d^2 G(\eta)}{d\eta^2} - \frac{h^2 p^2}{c^2} \cos^2\eta\right\}.</mrow>
+                </md>
+            </p>
+            <p>
+                Since the left-hand side contains <m>\xi</m> but not <m>\eta</m>, while the right-hand side
+                contains <m>\eta</m> but not <m>\xi</m>, <m>F(\xi)</m> and <m>G(\eta)</m> must be such that each side is a constant,
+                <m>A</m>, say, since <m>\xi</m> and <m>\eta</m> are independent variables.
+            </p>
+            <p>
+                We thus arrive at the equations
+                <md>
+                    <mrow>\frac{d^2 F(\xi)}{d\xi^2} + \left(\frac{h^2 p^2}{c^2} \cosh^2\xi - A\right) F(\xi) = 0,</mrow>
+                    <mrow>\frac{d^2 G(\eta)}{d\eta^2} - \left(\frac{h^2 p^2}{c^2} \cos^2\eta - A\right) G(\eta) = 0.</mrow>
+                </md>
+            </p>
+            <!-- page 399 (PDF 411) -->
+            <p>
+                By a slight change of independent variable in the former equation, we see
+                that <em>both of these equations are linear differential equations, of the second
+                order, of the form</em>
+                <md>
+                    <mrow>\frac{d^2 u}{dz^2} + (a + 16q \cos 2z) u = 0,</mrow>
+                </md>
+                where <m>a</m> and <m>q</m> are constants<!-- Original: footnote * --><fn>Their actual values are <m>a = A - h^2 p^2/(2c^2)</m>, <m>q = h^2 p^2/(32c^2)</m>; the factor 16 is inserted to avoid powers of 2 in the solution.</fn>. It is obvious that every point (infinity
+                excepted) is a regular point of this equation.
+            </p>
+            <p>
+                This is the equation which is known as <em>Mathieu's equation</em> and, in certain
+                circumstances (<xref ref="ch19-sec-19-2" text="custom">§ 19·2</xref>), particular solutions of it are called <em>Mathieu functions</em>.
+            </p>
+        </introduction>
+
+        <!-- Original: § 19·11 -->
+        <subsection xml:id="ch19-sec-19-11">
+            <title>The form of the solution of Mathieu's equation</title>
+            <p>
+                In the physical problems which suggested Mathieu's equation, the constant
+                <m>a</m> is not given <em>a priori</em>, and we have to consider how it is to be determined.
+                It is obvious from physical considerations in the problem of the membrane
+                that <m>u(x, y)</m> is a <em>one-valued</em> function of position, and is consequently unaltered
+                by increasing <m>\eta</m> by <m>2\pi</m>; and the condition<!-- Original: footnote † --><fn>An elementary analogue of this result is that a solution of <m>\frac{d^2 u}{dz^2} + au = 0</m> has period <m>2\pi</m> if, and only if, <m>a</m> is the square of an integer.</fn> <m>G(\eta + 2\pi) = G(\eta)</m> is sufficient to
+                determine a set of values of <m>a</m> in terms of <m>q</m>. And it will appear later
+                (§§ <xref ref="ch19-sec-19-4" text="custom">19·4</xref>, <xref ref="ch19-sec-19-41" text="custom">19·41</xref>) that, when <m>a</m> has not one of these values, the equation
+                <md>
+                    <mrow>G(\eta + 2\pi) = G(\eta)</mrow>
+                </md>
+                is no longer true.
+            </p>
+            <p>
+                When <m>a</m> is thus determined, <m>q</m> (and thence <m>p</m>) is determined by the fact
+                that <m>F(\xi) = 0</m> on the boundary; and so the periods of the free vibrations of
+                the membrane are obtained.
+            </p>
+            <!-- small type -->
+            <p>
+                Other problems of Mathematical Physics which involve Mathieu functions in their
+                solution are (i) Tidal waves in a cylindrical vessel with an elliptic boundary, (ii) Certain
+                forms of steady vortex motion in an elliptic cylinder, (iii) The decay of magnetic force in
+                a metal cylinder<!-- Original: footnote ‡ --><fn>R. C. Maclaurin, <pubtitle>Trans. Camb. Phil. Soc.</pubtitle> xvii. p. 41.</fn>. The equation also occurs in a problem of Rigid Dynamics which
+                is of general interest<!-- Original: footnote § --><fn>A. W. Young, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> xxxii. p. 81.</fn>.
+            </p>
+        </subsection>
+
+        <!-- Original: § 19·12 -->
+        <subsection xml:id="ch19-sec-19-12">
+            <title>Hill's equation</title>
+            <p>
+                A differential equation, similar to Mathieu's but of a more general nature,
+                arises in G. W. Hill's<!-- Original: footnote || --><fn><pubtitle>Acta Mathematica</pubtitle>, viii. (1886). Hill's memoir was originally published in 1877 at Cambridge, U.S.A.</fn> method of determining the motion of the Lunar
+                Perigee, and in Adams'<!-- Original: footnote ¶ --><fn><pubtitle>Monthly Notices R. A. S.</pubtitle> xxxviii. p. 43.</fn> determination of the motion of the Lunar Node.
+                Hill's equation is
+                <md>
+                    <mrow>\frac{d^2 u}{dz^2} + \left(\theta_0 + 2 \sum_{n=1}^{\infty} \theta_n \cos 2nz\right) u = 0.</mrow>
+                </md>
+            </p>
+            <!-- page 400 (PDF 412) -->
+            <p>
+                The theory of Hill's equation is very similar to that of Mathieu's (in spite
+                of the increase in generality due to the presence of the infinite series), so the
+                two equations will, to some extent, be considered together.
+            </p>
+            <p>
+                In the astronomical applications <m>\theta_0, \theta_1, \ldots</m> are <em>known</em> constants, so the
+                problem of choosing them in such a way that the solution may be periodic
+                does not arise. The solution of Hill's equation in the Lunar Theory is, in
+                fact, not periodic.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 19·2 -->
+    <section xml:id="ch19-sec-19-2">
+        <title>Periodic solutions of Mathieu's equation</title>
+        <introduction>
+            <p>
+                We have seen that in physical (as distinguished from astronomical)
+                problems the constant <m>a</m> in Mathieu's equation has to be chosen to be such
+                a function of <m>q</m> that the equation possesses a periodic solution.
+            </p>
+            <p>
+                Let this solution be <m>G(z)</m>; then <m>G(z)</m>, in addition to being periodic, is an
+                integral function of <m>z</m>. Three possibilities arise as to the nature of <m>G(z)</m>:
+                (i) <m>G(z)</m> may be an <em>even</em> function of <m>z</m>, (ii) <m>G(z)</m> may be an <em>odd</em> function of <m>z</m>,
+                (iii) <m>G(z)</m> may be neither even nor odd.
+            </p>
+            <p>
+                In case (iii),
+                <md>
+                    <mrow>\tfrac{1}{2}\{G(z) + G(-z)\}</mrow>
+                </md>
+                is an <em>even</em> periodic solution and
+                <md>
+                    <mrow>\tfrac{1}{2}\{G(z) - G(-z)\}</mrow>
+                </md>
+                is an <em>odd</em> periodic solution of Mathieu's equation, these two solutions forming
+                a fundamental system. It is therefore sufficient to confine our attention to
+                periodic solutions of Mathieu's equation which are either even or odd. These
+                solutions, <em>and these only</em>, will be called <em>Mathieu functions</em>.
+            </p>
+            <!-- small type -->
+            <p>
+                It will be observed that, since the roots of the indicial equation at <m>z = 0</m> are 0 and 1,
+                two even (or two odd) periodic solutions of Mathieu's equation cannot form a fundamental
+                system. But, so far, there seems to be no reason why Mathieu's equation, for special
+                values of <m>a</m> and <m>q</m>, should not have one even and one odd periodic solution; for
+                comparatively small values of <m>|q|</m> it can be seen [<xref ref="ch19-ex-19-3-2" text="custom">§ 19·3 example 2</xref>, (ii) and (iii)] that
+                Mathieu's equation has two periodic solutions only in the trivial case in which <m>q = 0</m>; but
+                for larger values of <m>|q|</m> there may be pairs of periodic solutions, though no such pairs
+                have, as yet, been discovered.
+            </p>
+        </introduction>
+
+        <!-- Original: § 19·21 -->
+        <subsection xml:id="ch19-sec-19-21">
+            <title>An integral equation satisfied by even Mathieu functions</title>
+            <!-- The footnote mark * is printed on the heading; the note is hung on the first words of the subsection. -->
+            <!-- The statement is set in italics from "then" in the original, in running text without a heading. -->
+            <theorem xml:id="ch19-theorem-integral-equation">
+                <statement>
+                    <p>
+                        It will now be shewn<!-- Original: footnote * (on the heading) --><fn>This integral equation and the expansions of <xref ref="ch19-sec-19-3" text="custom">§ 19·3</xref> were published by Whittaker, <pubtitle>Proc. Int. Congress of Math.</pubtitle> 1912. The integral equation was known to him as early as 1904, see <pubtitle>Trans. Camb. Phil. Soc.</pubtitle> xxi. p. 193.</fn> that, if <m>G(\eta)</m> is any even Mathieu function, then
+                        <m>G(\eta)</m> satisfies the homogeneous integral equation
+                        <md>
+                            <mrow>G(\eta) = \lambda \int_{-\pi}^{\pi} e^{k \cos\eta \cos\theta} G(\theta) \, d\theta,</mrow>
+                        </md>
+                        where <m>k = \sqrt{(32q)}</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                This result is suggested by the solution of Laplace's
+                equation given in § 18·3<!-- XREF: ch18, § 18·3 -->.
+            </p>
+            <!-- page 401 (PDF 413) -->
+            <p>
+                For, if <m>x + iy = h \cosh(\xi + i\eta)</m> and if <m>F(\xi)</m> and <m>G(\eta)</m> are solutions of the
+                differential equations
+                <md>
+                    <mrow>\frac{d^2 F(\xi)}{d\xi^2} - (A + m^2 h^2 \cosh^2\xi) F(\xi) = 0,</mrow>
+                    <mrow>\frac{d^2 G(\eta)}{d\eta^2} + (A + m^2 h^2 \cos^2\eta) G(\eta) = 0,</mrow>
+                </md>
+                then, by <xref ref="ch19-sec-19-1" text="custom">§ 19·1</xref>, <m>F(\xi) G(\eta) e^{miz}</m> is a particular solution of Laplace's equation.
+                If this solution is a special case of the general solution
+                <md>
+                    <mrow>\int_{-\pi}^{\pi} f(h \cosh\xi \cos\eta \cos\theta + h \sinh\xi \sin\eta \sin\theta + iz, \theta) \, d\theta,</mrow>
+                </md>
+                given in § 18·3<!-- XREF: ch18, § 18·3 -->, it is natural to expect that<!-- Original: footnote * --><fn>The constant <m>F(0)</m> is inserted to simplify the algebra.</fn>
+                <md>
+                    <mrow>f(v, \theta) \equiv F(0) e^{mv} \phi(\theta),</mrow>
+                </md>
+                where <m>\phi(\theta)</m> is a function of <m>\theta</m> to be determined. Thus
+                <md>
+                    <mrow>F(\xi) G(\eta) e^{miz} = \int_{-\pi}^{\pi} F(0) \phi(\theta) \exp\{mh \cosh\xi \cos\eta \cos\theta</mrow>
+                    <mrow>\qquad + mh \sinh\xi \sin\eta \sin\theta + miz\} \, d\theta.</mrow>
+                </md>
+            </p>
+            <p>
+                Since <m>\xi</m> and <m>\eta</m> are independent, we may put <m>\xi = 0</m>; and we are thus led to
+                consider the possibility of Mathieu's equation possessing a solution of the
+                form
+                <md>
+                    <mrow>G(\eta) = \int_{-\pi}^{\pi} e^{mh \cos\eta \cos\theta} \phi(\theta) \, d\theta.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: § 19·22 -->
+        <subsection xml:id="ch19-sec-19-22">
+            <title>Proof that the even Mathieu functions satisfy the integral equation</title>
+            <p>
+                It is readily verified (§ 5·31<!-- XREF: ch5, § 5·31 -->) that, if <m>\phi(\theta)</m> be analytic in the range <m>(-\pi, \pi)</m>
+                and if <m>G(\eta)</m> be <em>defined</em> by the equation
+                <md>
+                    <mrow>G(\eta) = \int_{-\pi}^{\pi} e^{mh \cos\eta \cos\theta} \phi(\theta) \, d\theta,</mrow>
+                </md>
+                then <m>G(\eta)</m> is an even periodic integral function of <m>\eta</m> and
+                <md>
+                    <mrow>\frac{d^2 G(\eta)}{d\eta^2} + (A + m^2 h^2 \cos^2\eta) G(\eta)</mrow>
+                    <mrow>= \int_{-\pi}^{\pi} \{m^2 h^2 (\sin^2\eta \cos^2\theta + \cos^2\eta) - mh \cos\eta \cos\theta + A\} e^{mh \cos\eta \cos\theta} \phi(\theta) \, d\theta</mrow>
+                    <mrow>= -\left[\{mh \sin\theta \cos\eta \phi(\theta) + \phi'(\theta)\} e^{mh \cos\eta \cos\theta}\right]_{-\pi}^{\pi}</mrow>
+                    <mrow>\qquad + \int_{-\pi}^{\pi} \{\phi''(\theta) + (A + m^2 h^2 \cos^2\theta) \phi(\theta)\} e^{mh \cos\eta \cos\theta} \, d\theta,</mrow>
+                </md>
+                on integrating by parts.
+            </p>
+            <!-- page 402 (PDF 414) -->
+            <p>
+                <em>But if <m>\phi(\theta)</m> be a</em> periodic <em>function (with period <m>2\pi</m>) such that</em>
+                <md>
+                    <mrow>\phi''(\theta) + (A + m^2 h^2 \cos^2\theta) \phi(\theta) = 0,</mrow>
+                </md>
+                <em>both the integral and the integrated part vanish</em>; that is to say, <m>G(\eta)</m>, defined
+                by the integral, is a periodic solution of Mathieu's equation.
+            </p>
+            <p>
+                Consequently <m>G(\eta)</m> is an even periodic solution of Mathieu's equation if
+                <m>\phi(\theta)</m> is a periodic solution of Mathieu's equation formed with the same
+                constants; and therefore <m>\phi(\theta)</m> is a constant multiple of <m>G(\theta)</m>; let it be <m>\lambda G(\theta)</m>.
+            </p>
+            <!-- small type -->
+            <p>
+                [In the case when the Mathieu equation has two periodic solutions, if this case exist,
+                we have <m>\phi(\theta) = \lambda G(\theta) + G_1(\theta)</m> where <m>G_1(\theta)</m> is an odd periodic function; but
+                <md>
+                    <mrow>\int_{-\pi}^{\pi} e^{mh \cos\eta \cos\theta} G_1(\theta) \, d\theta</mrow>
+                </md>
+                vanishes, so the subsequent work is unaffected.]
+            </p>
+            <p>
+                If we take <m>a</m> and <m>q</m> as the parameters of the Mathieu equation instead of
+                <m>A</m> and <m>mh</m>, it is obvious that <m>mh = \sqrt{(32q)} = k</m>.
+            </p>
+            <p>
+                We have thus proved that, if <m>G(\eta)</m> be an even periodic solution of
+                Mathieu's equation, then
+                <md>
+                    <mrow>G(\eta) = \lambda \int_{-\pi}^{\pi} e^{k \cos\eta \cos\theta} G(\theta) \, d\theta,</mrow>
+                </md>
+                which is the result stated in <xref ref="ch19-sec-19-21" text="custom">§ 19·21</xref>.
+            </p>
+            <p>
+                From § 11·23<!-- XREF: ch11, § 11·23 -->, it is known that this integral equation has a solution only
+                when <m>\lambda</m> has one of the <sq>characteristic values.</sq> It will be shewn in <xref ref="ch19-sec-19-3" text="custom">§ 19·3</xref> that
+                for such values of <m>\lambda</m>, the integral equation affords a simple means of
+                constructing the even Mathieu functions.
+            </p>
+            <!-- Original: Example 1 (§ 19·22) -->
+            <example xml:id="ch19-ex-19-22-1">
+                <p>
+                    Shew that the odd Mathieu functions satisfy the integral equation
+                    <md>
+                        <mrow>G(\eta) = \lambda \int_{-\pi}^{\pi} \sin(k \sin\eta \sin\theta) G(\theta) \, d\theta.</mrow>
+                    </md>
+                </p>
+            </example>
+            <!-- Original: Example 2 (§ 19·22) -->
+            <example xml:id="ch19-ex-19-22-2">
+                <p>
+                    Shew that both the even and the odd Mathieu functions satisfy the
+                    integral equation
+                    <md>
+                        <mrow>G(\eta) = \lambda \int_{-\pi}^{\pi} e^{ik \sin\eta \sin\theta} G(\theta) \, d\theta.</mrow>
+                    </md>
+                </p>
+            </example>
+            <!-- Original: Example 3 (§ 19·22) -->
+            <example xml:id="ch19-ex-19-22-3">
+                <p>
+                    Shew that when the eccentricity of the fundamental ellipse tends to zero,
+                    the confluent form of the integral equation for the even Mathieu functions is
+                    <md>
+                        <mrow>J_n(x) = \frac{1}{2\pi i^n} \int_{-\pi}^{\pi} e^{ix \cos\theta} \cos n\theta \, d\theta.</mrow>
+                    </md>
+                </p>
+            </example>
+        </subsection>
+    </section>
+
+    <!-- Original: § 19·3 -->
+    <section xml:id="ch19-sec-19-3">
+        <title>The construction of Mathieu functions</title>
+        <introduction>
+            <p>
+                We shall now make use of the integral equation of <xref ref="ch19-sec-19-21" text="custom">§ 19·21</xref> to construct
+                Mathieu functions; the canonical form of Mathieu's equation will be taken as
+                <md>
+                    <mrow>\frac{d^2 u}{dz^2} + (a + 16q \cos 2z) u = 0.</mrow>
+                </md>
+            </p>
+            <!-- page 403 (PDF 415) -->
+            <p>
+                In the special case when <m>q</m> is zero, the periodic solutions are obtained by
+                taking <m>a = n^2</m>, where <m>n</m> is any integer; the solutions are then
+                <md>
+                    <mrow>1, \quad \cos z, \quad \cos 2z, \ldots,</mrow>
+                    <mrow>\sin z, \quad \sin 2z, \ldots.</mrow>
+                </md>
+            </p>
+            <p>
+                The Mathieu functions, which reduce to these when <m>q \to 0</m>, will be called
+                <md>
+                    <mrow>\mathit{ce}_0(z, q), \quad \mathit{ce}_1(z, q), \quad \mathit{ce}_2(z, q), \ldots,</mrow>
+                    <mrow>\mathit{se}_1(z, q), \quad \mathit{se}_2(z, q), \ldots.</mrow>
+                </md>
+            </p>
+            <p>
+                To make the functions precise, we take the coefficients of <m>\cos nz</m> and <m>\sin nz</m>
+                in the respective Fourier series for <m>\mathit{ce}_n(z, q)</m> and <m>\mathit{se}_n(z, q)</m> to be unity. The
+                functions <m>\mathit{ce}_n(z, q)</m>, <m>\mathit{se}_n(z, q)</m> will be called <em>Mathieu functions of order <m>n</m></em>.
+            </p>
+            <p>
+                Let us now construct <m>\mathit{ce}_0(z, q)</m>.
+            </p>
+            <p>
+                Since <m>\mathit{ce}_0(z, 0) = 1</m>, we see that <m>\lambda \to (2\pi)^{-1}</m> as <m>q \to 0</m>. Accordingly we
+                suppose that, for general values of <m>q</m>, the characteristic value of <m>\lambda</m> which gives
+                rise to <m>\mathit{ce}_0(z, q)</m> can be expanded in the form
+                <md>
+                    <mrow>(2\pi\lambda)^{-1} = 1 + \alpha_1 q + \alpha_2 q^2 + \ldots,</mrow>
+                </md>
+                and that
+                <md>
+                    <mrow>\mathit{ce}_0(z, q) = 1 + q\beta_1(z) + q^2 \beta_2(z) + \ldots,</mrow>
+                </md>
+                where <m>\alpha_1, \alpha_2, \ldots</m> are numerical constants and <m>\beta_1(z), \beta_2(z), \ldots</m> are periodic
+                functions of <m>z</m> which are independent of <m>q</m> and which contain no constant
+                term.
+            </p>
+            <p>
+                On substituting in the integral equation, we find that
+                <md>
+                    <mrow>(1 + \alpha_1 q + \alpha_2 q^2 + \ldots) \{1 + q\beta_1(z) + q^2 \beta_2(z) + \ldots\}</mrow>
+                    <mrow>= \frac{1}{2\pi} \int_{-\pi}^{\pi} \{1 + \sqrt{(32q)} \cdot \cos z \cos\theta + 16q \cos^2 z \cos^2\theta + \ldots\}</mrow>
+                    <mrow>\qquad \times \{1 + q\beta_1(\theta) + q^2 \beta_2(\theta) + \ldots\} \, d\theta.</mrow>
+                </md>
+            </p>
+            <p>
+                Equating coefficients of successive powers of <m>q</m> in this result and making
+                use of the fact that <m>\beta_1(z), \beta_2(z), \ldots</m> contain no constant term, we find in
+                succession
+                <md>
+                    <mrow>\alpha_1 = 4, \qquad \beta_1(z) = 4 \cos 2z,</mrow>
+                    <mrow>\alpha_2 = 14, \qquad \beta_2(z) = 2 \cos 4z,</mrow>
+                    <mrow>\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots,</mrow>
+                </md>
+                and we thus obtain the following expansion:
+                <md>
+                    <mrow>\mathit{ce}_0(z, q) = 1 + \left(4q - 28q^3 + \frac{2^7 \cdot 29}{9} q^5 - \ldots\right) \cos 2z + \left(2q^2 - \frac{160}{9} q^4 + \ldots\right) \cos 4z</mrow>
+                    <mrow>\qquad + \left(\frac{4}{9} q^3 - \frac{13}{3} q^5 + \ldots\right) \cos 6z + \left(\frac{1}{18} q^4 - \ldots\right) \cos 8z</mrow>
+                    <mrow>\qquad + \left(\frac{1}{225} q^5 - \ldots\right) \cos 10z + \ldots,</mrow>
+                </md>
+                the terms not written down being <m>O(q^6)</m> as <m>q \to 0</m>.
+            </p>
+            <p>
+                The value of <m>a</m> is <m>-32q^2 + 224q^4 - \frac{2^{10} \cdot 29}{9} q^6 + O(q^8)</m>; it will be observed
+                that the coefficient of <m>\cos 2z</m> in the series for <m>\mathit{ce}_0(z, q)</m> is <m>-a/(8q)</m>.
+            </p>
+            <!-- page 404 (PDF 416) -->
+            <p>
+                The Mathieu functions of higher order may be obtained in a similar
+                manner from the same integral equation and from the integral equation of
+                <xref ref="ch19-ex-19-22-1" text="custom">§ 19·22 example 1</xref>. The consideration of the convergence of the series thus
+                obtained is postponed to <xref ref="ch19-sec-19-61" text="custom">§ 19·61</xref>.
+            </p>
+            <!-- Original: Example 1 (§ 19·3) -->
+            <example xml:id="ch19-ex-19-3-1">
+                <p>
+                    Obtain the following expansions<!-- Original: footnote * --><fn>The leading terms of these series, as given in <xref ref="ch19-misc-4" text="custom">example 4</xref> at the end of the chapter (<xref ref="ch19-misc-4" text="custom">p. 420</xref>), were obtained by Mathieu.</fn>:
+                    <md>
+                        <mrow>\text{(i)} \quad \mathit{ce}_0(z, q) = 1 + \sum_{r=1}^{\infty} \left\{\frac{2^{r+1} q^r}{r!\, r!} - \frac{2^{r+3} r (3r + 4) q^{r+2}}{(r + 1)!\, (r + 1)!} + O(q^{r+4})\right\} \cos 2rz,</mrow>
+                        <mrow>\text{(ii)} \quad \mathit{ce}_1(z, q) = \cos z + \sum_{r=1}^{\infty} \left\{\frac{2^r q^r}{(r + 1)!\, r!} - \frac{2^{r+1} r q^{r+1}}{(r + 1)!\, (r + 1)!}\right.</mrow>
+                        <mrow>\qquad \left. + \frac{2^r q^{r+2}}{(r - 1)!\, (r + 2)!} + O(q^{r+3})\right\} \cos(2r + 1) z,</mrow>
+                        <mrow>\text{(iii)} \quad \mathit{se}_1(z, q) = \sin z + \sum_{r=1}^{\infty} \left\{\frac{2^r q^r}{(r + 1)!\, r!} + \frac{2^{r+1} r q^{r+1}}{(r + 1)!\, (r + 1)!}\right.</mrow>
+                        <mrow>\qquad \left. + \frac{2^r q^{r+2}}{(r - 1)!\, (r + 2)!} + O(q^{r+3})\right\} \sin(2r + 1) z,</mrow>
+                        <mrow>\text{(iv)} \quad \mathit{ce}_2(z, q) = \left\{-2q + \frac{40}{3} q^3 + O(q^5)\right\} + \cos 2z</mrow>
+                        <mrow>\qquad + \sum_{r=1}^{\infty} \left\{\frac{2^{r+1} q^r}{r!\, (r + 2)!} + \frac{2^{r+1} r (47r^2 + 222r + 247) q^{r+2}}{3^2 \cdot (r + 2)!\, (r + 3)!} + O(q^{r+4})\right\} \cos(2r + 2) z,</mrow>
+                    </md>
+                    where, in each case, the constant implied in the symbol <m>O</m> depends on <m>r</m> but not on <m>z</m>.
+                    (Whittaker.)
+                </p>
+            </example>
+            <!-- Original: Example 2 (§ 19·3) -->
+            <example xml:id="ch19-ex-19-3-2">
+                <p>
+                    Shew that the values of <m>a</m> associated with (i) <m>\mathit{ce}_0(z, q)</m>, (ii) <m>\mathit{ce}_1(z, q)</m>,
+                    (iii) <m>\mathit{se}_1(z, q)</m>, (iv) <m>\mathit{ce}_2(z, q)</m> are respectively:
+                    <md>
+                        <mrow>\text{(i)} \quad -32q^2 + 224q^4 - \frac{2^{10} \cdot 29}{9} q^6 + O(q^8),</mrow>
+                        <mrow>\text{(ii)} \quad 1 - 8q - 8q^2 + 8q^3 - \frac{8}{3} q^4 + O(q^5),</mrow>
+                        <mrow>\text{(iii)} \quad 1 + 8q - 8q^2 - 8q^3 - \frac{8}{3} q^4 + O(q^5),</mrow>
+                        <mrow>\text{(iv)} \quad 4 + \frac{80}{3} q^2 - \frac{6104}{27} q^4 + O(q^6).</mrow>
+                    </md>
+                    (Mathieu.)
+                </p>
+            </example>
+            <!-- Original: Example 3 (§ 19·3) -->
+            <example xml:id="ch19-ex-19-3-3">
+                <p>
+                    Shew that, if <m>n</m> be an integer,
+                    <md>
+                        <mrow>\mathit{ce}_{2n+1}(z, q) = (-)^n \mathit{se}_{2n+1}(z + \tfrac{1}{2}\pi, -q).</mrow>
+                    </md>
+                </p>
+            </example>
+        </introduction>
+
+        <!-- Original: § 19·31 -->
+        <subsection xml:id="ch19-sec-19-31">
+            <title>The integral formulae for the Mathieu functions</title>
+            <p>
+                Since all the Mathieu functions satisfy a homogeneous integral equation
+                with a symmetrical nucleus (<xref ref="ch19-ex-19-22-3" text="custom">§ 19·22 example 3</xref>), it follows (§ 11·61<!-- XREF: ch11, § 11·61 -->) that
+                <md>
+                    <mrow>\int_{-\pi}^{\pi} \mathit{ce}_m(z, q) \mathit{ce}_n(z, q) \, dz = 0 \qquad (m \neq n),</mrow>
+                    <mrow>\int_{-\pi}^{\pi} \mathit{se}_m(z, q) \mathit{se}_n(z, q) \, dz = 0 \qquad (m \neq n),</mrow>
+                    <mrow>\int_{-\pi}^{\pi} \mathit{ce}_m(z, q) \mathit{se}_n(z, q) \, dz = 0.</mrow>
+                </md>
+            </p>
+            <!-- page 405 (PDF 417) -->
+            <!-- Original: Example 1 (§ 19·31) -->
+            <example xml:id="ch19-ex-19-31-1">
+                <p>
+                    Obtain expansions of the form:
+                    <md>
+                        <mrow>\text{(i)} \quad e^{k \cos z \cos\theta} = \sum_{n=0}^{\infty} A_n \mathit{ce}_n(z, q) \mathit{ce}_n(\theta, q),</mrow>
+                        <mrow>\text{(ii)} \quad \cos(k \sin z \sin\theta) = \sum_{n=0}^{\infty} B_n \mathit{ce}_n(z, q) \mathit{ce}_n(\theta, q),</mrow>
+                        <mrow>\text{(iii)} \quad \sin(k \sin z \sin\theta) = \sum_{n=0}^{\infty} C_n \mathit{se}_n(z, q) \mathit{se}_n(\theta, q),</mrow>
+                    </md>
+                    where <m>k = \sqrt{(32q)}</m>.
+                </p>
+            </example>
+            <!-- Original: Example 2 (§ 19·31) -->
+            <example xml:id="ch19-ex-19-31-2">
+                <p>
+                    Obtain the expansion
+                    <md>
+                        <mrow>e^{iz \sin\phi} = \sum_{n=-\infty}^{\infty} J_n(z) e^{ni\phi}</mrow>
+                    </md>
+                    as a confluent form of expansions (ii) and (iii) of <xref ref="ch19-ex-19-31-1" text="custom">example 1</xref>.
+                </p>
+            </example>
+        </subsection>
+    </section>
+
+    <!-- Original: § 19·4 -->
+    <section xml:id="ch19-sec-19-4">
+        <title>The nature of the solution of Mathieu's general equation; Floquet's theory</title>
+        <introduction>
+            <p>
+                We shall now discuss the nature of the solution of Mathieu's equation
+                when the parameter <m>a</m> is no longer restricted so as to give rise to periodic
+                solutions; this is the case which is of importance in astronomical (as opposed
+                to physical) applications of the theory.
+            </p>
+            <p>
+                The method is applicable to any linear equation with <em>periodic</em> coefficients
+                which are one-valued functions of the independent variable; the nature of
+                the general solution of particular equations of this type has long been
+                perceived by astronomers, by inference from the circumstances in which the
+                equations arise. These inferences have been confirmed by the following
+                analytical investigation which was published in 1883 by Floquet<!-- Original: footnote * --><fn><pubtitle>Ann. de l'École Normale</pubtitle> (2), xiii. p. 47. Floquet's analysis is a natural sequel to Picard's theory of differential equations with doubly-periodic (§ 20·1<!-- XREF: ch20, § 20·1 -->) coefficients, and to the theory of the fundamental equation due to Fuchs and Hamburger.</fn>.
+            </p>
+            <p>
+                Let <m>g(z)</m>, <m>h(z)</m> be a fundamental system of solutions of Mathieu's equation
+                (or, indeed, of any linear equation in which the coefficients have period <m>2\pi</m>);
+                then, if <m>F(z)</m> be any other integral of such an equation, we must have
+                <md>
+                    <mrow>F(z) = Ag(z) + Bh(z),</mrow>
+                </md>
+                where <m>A</m> and <m>B</m> are definite constants.
+            </p>
+            <p>
+                Since <m>g(z + 2\pi)</m>, <m>h(z + 2\pi)</m> are obviously solutions of the equation<!-- Original: footnote † --><fn>These solutions may not be identical with <m>g(z)</m>, <m>h(z)</m> respectively, as the solution of an equation with periodic coefficients is not necessarily periodic. To take a simple case, <m>u = e^z \sin z</m> is a solution of <m>\frac{du}{dz} - (1 + \cot z) u = 0</m>.</fn>, they
+                can be expressed in terms of the continuations of <m>g(z)</m> and <m>h(z)</m> by equations
+                of the type
+                <md>
+                    <mrow>g(z + 2\pi) = \alpha_1 g(z) + \alpha_2 h(z), \quad h(z + 2\pi) = \beta_1 g(z) + \beta_2 h(z),</mrow>
+                </md>
+                where <m>\alpha_1, \alpha_2, \beta_1, \beta_2</m> are definite constants; and then
+                <md>
+                    <mrow>F(z + 2\pi) = (A\alpha_1 + B\beta_1) g(z) + (A\alpha_2 + B\beta_2) h(z).</mrow>
+                </md>
+            </p>
+            <!-- page 406 (PDF 418) -->
+            <p>
+                <em>Consequently <m>F(z + 2\pi) = kF(z)</m>, where <m>k</m> is a constant</em><!-- Original: footnote * --><fn>The symbol <m>k</m> is used in this particular sense only in this section. It must not be confused with the constant <m>k</m> of <xref ref="ch19-sec-19-21" text="custom">§ 19·21</xref>, which was associated with the parameter <m>q</m> of Mathieu's equation.</fn><em>, if <m>A</m> and <m>B</m> are
+                chosen so that</em>
+                <md>
+                    <mrow>A\alpha_1 + B\beta_1 = kA, \quad A\alpha_2 + B\beta_2 = kB.</mrow>
+                </md>
+            </p>
+            <p>
+                These equations will have a solution, other than <m>A = B = 0</m>, if, and
+                only if,
+                <md>
+                    <mrow>\begin{vmatrix} \alpha_1 - k, \amp \beta_1 \\ \alpha_2\ , \amp \beta_2 - k \end{vmatrix} = 0;</mrow>
+                </md>
+                and if <m>k</m> be taken to be either root of this equation, the function <m>F(z)</m> can be
+                constructed so as to be a solution of the differential equation such that
+                <md>
+                    <mrow>F(z + 2\pi) = kF(z).</mrow>
+                </md>
+            </p>
+            <p>
+                Defining <m>\mu</m> by the equation <m>k = e^{2\pi\mu}</m> and writing <m>\phi(z)</m> for <m>e^{-\mu z} F(z)</m>, we see
+                that
+                <md>
+                    <mrow>\phi(z + 2\pi) = e^{-\mu(z + 2\pi)} F(z + 2\pi) = \phi(z).</mrow>
+                </md>
+            </p>
+            <!-- The statement is set in italics in running text, without a heading. -->
+            <theorem xml:id="ch19-theorem-floquet">
+                <statement>
+                    <p>
+                        Hence the differential equation has a particular solution of the form
+                        <m>e^{\mu z} \phi(z)</m>, where <m>\phi(z)</m> is a periodic function with period <m>2\pi</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                We have seen that in physical problems, the parameters involved in the
+                differential equation have to be so chosen that <m>k = 1</m> is a root of the quadratic,
+                and a solution is periodic. In general, however, in astronomical problems, in
+                which the parameters are given, <m>k \neq 1</m> and there is no periodic solution.
+            </p>
+            <p>
+                In the particular case of Mathieu's general equation or Hill's equation, a
+                fundamental system of solutions<!-- Original: footnote † --><fn>The ratio of these solutions is not even periodic; still less is it a constant.</fn> is then <m>e^{\mu z} \phi(z)</m>, <m>e^{-\mu z} \phi(-z)</m>, since the
+                equation is unaltered by writing <m>-z</m> for <m>z</m>; so that the complete solution of
+                Mathieu's general equation is then
+                <md>
+                    <mrow>u = c_1 e^{\mu z} \phi(z) + c_2 e^{-\mu z} \phi(-z),</mrow>
+                </md>
+                where <m>c_1</m>, <m>c_2</m> are arbitrary constants, and <m>\mu</m> is a definite function of <m>a</m> and <m>q</m>.
+            </p>
+            <!-- Original: Example (§ 19·4) -->
+            <example xml:id="ch19-ex-19-4">
+                <p>
+                    Shew that the roots of the equation
+                    <md>
+                        <mrow>\begin{vmatrix} \alpha_1 - k, \amp \beta_1 \\ \alpha_2\ , \amp \beta_2 - k \end{vmatrix} = 0</mrow>
+                    </md>
+                    are independent of the particular pair of solutions, <m>g(z)</m> and <m>h(z)</m>, chosen.
+                </p>
+            </example>
+        </introduction>
+
+        <!-- Original: § 19·41 -->
+        <subsection xml:id="ch19-sec-19-41">
+            <title>Hill's method of solution</title>
+            <p>
+                Now that the general functional character of the solution of equations
+                with periodic coefficients has been found by Floquet's theory, it might be
+                expected that the determination of an explicit expression for the solutions of
+                Mathieu's and Hill's equations would be a comparatively easy matter; this
+                however is not the case. For example, in the particular case of Mathieu's
+                general equation, a solution has to be obtained in the form
+                <md>
+                    <mrow>y = e^{\mu z} \phi(z),</mrow>
+                </md>
+                <!-- page 407 (PDF 419) -->
+                where <m>\phi(z)</m> is periodic and <m>\mu</m> is a function of the parameters <m>a</m> and <m>q</m>. The
+                crux of the problem is to determine <m>\mu</m>; when this is done, the determination
+                of <m>\phi(z)</m> presents comparatively little difficulty.
+            </p>
+            <p>
+                The first successful method of attacking the problem was published by
+                Hill in the memoir cited in <xref ref="ch19-sec-19-12" text="custom">§ 19·12</xref>; as the method for Hill's equation is no
+                more difficult than for the special case of Mathieu's general equation, we shall
+                discuss the case of Hill's equation, viz.
+                <md>
+                    <mrow>\frac{d^2 u}{dz^2} + J(z) u = 0,</mrow>
+                </md>
+                where <m>J(z)</m> is an even function of <m>z</m> with period <m>\pi</m>. Two cases are of interest,
+                the analysis being the same in each:
+            </p>
+            <p>
+                (I) The astronomical case when <m>z</m> is real and, for real values of <m>z</m>, <m>J(z)</m>
+                can be expanded in the form
+                <md>
+                    <mrow>J(z) = \theta_0 + 2\theta_1 \cos 2z + 2\theta_2 \cos 4z + 2\theta_3 \cos 6z + \ldots;</mrow>
+                </md>
+                the coefficients <m>\theta_n</m> are known constants and <m>\sum_{n=0}^{\infty} \theta_n</m> converges absolutely.
+            </p>
+            <p>
+                (II) The case when <m>z</m> is a complex variable and <m>J(z)</m> is analytic in a
+                strip of the plane (containing the real axis), whose sides are parallel to the
+                real axis. The expansion of <m>J(z)</m> in the Fourier series <m>\theta_0 + 2 \sum_{n=1}^{\infty} \theta_n \cos 2nz</m>
+                is then valid (§ 9·11<!-- XREF: ch9, § 9·11 -->) throughout the interior of the strip, and, as before,
+                <m>\sum_{n=0}^{\infty} \theta_n</m> converges absolutely.
+            </p>
+            <p>
+                Defining <m>\theta_{-n}</m> to be equal to <m>\theta_n</m>, we assume
+                <md>
+                    <mrow>u = e^{\mu z} \sum_{n=-\infty}^{\infty} b_n e^{2niz}</mrow>
+                </md>
+                as a solution of Hill's equation.
+            </p>
+            <!-- small type -->
+            <p>
+                [In case (II) this is the solution analytic in the strip (§§ 10·2<!-- XREF: ch10, § 10·2 -->, <xref ref="ch19-sec-19-4" text="custom">19·4</xref>); in case (I) it will
+                have to be shewn ultimately (see <xref ref="ch19-note-19-42" text="custom">the note at the end of § 19·42</xref>) that the values of <m>b_n</m>
+                which will be determined are such as to make <m>\sum_{n=-\infty}^{\infty} n^2 b_n</m> absolutely convergent, in order to
+                justify the processes which we shall now carry out.]
+            </p>
+            <p>
+                On substitution in the equation, we find
+                <md>
+                    <mrow>\sum_{n=-\infty}^{\infty} (\mu + 2ni)^2 b_n e^{(\mu + 2ni) z} + \left(\sum_{n=-\infty}^{\infty} \theta_n e^{2niz}\right) \left(\sum_{n=-\infty}^{\infty} b_n e^{(\mu + 2ni) z}\right) = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Multiplying out the absolutely convergent series and equating coefficients
+                of powers of <m>e^{2iz}</m> to zero (§§ 9·6<ndash/>9·632<!-- XREF: ch9, §§ 9·6–9·632 -->), we obtain the system of equations
+                <md>
+                    <mrow>(\mu + 2ni)^2 b_n + \sum_{m=-\infty}^{\infty} \theta_m b_{n-m} = 0 \qquad (n = \ldots, -2, -1, 0, 1, 2, \ldots).</mrow>
+                </md>
+            </p>
+            <!-- page 408 (PDF 420) -->
+            <p>
+                If we eliminate the coefficients <m>b_n</m> determinantally (after dividing the
+                typical equation by <m>\theta_0 - 4n^2</m> to secure convergence) we obtain<!-- Original: footnote * --><fn>Since the coefficients <m>b_n</m> are not all zero, we may obtain the infinite determinant as the eliminant of the system of linear equations by multiplying these equations by suitably chosen cofactors and adding up.</fn> Hill's
+                determinantal equation:
+                <md>
+                    <mrow>\begin{vmatrix}
+                        \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots \\
+                        \cdots \amp \frac{(i\mu + 4)^2 - \theta_0}{4^2 - \theta_0} \amp \frac{-\theta_1}{4^2 - \theta_0} \amp \frac{-\theta_2}{4^2 - \theta_0} \amp \frac{-\theta_3}{4^2 - \theta_0} \amp \frac{-\theta_4}{4^2 - \theta_0} \amp \cdots \\
+                        \cdots \amp \frac{-\theta_1}{2^2 - \theta_0} \amp \frac{(i\mu + 2)^2 - \theta_0}{2^2 - \theta_0} \amp \frac{-\theta_1}{2^2 - \theta_0} \amp \frac{-\theta_2}{2^2 - \theta_0} \amp \frac{-\theta_3}{2^2 - \theta_0} \amp \cdots \\
+                        \cdots \amp \frac{-\theta_2}{0^2 - \theta_0} \amp \frac{-\theta_1}{0^2 - \theta_0} \amp \frac{(i\mu)^2 - \theta_0}{0^2 - \theta_0} \amp \frac{-\theta_1}{0^2 - \theta_0} \amp \frac{-\theta_2}{0^2 - \theta_0} \amp \cdots \\
+                        \cdots \amp \frac{-\theta_3}{2^2 - \theta_0} \amp \frac{-\theta_2}{2^2 - \theta_0} \amp \frac{-\theta_1}{2^2 - \theta_0} \amp \frac{(i\mu - 2)^2 - \theta_0}{2^2 - \theta_0} \amp \frac{-\theta_1}{2^2 - \theta_0} \amp \cdots \\
+                        \cdots \amp \frac{-\theta_4}{4^2 - \theta_0} \amp \frac{-\theta_3}{4^2 - \theta_0} \amp \frac{-\theta_2}{4^2 - \theta_0} \amp \frac{-\theta_1}{4^2 - \theta_0} \amp \frac{(i\mu - 4)^2 - \theta_0}{4^2 - \theta_0} \amp \cdots \\
+                        \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots
+                    \end{vmatrix} = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                We write <m>\Delta(i\mu)</m> for the determinant, so the equation determining <m>\mu</m> is
+                <md>
+                    <mrow>\Delta(i\mu) = 0.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: § 19·42 -->
+        <subsection xml:id="ch19-sec-19-42">
+            <title>The evaluation of Hill's determinant</title>
+            <p>
+                We shall now obtain an extremely simple expression for Hill's
+                determinant, namely
+                <md>
+                    <mrow>\Delta(i\mu) \equiv \Delta(0) - \sin^2(\tfrac{1}{2}\pi i\mu) \cosec^2(\tfrac{1}{2}\pi \sqrt{\theta_0}).</mrow>
+                </md>
+            </p>
+            <p>
+                Adopting the notation of § 2·8<!-- XREF: ch2, § 2·8 -->, we write
+                <md>
+                    <mrow>\Delta(i\mu) \equiv [A_{m,n}],</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>A_{m,m} = \frac{(i\mu - 2m)^2 - \theta_0}{4m^2 - \theta_0}, \qquad A_{m,n} = \frac{-\theta_{m-n}}{4m^2 - \theta_0} \qquad (m \neq n).</mrow>
+                </md>
+            </p>
+            <p>
+                The determinant <m>[A_{m,n}]</m> is only <em>conditionally</em> convergent, since the product
+                of the principal diagonal elements does not converge absolutely (§§ 2·81, 2·7<!-- XREF: ch2, §§ 2·81, 2·7 -->).
+                We can, however, obtain an <em>absolutely</em> convergent determinant, <m>\Delta_1(i\mu)</m>, by
+                dividing the linear equations of <xref ref="ch19-sec-19-41" text="custom">§ 19·41</xref> by <m>\theta_0 - (i\mu - 2n)^2</m> instead of dividing
+                by <m>\theta_0 - 4n^2</m>. We write this determinant <m>\Delta_1(i\mu)</m> in the form <m>[B_{m,n}]</m>, where
+                <md>
+                    <mrow>B_{m,m} = 1, \quad B_{m,n} = \frac{-\theta_{m-n}}{(2m - i\mu)^2 - \theta_0} \qquad (m \neq n).</mrow>
+                </md>
+            </p>
+            <p>
+                The absolute convergence of <m>\sum_{n=0}^{\infty} \theta_n</m> secures the convergence of the
+                determinant <m>[B_{m,n}]</m>, except when <m>\mu</m> has such a value that the denominator of one
+                of the expressions <m>B_{m,n}</m> vanishes.
+            </p>
+            <!-- page 409 (PDF 421) -->
+            <p>
+                From the definition of an infinite determinant (§ 2·8<!-- XREF: ch2, § 2·8 -->) it follows that
+                <md>
+                    <mrow>\Delta(i\mu) = \Delta_1(i\mu) \lim_{p \to \infty} \prod_{n=-p}^{p} \left\{\frac{\theta_0 - (i\mu - 2n)^2}{\theta_0 - 4n^2}\right\},</mrow>
+                </md>
+                and so
+                <md>
+                    <mrow>\Delta(i\mu) = -\Delta_1(i\mu) \frac{\sin \frac{1}{2}\pi (i\mu - \sqrt{\theta_0}) \sin \frac{1}{2}\pi (i\mu + \sqrt{\theta_0})}{\sin^2(\frac{1}{2}\pi \sqrt{\theta_0})}.</mrow>
+                </md>
+            </p>
+            <p>
+                Now, if the determinant <m>\Delta_1(i\mu)</m> be written out in full, it is easy to see
+                (i) that <m>\Delta_1(i\mu)</m> is an even periodic function of <m>\mu</m> with period <m>2i</m>, (ii) that <m>\Delta_1(i\mu)</m>
+                is an analytic function (cf. §§ 2·81, 3·34, 5·3<!-- XREF: ch2, § 2·81; ch3, § 3·34; ch5, § 5·3 -->) of <m>\mu</m> (except at its obvious simple
+                poles), which tends to unity as the real part of <m>\mu</m> tends to <m>\pm\infty</m>.
+            </p>
+            <p>
+                If now we choose the constant <m>K</m> so that the function <m>D(\mu)</m>, defined by
+                the equation
+                <md>
+                    <mrow>D(\mu) \equiv \Delta_1(i\mu) - K \{\cot \tfrac{1}{2}\pi (i\mu + \sqrt{\theta_0}) - \cot \tfrac{1}{2}\pi (i\mu - \sqrt{\theta_0})\},</mrow>
+                </md>
+                has no pole at the point <m>\mu = i\sqrt{\theta_0}</m>, then, since <m>D(\mu)</m> is an even periodic
+                function of <m>\mu</m>, it follows that <m>D(\mu)</m> has no pole at any of the points
+                <md>
+                    <mrow>2ni \pm i\sqrt{\theta_0},</mrow>
+                </md>
+                where <m>n</m> is any integer.
+            </p>
+            <p>
+                The function <m>D(\mu)</m> is therefore a periodic function of <m>\mu</m> (with period <m>2i</m>)
+                which has no poles, and which is obviously bounded as <m>R(\mu) \to \pm\infty</m>. The
+                conditions postulated in Liouville's theorem (§ 5·63<!-- XREF: ch5, § 5·63 -->) are satisfied, and so <m>D(\mu)</m>
+                is a constant; making <m>\mu \to +\infty</m>, we see that this constant is unity.
+            </p>
+            <p>
+                Therefore
+                <md>
+                    <mrow>\Delta_1(i\mu) = 1 + K \{\cot \tfrac{1}{2}\pi (i\mu + \sqrt{\theta_0}) - \cot \tfrac{1}{2}\pi (i\mu - \sqrt{\theta_0})\},</mrow>
+                </md>
+                and so
+                <md>
+                    <mrow>\Delta(i\mu) = -\frac{\sin \frac{1}{2}\pi (i\mu - \sqrt{\theta_0}) \sin \frac{1}{2}\pi (i\mu + \sqrt{\theta_0})}{\sin^2(\frac{1}{2}\pi \sqrt{\theta_0})} + 2K \cot(\tfrac{1}{2}\pi \sqrt{\theta_0}).</mrow>
+                </md>
+            </p>
+            <p>
+                To determine <m>K</m>, put <m>\mu = 0</m>; then
+                <md>
+                    <mrow>\Delta(0) = 1 + 2K \cot(\tfrac{1}{2}\pi \sqrt{\theta_0}).</mrow>
+                </md>
+            </p>
+            <p>
+                Hence, on subtraction,
+                <md>
+                    <mrow>\Delta(i\mu) = \Delta(0) - \frac{\sin^2(\frac{1}{2}\pi i\mu)}{\sin^2(\frac{1}{2}\pi \sqrt{\theta_0})},</mrow>
+                </md>
+                which is the result stated.
+            </p>
+            <!-- The statement is set in italics in running text, without a heading. -->
+            <theorem xml:id="ch19-theorem-hill-roots">
+                <statement>
+                    <p>
+                        The roots of Hill's determinantal equation are therefore the roots of the
+                        equation
+                        <md>
+                            <mrow>\sin^2(\tfrac{1}{2}\pi i\mu) = \Delta(0) \cdot \sin^2(\tfrac{1}{2}\pi \sqrt{\theta_0}).</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                When <m>\mu</m> has thus been determined, the coefficients <m>b_n</m> can be determined
+                in terms of <m>b_0</m> and cofactors of <m>\Delta(i\mu)</m>; and the solution of Hill's differential
+                equation is complete.
+            </p>
+            <!-- page 410 (PDF 422) -->
+            <!-- small type -->
+            <p xml:id="ch19-note-19-42">
+                [In case (I) of <xref ref="ch19-sec-19-41" text="custom">§ 19·41</xref>, the convergence of <m>\Sigma |b_n|</m> follows from the rearrangement theorem
+                of § 2·82<!-- XREF: ch2, § 2·82 -->; for <m>\Sigma n^2 |b_n|</m> is equal to <m>|b_0| \sum_{m=-\infty}^{\infty} |C_{m,0}| \div |C_{0,0}|</m>, where <m>C_{m,n}</m> is the cofactor of <m>B_{m,n}</m>
+                in <m>\Delta_1(i\mu)</m>; and <m>\Sigma |C_{m,0}|</m> is the determinant obtained by replacing the elements of the row
+                through the origin by numbers whose moduli are bounded.]
+            </p>
+            <p>
+                It was shewn by Hill that, for the purposes of his astronomical problem, a remarkably
+                good approximation to the value of <m>\mu</m> could be obtained by considering only the three
+                central rows and columns of his determinant.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 19·5 -->
+    <section xml:id="ch19-sec-19-5">
+        <title>The Lindemann-Stieltjes' theory of Mathieu's general equation</title>
+        <introduction>
+            <p>
+                Up to the present, Mathieu's equation has been treated as a linear
+                differential equation with periodic coefficients. Some extremely interesting
+                properties of the equation have been obtained by Lindemann<!-- Original: footnote * --><fn><pubtitle>Math. Ann.</pubtitle> xxii. (1883), p. 117.</fn> by the
+                substitution <m>\zeta = \cos^2 z</m>, which transforms the equation into an equation with
+                rational coefficients, namely
+                <md>
+                    <mrow>4\zeta(1 - \zeta) \frac{d^2 u}{d\zeta^2} + 2(1 - 2\zeta) \frac{du}{d\zeta} + (a - 16q + 32q\zeta) u = 0.</mrow>
+                </md>
+            </p>
+            <!-- small type -->
+            <p>
+                This equation, though it somewhat resembles the hypergeometric equation, is of higher
+                type than the equations dealt with in Chapters <xref ref="ch14" text="custom">xiv</xref> and <xref ref="ch16" text="custom">xvi</xref>, inasmuch as it has two
+                regular singularities at 0 and 1 and an irregular singularity at <m>\infty</m>; whereas the three
+                singularities of the hypergeometric equation are all regular, while the equation for <m>W_{k,m}(z)</m>
+                has one irregular singularity and only one regular singularity.
+            </p>
+            <p>
+                We shall now give a short account of Lindemann's analysis, with some
+                modifications due to Stieltjes<!-- Original: footnote † --><fn><pubtitle>Astr. Nach.</pubtitle> cix. (1884). The analysis is very similar to that employed by Hermite (<pubtitle>Oeuvres</pubtitle>, iii. p. 118) in connexion with Lamé's equation.</fn>.
+            </p>
+        </introduction>
+
+        <!-- Original: § 19·51 -->
+        <subsection xml:id="ch19-sec-19-51">
+            <title>Lindemann's form of Floquet's theorem</title>
+            <p>
+                Since Mathieu's equation (in Lindemann's form) has singularities at <m>\zeta = 0</m>
+                and <m>\zeta = 1</m>, the exponents at each being <m>0, \frac{1}{2}</m>, there exist solutions of the form
+                <md>
+                    <mrow>y_{00} = \sum_{n=0}^{\infty} a_n \zeta^n, \qquad y_{01} = \zeta^{\frac{1}{2}} \sum_{n=0}^{\infty} b_n \zeta^n,</mrow>
+                    <mrow>y_{10} = \sum_{n=0}^{\infty} a_n' (1 - \zeta)^n, \quad y_{11} = (1 - \zeta)^{\frac{1}{2}} \sum_{n=0}^{\infty} b_n' (1 - \zeta)^n;</mrow>
+                </md>
+                the first two series converge when <m>|\zeta| \lt 1</m>, the last two when <m>|1 - \zeta| \lt 1</m>.
+            </p>
+            <p>
+                When the <m>\zeta</m>-plane is cut along the real axis from 1 to <m>+\infty</m> and from
+                0 to <m>-\infty</m>, the four functions defined by these series are one-valued in the
+                cut plane; and so relations of the form
+                <md>
+                    <mrow>y_{10} = \alpha y_{00} + \beta y_{01}, \quad y_{11} = \gamma y_{00} + \delta y_{01}</mrow>
+                </md>
+                will exist throughout the cut plane.
+            </p>
+            <p>
+                Now suppose that <m>\zeta</m> describes a closed circuit round the origin, so that the
+                circuit crosses the cut from <m>-\infty</m> to 0: the analytic continuation of <m>y_{10}</m> is
+                <!-- page 411 (PDF 423) -->
+                <m>\alpha y_{00} - \beta y_{01}</m> (since <m>y_{00}</m> is unaffected by the description of the circuit, but <m>y_{01}</m>
+                changes sign) and the continuation of <m>y_{11}</m> is <m>\gamma y_{00} - \delta y_{01}</m>; <em>and so <m>Ay_{10}^2 + By_{11}^2</m> will
+                be unaffected by the description of the circuit if</em>
+                <md>
+                    <mrow>A(\alpha y_{00} + \beta y_{01})^2 + B(\gamma y_{00} + \delta y_{01})^2 \equiv A(\alpha y_{00} - \beta y_{01})^2 + B(\gamma y_{00} - \delta y_{01})^2,</mrow>
+                </md>
+                <em>i.e. if</em>
+                <md>
+                    <mrow>A\alpha\beta + B\gamma\delta = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Also <m>Ay_{10}^2 + By_{11}^2</m> obviously has not a branch-point at <m>\zeta = 1</m>, and so, if
+                <m>A\alpha\beta + B\gamma\delta = 0</m>, this function has no branch-points at 0 or 1, and, as it has no
+                other possible singularities in the finite part of the plane, <em>it must be an
+                integral function of <m>\zeta</m></em>.
+            </p>
+            <p>
+                The two expressions
+                <md>
+                    <mrow>A^{\frac{1}{2}} y_{10} + iB^{\frac{1}{2}} y_{11}, \quad A^{\frac{1}{2}} y_{10} - iB^{\frac{1}{2}} y_{11}</mrow>
+                </md>
+                are consequently two solutions of Mathieu's equation whose product is an
+                integral function of <m>\zeta</m>.
+            </p>
+            <p>
+                [This amounts to the fact (<xref ref="ch19-sec-19-4" text="custom">§ 19·4</xref>) that the product of <m>e^{\mu z} \phi(z)</m> and
+                <m>e^{-\mu z} \phi(-z)</m> is a <em>periodic integral</em> function of <m>z</m>.]
+            </p>
+        </subsection>
+
+        <!-- Original: § 19·52 -->
+        <subsection xml:id="ch19-sec-19-52">
+            <title>The determination of the integral function associated with Mathieu's general equation</title>
+            <p>
+                <!-- As printed: F(z), where F(ζ) is meant (the letter is the flat-topped z, not ζ). -->
+                The integral function <m>F(z) \equiv Ay_{10}^2 + By_{11}^2</m>, just introduced, can be
+                determined without difficulty; for if <m>y_{10}</m> and <m>y_{11}</m> are any solutions of
+                <md>
+                    <mrow>\frac{d^2 u}{d\zeta^2} + P(\zeta) \frac{du}{d\zeta} + Q(\zeta) u = 0,</mrow>
+                </md>
+                their squares (and consequently any linear combination of their squares)
+                satisfy the equation<!-- Original: footnote * --><fn>Appell, <pubtitle>Comptes Rendus</pubtitle>, xci.</fn>
+                <md>
+                    <mrow>\frac{d^3 y}{d\zeta^3} + 3P(\zeta) \frac{d^2 y}{d\zeta^2} + [P'(\zeta) + 4Q(\zeta) + 2\{P(\zeta)\}^2] \frac{dy}{d\zeta}</mrow>
+                    <mrow>\qquad + 2[Q'(\zeta) + 2P(\zeta) Q(\zeta)] y = 0;</mrow>
+                </md>
+                in the case under consideration, this result reduces to
+                <md>
+                    <mrow>\zeta(1 - \zeta) \frac{d^3 F(\zeta)}{d\zeta^3} + \tfrac{3}{2}(1 - 2\zeta) \frac{d^2 F(\zeta)}{d\zeta^2}</mrow>
+                    <mrow>\qquad + (a - 1 - 16q + 32q\zeta) \frac{dF(\zeta)}{d\zeta} + 16qF(\zeta) = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Let the Maclaurin series for <m>F(\zeta)</m> be <m>\sum_{n=0}^{\infty} c_n \zeta^n</m>; on substitution, we easily
+                obtain the recurrence formula for the coefficients <m>c_n</m>, namely
+                <md>
+                    <mrow>v_{n+1} c_{n+2} = u_n c_{n+1} + c_n,</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>u_n = -\frac{(n + 1) \{(n + 1)^2 - a + 16q\}}{16q (2n + 1)}, \qquad v_n = -\frac{n (n + 1) (2n + 1)}{32q (2n - 1)}.</mrow>
+                </md>
+            </p>
+            <!-- page 412 (PDF 424) -->
+            <p>
+                At first sight, it appears from the recurrence formula that <m>c_0</m> and <m>c_1</m> can
+                be chosen arbitrarily, and the remaining coefficients <m>c_2, c_3, \ldots</m> calculated in
+                terms of them; but the third order equation has a singularity at <m>\zeta = 1</m>, and
+                the series thus obtained would have only unit radius of convergence. It is
+                necessary to choose the value of the ratio <m>c_1/c_0</m> so that the series may
+                converge for all values of <m>\zeta</m>.
+            </p>
+            <p>
+                The recurrence formula, when written in the form
+                <md>
+                    <mrow>(c_n/c_{n+1}) = u_n + \frac{v_{n+1}}{(c_{n+1}/c_{n+2})},</mrow>
+                </md>
+                suggests the consideration of the infinite continued fraction
+                <md>
+                    <mrow>u_n + \frac{v_{n+1}}{u_{n+1} +} \, \frac{v_{n+2}}{u_{n+2} +} \ldots = \lim_{m \to \infty} \left\{u_n + \frac{v_{n+1}}{u_{n+1} +} \ldots + \frac{v_{n+m}}{u_{n+m}}\right\}.</mrow>
+                </md>
+            </p>
+            <p>
+                The continued fraction on the right can be written<!-- Original: footnote * --><fn>Sylvester, <pubtitle>Phil. Mag.</pubtitle> (4), Vol. v. (1853), p. 446.</fn>
+                <md>
+                    <mrow>u_n K(n, n + m)/K(n + 1, n + m),</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>K(n, n + m) = \begin{vmatrix}
+                        1\ , \amp v_{n+1}/u_n, \amp 0\ , \amp \cdots\cdots \\
+                        -u_{n+1}^{-1}, \amp 1\ , \amp v_{n+2}/u_{n+1}, \amp \cdots\cdots \\
+                        0\ , \amp -u_{n+2}^{-1}, \amp 1\ , \amp \cdots\cdots \\
+                        \cdots\cdots \amp \cdots\cdots \amp \cdots\cdots \amp \cdots\cdots \\
+                        \cdots\cdots \amp \cdots\cdots \amp -u_{n+m}^{-1}, \amp 1
+                    \end{vmatrix}.</mrow>
+                </md>
+            </p>
+            <p>
+                The limit of this, as <m>m \to \infty</m>, is a convergent determinant of von Koch's
+                type (by the example of § 2·82<!-- XREF: ch2, § 2·82, the example -->); and since
+                <md>
+                    <mrow>\sum_{r=n}^{\infty} \left|\frac{v_{r+1}}{u_r u_{r+1}}\right| \to 0 \text{ as } n \to \infty,</mrow>
+                </md>
+                it is easily seen that <m>K(n, \infty) \to 1</m> as <m>n \to \infty</m>.
+            </p>
+            <p>
+                Therefore, if
+                <md>
+                    <mrow>\frac{c_n}{c_{n+1}} = \frac{u_n K(n, \infty)}{K(n + 1, \infty)},</mrow>
+                </md>
+                then <m>c_n</m> satisfies the recurrence formula and, since <m>c_{n+1}/c_n \to 0</m> as <m>n \to \infty</m>, the
+                resulting series for <m>F(\zeta)</m> is an integral function. From the recurrence formula
+                it is obvious that all the coefficients <m>c_n</m> are finite, since they are finite when <m>n</m>
+                is sufficiently large. The construction of the integral function <m>F(\zeta)</m> has
+                therefore been effected.
+            </p>
+        </subsection>
+
+        <!-- Original: § 19·53 -->
+        <subsection xml:id="ch19-sec-19-53">
+            <title>The solution of Mathieu's equation in terms of <m>F(\zeta)</m></title>
+            <p>
+                If <m>w_1</m> and <m>w_2</m> be two particular solutions of
+                <md>
+                    <mrow>\frac{d^2 u}{d\zeta^2} + P(\zeta) \frac{du}{d\zeta} + Q(\zeta) u = 0,</mrow>
+                </md>
+                then<!-- Original: footnote † --><fn>Abel, <pubtitle>Crelle</pubtitle>, ii. p. 22. Dashes denote differentiations with regard to <m>\zeta</m>.</fn>
+                <md>
+                    <mrow>w_2 w_1' - w_1 w_2' = C \exp\left\{-\int_0^{\zeta} P(\zeta) \, d\zeta\right\},</mrow>
+                </md>
+                <!-- page 413 (PDF 425) -->
+                where <m>C</m> is a definite constant. Taking <m>w_1</m> and <m>w_2</m> to be those two solutions of
+                Mathieu's general equation whose product is <m>F(\zeta)</m>, we have
+                <md>
+                    <mrow>\frac{w_1'}{w_1} - \frac{w_2'}{w_2} = \frac{C}{\zeta^{\frac{1}{2}} (1 - \zeta)^{\frac{1}{2}} F(\zeta)}, \quad \frac{w_1'}{w_1} + \frac{w_2'}{w_2} = \frac{F'(\zeta)}{F(\zeta)},</mrow>
+                </md>
+                the latter following at once from the equation <m>w_1 w_2 = F(\zeta)</m>.
+            </p>
+            <p>
+                Solving these equations for <m>w_1'/w_1</m> and <m>w_2'/w_2</m>, and then integrating, we at
+                once get
+                <md>
+                    <mrow>w_1 = \gamma_1 \{F(\zeta)\}^{\frac{1}{2}} \exp\left\{\tfrac{1}{2} C \int_0^{\zeta} \frac{d\zeta}{\zeta^{\frac{1}{2}} (1 - \zeta)^{\frac{1}{2}} F(\zeta)}\right\},</mrow>
+                    <mrow>w_2 = \gamma_2 \{F(\zeta)\}^{\frac{1}{2}} \exp\left\{-\tfrac{1}{2} C \int_0^{\zeta} \frac{d\zeta}{\zeta^{\frac{1}{2}} (1 - \zeta)^{\frac{1}{2}} F(\zeta)}\right\},</mrow>
+                </md>
+                where <m>\gamma_1</m>, <m>\gamma_2</m> are constants of integration; obviously no real generality is lost
+                by taking <m>c_0 = \gamma_1 = \gamma_2 = 1</m>.
+            </p>
+            <p>
+                From the former result we have, for small values of <m>|\zeta|</m>,
+                <md>
+                    <mrow>w_1 = 1 + C\zeta^{\frac{1}{2}} + \tfrac{1}{2}(c_1 + C^2) \zeta + O(\zeta^{\frac{3}{2}}),</mrow>
+                </md>
+                while, in the notation of <xref ref="ch19-sec-19-51" text="custom">§ 19·51</xref>, we have <m>a_1/a_0 = -\frac{1}{2} a + 8q</m>.
+            </p>
+            <p>
+                Hence
+                <md>
+                    <mrow>C^2 = 16q - a - c_1.</mrow>
+                </md>
+            </p>
+            <p>
+                This equation determines <m>C</m> in terms of <m>a</m>, <m>q</m> and <m>c_1</m>, the value of <m>c_1</m> being
+                <md>
+                    <mrow>K(1, \infty) \div \{u_0 K(0, \infty)\}.</mrow>
+                </md>
+            </p>
+            <!-- Original: Example 1 (§ 19·53) -->
+            <example xml:id="ch19-ex-19-53-1">
+                <p>
+                    If the solutions of Mathieu's equation be <m>e^{\pm\mu z} \phi(\pm z)</m>, where <m>\phi(z)</m> is
+                    periodic, shew that
+                    <md>
+                        <mrow>\pi\mu = \pm C \int_0^{\pi} \frac{dz}{F(\cos^2 z)}.</mrow>
+                    </md>
+                </p>
+            </example>
+            <!-- Original: Example 2 (§ 19·53) -->
+            <example xml:id="ch19-ex-19-53-2">
+                <p>
+                    Shew that the zeros of <m>F(\zeta)</m> are all simple, unless <m>C = 0</m>.
+                    (Stieltjes.)
+                </p>
+                <p>
+                    [If <m>F(\zeta)</m> could have a repeated zero, <m>w_1</m> and <m>w_2</m> would then have an essential singularity.]
+                </p>
+            </example>
+        </subsection>
+    </section>
+
+    <!-- Original: § 19·6 -->
+    <section xml:id="ch19-sec-19-6">
+        <title>A second method of constructing the Mathieu function</title>
+        <introduction>
+            <p>
+                So far, it has been assumed that all the various series of <xref ref="ch19-sec-19-3" text="custom">§ 19·3</xref> involved
+                in the expressions for <m>\mathit{ce}_N(z, q)</m> and <m>\mathit{se}_N(z, q)</m> are convergent.
+            </p>
+            <!-- The statement is set in italics in running text, without a heading; the footnote calls it "this theorem". -->
+            <theorem xml:id="ch19-theorem-convergence">
+                <statement>
+                    <p>
+                        It will now be
+                        shewn that <m>\mathit{ce}_N(z, q)</m> and <m>\mathit{se}_N(z, q)</m> are integral functions of <m>z</m> and that the
+                        coefficients in their expansions as Fourier series are power series in <m>q</m> which
+                        converge absolutely when <m>|q|</m> is sufficiently small<!-- Original: footnote * --><fn>The essential part of this theorem is the <em>convergence of the series which occur in the coefficients</em>; it is already known (§§ 10·2, 10·21<!-- XREF: ch10, §§ 10·2, 10·21 -->) that solutions of Mathieu's equation are integral functions of <m>z</m>, and (in the case of <em>periodic</em> solutions) the existence of the Fourier expansion follows from § 9·11<!-- XREF: ch9, § 9·11 -->.</fn>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                To obtain this result for the functions <m>\mathit{ce}_N(z, q)</m>, we shall shew how to
+                determine a particular integral of the equation
+                <md>
+                    <mrow>\frac{d^2 u}{dz^2} + (a + 16q \cos 2z) u = \psi(a, q) \cos Nz</mrow>
+                </md>
+                <!-- page 414 (PDF 426) -->
+                in the form of a Fourier series converging over the whole <m>z</m>-plane, where
+                <m>\psi(a, q)</m> is a function of the parameters <m>a</m> and <m>q</m>. The equation <m>\psi(a, q) = 0</m>
+                then determines a relation between <m>a</m> and <m>q</m> which gives rise to a Mathieu
+                function. The reader who is acquainted with the method of Frobenius<!-- Original: footnote * --><fn><pubtitle>Crelle</pubtitle>, lxxvi. pp. 214<ndash/>224.</fn> as
+                applied to the solution of linear differential equations in power series will
+                recognise the resemblance of the following analysis to his work.
+            </p>
+            <p>
+                Write <m>a = N^2 + 8p</m>, where <m>N</m> is zero or a positive or negative integer.
+            </p>
+            <p>
+                Mathieu's equation becomes
+                <md>
+                    <mrow>\frac{d^2 u}{dz^2} + N^2 u = -8(p + 2q \cos 2z) u.</mrow>
+                </md>
+            </p>
+            <p>
+                If <m>p</m> and <m>q</m> are neglected, a solution of this equation is <m>u = \cos Nz = U_0(z)</m>,
+                say.
+            </p>
+            <p>
+                To obtain a closer approximation, write <m>-8(p + 2q \cos 2z) U_0(z)</m> as a sum
+                of cosines, i.e. in the form
+                <md>
+                    <mrow>-8\{q \cos(N - 2) z + p \cos Nz + q \cos(N + 2) z\} = V_1(z), \text{ say.}</mrow>
+                </md>
+            </p>
+            <p>
+                Then, instead of solving <m>\frac{d^2 u}{dz^2} + N^2 u = V_1(z)</m>, suppress the terms<!-- Original: footnote † --><fn>The reason for this suppression is that the particular integral of <m>\frac{d^2 u}{dz^2} + N^2 u = \cos Nz</m> contains non-periodic terms.</fn> in <m>V_1(z)</m>
+                which involve <m>\cos Nz</m>; i.e. consider the function <m>W_1(z)</m> where<!-- Original: footnote ‡ --><fn>Unless <m>N = 1</m>, in which case <m>W_1(z) = V_1(z) + 8(p + q) \cos z</m>.</fn>
+                <md>
+                    <mrow>W_1(z) = V_1(z) + 8p \cos Nz.</mrow>
+                </md>
+            </p>
+            <p>
+                A particular integral of
+                <md>
+                    <mrow>\frac{d^2 u}{dz^2} + N^2 u = W_1(z)</mrow>
+                </md>
+                is
+                <md>
+                    <mrow>u = 2\left\{\frac{q}{1(1 - N)} \cos(N - 2) z + \frac{q}{1(1 + N)} \cos(N + 2) z\right\} = U_1(z), \text{ say.}</mrow>
+                </md>
+            </p>
+            <p>
+                Now express <m>-8(p + 2q \cos 2z) U_1(z)</m> as a sum of cosines; calling this
+                sum <m>V_2(z)</m>, choose <m>\alpha_2</m> to be such a function of <m>p</m> and <m>q</m> that <m>V_2(z) + \alpha_2 \cos Nz</m>
+                contains no term in <m>\cos Nz</m>; and let <m>V_2(z) + \alpha_2 \cos Nz = W_2(z)</m>.
+            </p>
+            <p>
+                Solve the equation
+                <md>
+                    <mrow>\frac{d^2 u}{dz^2} + N^2 u = W_2(z),</mrow>
+                </md>
+                and continue the process. Three sets of functions <m>U_m(z)</m>, <m>V_m(z)</m>, <m>W_m(z)</m>
+                are thus obtained, such that <m>U_m(z)</m> and <m>W_m(z)</m> contain no term in <m>\cos Nz</m>
+                when <m>m \neq 0</m>, and
+                <md>
+                    <mrow>W_m(z) = V_m(z) + \alpha_m \cos Nz, \quad V_m(z) = -8(p + 2q \cos 2z) U_{m-1}(z),</mrow>
+                    <mrow>\frac{d^2 U_m(z)}{dz^2} + N^2 U_m(z) = W_m(z),</mrow>
+                </md>
+                where <m>\alpha_m</m> is a function of <m>p</m> and <m>q</m> but not of <m>z</m>.
+            </p>
+            <!-- page 415 (PDF 427) -->
+            <p>
+                It follows that
+                <!-- As printed: the last line has U_{m-1}(z) summed from m = 0 to n - 1. -->
+                <md>
+                    <mrow>\left\{\frac{d^2}{dz^2} + N^2\right\} \sum_{m=0}^{n} U_m(z) = \sum_{m=1}^{n} W_m(z)</mrow>
+                    <mrow>\qquad = \sum_{m=1}^{n} V_m(z) + \left(\sum_{m=1}^{n} \alpha_m\right) \cos Nz</mrow>
+                    <mrow>\qquad = -8(p + 2q \cos 2z) \sum_{m=0}^{n-1} U_{m-1}(z) + \left(\sum_{m=1}^{n} \alpha_m\right) \cos Nz.</mrow>
+                </md>
+            </p>
+            <p>
+                Therefore, if <m>U(z) = \sum_{m=0}^{\infty} U_m(z)</m> be a uniformly convergent series of analytic
+                functions throughout a two-dimensional region in the <m>z</m>-plane, we have
+                (§ 5·3<!-- XREF: ch5, § 5·3 -->)
+                <md>
+                    <mrow>\frac{d^2 U(z)}{dz^2} + (a + 16q \cos 2z) U(z) = \psi(a, q) \cos Nz,</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>\psi(a, q) = \sum_{m=1}^{\infty} \alpha_m.</mrow>
+                </md>
+            </p>
+            <p>
+                It is obvious that, if <m>a</m> be so chosen that <m>\psi(a, q) = 0</m>, then <m>U(z)</m> reduces
+                to <m>\mathit{ce}_N(z)</m>.
+            </p>
+            <p>
+                A similar process can obviously be carried out for the function <m>\mathit{se}_N(z, q)</m>
+                by making use of sines of multiples of <m>z</m>.
+            </p>
+        </introduction>
+
+        <!-- Original: § 19·61 -->
+        <!-- The whole of § 19·61 is in small type. -->
+        <subsection xml:id="ch19-sec-19-61">
+            <title>The convergence of the series defining Mathieu functions</title>
+            <p>
+                We shall now examine the expansion of <xref ref="ch19-sec-19-6" text="custom">§ 19·6</xref> more closely, with a view to investigating
+                the convergence of the series involved.
+            </p>
+            <p>
+                When <m>n \geqslant 1</m>, we may obviously write
+                <md>
+                    <mrow>U_n(z) = \sum_{r=1}^{n}{}^{*} \beta_{n,r} \cos(N - 2r) z + \sum_{r=1}^{n} \alpha_{n,r} \cos(N + 2r) z,</mrow>
+                </md>
+                the asterisk denoting that the first summation ceases at the greatest value of <m>r</m> for which
+                <m>r \leqslant \frac{1}{2} N</m>.
+            </p>
+            <p>
+                Since
+                <md>
+                    <mrow>\left\{\frac{d^2}{dz^2} + N^2\right\} U_{n+1}(z) = \alpha_{n+1} \cos Nz - 8(p + 2q \cos 2z) U_n(z),</mrow>
+                </md>
+                it follows on equating coefficients of <m>\cos(N \pm 2r) z</m> on each side of the equation<!-- Original: footnote † --><fn>When <m>N = 0</m> or 1 these equations must be modified by the suppression of all the coefficients <m>\beta_{n,r}</m>.</fn> that
+                <md>
+                    <mrow>\alpha_{n+1} = 8q(\alpha_{n,1} + \beta_{n,1}),</mrow>
+                    <mrow>r(r + N) \alpha_{n+1,r} = 2\{p\alpha_{n,r} + q(\alpha_{n,r-1} + \alpha_{n,r+1})\} \qquad (r = 1, 2, \ldots),</mrow>
+                    <mrow>r(r - N) \beta_{n+1,r} = 2\{p\beta_{n,r} + q(\beta_{n,r-1} + \beta_{n,r+1})\} \qquad (r \leqslant \tfrac{1}{2} N).</mrow>
+                </md>
+            </p>
+            <p>
+                These formulae hold universally with the following conventions<!-- Original: footnote ‡ --><fn>The conventions (ii) and (iii) are due to the fact that <m>\cos z = \cos(-z)</m>, <m>\cos 2z = \cos(-2z)</m>.</fn>:
+                <md>
+                    <mrow>\text{(i)} \quad \alpha_{n,0} = \beta_{n,0} = 0 \quad (n = 1, 2, \ldots); \qquad \alpha_{n,r} = \beta_{n,r} = 0 \quad (r \gt n)</mrow>
+                    <mrow>\text{(ii)} \quad \beta_{n, \frac{1}{2} N + 1} = \beta_{n, \frac{1}{2} N - 1} \text{ when } N \text{ is even and } r = \tfrac{1}{2} N,</mrow>
+                    <mrow>\text{(iii)} \quad \beta_{n, \frac{1}{2}(N + 1)} = \beta_{n, \frac{1}{2}(N - 1)} \text{ when } N \text{ is odd and } r = \tfrac{1}{2}(N - 1).</mrow>
+                </md>
+            </p>
+            <!-- page 416 (PDF 428) -->
+            <p>
+                The reader will easily obtain the following special formulae:
+                <md>
+                    <mrow>\text{(I)} \quad \alpha_1 = 8p, \quad (N \neq 1); \qquad \alpha_1 = 8(p + q), \quad (N = 1),</mrow>
+                    <mrow>\text{(II)} \quad \alpha_{n,n} = \frac{(2q)^n \cdot N!}{n!\, (N + n)!}, \quad (N \neq 0); \qquad \alpha_{n,n} = \frac{2^{n+1} q^n}{(n!)^2}, \quad (N = 0).</mrow>
+                </md>
+            </p>
+            <p>
+                (III) <m>\alpha_{n,r}</m> and <m>\beta_{n,r}</m> are homogeneous polynomials of degree <m>n</m> in <m>p</m> and <m>q</m>.
+            </p>
+            <p>
+                If
+                <md>
+                    <mrow>\sum_{n=r}^{\infty} \alpha_{n,r} = A_r, \quad \sum_{n=r}^{\infty} \beta_{n,r} = B_r,</mrow>
+                </md>
+                we have
+                <md>
+                    <mrow>\psi(a, q) = 8p + 8q(A_1 + B_1) \qquad (N \neq 1),</mrow>
+                    <mrow xml:id="ch19-eq-A">r(r + N) A_r = 2\{pA_r + q(A_{r-1} + A_{r+1})\} \tag{A}</mrow>
+                    <mrow xml:id="ch19-eq-B">r(r - N) B_r = 2\{pB_r + q(B_{r-1} + B_{r+1})\} \tag{B}</mrow>
+                </md>
+                where <m>A_0 = B_0 = 1</m> and <m>B_r</m> is subject to conventions due to (ii) and (iii) above.
+            </p>
+            <p>
+                Now write <m>w_r = -q\{r(r + N) - 2p\}^{-1}</m>, <m>w_r' = -q\{r(r - N) - 2p\}^{-1}</m>.
+            </p>
+            <p>
+                The result of eliminating <m>A_1, A_2, \ldots A_{r-1}, A_{r+1}, \ldots</m> from the set of equations <xref ref="ch19-eq-A" text="custom">(A)</xref> is
+                <md>
+                    <mrow>A_r \Delta_0 = (-)^r w_1 w_2 \ldots w_r \Delta_r,</mrow>
+                </md>
+                where <m>\Delta_r</m> is the infinite determinant of von Koch's type (§ 2·82<!-- XREF: ch2, § 2·82 -->)
+                <md>
+                    <mrow>\Delta_r = \begin{vmatrix}
+                        1\ , \amp w_{r+1}, \amp 0\ , \amp 0\ , \amp \cdots \\
+                        w_{r+2}, \amp 1\ , \amp w_{r+2}, \amp 0\ , \amp \cdots \\
+                        0\ , \amp w_{r+3}, \amp 1\ , \amp w_{r+3}, \amp \cdots \\
+                        \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots
+                    \end{vmatrix}.</mrow>
+                </md>
+            </p>
+            <p>
+                The determinant converges absolutely (§ 2·82 example<!-- XREF: ch2, § 2·82, the example -->) if no denominator vanishes;
+                and <m>\Delta_r \to 1</m> as <m>r \to \infty</m> (cf. <xref ref="ch19-sec-19-52" text="custom">§ 19·52</xref>). If <m>p</m> and <m>q</m> be given such values that <m>\Delta_0 \neq 0</m>,
+                <m>2p \neq r(r + N)</m>, where <m>r = 1, 2, 3, \ldots</m>, the series
+                <md>
+                    <mrow>\sum_{r=1}^{\infty} (-)^r w_1 w_2 \ldots w_r \Delta_r \Delta_0^{-1} \cos(N + 2r) z</mrow>
+                </md>
+                represents an integral function of <m>z</m>.
+            </p>
+            <p>
+                In like manner <m>B_r D_0 = (-)^r w_1' w_2' \ldots w_r' D_r</m>, where <m>D_r</m> is the finite determinant
+                <md>
+                    <mrow>\begin{vmatrix}
+                        1\ , \amp w'_{r+1}, \amp 0\ , \amp \cdots \\
+                        w'_{r+2}, \amp 1\ , \amp w'_{r+2}, \amp \cdots \\
+                        \cdots \amp \cdots \amp \cdots \amp \cdots
+                    \end{vmatrix},</mrow>
+                </md>
+                the last row being <m>0, 0, \ldots 0, 2w'_{\frac{1}{2} N}, 1</m> or <m>0, 0, \ldots 0, w'_{\frac{1}{2}(N - 1)}, 1 + w'_{\frac{1}{2}(N - 1)}</m> as <m>N</m> is even
+                or odd.
+            </p>
+            <p>
+                The series <m>\sum_{n=0}^{\infty} U_n(z)</m> is therefore
+                <md>
+                    <mrow>\cos Nz + \Delta_0^{-1} \sum_{r=1}^{\infty} (-)^r w_1 w_2 \ldots w_r \Delta_r \cos(N + 2r) z</mrow>
+                    <mrow>\qquad + D_0^{-1} \sum_{r=1}^{r \leqslant \frac{1}{2} N} (-)^r w_1' w_2' \ldots w_r' D_r \cos(N - 2r) z,</mrow>
+                </md>
+                these series converging uniformly in any bounded domain of values of <m>z</m>, so that term-by-term
+                differentiations are permissible.
+            </p>
+            <p>
+                Further, the condition <m>\psi(a, q) = 0</m> is equivalent to
+                <md>
+                    <mrow>p = q\left(\frac{w_1 \Delta_1}{\Delta_0} + \frac{w_1' D_1}{D_0}\right),</mrow>
+                </md>
+                i.e.
+                <md>
+                    <mrow>p \Delta_0 D_0 - q(w_1 \Delta_1 D_0 + w_1' D_1 \Delta_0) = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                If we multiply by
+                <md>
+                    <mrow>\prod_{r=1}^{\infty} \left\{1 - \frac{2p}{r(r + N)}\right\} \prod_{r=1}^{r \leqslant \frac{1}{2} N} \left\{1 - \frac{2p}{r(r - N)}\right\},</mrow>
+                </md>
+                <!-- page 417 (PDF 429) -->
+                the expression on the left becomes an integral function of both <m>p</m> and <m>q</m>, <m>\Psi(a, q)</m>, say; the
+                terms of <m>\Psi(a, q)</m>, which are of lowest degrees in <m>p</m> and <m>q</m>, are respectively <m>p</m> and
+                <md>
+                    <mrow>q^2 \left\{\frac{1}{N - 1} - \frac{1}{N + 1}\right\}.</mrow>
+                </md>
+            </p>
+            <p>
+                Now expand
+                <md>
+                    <mrow>\frac{1}{2\pi i} \int \frac{p}{\Psi(N^2 + 8p, q)} \frac{\partial \Psi(N^2 + 8p, q)}{\partial p} \, dp</mrow>
+                </md>
+                in ascending powers of <m>q</m> (cf. § 7·31<!-- XREF: ch7, § 7·31 -->), the contour being a small circle in the <m>p</m>-plane, with
+                centre at the origin, and <m>|q|</m> being so small that <m>\Psi(N^2 + 8p, q)</m> has only one zero inside the
+                contour. Then it follows, just as in § 7·31<!-- XREF: ch7, § 7·31 -->, that, for sufficiently small values of <m>|q|</m>,
+                we may expand <m>p</m> as a power series in <m>q</m> commencing<!-- Original: footnote * --><fn>If <m>N = 1</m> this result has to be modified, since there is an additional term <m>q</m> on the right and the term <m>q^2/(N - 1)</m> does not appear.</fn> with a term in <m>q^2</m>; and if <m>|q|</m>
+                be sufficiently small <m>D_0</m> and <m>\Delta_0</m> will not vanish, since both are equal to 1 when <m>q = 0</m>.
+            </p>
+            <p>
+                On substituting for <m>p</m> in terms of <m>q</m> throughout the series for <m>U(z)</m>, we see that the
+                series involved in <m>\mathit{ce}_N(z, q)</m> are absolutely convergent when <m>|q|</m> is sufficiently small.
+            </p>
+            <p>
+                The series involved in <m>\mathit{se}_N(z, q)</m> may obviously be investigated in a similar manner.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 19·7 -->
+    <!-- The whole of § 19·7 is in small type. -->
+    <section xml:id="ch19-sec-19-7">
+        <title>The method of change of parameter</title>
+        <!-- The footnote mark † is printed on the heading; the note is hung on the first words of the section. -->
+        <p>
+            The methods<!-- Original: footnote † (on the heading) --><fn>Whittaker, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> xxxii.</fn> of Hill and of Lindemann-Stieltjes are effective in determining <m>\mu</m>, but
+            only after elaborate analysis. Such analysis is inevitable, as <m>\mu</m> is by no means a simple
+            function of <m>q</m>; this may be seen by giving <m>q</m> an assigned real value and making <m>a</m> vary
+            from <m>-\infty</m> to <m>+\infty</m>; then <m>\mu</m> alternates between real and complex values, the changes taking
+            place when, with the Hill-Mathieu notation, <m>\Delta(0) \sin^2(\frac{1}{2}\pi \sqrt{a})</m> passes through the values
+            0 and 1; the complicated nature of this condition is due to the fact that <m>\Delta(0)</m> is an
+            elaborate expression involving both <m>a</m> and <m>q</m>.
+        </p>
+        <p>
+            It is, however, possible to express <m>\mu</m> and <m>a</m> in terms of <m>q</m> and of a new parameter <m>\sigma</m>,
+            and the results are very well adapted for purposes of numerical computation when <m>|q|</m>
+            is small<!-- Original: footnote ‡ --><fn>They have been applied to Hill's problem by Ince, <pubtitle>Monthly Notices of the R. A. S.</pubtitle> lxxv.</fn>.
+        </p>
+        <p>
+            The introduction of the parameter <m>\sigma</m> is suggested by the series for <m>\mathit{ce}_1(z, q)</m> and <m>\mathit{se}_1(z, q)</m>
+            given in <xref ref="ch19-ex-19-3-1" text="custom">§ 19·3 example 1</xref>; a consideration of these series leads us to investigate the
+            potentialities of a solution of Mathieu's general equation in the form <m>y = e^{\mu z} \phi(z)</m>, where
+            <md>
+                <mrow>\phi(z) = \sin(z - \sigma) + a_3 \cos(3z - \sigma) + b_3 \sin(3z - \sigma) + a_5 \cos(5z - \sigma) + b_5 \sin(5z - \sigma) + \ldots,</mrow>
+            </md>
+            the parameter <m>\sigma</m> being rendered definite by the fact that no term in <m>\cos(z - \sigma)</m> is to appear
+            in <m>\phi(z)</m>; the special functions <m>\mathit{se}_1(z, q)</m>, <m>\mathit{ce}_1(z, q)</m> are the cases of this solution in which
+            <m>\sigma</m> is 0 or <m>\frac{1}{2}\pi</m>.
+        </p>
+        <p>
+            On substituting this expression in Mathieu's equation, the reader will have no difficulty
+            in obtaining the following approximations, valid for<!-- Original: footnote § --><fn>The parameters <m>q</m> and <m>\sigma</m> are to be regarded as fundamental in this analysis, instead of <m>a</m> and <m>q</m> as hitherto.</fn> small values of <m>q</m> and real values of <m>\sigma</m>:
+            <md>
+                <mrow>\mu = 4q \sin 2\sigma - 12q^3 \sin 2\sigma - 12q^4 \sin 4\sigma + O(q^5),</mrow>
+                <mrow>a = 1 + 8q \cos 2\sigma + (-16 + 8 \cos 4\sigma) q^2 - 8q^3 \cos 2\sigma + (\tfrac{256}{3} - 88 \cos 4\sigma) q^4 + O(q^5),</mrow>
+                <mrow>a_3 = 3q^2 \sin 2\sigma + 3q^3 \sin 4\sigma + (-\tfrac{274}{9} \sin 2\sigma + 9 \sin 6\sigma) q^4 + O(q^5),</mrow>
+                <mrow>b_3 = q + q^2 \cos 2\sigma + (-\tfrac{14}{3} + 5 \cos 4\sigma) q^3 + (-\tfrac{74}{9} \cos 2\sigma + 7 \cos 6\sigma) q^4 + O(q^5),</mrow>
+                <mrow>a_5 = \tfrac{14}{9} q^3 \sin 2\sigma + \tfrac{44}{27} q^4 \sin 4\sigma + O(q^5),</mrow>
+                <mrow>b_5 = \tfrac{1}{3} q^2 + \tfrac{4}{9} q^3 \cos 2\sigma + (-\tfrac{155}{54} + \tfrac{82}{27} \cos 4\sigma) q^4 + O(q^5),</mrow>
+                <mrow>a_7 = \tfrac{35}{108} q^4 \sin 2\sigma + O(q^5), \quad b_7 = \tfrac{1}{18} q^3 + \tfrac{1}{12} q^4 \cos 2\sigma + O(q^5),</mrow>
+                <mrow>a_9 = O(q^5), \quad b_9 = \tfrac{1}{180} q^4 + O(q^5),</mrow>
+            </md>
+            the constants involved in the various functions <m>O(q^5)</m> depending on <m>\sigma</m>.
+        </p>
+        <!-- page 418 (PDF 430) -->
+        <p>
+            The domains of values of <m>q</m> and <m>\sigma</m> for which these series converge have not yet been
+            determined<!-- Original: footnote * --><fn>It seems highly probable that, if <m>|q|</m> is sufficiently small, the series converge for all real values of <m>\sigma</m>, and also for complex values of <m>\sigma</m> for which <m>|I(\sigma)|</m> is sufficiently small. It may be noticed that, when <m>q</m> is real, real and purely imaginary values of <m>\sigma</m> correspond respectively to real and purely imaginary values of <m>\mu</m>.</fn>.
+        </p>
+        <p>
+            If the solution thus obtained be called <m>\Lambda(z, \sigma, q)</m>, then <m>\Lambda(z, \sigma, q)</m> and <m>\Lambda(z, -\sigma, q)</m> form
+            a fundamental system of solutions of Mathieu's general equation if <m>\mu \neq 0</m>.
+        </p>
+        <!-- Original: Example 1 (§ 19·7) -->
+        <example xml:id="ch19-ex-19-7-1">
+            <p>
+                Shew that, if <m>\sigma = i \times 0{\cdot}5</m> and <m>q = 0{\cdot}01</m>, then
+                <md>
+                    <mrow>a = 1{\cdot}124{,}841{,}4 \ldots, \qquad \mu = i \times 0{\cdot}046{,}993{,}5 \ldots;</mrow>
+                </md>
+                shew also that, if <m>\sigma = i</m> and <m>q = 0{\cdot}01</m>, then
+                <md>
+                    <mrow>a = 1{\cdot}321{,}169{,}3 \ldots, \qquad \mu = i \times 0{\cdot}145{,}027{,}6 \ldots.</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- Original: Example 2 (§ 19·7) -->
+        <example xml:id="ch19-ex-19-7-2">
+            <p>
+                Obtain the equations
+                <md>
+                    <mrow>\mu = 4q \sin 2\sigma - 4qa_3,</mrow>
+                    <mrow>a = 1 + 8q \cos 2\sigma - \mu^2 - 8qb_3,</mrow>
+                </md>
+                expressing <m>\mu</m> and <m>a</m> in finite terms as functions of <m>q</m>, <m>\sigma</m>, <m>a_3</m> and <m>b_3</m>.
+            </p>
+        </example>
+        <!-- Original: Example 3 (§ 19·7) -->
+        <example xml:id="ch19-ex-19-7-3">
+            <p>
+                Obtain the recurrence formulae
+                <md>
+                    <mrow>\{-4n(n + 1) + 8q \cos 2\sigma - 8qb_3 \pm 8qi(2n + 1)(a_3 - \sin 2\sigma)\} z_{2n+1} + 8q(z_{2n-1} + z_{2n+3}) = 0,</mrow>
+                </md>
+                where <m>z_{2n+1}</m> denotes <m>b_{2n+1} + ia_{2n+1}</m> or <m>b_{2n+1} - ia_{2n+1}</m>, according as the upper or lower sign is
+                taken.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 19·8 -->
+    <section xml:id="ch19-sec-19-8">
+        <title>The asymptotic solution of Mathieu's equation</title>
+        <p>
+            If in Mathieu's equation
+            <md>
+                <mrow>\frac{d^2 u}{dz^2} + \left(a + \frac{1}{2} k^2 \cos 2z\right) u = 0</mrow>
+            </md>
+            we write <m>k \cos z = \xi</m>, we get
+            <md>
+                <mrow>(\xi^2 - k^2) \frac{d^2 u}{d\xi^2} + \xi \frac{du}{d\xi} + (\xi^2 - M^2) u = 0,</mrow>
+            </md>
+            where <m>M^2 \equiv a - \frac{1}{2} k^2</m>.
+        </p>
+        <!-- small type -->
+        <p>
+            This equation has an irregular singularity at infinity. From its resemblance to Bessel's
+            equation, we are led to write <m>u = e^{i\xi} \xi^{-\frac{1}{2}} v</m>, and substitute
+            <md>
+                <mrow>v = 1 + (a_1/\xi) + (a_2/\xi^2) + \ldots</mrow>
+            </md>
+            in the resulting equation for <m>v</m>; we then find that
+            <md>
+                <mrow>a_1 = -\tfrac{1}{2} i (\tfrac{1}{4} - M^2 + k^2), \quad a_2 = -\tfrac{1}{8} (\tfrac{1}{4} - M^2 + k^2)(\tfrac{9}{4} - M^2 + k^2) + \tfrac{1}{4} k^2,</mrow>
+            </md>
+            the general coefficient being given by the recurrence formula
+            <!-- As printed: no factor a_r after the first brace. -->
+            <md>
+                <mrow>2i(r + 1) a_{r+1} = \{\tfrac{1}{4} - M^2 + k^2 + r(r + 1)\} + (2r - 1) ik^2 a_{r-1} - (r^2 - 2r + \tfrac{3}{4}) k^2 a_{r-2}.</mrow>
+            </md>
+        </p>
+        <p>
+            The two series
+            <md>
+                <mrow>e^{i\xi} \xi^{-\frac{1}{2}} \left(1 + \frac{a_1}{\xi} + \frac{a_2}{\xi^2} + \ldots\right), \quad e^{-i\xi} \xi^{-\frac{1}{2}} \left(1 - \frac{a_1}{\xi} + \frac{a_2}{\xi^2} - \ldots\right)</mrow>
+            </md>
+            are formal solutions of Mathieu's equation, reducing to the well-known asymptotic
+            solutions of Bessel's equation (§ 17·5<!-- XREF: ch17, § 17·5 -->) when <m>k \to 0</m>. The formulae which connect them
+            with the solutions <m>e^{\pm\mu z} \phi(\pm z)</m> have not yet been published.
+        </p>
+    </section>
+
+    <!-- page 419 (PDF 431) -->
+    <!-- Original: References -->
+    <!-- Authors' names are in small capitals in the original. -->
+    <references xml:id="ch19-references">
+        <title>References</title>
+        <biblio type="raw" xml:id="ch19-biblio-mathieu">E. L. Mathieu, <pubtitle>Liouville's Journal</pubtitle> (2), xiii. (1868), pp. 137<ndash/>203.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-hill">G. W. Hill, <pubtitle>Acta Mathematica</pubtitle>, viii. (1886), pp. 1<ndash/>36.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-floquet">G. Floquet, <pubtitle>Ann. de l'École Normale</pubtitle> (2), xii. (1883), pp. 47<ndash/>88.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-lindemann">C. L. F. Lindemann, <pubtitle>Math. Ann.</pubtitle>, xxii. pp. 117<ndash/>123.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-stieltjes">T. J. Stieltjes, <pubtitle>Astronomische Nach.</pubtitle>, cix.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-lindstedt">A. Lindstedt, <pubtitle>Astronomische Nach.</pubtitle>, ciii, civ, cv.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-maclaurin">R. C. Maclaurin, <pubtitle>Trans. Camb. Phil. Soc.</pubtitle>, xvii. pp. 41<ndash/>108.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-whittaker-congress">E. T. Whittaker, <pubtitle>Proc. International Congress of Mathematicians, Cambridge</pubtitle>, 1912, i. pp. 366<ndash/>371.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-whittaker-edinburgh">E. T. Whittaker, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle>, xxxii.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-watson">G. N. Watson, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle>, xxxiii.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-young">A. W. Young, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle>, xxxii.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-ince">E. Lindsay Ince, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle>, xxxiii.</biblio>
+    </references>
+
+    <!-- Original: Miscellaneous Examples -->
+    <exercises xml:id="ch19-misc">
+        <title>Miscellaneous Examples</title>
+        <!-- Original: Miscellaneous Example 1 -->
+        <exercise xml:id="ch19-misc-1">
+            <statement>
+                <p>
+                    Shew that, if <m>k = \sqrt{(32q)}</m>,
+                    <md>
+                        <mrow>2\pi \mathit{ce}_0(z, q) = \mathit{ce}_0(0, q) \int_{-\pi}^{\pi} \cos(k \sin z \sin\theta) \mathit{ce}_0(\theta, q) \, d\theta.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Miscellaneous Example 2 -->
+        <exercise xml:id="ch19-misc-2">
+            <statement>
+                <p>
+                    Shew that the even Mathieu functions satisfy the integral equation
+                    <md>
+                        <mrow>G(z) = \lambda \int_{-\pi}^{\pi} J_0\{ik(\cos z + \cos\theta)\} G(\theta) \, d\theta.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Miscellaneous Example 3 -->
+        <exercise xml:id="ch19-misc-3">
+            <statement>
+                <p>
+                    Shew that the equation
+                    <md>
+                        <mrow>(az^2 + c) \frac{d^2 u}{dz^2} + 2az \frac{du}{dz} + (\lambda^2 cz^2 + m) u = 0</mrow>
+                    </md>
+                    (where <m>a</m>, <m>c</m>, <m>\lambda</m>, <m>m</m> are constants) is satisfied by
+                    <md>
+                        <mrow>u = \int e^{\lambda zs} \nu(s) \, ds</mrow>
+                    </md>
+                    taken round an appropriate contour, provided that <m>\nu(s)</m> satisfies
+                    <md>
+                        <mrow>(as^2 + c) \frac{d^2 \nu(s)}{ds^2} + 2as \frac{d\nu(s)}{ds} + (\lambda^2 cs^2 + m) \nu(s) = 0,</mrow>
+                    </md>
+                    which is the same as the equation for <m>u</m>.
+                </p>
+                <p>
+                    Derive the integral equations satisfied by the Mathieu functions as particular cases of
+                    this result.
+                </p>
+            </statement>
+        </exercise>
+        <!-- page 420 (PDF 432) -->
+        <!-- Original: Miscellaneous Example 4 -->
+        <exercise xml:id="ch19-misc-4">
+            <statement>
+                <p>
+                    Shew that, if powers of <m>q</m> above the fourth are neglected, then
+                    <md>
+                        <mrow>\mathit{ce}_1(z, q) = \cos z + q \cos 3z + q^2 (\tfrac{1}{3} \cos 5z - \cos 3z)</mrow>
+                        <mrow>\qquad + q^3 (\tfrac{1}{18} \cos 7z - \tfrac{4}{9} \cos 5z + \tfrac{1}{3} \cos 3z)</mrow>
+                        <mrow>\qquad + q^4 (\tfrac{1}{180} \cos 9z - \tfrac{1}{12} \cos 7z + \tfrac{1}{6} \cos 5z + \tfrac{11}{9} \cos 3z),</mrow>
+                        <mrow>\mathit{se}_1(z, q) = \sin z + q \sin 3z + q^2 (\tfrac{1}{3} \sin 5z + \sin 3z)</mrow>
+                        <mrow>\qquad + q^3 (\tfrac{1}{18} \sin 7z + \tfrac{4}{9} \sin 5z + \tfrac{1}{3} \sin 3z)</mrow>
+                        <mrow>\qquad + q^4 (\tfrac{1}{180} \sin 9z + \tfrac{1}{12} \sin 7z + \tfrac{1}{6} \sin 5z - \tfrac{11}{9} \sin 3z),</mrow>
+                        <mrow>\mathit{ce}_2(z, q) = \cos 2z + q (\cos 4z - 2) + \tfrac{1}{6} q^2 \cos 6z</mrow>
+                        <mrow>\qquad + q^3 (\tfrac{1}{45} \cos 8z + \tfrac{43}{27} \cos 4z + \tfrac{40}{3})</mrow>
+                        <mrow>\qquad + q^4 (\tfrac{1}{540} \cos 10z + \tfrac{293}{540} \cos 6z).</mrow>
+                    </md>
+                    (Mathieu.)
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Miscellaneous Example 5 -->
+        <exercise xml:id="ch19-misc-5">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\mathit{ce}_3(z, q) = \cos 3z + q (-\cos z + \tfrac{1}{2} \cos 5z)</mrow>
+                        <mrow>\qquad + q^2 (\cos z + \tfrac{1}{10} \cos 7z) + q^3 (-\tfrac{1}{2} \cos z + \tfrac{7}{40} \cos 5z + \tfrac{1}{90} \cos 9z) + O(q^4),</mrow>
+                    </md>
+                    and that, in the case of this function
+                    <md>
+                        <mrow>a = 9 + 4q^2 - 8q^3 + O(q^4).</mrow>
+                    </md>
+                    (Mathieu.)
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Miscellaneous Example 6 -->
+        <exercise xml:id="ch19-misc-6">
+            <statement>
+                <p>
+                    Shew that, if <m>y(z)</m> be a Mathieu function, then a second solution of the corresponding
+                    differential equation is
+                    <md>
+                        <mrow>y(z) \int^z \{y(t)\}^{-2} \, dt.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Shew that a second solution<!-- Original: footnote * --><fn>This solution is called <m>\mathit{in}_0(z, q)</m>; the second solutions of the equations satisfied by Mathieu functions have been investigated by Ince, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> xxxiii. See also <xref ref="ch19-sec-19-2" text="custom">§ 19·2</xref>.</fn> of the equation for <m>\mathit{ce}_0(z, q)</m> is
+                    <md>
+                        <mrow>z \mathit{ce}_0(z, q) - 4q \sin 2z - 3q^2 \sin 4z - \ldots.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Miscellaneous Example 7 -->
+        <exercise xml:id="ch19-misc-7">
+            <statement>
+                <p>
+                    If <m>y(z)</m> be a solution of Mathieu's general equation, shew that
+                    <md>
+                        <mrow>\{y(z + 2\pi) + y(z - 2\pi)\}/y(z)</mrow>
+                    </md>
+                    is constant.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Miscellaneous Example 8 -->
+        <exercise xml:id="ch19-misc-8">
+            <statement>
+                <p>
+                    Express the Mathieu functions as series of Bessel functions in which the coefficients
+                    are multiples of the coefficients in the Fourier series for the Mathieu functions.
+                </p>
+                <p>
+                    [Substitute the Fourier series under the integral sign in the integral equations of
+                    <xref ref="ch19-sec-19-22" text="custom">§ 19·22</xref>.]
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Miscellaneous Example 9 -->
+        <exercise xml:id="ch19-misc-9">
+            <statement>
+                <p>
+                    Shew that the confluent form of the equations for <m>\mathit{ce}_n(z, q)</m> and <m>\mathit{se}_n(z, q)</m>, when the
+                    eccentricity of the fundamental ellipse tends to zero, is, in each case, the equation satisfied
+                    by <m>J_n(ik \cos z)</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Miscellaneous Example 10 -->
+        <exercise xml:id="ch19-misc-10">
+            <statement>
+                <p>
+                    Obtain the parabolic cylinder functions of Chapter <xref ref="ch16" text="custom">xvi</xref> as confluent forms of the
+                    Mathieu functions, by making the eccentricity of the fundamental ellipse tend to unity.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Miscellaneous Example 11 -->
+        <exercise xml:id="ch19-misc-11">
+            <statement>
+                <p>
+                    Shew that <m>\mathit{ce}_n(z, q)</m> can be expanded in series of the form
+                    <md>
+                        <mrow>\sum_{m=0}^{\infty} A_m \cos^{2m} z \quad \text{or} \quad \sum_{m=0}^{\infty} B_m \cos^{2m+1} z,</mrow>
+                    </md>
+                    according as <m>n</m> is even or odd; and that these series converge when <m>|\cos z| \lt 1</m>.
+                </p>
+            </statement>
+        </exercise>
+        <!-- page 421 (PDF 433) -->
+        <!-- Original: Miscellaneous Example 12 -->
+        <exercise xml:id="ch19-misc-12">
+            <statement>
+                <p>
+                    With the notation of <xref ref="ch19-misc-11" text="custom">example 11</xref>, shew that if
+                    <md>
+                        <mrow>\mathit{ce}_n(z, q) = \lambda_n \int_{-\pi}^{\pi} e^{k \cos z \cos\theta} \mathit{ce}_n(\theta, q) \, d\theta,</mrow>
+                    </md>
+                    then <m>\lambda_n</m> is given by one or other of the series
+                    <!-- As printed: the numerator of the first series is 2m. -->
+                    <md>
+                        <mrow>A_0 = 2\pi\lambda_n \sum_{m=0}^{\infty} \frac{2m}{2^{2m} (m!)^2} A_m, \quad B_0 = 2\pi\lambda_n k \sum_{m=0}^{\infty} \frac{(2m + 1)!}{2^{2m+1} m!\, (m + 1)!} B_m,</mrow>
+                    </md>
+                    provided that these series converge.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Miscellaneous Example 13 -->
+        <exercise xml:id="ch19-misc-13">
+            <statement>
+                <p>
+                    Shew that the differential equation satisfied by the product of any two solutions
+                    of Bessel's equation for functions of order <m>n</m> is
+                    <md>
+                        <mrow>\vartheta(\vartheta - 2n)(\vartheta + 2n) u + 4z^2 (\vartheta + 1) u = 0,</mrow>
+                    </md>
+                    where <m>\vartheta</m> denotes <m>z \frac{d}{dz}</m>.
+                </p>
+                <p>
+                    Shew that one solution of this equation is an integral function of <m>z</m>; and thence, by the
+                    methods of §§ <xref ref="ch19-sec-19-5" text="custom">19·5</xref><ndash/><xref ref="ch19-sec-19-53" text="custom">19·53</xref>, obtain the Bessel functions, discussing particularly the case in
+                    which <m>n</m> is an integer.
+                </p>
+            </statement>
+        </exercise>
+        <!-- Original: Miscellaneous Example 14 -->
+        <exercise xml:id="ch19-misc-14">
+            <statement>
+                <p>
+                    Shew that an approximate solution of the equation
+                    <md>
+                        <mrow>\frac{d^2 u}{dz^2} + (A + k^2 \sinh^2 z) u = 0</mrow>
+                    </md>
+                    is
+                    <md>
+                        <mrow>u = C (\cosech z)^{\frac{1}{2}} \sin(k \cosh z + \epsilon),</mrow>
+                    </md>
+                    where <m>C</m> and <m>\epsilon</m> are constants of integration; it is to be assumed that <m>k</m> is large, <m>A</m> is not
+                    very large and <m>z</m> is not very small.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
