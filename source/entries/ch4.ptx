@@ -64,8 +64,9 @@
 
         <p>
             Let the lower and upper bounds of these functions of <m>n</m> be <m>S</m>, <m>s</m>. Then
+            <!-- As printed: plain S_n, s_n here, without the under-bar and over-bar of the previous paragraph. -->
             <md>
-                <mrow>\underline{S}_n \geqslant S, \quad \bar{s}_n \leqslant s.</mrow>
+                <mrow>S_n \geqslant S, \quad s_n \leqslant s.</mrow>
             </md>
         </p>
 
@@ -1726,10 +1727,10 @@
         <exercise xml:id="ch4-example-2">
             <statement>
                 <p>
-                    <!-- The letter of "If α be real" and "function of α" is the heavy squat small-type alpha, the same shape as the alpha of Example 4 (zooms p93f, p93k); the letter in the display is printed lighter and is less clear (p93g). Read as alpha throughout; see the notes. -->
+                    <!-- The letter of "If α be real" and "function of α" is the heavy squat small-type alpha, the same shape as the alpha of Example 4 (zooms p93f, p93k, p93fs14). The display prints the Latin italic a, the same shape as the a of Example 3 (full-size photograph, zooms p93fs10, p93fs13): kept as printed, a printer's inconsistency for the same parameter alpha. -->
                     If <m>\alpha</m> be real, the integral
                     <md>
-                        <mrow>\int_0^\infty \frac{\cos (\alpha x)}{1 + x^2}\, dx</mrow>
+                        <mrow>\int_0^\infty \frac{\cos (ax)}{1 + x^2}\, dx</mrow>
                     </md>
                     is a continuous function of <m>\alpha</m>.
                 </p>

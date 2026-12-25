@@ -1,0 +1,26 @@
+entry: ch4
+decisions:
+  - pdf_page: 74
+    where: "§ 4·11, display after 'Let the lower and upper bounds of these functions of n be S, s. Then'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: added
+    note: "The page prints plain S_n ⩾ S, s_n ⩽ s, with no under-bar or over-bar (zoom p74s). The bars the transcription added are removed, with an as-printed comment. The printed statement is still true, since S_n ⩾ S̲_n ⩾ S."
+  - pdf_page: 84
+    where: "§ 4·431 (II), 'sin αx / x' and its displays; § 4·431 (IV) example on PDF 85"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    pdf_pages: [84, 85]
+    note: "At 300 dpi (p84y, p85x) the letter in 'sin αx' and in the limits αx', αx'' of the 'We have' display, and in 'cos x sin αx', 'sin (α ± 1) x', is the heavy squat small-type α, the same as in 'where α is real' and 'α = ±1'. It looks thinner only where the ink is weak (p84x). Alpha is right."
+  - pdf_page: 93
+    where: "Miscellaneous Examples, Example 2, the display"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\alpha", "a"]
+    note: "Settled from the full-size photograph. Close up (p93fs10, p93fs1), the letter in the display 'cos (ax)' is the larger, thinner Latin italic a: round closed bowl, upright right-hand stem with a foot. It has the same shape as the a of Example 3 'x sin (x³ − ax)' (p93fs13, p93fs4) and is not like the heavy squat small-type α of 'If α be real' (p93fs14, p93fs2) or Example 4 'of values of α' (p93fs5). So the page prints α in the text and a in the display, a printer's inconsistency for the same parameter. The display now reads a, kept as printed with a comment; the text keeps α. This rests on the printed shapes, not on the mathematics, which is the same either way. The entry comment calling the display letter unclear is corrected."
+summary: "All three findings are settled. On PDF 74 the transcription had added bars to a display that prints plain S_n, s_n (fixed). The a/α doubt on PDF 84–85 is rejected: the zooms show the heavy α. On PDF 93 the full-size photograph shows that Miscellaneous Example 2 prints Latin a in its display but α in the text; the display is now kept as printed, with a comment (fixed)."
