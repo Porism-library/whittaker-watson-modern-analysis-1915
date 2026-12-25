@@ -829,8 +829,8 @@
             </md>
             and then if <m>i_r</m> be the range <m>(\frac{1}{2} x - \frac{1}{2} a, \frac{1}{2} \pi)</m> with the intervals <m>\gamma_1, \gamma_2, \ldots \gamma_r</m> omitted, we have
             <md>
-                <!-- No opening bar shows before the integral on PDF 182 (only the closing bar is printed); it is supplied, since the modulus needs it. -->
-                <mrow>\left| \int_{i_r} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x - 2\theta)\, d\theta \right| \lt N (2m + 1)^{-1},</mrow>
+                <!-- Misprint kept as printed: no opening modulus bar is printed before the integral on PDF 182, only the closing bar. -->
+                <mrow>\left. \int_{i_r} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x - 2\theta)\, d\theta \right| \lt N (2m + 1)^{-1},</mrow>
             </md>
             where <m>N</m> is four times the fluctuation of <m>f(x - 2\theta) \cosec \theta</m> in the range <m>i_r</m>; and it follows
             from § 3·64 example 4<!-- XREF: ch3, § 3·64 example 4 --> that
@@ -844,8 +844,8 @@
         <p>
             Therefore
             <md>
-                <!-- No opening bar shows before the integral on PDF 182 (only the closing bar is printed); it is supplied, since the modulus needs it. -->
-                <mrow>\left| \int_{\frac{1}{2}(x - a)}^{\frac{1}{2}\pi} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x - 2\theta)\, d\theta \right| \amp\lt \frac{(r + 1) N_0}{(2m + 1) \sin \delta} + r\epsilon</mrow>
+                <!-- Misprint kept as printed: no opening modulus bar is printed before the integral on PDF 182, only the closing bar. -->
+                <mrow>\left. \int_{\frac{1}{2}(x - a)}^{\frac{1}{2}\pi} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x - 2\theta)\, d\theta \right| \amp\lt \frac{(r + 1) N_0}{(2m + 1) \sin \delta} + r\epsilon</mrow>
                 <mrow>\amp\lt (2r + 1) \epsilon</mrow>
             </md>
             <!-- "2m + 1 > N_0": specks lie on and beside the sign; it is read as >. -->
@@ -1212,7 +1212,8 @@
             may be discontinuous. Thus, let it be required to determine the places at which the sum
             of the series
             <md>
-                <mrow>\sin x + \tfrac{1}{3} \sin 3x + \tfrac{1}{5} \sin 5x + \ldots</mrow>
+                <!-- Kept as printed: the page prints z here, though the discussion that follows uses x. -->
+                <mrow>\sin z + \tfrac{1}{3} \sin 3z + \tfrac{1}{5} \sin 5z + \ldots</mrow>
             </md>
             is discontinuous.
         </p>
@@ -1574,9 +1575,9 @@
         <example xml:id="ch9-example-riemann-first-lemma">
             <p>
                 <!-- a / alpha: the letter beside beta in this small-type example is read as alpha (conventions.md, a / alpha). -->
-                <!-- "β/α": the page shows "β α" with a gap between them and no solidus visible; the solidus is supplied, since the condition is that α/β and β/α remain finite (both tend to 0, so βα would say nothing). -->
+                <!-- Misprint kept as printed: the page shows "β α" with a gap between them and no solidus; β/α is meant, since the condition is that α/β and β/α remain finite. -->
                 If <m>H(x, \alpha, \beta) = \dfrac{F(x + \alpha + \beta) - F(x + \alpha - \beta) - F(x - \alpha + \beta) + F(x - \alpha - \beta)}{\alpha\beta}</m> shew
-                that <m>H(x, \alpha, \beta) \to f(x)</m> when <m>f(x)</m> converges if <m>\alpha, \beta \to 0</m> in such a way that <m>\alpha/\beta</m> and <m>\beta/\alpha</m>
+                that <m>H(x, \alpha, \beta) \to f(x)</m> when <m>f(x)</m> converges if <m>\alpha, \beta \to 0</m> in such a way that <m>\alpha/\beta</m> and <m>\beta\;\alpha</m>
                 remain finite.
             </p>
 
@@ -1649,10 +1650,10 @@
         </p>
 
         <p>
-            <!-- a / alpha: the coefficients beside beta_m in the two expansions below are read as alpha (conventions.md: a letter beside beta in the small type is nearly always alpha); a reviewer may check them on PDF 192. -->
+            <!-- a / alpha: in both expansions below the leading coefficient is the thin, taller small-type Latin a (a_0), while the coefficient beside beta_m is the squat heavy alpha (alpha_m); kept as printed (PDF 192). -->
             We observe that it is certainly possible to have other expansions of (say) the form
             <md>
-                <mrow>\alpha_0 + \sum_{m=1}^{\infty} (\alpha_m \cos \tfrac{1}{2} mx + \beta_m \sin \tfrac{1}{2} mx),</mrow>
+                <mrow>a_0 + \sum_{m=1}^{\infty} (\alpha_m \cos \tfrac{1}{2} mx + \beta_m \sin \tfrac{1}{2} mx),</mrow>
             </md>
             which represent <m>f(x)</m> between <m>0</m> and <m>2\pi</m>; for write <m>x = 2\xi</m>, and consider a function <m>\phi(\xi)</m>,
             which is such that <m>\phi(\xi) = f(2\xi)</m> when <m>-\frac{1}{2} \pi \lt \xi \lt \frac{1}{2} \pi</m>, and <m>\phi(\xi) = g(\xi)</m> when <m>-\pi \lt \xi \lt -\frac{1}{2} \pi</m>,
@@ -1660,7 +1661,7 @@
             expanding <m>\phi(\xi)</m> in a Fourier series of the form
             <md>
                 <!-- As printed: "cos m xi" in both terms, and the sum from m = 0. -->
-                <mrow>\alpha_0 + \sum_{m=0}^{\infty} (\alpha_m \cos m\xi + \beta_m \cos m\xi),</mrow>
+                <mrow>a_0 + \sum_{m=0}^{\infty} (\alpha_m \cos m\xi + \beta_m \cos m\xi),</mrow>
             </md>
             this expansion represents <m>f(x)</m> when <m>-\pi \lt x \lt \pi</m>; and clearly by choosing the function <m>g(\xi)</m>
             in different ways an unlimited number of such expansions can be obtained.
@@ -2118,7 +2119,7 @@
                     shew that, when <m>-1 \lt x \lt 1</m>,
                     <md>
                         <mrow>\cos 2\pi x + \frac{\cos 4\pi x}{2^{2n}} + \frac{\cos 6\pi x}{3^{2n}} + \ldots \amp= (-)^{n-1} \frac{2^{2n-1} \pi^{2n}}{2n\,!} V_{2n}(x),</mrow>
-                        <mrow>\sin 2\pi x + \frac{\sin 4\pi x}{2^{2n+1}} + \frac{\sin 6\pi x}{3^{2n+1}} + \ldots \amp= (-)^{n+1} \frac{2^{2n} \pi^{2n+1}}{2n + 1\,!} V_{2n+1}(x).</mrow>
+                        <mrow>\sin 2\pi x + \frac{\sin 4\pi x}{2^{2n+1}} + \frac{\sin 6\pi x}{3^{2n+1}} + \ldots \amp= (-)^{n+1} \frac{2^{2n} \pi^{2n+1}}{\overline{2n + 1}\,!} V_{2n+1}(x).</mrow>
                     </md>
                 </p>
                 <p>
