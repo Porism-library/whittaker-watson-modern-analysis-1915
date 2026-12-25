@@ -1,0 +1,23 @@
+entry: ch7
+decisions:
+  - pdf_page: 150
+    where: "§ 7·6, display after 'where' (|u_n(z)| ⩽ 2 |m_n (Ka_n^{-1})^{k_n}|)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "At 300 dpi the opening bars do not show (there is a blank space after the 2) and the closing bars are faint. The bars stay, since the modulus needs them and the gap marks where a bar failed to print. A comment now says what the page shows."
+  - pdf_page: 153
+    where: "§ 7·81, figure ch7-figure-borel-polygon, image description"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The figure has six dots, not five. Five perpendiculars bound a five-sided polygon, and its lowest side touches the circle at the bottom dot. The sixth dot lies outside. The description is corrected."
+  - pdf_page: 160
+    where: "Miscellaneous Examples, Example 18, display"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The short mark sits at mid-height to the right of the first Σ. The book's Σ′ on PDF 152 has its prime at the top right, so this is more likely a speck. Either way the sense is the same, because the text itself says the terms with m = n are left out. The existing comment already records the mark."
+summary: "I settled all three findings on the page images. Two are fixed: the figure description on PDF 153 now counts the points and sides correctly, and a comment now explains the modulus bars on PDF 150. The possible Σ′ on PDF 160 is rejected: it does not change the mathematics, and the comment already records it."

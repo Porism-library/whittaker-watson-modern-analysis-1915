@@ -1086,6 +1086,7 @@
             </md>
             where
             <md>
+                <!-- The two opening bars do not show in the scan (a blank space stands after the 2) and the closing bars are faint (zoom p150c); the bars are kept, as the modulus needs them. -->
                 <mrow>| u_n(z) | \leqslant 2 | m_n (Ka_n{}^{-1})^{k_n} |.</mrow>
             </md>
         </p>
@@ -1324,7 +1325,7 @@
             <image source="ch7-figure-1" width="55%">
                 <description>
                     <p>
-                        A circle with centre O. Straight lines run from O to five points, marked by dots, on or outside the circle; through each point a line is drawn perpendicular to the line joining it to O. Four of these perpendiculars bound a polygon that contains the circle and the origin. The fifth point lies beyond the polygon, and the short line through it forms no side.
+                        A circle with centre O. Straight lines run from O to six points, marked by dots, on or outside the circle; through each point a line is drawn perpendicular to the line joining it to O. Five of these perpendiculars bound a five-sided polygon that contains the circle and the origin; the point at the bottom lies on the circle, so the lowest side touches the circle there. The sixth point lies beyond the polygon, and the short line through it forms no side.
                     </p>
                 </description>
             </image>
