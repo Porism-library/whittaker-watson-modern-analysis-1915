@@ -10,6 +10,9 @@
         <macros>
             \newcommand{\cosec}{\operatorname{cosec}}
             \newcommand{\cosech}{\operatorname{cosech}}
+            \newcommand{\sn}{\operatorname{sn}}
+            \newcommand{\cn}{\operatorname{cn}}
+            \newcommand{\dn}{\operatorname{dn}}
         </macros>
     </docinfo>
 
