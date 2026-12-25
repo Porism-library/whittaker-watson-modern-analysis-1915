@@ -2,7 +2,2264 @@
 <!-- Original: V. The fundamental properties of analytic functions; Taylor's, Laurent's and Liouville's theorems -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The fundamental properties of analytic functions; Taylor's, Laurent's and Liouville's theorems</title>
-    <p>
-        Not yet transcribed (printed pages 82-110).
-    </p>
+    <!-- page 82 (PDF 94) -->
+    <!-- The book's sections 5·1, 5·11, 5·12, ..., 5·7 are all sections here, numbered by PreTeXt in sequence (5·11 is 5.2, and so on); every reference to them is an xref carrying the printed label. -->
+    <!-- Examples, notes and other passages in small type in the original are marked with a comment where they are not examples. -->
+
+    <!-- Original: § 5·1 -->
+    <section xml:id="ch5-section-elementary">
+        <title>Property of the elementary functions</title>
+
+        <p>
+            The reader will be already familiar with the term <em>elementary function</em>, as
+            used (in text-books on Algebra, Trigonometry, and the Differential Calculus)
+            to denote certain analytical expressions<!-- Original: footnote * --><fn>The reader will observe that this is not the sense in which the term function is defined
+            (§ 3·1<!-- XREF: ch3, § 3·1 -->) in this work. Thus e.g. <m>x - iy</m> and <m>| z |</m> are <em>functions</em> of <m>z</m> <m>({}= x + iy)</m> in the sense of § 3·1<!-- XREF: ch3, § 3·1 -->,
+            but are not elementary functions of the type under consideration.</fn> depending on a variable <m>z</m>, the
+            symbols involved therein being those of elementary algebra together with
+            exponentials, logarithms and the trigonometrical functions; examples of such
+            expressions are
+            <md>
+                <mrow>z^2, \quad e^z, \quad \log z, \quad \operatorname{arc\,sin} z^{\frac{3}{2}}.</mrow>
+            </md>
+            Such combinations of the elementary functions of analysis have in common
+            a remarkable property, which will now be investigated.
+        </p>
+
+        <p>
+            Take as an example the function <m>e^z</m>.
+        </p>
+
+        <p>
+            Write
+            <md>
+                <mrow>e^z = f(z).</mrow>
+            </md>
+            Then, if <m>z</m> be a fixed point and if <m>z'</m> be any other point, we have
+            <md>
+                <!-- As printed: the numerators of the series are z - z' and (z - z')^2, with the prime on the second z. -->
+                <mrow>\frac{f(z') - f(z)}{z' - z} \amp= \frac{e^{z'} - e^z}{z' - z} = e^z \cdot \frac{e^{(z' - z)} - 1}{z' - z}</mrow>
+                <mrow>\amp= e^z \left\{1 + \frac{z - z'}{2!} + \frac{(z - z')^2}{3!} + \ldots\right\};</mrow>
+            </md>
+            and since the last series in brackets is uniformly convergent for all values of
+            <m>z</m>, it follows (§ 3·7<!-- XREF: ch3, § 3·7 -->) that, as <m>z' \to z</m>, the quotient
+            <md>
+                <mrow>\frac{f(z') - f(z)}{z' - z}</mrow>
+            </md>
+            tends to the limit <m>e^z</m>, uniformly for all values of <m>\arg (z' - z)</m>.
+        </p>
+
+        <p>
+            This shews that <em>the limit of</em>
+            <md>
+                <mrow>\frac{f(z') - f(z)}{z' - z}</mrow>
+            </md>
+            <em>is in this case independent of the path by which the point <m>z'</m> tends towards
+            coincidence with <m>z</m>.</em>
+        </p>
+
+        <p>
+            <!-- page 83 (PDF 95) -->
+            It will be found that this property is shared by many of the well-known
+            elementary functions; namely, that if <m>f(z)</m> be one of these functions and
+            <m>h</m> be any complex number, the limiting value of
+            <md>
+                <mrow>\frac{1}{h} \{f(z + h) - f(z)\}</mrow>
+            </md>
+            <em>exists and is independent of the mode in which <m>h</m> tends to zero.</em>
+        </p>
+
+        <p>
+            The reader will, however, easily prove that, if <m>f(z) = x - iy</m>, where <m>z = x + iy</m>,
+            then <m>\displaystyle\lim \frac{f(z + h) - f(z)}{h}</m> is <em>not</em> independent of the mode in which <m>h \to 0</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 5·11 -->
+    <section xml:id="ch5-section-failure">
+        <title>Occasional failure of the property</title>
+
+        <p>
+            For each of the elementary functions, however, there will be certain
+            points <m>z</m> at which this property will cease to hold good. Thus it does not
+            hold for the function <m>\dfrac{1}{z - a}</m> at the point <m>z = a</m>, since
+            <md>
+                <mrow>\lim_{h \to 0} \frac{1}{h} \left\{\frac{1}{z - a - h} - \frac{1}{z - a}\right\}</mrow>
+            </md>
+            does not exist when <m>z = a</m>. Similarly it does not hold for the functions <m>\log z</m>
+            and <m>z^{\frac{1}{2}}</m> at the point <m>z = 0</m>.
+        </p>
+
+        <p>
+            These exceptional points are called <em>singular points</em> or <em>singularities</em> of the
+            function <m>f(z)</m> under consideration; at other points the function is said to be
+            <em>analytic</em>.
+        </p>
+
+        <p>
+            The property does not hold good at <em>any</em> point for the function <m>| z |</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 5·12 -->
+    <section xml:id="ch5-section-cauchy-definition">
+        <title>Cauchy's definition of an analytic function of a complex variable</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "Cauchy's" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            The property<!-- Original: footnote * (on the heading) --><fn>See the memoir cited in § <xref ref="ch5-section-cauchy-theorem" text="custom">5·2</xref>.</fn> considered in § <xref ref="ch5-section-failure" text="custom">5·11</xref> will be taken as the basis of our
+            definition of an <em>analytic function</em>, which may be stated as follows.
+        </p>
+
+        <p>
+            Let a two-dimensional region in the <m>z</m>-plane be given; and let <m>u</m> be a
+            function of <m>z</m> defined uniquely at all points of the region. Let <m>z</m>, <m>z + \delta z</m> be
+            values of the variable <m>z</m> at two points, and <m>u</m>, <m>u + \delta u</m> the corresponding values
+            of <m>u</m>. Then, if, at any point <m>z</m> within the area, <m>\dfrac{\delta u}{\delta z}</m> tends to a limit when <m>\delta x \to 0</m>,
+            <m>\delta y \to 0</m>, independently (where <m>\delta z = \delta x + i\, \delta y</m>), <m>u</m> is said to be a function of <m>z</m>,
+            which is <em>analytic</em><!-- Original: footnote † --><fn>The words <sq>regular</sq> and <sq>monogenic</sq> are sometimes used in place of <sq>analytic.</sq></fn> at the point. If the function is analytic and <em>one-valued</em>
+            at all points of the region, we say that the function is <em>analytic throughout
+            the region</em><!-- Original: footnote ‡ --><fn>See § <xref ref="ch5-section-cauchy-theorem" text="custom">5·2</xref> cor. <xref ref="ch5-corollary-cauchy-ring" text="custom">2</xref>, footnote.</fn>.
+        </p>
+
+        <p>
+            We shall frequently use the word <sq>function</sq> alone to denote an analytic
+            function, as the functions studied in this work will be almost exclusively
+            analytic functions.
+        </p>
+
+        <p>
+            <!-- page 84 (PDF 96) -->
+            In the foregoing definition, the function <m>u</m> has been defined only within
+            a certain region in the <m>z</m>-plane. As will be seen subsequently, however, the
+            function <m>u</m> can generally be defined for other values of <m>z</m> not included in this
+            region; and (as in the case of the elementary functions already discussed)
+            may have singularities, for which the fundamental property no longer holds,
+            at certain points outside the limits of the region.
+        </p>
+
+        <p>
+            We shall now state the definition of analytic functionality in a more
+            arithmetical form.
+        </p>
+
+        <p>
+            Let <m>f(z)</m> be analytic at <m>z</m>, and let <m>\epsilon</m> be an arbitrary positive number;
+            then we can find numbers <m>l</m> and <m>\delta</m>, (<m>\delta</m> depending on <m>\epsilon</m>) such that
+            <md>
+                <mrow>\left| \frac{f(z') - f(z)}{z' - z} - l \right| \lt \epsilon</mrow>
+            </md>
+            whenever <m>| z' - z | \lt \delta</m>.
+        </p>
+
+        <p>
+            If <m>f(z)</m> is analytic at all points <m>z</m> of a region, <m>l</m> obviously depends on <m>z</m>; we
+            consequently write <m>l = f'(z)</m>.
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>f(z') = f(z) + (z' - z) f'(z) + v (z' - z),</mrow>
+            </md>
+            where <m>v</m> is a function of <m>z</m> and <m>z'</m> such that <m>| v | \lt \epsilon</m> when <m>| z' - z | \lt \delta</m>.
+        </p>
+
+        <!-- Original: Example 1 (of § 5·12) -->
+        <example xml:id="ch5-example-cauchy-definition-1">
+            <p>
+                Find the points at which the following functions are not analytic:
+            </p>
+            <p>
+                (i) <m>z^2</m>. (ii) <m>\cosec z</m> <m>(z = n\pi</m>, <m>n</m> any integer). (iii) <m>\dfrac{z - 1}{z^2 - 5z + 6}</m> <m>(z = 2, 3)</m>.
+                (iv) <m>e^{\frac{1}{z}}</m> <m>(z = 0)</m>. (v) <m>\{(z - 1) z\}^{\frac{1}{3}}</m> <m>(z = 0, 1)</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 5·12) -->
+        <example xml:id="ch5-example-cauchy-definition-2">
+            <p>
+                If <m>z = x + iy</m>, <m>f(z) = u + iv</m>, where <m>u</m>, <m>v</m>, <m>x</m>, <m>y</m> are real and <m>f</m> is an analytic
+                function, shew that
+                <md>
+                    <mrow>\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y}, \quad \frac{\partial u}{\partial y} = - \frac{\partial v}{\partial x}.</mrow>
+                </md>
+            </p>
+            <p>
+                (Riemann.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 5·13 -->
+    <section xml:id="ch5-section-heine-borel">
+        <title>An application of the modified Heine-Borel theorem</title>
+
+        <p>
+            Let <m>f(z)</m> be analytic at all points of a continuum; and on any point <m>z</m> of
+            the boundary of the continuum let numbers <m>f_1 (z)</m>, <m>\delta</m> (<m>\delta</m> depending on <m>z</m>) exist
+            such that
+            <md>
+                <mrow>| f(z') - f(z) - (z' - z) f_1 (z) | \lt \epsilon | z' - z |</mrow>
+            </md>
+            whenever <m>| z' - z | \lt \delta</m> and <m>z'</m> is a point of the continuum or its boundary.
+        </p>
+
+        <p>
+            <!-- Small type in the original. -->
+            [We write <m>f_1 (z)</m> instead of <m>f'(z)</m> as the differential coefficient might not exist when
+            <m>z'</m> approaches <m>z</m> from outside the boundary so that <m>f_1 (z)</m> is not necessarily a unique derivate.]
+        </p>
+
+        <p>
+            The above inequality is obviously satisfied for all points <m>z</m> of the continuum
+            as well as boundary points.
+        </p>
+
+        <p>
+            Applying the two-dimensional form of the theorem of § 3·6<!-- XREF: ch3, § 3·6 -->, we see that
+            the region formed by the continuum and its boundary can be divided into
+            a <em>finite</em> number of parts (squares with sides parallel to the axes and their
+            <!-- page 85 (PDF 97) -->
+            interiors, or portions of such squares) such that <em>inside</em> or on the boundary of
+            any part there is one point <m>z_1</m> such that the inequality
+            <md>
+                <mrow>| f(z') - f(z_1) - (z' - z_1) f_1 (z_1) | \lt \epsilon | z' - z_1 |</mrow>
+            </md>
+            is satisfied by all points <m>z'</m> inside or on the boundary of that part.
+        </p>
+    </section>
+
+    <!-- Original: § 5·2 -->
+    <section xml:id="ch5-section-cauchy-theorem">
+        <title>Cauchy's theorem on the integral of a function round a contour</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            A simple closed curve<!-- Original: footnote * (on the heading) --><fn><pubtitle>Mémoire sur les intégrales définies prises entre des limites imaginaires</pubtitle> (1825). The proof
+            here given is that due to Goursat (<pubtitle>Cours d'Analyse</pubtitle>, t. ii.).</fn> <m>C</m> in the plane of the variable <m>z</m> is often called
+            a <em>contour</em>; if <m>A</m>, <m>B</m>, <m>D</m> be points taken in order in the counter-clockwise sense
+            along the arc of the contour, and if <m>f(z)</m> be a one-valued continuous<!-- Original: footnote † --><fn>It is sufficient for <m>f(z)</m> to be continuous when variations of <m>z</m> <em>along the arc only</em> are
+            considered.</fn>
+            function of <m>z</m> (not necessarily analytic) at all points on the arc, then the
+            integral
+            <md>
+                <mrow>\int_{ABDA} f(z)\, dz \quad \text{or} \quad \int_{(C)} f(z)\, dz</mrow>
+            </md>
+            taken round the contour, starting from the point <m>A</m> and returning to <m>A</m> again,
+            is called <em>the integral of <m>f(z)</m> taken along the contour</em>. Clearly the value of the
+            integral taken along the contour is unaltered if some point in the contour
+            other than <m>A</m> is taken as the starting-point.
+        </p>
+
+        <p>
+            We shall now prove a result due to Cauchy, which may be stated as
+            follows.
+        </p>
+
+        <!-- Original: unnumbered theorem (Cauchy's theorem), set in italics in the paragraph without a heading, page 85 (PDF 97) -->
+        <theorem xml:id="ch5-theorem-cauchy">
+            <statement>
+                <p>
+                    If <m>f(z)</m> is a function of <m>z</m>, analytic at all points on<!-- Original: footnote ‡ --><fn>It is not necessary that <m>f(z)</m> should be analytic <em>on</em> <m>C</m> (it is sufficient that it be continuous
+                    on and inside <m>C</m>), but if <m>f(z)</m> is not analytic on <m>C</m>, the theorem is much harder to prove. This
+                    proof merely assumes that <m>f'(z)</m> <em>exists</em> at all points on and inside <m>C</m>. Earlier proofs made more
+                    extended assumptions; thus Cauchy's proof assumed the <em>continuity</em> of <m>f'(z)</m>. Riemann's
+                    proof made an equivalent assumption. Goursat's first proof assumed that <m>f(z)</m> was <em>uniformly</em>
+                    differentiable throughout <m>C</m>.</fn> and inside a
+                    contour <m>C</m>, then
+                    <md>
+                        <mrow>\int_{(C)} f(z)\, dz = 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For divide up the interior of <m>C</m> by lines parallel to the real and imaginary
+            axes in the manner of § <xref ref="ch5-section-heine-borel" text="custom">5·13</xref>; then the interior of <m>C</m> is divided into a number
+            of regions whose boundaries are squares <m>C_1, C_2, \ldots C_M</m> and other regions
+            whose boundaries <m>D_1, D_2, \ldots D_N</m> are portions of sides of squares and parts
+            of <m>C</m>; consider
+            <md>
+                <mrow>\sum_{n=1}^{M} \int_{(C_n)} f(z)\, dz + \sum_{n=1}^{N} \int_{(D_n)} f(z)\, dz,</mrow>
+            </md>
+            each of the paths of integration being taken counter-clockwise; in the
+            complete sum each side of each square appears twice as a path of integration,
+            and the integrals along it are taken in opposite directions and consequently
+            cancel<!-- Original: footnote § --><fn>See § 4·6, example<!-- XREF: ch4, § 4·6, example -->.</fn>; the only parts of the sum which survive are the integrals of <m>f(z)</m>
+            <!-- page 86 (PDF 98) -->
+            taken along a number of arcs which together make up <m>C</m>, each arc being
+            taken in the same sense as in <m>\displaystyle\int_{(C)} f(z)\, dz</m>; these integrals therefore just make
+            up <m>\displaystyle\int_C f(z)\, dz</m>.
+        </p>
+
+        <p>
+            Now consider <m>\displaystyle\int_{(C_n)} f(z)\, dz</m>. With the notation of § <xref ref="ch5-section-cauchy-definition" text="custom">5·12</xref>,
+            <md>
+                <mrow>\int_{(C_n)} f(z)\, dz \amp= \int_{(C_n)} \{f(z_1) + (z - z_1) f'(z_1) + (z - z_1) v\}\, dz</mrow>
+                <mrow>\amp= \{f(z_1) - z_1 f'(z_1)\} \int_{(C_n)} dz + f'(z_1) \int_{(C_n)} z\, dz + \int_{(C_n)} (z - z_1) v\, dz.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But
+            <md>
+                <mrow>\int_{(C_n)} dz = [z]_{C_n} = 0, \quad \int_{(C_n)} z\, dz = \left[\frac{1}{2} z^2\right]_{C_n} = 0,</mrow>
+            </md>
+            by the examples of § 4·6<!-- XREF: ch4, § 4·6, examples -->, since the end points of <m>C_n</m> coincide.
+        </p>
+
+        <p>
+            Now let <m>l_n</m> be the side of <m>C_n</m> and <m>A_n</m> the area of <m>C_n</m>.
+        </p>
+
+        <p>
+            Then, using § 4·62<!-- XREF: ch4, § 4·62 -->,
+            <md>
+                <mrow>\left| \int_{(C_n)} f(z)\, dz \right| \amp= \left| \int_{(C_n)} (z - z_1) v\, dz \right| \leqslant \int_{(C_n)} | (z - z_1) v\, dz |</mrow>
+                <mrow>\amp\lt \epsilon l_n \sqrt{2} \cdot \int_{C_n} | dz | = \epsilon l_n \sqrt{2} \cdot 4 l_n = 4 \epsilon A_n \sqrt{2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In like manner
+            <md>
+                <mrow>\left| \int_{(D_n)} f(z)\, dz \right| \amp\leqslant \int_{(D_n)} | (z - z_1) v\, dz |</mrow>
+                <mrow>\amp\leqslant 4 \epsilon ({A_n}' + {l_n}' \lambda_n) \sqrt{2},</mrow>
+            </md>
+            where <m>{A_n}'</m> is the area of the complete square of which <m>D_n</m> is part, <m>{l_n}'</m> is the
+            side of this square and <m>\lambda_n</m> is the length of the part of <m>C</m> which lies inside this
+            square. Hence, if <m>\lambda</m> be the whole length of <m>C</m>, while <m>l</m> is the side of a square
+            which encloses all the squares <m>C_n</m> and <m>D_n</m>,
+            <md>
+                <mrow>\left| \int_{(C)} f(z)\, dz \right| \amp\leqslant \sum_{n=1}^{M} \left| \int_{(C_n)} f(z)\, dz \right| + \sum_{n=1}^{N} \left| \int_{(D_n)} f(z)\, dz \right|</mrow>
+                <mrow>\amp\lt 4 \epsilon \sqrt{2} \left\{\sum_{n=1}^{M} A_n + \sum_{n=1}^{N} {A_n}' + l \sum_{n=1}^{N} \lambda_n\right\}</mrow>
+                <mrow>\amp\lt 4 \epsilon \sqrt{2} \cdot (l^2 + l \lambda).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now <m>\epsilon</m> is arbitrarily small, and <m>l</m>, <m>\lambda</m> and <m>\displaystyle\int_{(C)} f(z)\, dz</m> are <em>independent of <m>\epsilon</m></em>.
+            It therefore follows from this inequality that the only value which <m>\displaystyle\int_C f(z)\, dz</m>
+            can have is zero; and this is Cauchy's result.
+        </p>
+
+        <!-- page 87 (PDF 99) -->
+        <!-- Original: Corollary 1 (of § 5·2), small type -->
+        <corollary xml:id="ch5-corollary-cauchy-paths">
+            <statement>
+                <p>
+                    If there are two paths <m>z_0 AZ</m> and <m>z_0 BZ</m> from <m>z_0</m> to <m>Z</m>, and if <m>f(z)</m> is a
+                    function of <m>z</m> analytic at all points on these curves and throughout the domain enclosed by
+                    these two paths, then <m>\displaystyle\int_{z_0}^{Z} f(z)\, dz</m> has the same value whether the path of integration is
+                    <m>z_0 AZ</m> or <m>z_0 BZ</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            <!-- Small type in the original. -->
+            This follows from the fact that <m>z_0 AZBz_0</m> is a contour, and so the integral
+            taken round it (which is the difference of the integrals along <m>z_0 AZ</m> and <m>z_0 BZ</m>) is zero.
+            Thus, if <m>f(z)</m> be an analytic function of <m>z</m>, the value of <m>\displaystyle\int_{AB} f(z)\, dz</m> is to a certain extent
+            independent of the choice of the arc <m>AB</m>, and depends only on the terminal points <m>A</m> and <m>B</m>.
+            It must be borne in mind that <em>this is only the case when <m>f(z)</m> is an analytic function</em> in the
+            sense of § <xref ref="ch5-section-cauchy-definition" text="custom">5·12</xref>.
+        </p>
+
+        <!-- Original: Corollary 2 (of § 5·2), small type; the statement is roman, with its conclusion in italics (kept as em) -->
+        <corollary xml:id="ch5-corollary-cauchy-ring">
+            <statement>
+                <p>
+                    Suppose that two simple closed curves <m>C_0</m> and <m>C_1</m> are given, such that <m>C_0</m>
+                    completely encloses <m>C_1</m>, as e.g. would be the case if <m>C_0</m> and <m>C_1</m> were concentric circles or
+                    confocal ellipses.
+                </p>
+                <p>
+                    Suppose moreover that <m>f(z)</m> is a function which is analytic<!-- Original: footnote * --><fn>The phrase <sq>analytic throughout a region</sq> implies one-valuedness (§ <xref ref="ch5-section-cauchy-definition" text="custom">5·12</xref>); that is to say
+                    that after <m>z</m> has described a closed path surrounding <m>C_0</m>, <m>f(z)</m> has returned to its initial value. A
+                    function such as <m>\log z</m> considered in the region <m>1 \leqslant | z | \leqslant 2</m> will be said to be <sq>analytic at all
+                    points of the region.</sq></fn> at all points on <m>C_0</m> and <m>C_1</m>
+                    and throughout the ring-shaped region contained between <m>C_0</m> and <m>C_1</m>. Then by drawing a
+                    network of intersecting lines in this ring-shaped space, we can shew, exactly as in the
+                    theorem just proved, that <em>the integral</em>
+                    <md>
+                        <mrow>\int f(z)\, dz</mrow>
+                    </md>
+                    <em>is zero, where the integration is taken round the whole boundary of the ring-shaped space;
+                    this boundary consisting of two curves <m>C_0</m> and <m>C_1</m>, the one described in the counter-clockwise
+                    direction and the other described in the clockwise direction.</em>
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 3 (of § 5·2), small type; the statement is roman, with its conclusion in italics (kept as em) -->
+        <corollary xml:id="ch5-corollary-cauchy-region">
+            <statement>
+                <p>
+                    In general, if any connected region be given in the <m>z</m>-plane, bounded by
+                    any number of simple closed curves <m>C_0, C_1, C_2, \ldots</m>, and if <m>f(z)</m> be any function of <m>z</m> which
+                    is analytic and one-valued everywhere in this region, <em>then</em>
+                    <md>
+                        <mrow>\int f(z)\, dz</mrow>
+                    </md>
+                    <em>is zero, where the integral is taken round the whole boundary of the region; this boundary
+                    consisting of the curves <m>C_0, C_1, \ldots</m>, each described in such a sense that the region is kept
+                    either always on the right or always on the left of a person walking in the sense in question
+                    round the boundary.</em>
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            <!-- Small type in the original. -->
+            An extension of Cauchy's theorem <m>\displaystyle\int f(z)\, dz = 0</m>, to curves lying on a cone whose vertex
+            is at the origin, has been made by Raout (<pubtitle>Nouv. Annales de Math.</pubtitle> (3) xvi. (1897),
+            pp. 365<ndash/>7). Osgood (<pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 1896) has shewn that the property <m>\displaystyle\int f(z)\, dz = 0</m>
+            may be taken as the property defining an analytic function, the other properties being
+            deducible from it.
+        </p>
+
+        <!-- Original: Example (of § 5·2) -->
+        <example xml:id="ch5-example-cauchy-ring">
+            <p>
+                A ring-shaped region is bounded by the two circles <m>| z | = 1</m> and <m>| z | = 2</m> in the
+                <m>z</m>-plane. Verify that the value of <m>\displaystyle\int \frac{dz}{z}</m>, where the integral is taken round the boundary
+                of this region, is zero.
+            </p>
+            <p>
+                <!-- page 88 (PDF 100) -->
+                For the boundary consists of the circumference <m>| z | = 1</m>, described in the clockwise
+                direction, together with the circumference <m>| z | = 2</m>, described in the counter-clockwise
+                direction. Thus if for points on the first circumference we write <m>z = e^{i\theta}</m>, and for points on
+                the second circumference we write <m>z = 2e^{i\phi}</m>, then <m>\theta</m> and <m>\phi</m> are real, and the integral becomes
+                <md>
+                    <mrow>\int_0^{-2\pi} \frac{i \cdot e^{i\theta}\, d\theta}{e^{i\theta}} + \int_0^{2\pi} \frac{i \cdot 2e^{i\phi}\, d\phi}{2e^{i\phi}} = -2\pi i + 2\pi i = 0.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 5·21 -->
+    <section xml:id="ch5-section-integral-formula">
+        <title>The value of an analytic function at a point, expressed as an integral taken round a contour enclosing the point</title>
+
+        <p>
+            Let <m>C</m> be a contour within and on which <m>f(z)</m> is an analytic function of <m>z</m>.
+        </p>
+
+        <p>
+            Then, if <m>a</m> be any point within the contour,
+            <md>
+                <mrow>\frac{f(z)}{z - a}</mrow>
+            </md>
+            is a function of <m>z</m>, which is analytic at all points within the contour <m>C</m> except
+            the point <m>z = a</m>.
+        </p>
+
+        <p>
+            Now, given <m>\epsilon</m>, we can find <m>\delta</m> such that
+            <md>
+                <mrow>| f(z) - f(a) - (z - a) f'(a) | \leqslant \epsilon | z - a |</mrow>
+            </md>
+            whenever <m>| z - a | \lt \delta</m>; with the point <m>a</m> as centre describe a circle <m>\gamma</m> of radius
+            <m>r \lt \delta</m>, <m>r</m> being so small that <m>\gamma</m> lies wholly inside <m>C</m>.
+        </p>
+
+        <p>
+            Then in the space between <m>\gamma</m> and <m>C</m> <m>f(z)/(z - a)</m> is analytic, and so, by
+            § <xref ref="ch5-section-cauchy-theorem" text="custom">5·2</xref> corollary <xref ref="ch5-corollary-cauchy-ring" text="custom">2</xref>, we have
+            <md>
+                <mrow>\int_C \frac{f(z)\, dz}{z - a} = \int_\gamma \frac{f(z)\, dz}{z - a}</mrow>
+            </md>
+            where <m>\displaystyle\int_C</m> and <m>\displaystyle\int_\gamma</m> denote integrals taken counter-clockwise along the curves
+            <m>C</m> and <m>\gamma</m> respectively.
+        </p>
+
+        <p>
+            But, since <m>| z - a | \lt \delta</m> on <m>\gamma</m>, we have
+            <md>
+                <mrow>\int_\gamma \frac{f(z)\, dz}{z - a} = \int_\gamma \frac{f(a) + (z - a) f'(a) + v (z - a)}{z - a}\, dz,</mrow>
+            </md>
+            where <m>| v | \lt \epsilon</m>; and so
+            <md>
+                <mrow>\int_C \frac{f(z)\, dz}{z - a} = f(a) \int_\gamma \frac{dz}{z - a} + f'(a) \int_\gamma dz + \int_\gamma v\, dz.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, if <m>z</m> be on <m>\gamma</m>, we may write
+            <md>
+                <mrow>z - a = re^{i\theta},</mrow>
+            </md>
+            where <m>r</m> is the radius of the circle <m>\gamma</m>, and consequently
+            <md>
+                <mrow>\int_\gamma \frac{dz}{z - a} = \int_0^{2\pi} \frac{ire^{i\theta}\, d\theta}{re^{i\theta}} = i \int_0^{2\pi} d\theta = 2\pi i,</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\int_\gamma dz = \int_0^{2\pi} ire^{i\theta}\, d\theta = 0;</mrow>
+            </md>
+            also, by § 4·62<!-- XREF: ch4, § 4·62 -->,
+            <md>
+                <mrow>\left| \int_\gamma v\, dz \right| \leqslant \epsilon \cdot 2\pi r.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- page 89 (PDF 101) -->
+            Thus
+            <md>
+                <!-- As printed: epsilon dz in the middle member (zoom p101a), where the argument has v dz. -->
+                <mrow>\left| \int_C \frac{f(z)\, dz}{z - a} - 2\pi i f(a) \right| = \left| \int_\gamma \epsilon\, dz \right| \leqslant 2\pi r \epsilon.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But the left-hand side is independent of <m>\epsilon</m>, and so it must be zero, since <m>\epsilon</m>
+            is arbitrary; that is to say
+            <md>
+                <mrow>f(a) = \frac{1}{2\pi i} \int_C \frac{f(z)\, dz}{z - a}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This remarkable result expresses the value of a function <m>f(z)</m> (which is
+            <em>analytic</em> on and inside <m>C</m>) at any point <m>a</m> <em>within</em> a contour <m>C</m>, in terms of an
+            integral which depends only on the value of <m>f(z)</m> at points <em>on</em> the contour
+            itself.
+        </p>
+
+        <!-- Original: Corollary (of § 5·21), small type -->
+        <corollary xml:id="ch5-corollary-integral-formula-ring">
+            <statement>
+                <p>
+                    If <m>f(z)</m> is an analytic one-valued function of <m>z</m> in a ring-shaped region
+                    bounded by two curves <m>C</m> and <m>C'</m>, and <m>a</m> is a point in the region, then
+                    <md>
+                        <mrow>f(a) = \frac{1}{2\pi i} \int_C \frac{f(z)}{z - a}\, dz - \frac{1}{2\pi i} \int_{C'} \frac{f(z)}{z - a}\, dz,</mrow>
+                    </md>
+                    where <m>C</m> is the outer of the curves and the integrals are taken counter-clockwise.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 5·22 -->
+    <section xml:id="ch5-section-derivates">
+        <title>The derivates of an analytic function <m>f(z)</m></title>
+
+        <p>
+            The function <m>f'(z)</m>, which is the limit of
+            <md>
+                <mrow>\frac{f(z + h) - f(z)}{h}</mrow>
+            </md>
+            as <m>h</m> tends to zero, is called the <em>derivate</em> of <m>f(z)</m>. We shall now shew that
+            <em><m>f'(z)</m> is itself an analytic function of <m>z</m>, and consequently itself possesses a
+            derivate.</em>
+        </p>
+
+        <p>
+            For if <m>C</m> be a contour surrounding the point <m>a</m>, and situated entirely
+            within the region in which <m>f(z)</m> is analytic, we have
+            <md>
+                <mrow>f'(a) \amp= \lim_{h \to 0} \frac{f(a + h) - f(a)}{h}</mrow>
+                <mrow>\amp= \lim_{h \to 0} \frac{1}{2\pi ih} \left\{\int_C \frac{f(z)\, dz}{z - a - h} - \int_C \frac{f(z)\, dz}{z - a}\right\}</mrow>
+                <mrow>\amp= \lim_{h \to 0} \frac{1}{2\pi i} \int_C \frac{f(z)\, dz}{(z - a)(z - a - h)}</mrow>
+                <mrow>\amp= \frac{1}{2\pi i} \int_C \frac{f(z)\, dz}{(z - a)^2} + \lim_{h \to 0} \frac{h}{2\pi i} \int_C \frac{f(z)\, dz}{(z - a)^2 (z - a - h)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- As printed: "upper bound" (zoom p101b). -->
+            Now, on <m>C</m>, <m>f(z)</m> is continuous and therefore bounded, and so is <m>(z - a)^{-2}</m>;
+            while we can take <m>| h |</m> less than the upper bound of <m>\frac{1}{2} | z - a |</m>.
+            <!-- page 90 (PDF 102) -->
+            Therefore <m>\left| \dfrac{f(z)}{(z - a)^2 (z - a - h)} \right|</m> is bounded; let its upper bound be <m>K</m>.
+            Then, if <m>l</m> be the length of <m>C</m>,
+            <md>
+                <mrow>\left| \lim_{h \to 0} \frac{h}{2\pi i} \int_C \frac{f(z)\, dz}{(z - a)^2 (z - a - h)} \right| \leqslant \lim_{h \to 0} | h | (2\pi)^{-1} Kl = 0,</mrow>
+            </md>
+            and consequently
+            <md>
+                <mrow>f'(a) = \frac{1}{2\pi i} \int_C \frac{f(z)\, dz}{(z - a)^2},</mrow>
+            </md>
+            a formula which expresses the value of the derivate of a function at a point
+            as an integral taken along a contour enclosing the point.
+        </p>
+
+        <p>
+            From this formula we have, if the points <m>a</m> and <m>a + h</m> are inside <m>C</m>,
+            <md>
+                <mrow>\frac{f'(a + h) - f'(a)}{h} \amp= \frac{1}{2\pi i} \int_C \frac{f(z)\, dz}{h} \left\{\frac{1}{(z - a - h)^2} - \frac{1}{(z - a)^2}\right\}</mrow>
+                <mrow>\amp= \frac{1}{2\pi i} \int_C f(z)\, dz \cdot \frac{2 \left(z - a - \frac{1}{2} h\right)}{(z - a - h)^2 (z - a)^2}</mrow>
+                <mrow>\amp= \frac{2}{2\pi i} \int_C \frac{f(z)\, dz}{(z - a)^3} + hA_h,</mrow>
+            </md>
+            and it is easily seen that <m>A_h</m> is a bounded function of <m>z</m> when <m>| h | \lt \frac{1}{2} | z - a |</m>.
+        </p>
+
+        <p>
+            Therefore, as <m>h</m> tends to zero, <m>h^{-1} \{f'(a + h) - f'(a)\}</m> tends to a limit,
+            namely
+            <md>
+                <mrow>\frac{2}{2\pi i} \int_C \frac{f(z)\, dz}{(z - a)^3}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since <m>f'(a)</m> has a unique differential coefficient, it is an analytic function
+            of <m>a</m>; its derivate, which is represented by the expression just given, is
+            denoted by <m>f''(a)</m>, and is called the <em>second derivate</em> of <m>f(a)</m>.
+        </p>
+
+        <p>
+            Similarly it can be shewn that <m>f''(a)</m> is an analytic function of <m>a</m>, possessing
+            a derivate equal to
+            <md>
+                <mrow>\frac{2 \cdot 3}{2\pi i} \int_C \frac{f(z)\, dz}{(z - a)^4};</mrow>
+            </md>
+            this is denoted by <m>f'''(a)</m>, and is called the <em>third derivate</em> of <m>f(a)</m>. And in
+            general an <m>n</m>th derivate <m>f^{(n)}(a)</m> of <m>f(a)</m> exists, expressible by the integral
+            <md>
+                <mrow>\frac{n!}{2\pi i} \int_C \frac{f(z)\, dz}{(z - a)^{n+1}},</mrow>
+            </md>
+            and having itself a derivate of the form
+            <md>
+                <mrow>\frac{(n + 1)!}{2\pi i} \int_C \frac{f(z)\, dz}{(z - a)^{n+2}};</mrow>
+            </md>
+            the reader will see that this can be proved by induction without difficulty.
+        </p>
+
+        <p>
+            <!-- page 91 (PDF 103) -->
+            A function which possesses a first derivate with respect to the <em>complex</em>
+            variable <m>z</m> at all points of a closed two-dimensional region in the <m>z</m>-plane
+            therefore possesses derivates of all orders at all points <em>inside</em> the region.
+        </p>
+    </section>
+
+    <!-- Original: § 5·23 -->
+    <section xml:id="ch5-section-cauchy-inequality">
+        <title>Cauchy's inequality for <m>f^{(n)}(a)</m></title>
+
+        <p>
+            Let <m>f(z)</m> be analytic on and inside a circle <m>C</m> with centre <m>a</m> and radius <m>r</m>.
+            Let <m>M</m> be the upper bound of <m>f(z)</m> on the circle. Then, by § 4·62<!-- XREF: ch4, § 4·62 -->,
+            <md>
+                <mrow>| f^{(n)}(a) | \amp\leqslant \frac{n!}{2\pi} \int_C \frac{M}{r^{n+1}} | dz |</mrow>
+                <mrow>\amp\leqslant \frac{M \cdot n!}{r^n}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Example (of § 5·23) -->
+        <example xml:id="ch5-example-cauchy-inequality">
+            <p>
+                If <m>f(z)</m> is analytic, <m>z = x + iy</m> and <m>\nabla^2 = \dfrac{\partial^2}{\partial x^2} + \dfrac{\partial^2}{\partial y^2}</m>, shew that
+                <md>
+                    <mrow>\nabla^2 \log | f(z) | = 0; \text{ and } \nabla^2 | f(z) | \gt 0</mrow>
+                </md>
+                unless <m>f(z) = 0</m> or <m>f'(z) = 0</m>.
+            </p>
+            <p>
+                (Trinity, 1910.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 5·3 -->
+    <section xml:id="ch5-section-uniform-series">
+        <title>Analytic functions represented by uniformly convergent series</title>
+
+        <p>
+            Let <m>\sum\limits_{n=0}^{\infty} f_n (z)</m> be a series such that (i) it converges uniformly along a
+            contour <m>C</m>, (ii) <m>f_n (z)</m> is analytic throughout <m>C</m> and its interior.
+        </p>
+
+        <p>
+            Then <m>\sum\limits_{n=0}^{\infty} f_n (z)</m> converges, and the sum of the series is an analytic
+            function throughout <m>C</m> and its interior.
+        </p>
+
+        <p>
+            For let <m>a</m> be any point inside <m>C</m>; on <m>C</m>, let <m>\sum\limits_{n=0}^{\infty} f_n (z) = \Phi (z)</m>.
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_C \frac{\Phi (z)}{z - a}\, dz \amp= \frac{1}{2\pi i} \int_C \left\{\sum_{n=0}^{\infty} f_n (z)\right\} \frac{dz}{z - a}</mrow>
+                <mrow>\amp= \sum_{n=0}^{\infty} \left\{\frac{1}{2\pi i} \int_C \frac{f_n (z)}{z - a}\, dz\right\},</mrow>
+            </md>
+            by<!-- Original: footnote * --><fn>Since <m>| z - a |^{-1}</m> is bounded when <m>a</m> is fixed and <m>z</m> is on <m>C</m> the uniformity of the convergence
+            of <m>\sum\limits_{n=0}^{\infty} f_n (z)/(z - a)</m> follows from that of <m>\sum\limits_{n=0}^{\infty} f_n (z)</m>.</fn> § 4·7<!-- XREF: ch4, § 4·7 -->. But this last series, by § <xref ref="ch5-section-integral-formula" text="custom">5·21</xref>, is <m>\sum\limits_{n=0}^{\infty} f_n (a)</m>; the series under
+            consideration therefore converges at all points inside <m>C</m>; let its sum inside
+            <m>C</m> (as well as on <m>C</m>) be called <m>\Phi (z)</m>. Then the function is analytic if it
+            has a unique differential coefficient at all points inside <m>C</m>.
+        </p>
+
+        <p>
+            But if <m>a</m> and <m>a + h</m> be inside <m>C</m>,
+            <md>
+                <mrow>\frac{\Phi (a + h) - \Phi (a)}{h} = \frac{1}{2\pi i} \int_C \frac{\Phi (z)\, dz}{(z - a)(z - a - h)},</mrow>
+            </md>
+            and hence, as in § <xref ref="ch5-section-derivates" text="custom">5·22</xref>, <m>\lim\limits_{h \to 0} [\{\Phi (a + h) - \Phi (a)\} h^{-1}]</m> exists and is equal to
+            <!-- page 92 (PDF 104) -->
+            <m>\displaystyle\frac{1}{2\pi i} \int_C \frac{\Phi (z)}{(z - a)^2}\, dz</m>; and therefore <m>\Phi (z)</m> is analytic inside <m>C</m>. Further, by
+            transforming the last integral in the same way as we transformed the first
+            one, we see that <m>\Phi' (a) = \sum\limits_{n=0}^{\infty} {f_n}' (a)</m>, so that <m>\sum\limits_{n=0}^{\infty} f_n (a)</m> may be <sq>differentiated
+            term by term.</sq>
+        </p>
+
+        <p>
+            <!-- Small type in the original. -->
+            If a series of analytic functions converges only at points of a curve which is <em>not</em> closed
+            nothing can be inferred as to the convergence of the derived series<!-- Original: footnote * --><fn>This might have been anticipated as the main theorem of this section deals with uniformity
+            of convergence over a <em>two-dimensional</em> region.</fn>.
+        </p>
+
+        <p>
+            <!-- Small type in the original. -->
+            Thus <m>\sum\limits_{n=1}^{\infty} (-)^n \dfrac{\cos nx}{n^2}</m> converges uniformly for real values of <m>x</m> (§ 3·34<!-- XREF: ch3, § 3·34 -->). But the derived
+            series <m>\sum\limits_{n=1}^{\infty} (-)^{n-1} \dfrac{\sin nz}{n}</m> converges non-uniformly near <m>z = (2m + 1) \pi</m>, (<m>m</m> any integer); and
+            the derived series of this, viz. <m>\sum\limits_{n=1}^{\infty} (-)^{n-1} \cos nz</m>, does not converge at all.
+        </p>
+
+        <!-- Original: Corollary (of § 5·3), small type -->
+        <corollary xml:id="ch5-corollary-power-series">
+            <statement>
+                <p>
+                    By § 3·7<!-- XREF: ch3, § 3·7 -->, the sum of a power series is analytic inside its circle of convergence.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 5·31 -->
+    <section xml:id="ch5-section-integrals">
+        <title>Analytic functions represented by integrals</title>
+
+        <p>
+            Let <m>f(t, z)</m> satisfy the following conditions when <m>t</m> lies on a certain path
+            of integration <m>(a, b)</m> and <m>z</m> is any point of a region <m>S</m>:
+        </p>
+
+        <p>
+            (i) <m>f</m> and <m>\dfrac{\partial f}{\partial z}</m> are continuous functions of <m>t</m>.
+        </p>
+
+        <p>
+            (ii) <m>f</m> is an analytic function of <m>z</m>.
+        </p>
+
+        <p>
+            (iii) The continuity of <m>\dfrac{\partial f}{\partial z}</m> <em>qua</em> function of <m>z</m> is uniform with respect to
+            the variable <m>t</m>.
+        </p>
+
+        <p>
+            Then <m>\displaystyle\int_a^b f(t, z)\, dt</m> is an analytic function of <m>z</m>. For, by § 4·2<!-- XREF: ch4, § 4·2 -->, it has the
+            unique derivate <m>\displaystyle\int_a^b \frac{\partial f(t, z)}{\partial z}\, dt</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 5·32 -->
+    <section xml:id="ch5-section-infinite-integrals">
+        <title>Analytic functions represented by infinite integrals</title>
+
+        <p>
+            From § 4·44 (II) corollary<!-- XREF: ch4, § 4·44 (II) corollary -->, it follows that <m>\displaystyle\int_a^\infty f(t, z)\, dt</m> is an analytic
+            function of <m>z</m> at all points of a region <m>S</m> if (i) the integral converges, (ii) <m>f(t, z)</m>
+            is an analytic function of <m>z</m> when <m>t</m> is on the path of integration and <m>z</m> is on <m>S</m>,
+            (iii) <m>\dfrac{\partial f(t, z)}{\partial z}</m> is a continuous function of both variables, (iv) <m>\displaystyle\int_a^\infty \frac{\partial f(t, z)}{\partial z}\, dt</m>
+            converges uniformly throughout <m>S</m>.
+        </p>
+
+        <p>
+            For if these conditions are satisfied <m>\displaystyle\int_a^\infty f(t, z)\, dt</m> has the unique derivate
+            <m>\displaystyle\int_a^\infty \frac{\partial f(t, z)}{\partial z}\, dt</m>.
+        </p>
+
+        <p>
+            <!-- page 93 (PDF 105) -->
+            A case of very great importance is afforded by the integral <m>\displaystyle\int_0^\infty e^{-tz} f(t)\, dt</m>,
+            where <m>f(t)</m> is continuous and <m>| f(t) | \lt Ke^{rt}</m> where <m>K</m>, <m>r</m> are independent of <m>t</m>;
+            it is obvious from the conditions stated that the integral is an analytic
+            function of <m>z</m> when <m>R(z) \geqslant r_1 \gt r</m>. [Condition (iv) is satisfied, by § 4·431 (I)<!-- XREF: ch4, § 4·431 (I) -->,
+            since <m>\displaystyle\int_0^\infty te^{(r - r_1) t}\, dt</m> converges.]
+        </p>
+    </section>
+
+    <!-- Original: § 5·4 -->
+    <section xml:id="ch5-section-taylor">
+        <title>Taylor's Theorem</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "Theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            Consider<!-- Original: footnote * (on the heading) --><fn>The formal expansion was first published by Dr Brook Taylor (1715) in his <pubtitle>Methodus
+            Incrementorum</pubtitle>.</fn> a function <m>f(z)</m>, which is analytic in the neighbourhood of a
+            point <m>z = a</m>. Let <m>C</m> be a circle with <m>a</m> as centre in the <m>z</m>-plane, which does
+            not have any singular point of the function <m>f(z)</m> on or inside it; so that <m>f(z)</m>
+            is analytic at all points on and inside <m>C</m>. Let <m>z = a + h</m> be any point inside
+            the circle <m>C</m>. Then, by § <xref ref="ch5-section-integral-formula" text="custom">5·21</xref>, we have
+            <md>
+                <mrow>f(a + h) \amp= \frac{1}{2\pi i} \int_C \frac{f(z)\, dz}{z - a - h}</mrow>
+                <mrow>\amp= \frac{1}{2\pi i} \int_C f(z)\, dz \left\{\frac{1}{z - a} + \frac{h}{(z - a)^2} + \ldots + \frac{h^n}{(z - a)^{n+1}} + \frac{h^{n+1}}{(z - a)^{n+1} (z - a - h)}\right\}</mrow>
+                <mrow>\amp= f(a) + hf'(a) + \frac{h^2}{2!} f''(a) + \ldots + \frac{h^n}{n!} f^{(n)}(a) + \frac{1}{2\pi i} \int_C \frac{f(z)\, dz \cdot h^{n+1}}{(z - a)^{n+1} (z - a - h)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But when <m>z</m> is on <m>C</m>, the modulus of <m>\dfrac{f(z)}{z - a - h}</m> is continuous, and so,
+            by § 3·61 cor. (ii)<!-- XREF: ch3, § 3·61 cor. (ii) -->, will not exceed some finite number <m>M</m>.
+        </p>
+
+        <p>
+            Therefore, by § 4·62<!-- XREF: ch4, § 4·62 -->,
+            <md>
+                <mrow>\left| \frac{1}{2\pi i} \int_C \frac{f(z)\, dz \cdot h^{n+1}}{(z - a)^{n+1} (z - a - h)} \right| \leqslant \frac{M \cdot 2\pi R}{2\pi} \left(\frac{| h |}{R}\right)^{n+1},</mrow>
+            </md>
+            where <m>R</m> is the radius of the circle <m>C</m>, so that <m>2\pi R</m> is the length of the path
+            of integration in the last integral, and <m>R = | z - a |</m> for points <m>z</m> on the circumference of <m>C</m>.
+        </p>
+
+        <p>
+            The right-hand side of the last inequality tends to zero as <m>n \to \infty</m>. We
+            have therefore
+            <md>
+                <mrow>f(a + h) = f(a) + hf'(a) + \frac{h^2}{2!} f''(a) + \ldots + \frac{h^n}{n!} f^{(n)}(a) + \ldots,</mrow>
+            </md>
+            which we can write
+            <md>
+                <mrow>f(z) = f(a) + (z - a) f'(a) + \frac{(z - a)^2}{2!} f''(a) + \ldots + \frac{(z - a)^n}{n!} f^{(n)}(a) + \ldots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This result is known as <em>Taylor's Theorem</em>; and the proof given is due to
+            Cauchy. It follows that <em>the radius of convergence of a power series is always
+            <!-- page 94 (PDF 106) -->
+            at least so large as only just to exclude from the interior of the circle of convergence
+            the nearest singularity of the function represented by the series.</em> And
+            by § <xref ref="ch5-section-uniform-series" text="custom">5·3</xref> corollary, it follows that the radius of convergence is <em>not larger
+            than the number just specified</em>. Hence the radius of convergence is just such
+            as to exclude from the interior of the circle that singularity of the function
+            which is nearest to <m>a</m>.
+        </p>
+
+        <p>
+            At this stage we may introduce some terms which will be frequently
+            used.
+        </p>
+
+        <p>
+            If <m>f(a) = 0</m>, the function <m>f(z)</m> is said to have a <em>zero</em> at the point <m>z = a</m>.
+            If at such a point <m>f'(a)</m> is different from zero, the zero of <m>f(a)</m> is said to be
+            <em>simple</em>; if, however, <m>f'(a), f''(a), \ldots f^{(n-1)}(a)</m> are all zero, so that the Taylor's
+            expansion of <m>f(z)</m> at <m>z = a</m> begins with a term in <m>(z - a)^n</m>, then the function
+            <m>f(z)</m> is said to have a <em>zero of the <m>n</m>th order</em> at the point <m>z = a</m>.
+        </p>
+
+        <!-- Original: Example 1 (of § 5·4) -->
+        <example xml:id="ch5-example-taylor-1">
+            <p>
+                Find the function <m>f(z)</m>, which is analytic throughout the circle <m>C</m> and its
+                interior, whose centre is at the origin and whose radius is unity, and has the value
+                <md>
+                    <mrow>\frac{a - \cos \theta}{a^2 - 2a \cos \theta + 1} + i \frac{\sin \theta}{a^2 - 2a \cos \theta + 1}</mrow>
+                </md>
+                (where <m>a \gt 1</m> and <m>\theta</m> is the vectorial angle) at points on the circumference of <m>C</m>.
+            </p>
+            <p>
+                We have
+                <md>
+                    <mrow>f^{(n)}(0) \amp= \frac{n!}{2\pi i} \int_C \frac{f(z)\, dz}{z^{n+1}}</mrow>
+                    <mrow>\amp= \frac{n!}{2\pi i} \int_0^{2\pi} e^{-ni\theta} \cdot i\, d\theta \cdot \frac{a - \cos \theta + i \sin \theta}{a^2 - 2a \cos \theta + 1}, \quad \text{(putting } z = e^{i\theta}\text{)}</mrow>
+                    <mrow>\amp= \frac{n!}{2\pi} \int_0^{2\pi} \frac{e^{-ni\theta}\, d\theta}{a - e^{i\theta}} = \frac{n!}{2\pi i} \int_C \frac{dz}{z^n (a - z)} = \left[\frac{d^n}{dz^n} \frac{1}{a - z}\right]_{z=0}</mrow>
+                    <mrow>\amp= \frac{n!}{a^{n+1}}.</mrow>
+                </md>
+            </p>
+            <p>
+                Therefore by Maclaurin's Theorem<!-- Original: footnote * --><fn>The result <m>f(z) = f(0) + zf'(0) + \dfrac{z^2}{2} f''(0) + \ldots</m>, obtained by putting <m>a = 0</m> in Taylor's Theorem,
+                is usually called <em>Maclaurin's Theorem</em>; it was discovered by Stirling (1717) and published by
+                Maclaurin (1742) in his <pubtitle>Fluxions</pubtitle>.</fn>,
+                <md>
+                    <mrow>f(z) = \sum_{n=0}^{\infty} \frac{z^n}{a^{n+1}},</mrow>
+                </md>
+                or <m>f(z) = (a - z)^{-1}</m> for all points within the circle.
+            </p>
+            <p>
+                This example raises the interesting question, Will it still be convenient to define <m>f(z)</m>
+                as <m>(a - z)^{-1}</m> at points outside the circle? This will be discussed in § <xref ref="ch5-section-identity" text="custom">5·51</xref>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 5·4) -->
+        <example xml:id="ch5-example-taylor-2">
+            <p>
+                <!-- The summation index and subscripts here are Greek nu (zoom p106c, 390 dpi). -->
+                Prove that the arithmetic mean of all values of <m>z^{-n} \sum\limits_{\nu=0}^{\infty} a_\nu z^\nu</m>, for points <m>z</m> on
+                the circumference of the circle <m>| z | = 1</m>, is <m>a_n</m>, if <m>\sum a_\nu z^\nu</m> is analytic throughout the circle and
+                its interior.
+            </p>
+            <p>
+                Let <m>\sum\limits_{\nu=0}^{\infty} a_\nu z^\nu = f(z)</m>, so that <m>a_\nu = \dfrac{f^{(\nu)}(0)}{\nu!}</m>. Then, writing <m>z = e^{i\theta}</m>, and calling <m>C</m> the circle
+                <m>| z | = 1</m>,
+                <md>
+                    <mrow>\frac{1}{2\pi} \int_0^{2\pi} \frac{f(z)\, d\theta}{z^n} = \frac{1}{2\pi i} \int_C \frac{f(z)\, dz}{z^{n+1}} = \frac{f^{(n)}(0)}{n!} = a_n.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- page 95 (PDF 107) -->
+        <!-- Original: Example 3 (of § 5·4) -->
+        <example xml:id="ch5-example-taylor-3">
+            <p>
+                Let <m>f(z) = z^r</m>; then <m>f(z + h)</m> is an analytic function of <m>h</m> when <m>| h | \lt | z |</m>,
+                for all values of <m>r</m>; and so <m>(z + h)^r = z^r + rz^{r-1} h + \dfrac{r (r - 1)}{2} z^{r-2} h^2 + \ldots</m>, this series converging
+                when <m>| h | \lt | z |</m>. This is the binomial theorem.
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 5·4) -->
+        <example xml:id="ch5-example-taylor-4">
+            <p>
+                Prove that if <m>h</m> is a positive constant, and <m>(1 - 2zh + h^2)^{-\frac{1}{2}}</m> is expanded in
+                the form
+                <md>
+                    <!-- Original: label (A), at the right margin after dotted leaders -->
+                    <mrow xml:id="ch5-eq-A">1 + hP_1 (z) + h^2 P_2 (z) + h^3 P_3 (z) + \ldots \tag{A}</mrow>
+                </md>
+                (where <m>P_n (z)</m> is easily seen to be a polynomial of degree <m>n</m> in <m>z</m>), then this series converges
+                so long as <m>z</m> is in the interior of an ellipse whose foci are the points <m>z = 1</m> and <m>z = -1</m>, and
+                whose semi-major axis is <m>\frac{1}{2} (h + h^{-1})</m>.
+            </p>
+            <p>
+                Let the series be first regarded as a function of <m>h</m>. It is a power series in <m>h</m>, and
+                therefore converges so long as the point <m>h</m> lies within a circle in the <m>h</m>-plane. The centre
+                of this circle is the point <m>h = 0</m>, and its circumference will be such as to pass through that
+                singularity of <m>(1 - 2zh + h^2)^{-\frac{1}{2}}</m> which is nearest to <m>h = 0</m>.
+            </p>
+            <p>
+                But
+                <md>
+                    <mrow>1 - 2zh + h^2 = \{h - z + (z^2 - 1)^{\frac{1}{2}}\} \{h - z - (z^2 - 1)^{\frac{1}{2}}\},</mrow>
+                </md>
+                so the singularities of <m>(1 - 2zh + h^2)^{-\frac{1}{2}}</m> are the points <m>h = z - (z^2 - 1)^{\frac{1}{2}}</m> and <m>h = z + (z^2 - 1)^{\frac{1}{2}}</m>.
+                [These singularities are branch points (see § <xref ref="ch5-section-many-valued" text="custom">5·7</xref>).]
+            </p>
+            <p>
+                Thus the series <xref ref="ch5-eq-A" text="custom">(A)</xref> converges so long as <m>| h |</m> is less than both
+                <md>
+                    <mrow>| z - (z^2 - 1)^{\frac{1}{2}} | \text{ and } | z + (z^2 - 1)^{\frac{1}{2}} |.</mrow>
+                </md>
+            </p>
+            <p>
+                Draw an ellipse in the <m>z</m>-plane passing through the point <m>z</m> and having its foci at <m>\pm 1</m>.
+                Let <m>a</m> be its semi-major axis, and <m>\theta</m> the eccentric angle of <m>z</m> on it.
+            </p>
+            <p>
+                Then
+                <md>
+                    <mrow>z = a \cos \theta + i (a^2 - 1)^{\frac{1}{2}} \sin \theta,</mrow>
+                </md>
+                which gives
+                <md>
+                    <mrow>z \pm (z^2 - 1)^{\frac{1}{2}} = \{a \pm (a^2 - 1)^{\frac{1}{2}}\} (\cos \theta \mp i \sin \theta),</mrow>
+                </md>
+                so
+                <md>
+                    <mrow>| z \pm (z^2 - 1)^{\frac{1}{2}} | = a \pm (a^2 - 1)^{\frac{1}{2}}.</mrow>
+                </md>
+            </p>
+            <p>
+                Thus the series <xref ref="ch5-eq-A" text="custom">(A)</xref> converges so long as <m>h</m> is less than the smaller of the numbers
+                <m>a + (a^2 - 1)^{\frac{1}{2}}</m> and <m>a - (a^2 - 1)^{\frac{1}{2}}</m>, i.e. so long as <m>h</m> is less than <m>a - (a^2 - 1)^{\frac{1}{2}}</m>. But <m>h = a - (a^2 - 1)^{\frac{1}{2}}</m>
+                when <m>a = \frac{1}{2} (h + h^{-1})</m>.
+            </p>
+            <p>
+                Therefore the series <xref ref="ch5-eq-A" text="custom">(A)</xref> converges so long as <m>z</m> is within an ellipse whose foci are 1 and
+                <m>-1</m>, and whose semi-major axis is <m>\frac{1}{2} (h + h^{-1})</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 5·41 -->
+    <section xml:id="ch5-section-remainder">
+        <title>Forms of the remainder in Taylor's series</title>
+
+        <p>
+            Let <m>f(x)</m> be a <em>real</em> function of a <em>real</em> variable; and let it have continuous
+            differential coefficients of the first <m>n</m> orders when <m>a \leqslant x \leqslant a + h</m>.
+        </p>
+
+        <p>
+            If <m>0 \leqslant t \leqslant 1</m>, we have
+            <md>
+                <mrow>\frac{d}{dt} \left\{\sum_{m=1}^{n-1} \frac{h^m}{m!} (1 - t)^m f^{(m)} (a + th)\right\} = \frac{h^n (1 - t)^{n-1}}{(n - 1)!} f^{(n)} (a + th) - hf' (a + th).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Integrating this between the limits 0 and 1, we have
+            <md>
+                <mrow>f(a + h) = f(a) + \sum_{m=1}^{n-1} \frac{h^m}{m!} f^{(m)} (a) + \int_0^1 \frac{h^n (1 - t)^{n-1}}{(n - 1)!} f^{(n)} (a + th)\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Let
+            <md>
+                <mrow>R_n = \frac{h^n}{(n - 1)!} \int_0^1 (1 - t)^{n-1} f^{(n)} (a + th)\, dt;</mrow>
+            </md>
+            and let <m>p</m> be a positive integer such that <m>p \leqslant n</m>.
+        </p>
+
+        <p>
+            <!-- page 96 (PDF 108) -->
+            Then
+            <md>
+                <mrow>R_n = \frac{h^n}{(n - 1)!} \int_0^1 (1 - t)^{p-1} \cdot (1 - t)^{n-p} f^{(n)} (a + th)\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Let <m>U</m>, <m>L</m> be the upper and lower bounds of <m>(1 - t)^{n-p} f^{(n)} (a + th)</m>.
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>\int_0^1 L (1 - t)^{p-1}\, dt \lt \int_0^1 (1 - t)^{p-1} \cdot (1 - t)^{n-p} f^{(n)} (a + th)\, dt \lt \int_0^1 U (1 - t)^{p-1}\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since <m>(1 - t)^{n-p} f^{(n)} (a + th)</m> is a continuous function it passes through all
+            values between <m>U</m> and <m>L</m>, and hence we can find <m>\theta</m> such that <m>0 \leqslant \theta \leqslant 1</m>, and
+            <md>
+                <!-- As printed: the exponent of (1 - t) reads r - 1 (zoom p108d, 590 dpi); the argument requires n - 1. It may be a damaged n. -->
+                <mrow>\int_0^1 (1 - t)^{r-1} f^{(n)} (a + th)\, dt = p^{-1} (1 - \theta)^{n-p} f^{(n)} (a + \theta h).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>R_n = \frac{h^n}{(n - 1)!\, p} (1 - \theta)^{n-p} f^{(n)} (a + \theta h).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Writing <m>p = n</m>, we get <m>R_n = \dfrac{h^n}{n!} f^{(n)} (a + \theta h)</m>, which is <em>Lagrange's form for
+            the remainder</em>; and writing <m>p = 1</m>, we get <m>R_n = \dfrac{h^n}{(n - 1)!} (1 - \theta)^{n-1} f^{(n)} (a + \theta h)</m>,
+            which is <em>Cauchy's form for the remainder</em>.
+        </p>
+
+        <p>
+            <!-- Small type in the original. -->
+            Taking <m>n = 1</m> in this result, we get
+            <md>
+                <mrow>f(a + h) - f(a) = hf' (a + \theta h)</mrow>
+            </md>
+            if <m>f'(x)</m> is continuous when <m>a \leqslant x \leqslant a + h</m>; this result is usually known as the <em>First
+            Mean Value Theorem</em> (see also § 4·14<!-- XREF: ch4, § 4·14 -->).
+        </p>
+
+        <p>
+            <!-- Small type in the original. -->
+            Darboux gave in 1876 (<pubtitle>Journal de Math.</pubtitle> (3) ii. p. 291) a form for the remainder in
+            Taylor's Series, which is applicable to complex variables and resembles the above form
+            given by Lagrange for the case of real variables.
+        </p>
+    </section>
+
+    <!-- Original: § 5·5 -->
+    <section xml:id="ch5-section-continuation">
+        <title>The Process of Continuation</title>
+
+        <p>
+            <!-- "neighbourhood": the second o of -hood is broken in the print and looks like c. -->
+            Near every point <m>P</m>, <m>z_0</m>, in the neighbourhood of which a function <m>f(z)</m> is
+            analytic, we have seen that an expansion exists for the function as a series
+            of ascending positive integral powers of <m>(z - z_0)</m>, the coefficients in which
+            involve the successive derivates of the function at <m>z_0</m>.
+        </p>
+
+        <p>
+            Now let <m>A</m> be the singularity of <m>f(z)</m> which is nearest to <m>P</m>. Then the
+            circle within which this expansion is valid has <m>P</m> for centre and <m>PA</m> for
+            radius.
+        </p>
+
+        <p>
+            Suppose that we are merely given the values of a function at all points of
+            the circumference of a circle slightly smaller than the circle of convergence
+            and concentric with it together with the condition that the function is to be
+            analytic throughout the interior of the larger circle. Then the preceding
+            theorems enable us to find its value at all points <em>within</em> the smaller circle
+            and to determine the coefficients in the Taylor series proceeding in powers
+            of <m>z - z_0</m>. The question arises, Is it possible to define the function at points
+            <em>outside</em> the circle in such a way that the function is analytic throughout
+            a larger domain than the interior of the circle?
+        </p>
+
+        <p>
+            <!-- page 97 (PDF 109) -->
+            In other words, <em>given a power series which converges and represents a
+            function only at points within a circle, to define by means of it the values
+            of the function at points outside the circle.</em>
+        </p>
+
+        <p>
+            For this purpose choose any point <m>P_1</m> within the circle, not on the line
+            <m>PA</m>. We know the value of the function and all its derivates at <m>P_1</m>, from
+            the series, and so we can form the Taylor series (for the same function)
+            with <m>P_1</m> as origin, which will define a function analytic throughout some
+            circle of centre <m>P_1</m>. Now this circle will extend as far as the singularity<!-- Original: footnote * --><fn>Of the function defined by the new series.</fn>
+            which is nearest to <m>P_1</m>, which may or not be <m>A</m>; but in either case, this new
+            circle will usually<!-- Original: footnote † --><fn>The word <sq>usually</sq> must be taken as referring to the cases which are likely to come
+            under the reader's notice while studying the less advanced parts of the subject.</fn> lie partly outside the old circle of convergence, and <em>for
+            points in the region which is included in the new circle but not in the old circle,
+            the new series may be used to define the values of the function, although the
+            old series failed to do so.</em>
+        </p>
+
+        <p>
+            Similarly we can take any other point <m>P_2</m>, in the region for which the
+            values of the function are now known, and form the Taylor series with <m>P_2</m>
+            as origin, which will in general enable us to define the function at other
+            points, at which its values were not previously known; and so on.
+        </p>
+
+        <p>
+            This process is called <em>continuation</em><!-- Original: footnote ‡ --><fn>French, <foreign>prolongement</foreign>; German, <foreign>Fortsetzung</foreign>.</fn>. By means of it, starting from a
+            representation of a function by any one power series we can find any number
+            of other power series, which between them define the value of the function
+            at all points of a domain, any point of which can be reached from <m>P</m> without
+            passing through a singularity of the function; and the aggregate<!-- Original: footnote § (printed after a space) --><fn>Such an aggregate of power series has been obtained for various functions by M. J. M. Hill,
+            by purely algebraical processes, <pubtitle>Proc. London Math. Soc.</pubtitle> Vol. xxxv. (1903), pp. 388 et seq.</fn> of all
+            the power series thus obtained constitutes the analytical expression of the
+            function.
+        </p>
+
+        <p>
+            <!-- Small type in the original. -->
+            It is important to know whether continuation by two different <m>PBQ</m>, <m>PB'Q</m> paths will
+            give the same final power series; it will be seen that this is the case, if the function
+            have no singularity inside the closed curve <m>PBQB'P</m>, in the following way: Let <m>P_1</m> be any
+            point on <m>PBQ</m>, inside the circle <m>C</m> with centre <m>P</m>; obtain the continuation of the function
+            with <m>P_1</m> as origin, and let it converge inside a circle <m>C_1</m>; let <m>{P_1}'</m> be any point inside both
+            circles and also inside the curve <m>PBQB'P</m>; let <m>S</m>, <m>S_1</m>, <m>{S_1}'</m> be the power series with <m>P</m>, <m>P_1</m>,
+            <m>{P_1}'</m> as origins; then<!-- Original: footnote || --><fn>Since each is equal to <m>S</m>.</fn> <m>S_1 \equiv {S_1}'</m> over a certain domain which will contain <m>P_1</m>, if <m>{P_1}'</m> be taken
+            sufficiently near <m>P_1</m>; and hence <m>S_1</m> will be the continuation of <m>{S_1}'</m>; for if <m>T_1</m> were the
+            continuation of <m>{S_1}'</m>, we have <m>T_1 \equiv S_1</m> over a domain containing <m>P_1</m>, and so (§ 3·73<!-- XREF: ch3, § 3·73 -->)
+            corresponding coefficients in <m>S_1</m> and <m>T_1</m> are the same. By carrying out such a process a
+            sufficient number of times, we deform the path <m>PBQ</m> into the path <m>PB'Q</m> if no singular
+            point is inside <m>PBQB'P</m>. The reader will convince himself by drawing a figure that
+            the process can be carried out in a finite number of steps.
+        </p>
+
+        <!-- page 98 (PDF 110) -->
+        <!-- Original: Example (of § 5·5) -->
+        <example xml:id="ch5-example-continuation">
+            <p>
+                The series
+                <md>
+                    <mrow>\frac{1}{a} + \frac{z}{a^2} + \frac{z^2}{a^3} + \frac{z^3}{a^4} + \ldots</mrow>
+                </md>
+                represents the function
+                <md>
+                    <mrow>f(z) = \frac{1}{a - z}</mrow>
+                </md>
+                only for points <m>z</m> within the circle <m>| z | = | a |</m>.
+            </p>
+            <p>
+                But any number of other power series exist, of the type
+                <md>
+                    <mrow>\frac{1}{a - b} + \frac{z - b}{(a - b)^2} + \frac{(z - b)^2}{(a - b)^3} + \frac{(z - b)^3}{(a - b)^4} + \ldots;</mrow>
+                </md>
+                if <m>b/a</m> is not real and positive these converge at points inside a circle which is partly
+                inside and partly outside <m>| z | = | a |</m>; these series represent this same function at points
+                outside this circle.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 5·501, small type -->
+    <section xml:id="ch5-section-lacunary">
+        <title>On functions to which the continuation-process cannot be applied</title>
+
+        <p>
+            It is not always possible to carry out the process of continuation. Take as an example
+            the function <m>f(z)</m> defined by the power series
+            <md>
+                <mrow>f(z) = 1 + z^2 + z^4 + z^8 + z^{16} + \ldots + z^{2^n} + \ldots,</mrow>
+            </md>
+            which clearly converges in the interior of a circle whose radius is unity and whose centre
+            is at the origin.
+        </p>
+
+        <p>
+            Now it is obvious that, as <m>z \to 1 - 0</m>, <m>f(z) \to +\infty</m>; the point <m>+1</m> is therefore a
+            singularity of <m>f(z)</m>.
+        </p>
+
+        <p>
+            But
+            <md>
+                <mrow>f(z) = z^2 + f(z^2),</mrow>
+            </md>
+            and if <m>z^2 \to 1 - 0</m>, <m>f(z^2) \to \infty</m> and so <m>f(z) \to \infty</m>, and hence the points for which <m>z^2 = 1</m> are
+            singularities of <m>f(z)</m>; the point <m>z = -1</m> is therefore also a singularity of <m>f(z)</m>.
+        </p>
+
+        <p>
+            Similarly since
+            <md>
+                <mrow>f(z) = z^2 + z^4 + f(z^4),</mrow>
+            </md>
+            we see that if <m>z</m> is such that <m>z^4 = 1</m>, then <m>z</m> is a singularity of <m>f(z)</m>; and, in general, any root
+            of any of the equations
+            <md>
+                <mrow>z^2 = 1, \quad z^4 = 1, \quad z^8 = 1, \quad z^{16} = 1, \quad \ldots,</mrow>
+            </md>
+            is a singularity of <m>f(z)</m>. But these points all lie on the circle <m>| z | = 1</m>; and in any arc
+            of this circle, however small, there are an unlimited number of them. The attempt to
+            carry out the process of continuation will therefore be frustrated by the existence of this
+            unbroken front of singularities, beyond which it is impossible to pass.
+        </p>
+
+        <p>
+            In such a case the function <m>f(z)</m> <em>cannot be continued at all</em> to points <m>z</m> situated outside
+            the circle <m>| z | = 1</m>; such a function is called a <em>lacunary function</em>, and the circle is said to be
+            a <em>limiting circle</em> for the function.
+        </p>
+    </section>
+
+    <!-- Original: § 5·51 -->
+    <section xml:id="ch5-section-identity">
+        <title>The identity of two functions</title>
+
+        <p>
+            The two series
+            <md>
+                <mrow>1 + z + z^2 + z^3 + \ldots</mrow>
+            </md>
+            and
+            <md>
+                <mrow>-1 + (z - 2) - (z - 2)^2 + (z - 2)^3 - (z - 2)^4 + \ldots</mrow>
+            </md>
+            do not both converge for any value of <m>z</m>, and are distinct expansions.
+            Nevertheless, we generally say that they represent <em>the same function</em>, on the
+            strength of the fact that they can both be represented by the same rational
+            expression <m>\dfrac{1}{1 - z}</m>.
+        </p>
+
+        <p>
+            <!-- page 99 (PDF 111) -->
+            This raises the question of the <em>identity</em> of two functions. Under what
+            circumstances shall we say that two <em>different</em> expansions represent the <em>same</em>
+            function?
+        </p>
+
+        <p>
+            We might define a function (after Weierstrass), by means of the last
+            article, as consisting of one power series together with all the other power
+            series which can be derived from it by the process of continuation. Two
+            different analytical expressions will therefore be regarded as defining the
+            same function, if they represent power series which can be derived from each
+            other by continuation.
+        </p>
+
+        <p>
+            Since if a function is analytic (in the sense of Cauchy, § <xref ref="ch5-section-cauchy-definition" text="custom">5·12</xref>) at and near
+            a point it can be expanded into a Taylor's series, and since a convergent
+            power series has a unique differential coefficient (§ <xref ref="ch5-section-uniform-series" text="custom">5·3</xref>), it follows that the
+            definition of Weierstrass is really equivalent to that of Cauchy.
+        </p>
+
+        <p>
+            It is important to observe that <em>the limit of a combination of analytic
+            functions can represent different analytic functions in different parts of the
+            plane.</em> This can be seen from the following example.
+        </p>
+
+        <p>
+            Consider the series
+            <md>
+                <mrow>\frac{1}{2} \left(z + \frac{1}{z}\right) + \sum_{n=1}^{\infty} \left(z - \frac{1}{z}\right) \left(\frac{1}{1 + z^n} - \frac{1}{1 + z^{n-1}}\right).</mrow>
+            </md>
+            The sum of the first <m>n</m> terms of this series is
+            <md>
+                <mrow>\frac{1}{z} + \left(z - \frac{1}{z}\right) \cdot \frac{1}{1 + z^n}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The series therefore converges for all values of <m>z</m> (zero excepted) not on the
+            circle <m>| z | = 1</m>. But, as <m>n \to \infty</m>, <m>| z^n | \to 0</m> or <m>| z^n | \to \infty</m> according as <m>| z |</m> is less
+            or greater than unity; hence we see that the sum to infinity of the series is
+            <m>z</m> when <m>| z | \lt 1</m>, and <m>\dfrac{1}{z}</m> when <m>| z | \gt 1</m>. <em>This series therefore represents one
+            function at points in the interior of the circle <m>| z | = 1</m>, and an entirely different
+            function at points outside the same circle.</em> The reader will see from § <xref ref="ch5-section-uniform-series" text="custom">5·3</xref>
+            that this result is connected with the non-uniformity of the convergence of
+            the series near <m>| z | = 1</m>.
+        </p>
+
+        <!-- Original: Example (of § 5·51) -->
+        <example xml:id="ch5-example-identity">
+            <p>
+                Shew that the series
+                <md>
+                    <mrow>z + \frac{z^3}{3^2} + \frac{z^5}{5^2} + \frac{z^7}{7^2} + \ldots</mrow>
+                </md>
+                and
+                <md>
+                    <mrow>\frac{1}{2} \left\{\frac{2z}{1 - z^2} - \frac{2}{3} \cdot \frac{1}{3} \cdot \left(\frac{2z}{1 - z^2}\right)^3 + \frac{2}{3} \cdot \frac{4}{5} \cdot \frac{1}{5} \cdot \left(\frac{2z}{1 - z^2}\right)^5 - \ldots\right\}</mrow>
+                </md>
+                represent the same function in the common part of their domain of convergence.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 5·6 -->
+    <section xml:id="ch5-section-laurent">
+        <title>Laurent's Theorem</title>
+
+        <p>
+            A very important theorem was published in 1843 by Laurent<!-- Original: footnote * --><fn><pubtitle>Comptes Rendus</pubtitle>, t. xvii.</fn>; it relates
+            to expansions of functions to which Taylor's Theorem cannot be applied.
+        </p>
+
+        <p>
+            <!-- page 100 (PDF 112) -->
+            Let <m>C</m> and <m>C'</m> be two concentric circles of centre <m>a</m>, of which <m>C'</m> is the inner;
+            and let <m>f(z)</m> be a function which is analytic<!-- Original: footnote * --><fn>See § <xref ref="ch5-section-cauchy-theorem" text="custom">5·2</xref> corollary <xref ref="ch5-corollary-cauchy-ring" text="custom">2</xref>, footnote.</fn> at all points on <m>C</m> and <m>C'</m> and
+            throughout the annulus between <m>C</m> and <m>C'</m>. Let <m>a + h</m> be any point in this
+            ring-shaped space. Then we have (§ <xref ref="ch5-section-integral-formula" text="custom">5·21</xref> corollary)
+            <md>
+                <mrow>f(a + h) = \frac{1}{2\pi i} \int_C \frac{f(z)}{z - a - h}\, dz - \frac{1}{2\pi i} \int_{C'} \frac{f(z)}{z - a - h}\, dz,</mrow>
+            </md>
+            where the integrals are supposed taken in the positive or counter-clockwise
+            direction round the circles.
+        </p>
+
+        <p>
+            This can be written
+            <md>
+                <mrow>f(a + h) \amp= \frac{1}{2\pi i} \int_C f(z) \left\{\frac{1}{z - a} + \frac{h}{(z - a)^2} + \ldots + \frac{h^n}{(z - a)^{n+1}} + \frac{h^{n+1}}{(z - a)^{n+1} (z - a - h)}\right\} dz</mrow>
+                <mrow>\amp\qquad + \frac{1}{2\pi i} \int_{C'} f(z) \left\{\frac{1}{h} + \frac{z - a}{h^2} + \ldots + \frac{(z - a)^n}{h^{n+1}} - \frac{(z - a)^{n+1}}{h^{n+1} (z - a - h)}\right\} dz.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We find, as in the proof of Taylor's Theorem, that
+            <md>
+                <mrow>\int_C \frac{f(z)\, dz \cdot h^{n+1}}{(z - a)^{n+1} (z - a - h)} \quad \text{and} \quad \int_{C'} \frac{f(z)\, dz\, (z - a)^{n+1}}{(z - a - h)\, h^{n+1}}</mrow>
+            </md>
+            tend to zero as <m>n \to \infty</m>; and thus we have
+            <md>
+                <mrow>f(a + h) = a_0 + a_1 h + a_2 h^2 + \ldots + \frac{b_1}{h} + \frac{b_2}{h^2} + \ldots,</mrow>
+            </md>
+            where<!-- Original: footnote † --><fn>We cannot write <m>a_n = f^{(n)}(a)/n!</m> as in Taylor's Theorem since <m>f(z)</m> is not necessarily analytic
+            inside <m>C'</m>.</fn>
+            <md>
+                <mrow>a_n = \frac{1}{2\pi i} \int_C \frac{f(z)\, dz}{(z - a)^{n+1}} \quad \text{and} \quad b_n = \frac{1}{2\pi i} \int_{C'} (z - a)^{n-1} f(z)\, dz.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This result is <em>Laurent's Theorem</em>; changing the notation, it can be
+            expressed in the following form:
+        </p>
+
+        <!-- Original: unnumbered theorem (Laurent's Theorem, restated), set in italics in the paragraph without a heading, page 100 (PDF 112) -->
+        <theorem xml:id="ch5-theorem-laurent">
+            <statement>
+                <p>
+                    If <m>f(z)</m> be analytic on the concentric circles
+                    <m>C</m> and <m>C'</m> of centre <m>a</m>, and throughout the annulus between them, then at any
+                    point <m>z</m> of the annulus <m>f(z)</m> can be expanded in the form
+                    <md>
+                        <mrow>f(z) = a_0 + a_1 (z - a) + a_2 (z - a)^2 + \ldots + \frac{b_1}{(z - a)} + \frac{b_2}{(z - a)^2} + \ldots,</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>a_n = \frac{1}{2\pi i} \int_C \frac{f(t)\, dt}{(t - a)^{n+1}} \quad \text{and} \quad b_n = \frac{1}{2\pi i} \int_{C'} (t - a)^{n-1} f(t)\, dt.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            An important case of Laurent's Theorem arises when there is only one
+            singularity within the inner circle <m>C'</m>, namely at the centre <m>a</m>. In this case
+            the circle <m>C'</m> can be taken as small as we please, and so Laurent's expansion
+            is valid for all points in the interior of the circle <m>C</m>, except the centre <m>a</m>.
+        </p>
+
+        <!-- Original: Example 1 (of § 5·6) -->
+        <example xml:id="ch5-example-laurent-1">
+            <p>
+                Prove that
+                <md>
+                    <!-- This display and the next are printed very faint (zoom p112d, 348 dpi); the exponent x/2 (z - 1/z), the (x) of J_1, J_2, J_n in the second line, the (-)^n of the last term and the "(x) =" and bracket of the next display are only partly visible. They are read with the same expressions printed in full in the solution on PDF 113. -->
+                    <mrow>e^{\frac{x}{2} \left(z - \frac{1}{z}\right)} \amp= J_0 (x) + zJ_1 (x) + z^2 J_2 (x) + \ldots + z^n J_n (x) + \ldots</mrow>
+                    <mrow>\amp\qquad - \frac{1}{z} J_1 (x) + \frac{1}{z^2} J_2 (x) - \ldots + \frac{(-)^n}{z^n} J_n (x) + \ldots,</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>J_n (x) = \frac{1}{2\pi} \int_0^{2\pi} \cos (n\theta - x \sin \theta)\, d\theta.</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- page 101 (PDF 113) -->
+                For the function of <m>z</m> under consideration is analytic in any domain which does not
+                include the point <m>z = 0</m>; and so by Laurent's Theorem,
+                <md>
+                    <mrow>e^{\frac{x}{2} \left(z - \frac{1}{z}\right)} = a_0 + a_1 z + a_2 z^2 + \ldots + \frac{b_1}{z} + \frac{b_2}{z^2} + \ldots,</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>a_n = \frac{1}{2\pi i} \int_C e^{\frac{x}{2} \left(z - \frac{1}{z}\right)} \frac{dz}{z^{n+1}} \quad \text{and} \quad b_n = \frac{1}{2\pi i} \int_{C'} e^{\frac{x}{2} \left(z - \frac{1}{z}\right)} z^{n-1}\, dz,</mrow>
+                </md>
+                and where <m>C</m> and <m>C'</m> are any circles with the origin as centre. Taking <m>C</m> to be the circle of
+                radius unity, and writing <m>z = e^{i\theta}</m>, we have
+                <md>
+                    <mrow>a_n \amp= \frac{1}{2\pi i} \int_0^{2\pi} e^{ix \sin \theta} \cdot e^{-ni\theta} i\, d\theta</mrow>
+                    <mrow>\amp= \frac{1}{2\pi} \int_0^{2\pi} \cos (n\theta - x \sin \theta)\, d\theta,</mrow>
+                </md>
+                since <m>\displaystyle\int_0^{2\pi} \sin (n\theta - x \sin \theta)\, d\theta</m> vanishes, as may be seen by writing <m>2\pi - \phi</m> for <m>\theta</m>. Thus
+                <md>
+                    <mrow>a_n = J_n (x).</mrow>
+                </md>
+            </p>
+            <p>
+                Now <m>b_n = (-)^n a_n</m>, since the function expanded is unaltered if <m>-z^{-1}</m> be written for <m>z</m>.
+                Thus
+                <md>
+                    <mrow>b_n = (-)^n J_n (x),</mrow>
+                </md>
+                which completes the proof.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 5·6) -->
+        <example xml:id="ch5-example-laurent-2">
+            <p>
+                Shew that, in the annulus defined by <m>| a | \lt | z | \lt | b |</m>, the function
+                <md>
+                    <mrow>\left\{\frac{bz}{(z - a)(b - z)}\right\}^{\frac{1}{2}}</mrow>
+                </md>
+                can be expanded in the form
+                <md>
+                    <mrow>S_0 + \sum_{n=1}^{\infty} S_n \left(\frac{a^n}{z^n} + \frac{z^n}{b^n}\right),</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>S_n = \sum_{l=0}^{\infty} \frac{1 \cdot 3 \ldots (2l - 1) \cdot 1 \cdot 3 \ldots (2l + 2n - 1)}{2^{2l+n} \cdot l!\, (l + n)!} \left(\frac{a}{b}\right)^l.</mrow>
+                </md>
+            </p>
+            <p>
+                The function is one-valued and analytic in the annulus (see § <xref ref="ch5-section-many-valued" text="custom">5·7</xref>), for the branch-points
+                0, <m>a</m> neutralise each other, and so, by Laurent's Theorem, if <m>C</m> denote the circle <m>| z | = r</m>,
+                where <m>| a | \lt r \lt | b |</m>, the coefficient of <m>z^n</m> in the required expansion is
+                <md>
+                    <mrow>\frac{1}{2\pi i} \int_C \frac{dz}{z^{n+1}} \left\{\frac{bz}{(z - a)(b - z)}\right\}^{\frac{1}{2}}.</mrow>
+                </md>
+            </p>
+            <p>
+                Putting <m>z = re^{i\theta}</m>, this becomes
+                <md>
+                    <mrow>\frac{1}{2\pi} \int_0^{2\pi} e^{-ni\theta} r^{-n}\, d\theta \left(1 - \frac{r}{b} e^{i\theta}\right)^{-\frac{1}{2}} \left(1 - \frac{a}{r} e^{-i\theta}\right)^{-\frac{1}{2}},</mrow>
+                </md>
+                or
+                <md>
+                    <mrow>\frac{1}{2\pi} \int_0^{2\pi} e^{-ni\theta} r^{-n}\, d\theta \sum_{k=0}^{\infty} \frac{1 \cdot 3 \ldots (2k - 1)}{2^k \cdot k!} \frac{r^k e^{ki\theta}}{b^k} \sum_{l=0}^{\infty} \frac{1 \cdot 3 \ldots (2l - 1)}{2^l \cdot l!} \frac{a^l e^{-li\theta}}{r^l},</mrow>
+                </md>
+                the series being absolutely convergent and uniformly convergent with regard to <m>\theta</m>.
+            </p>
+            <p>
+                The only terms which give integrals different from zero are those for which <m>k = l + n</m>.
+                So the coefficient of <m>z^n</m> is
+                <md>
+                    <mrow>\frac{1}{2\pi} \int_0^{2\pi} d\theta \sum_l \frac{1 \cdot 3 \ldots (2l - 1)}{2^l \cdot l!} \frac{1 \cdot 3 \ldots (2l + 2n - 1)}{2^{l+n} \cdot (l + n)!} \frac{a^l}{b^{l+n}},</mrow>
+                </md>
+                or
+                <md>
+                    <mrow>\frac{S_n}{b^n}.</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- page 102 (PDF 114) -->
+                Similarly it can be shewn that the coefficient of <m>\dfrac{1}{z^n}</m> is <m>S_n a^n</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 5·6) -->
+        <example xml:id="ch5-example-laurent-3">
+            <p>
+                Shew that
+                <md>
+                    <mrow>e^{uz + v/z} = a_0 + a_1 z + a_2 z^2 + \ldots + \frac{b_1}{z} + \frac{b_2}{z^2} + \ldots,</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>a_n = \frac{1}{2\pi} \int_0^{2\pi} e^{(u + v) \cos \theta} \cos \{(u - v) \sin \theta - n\theta\}\, d\theta,</mrow>
+                </md>
+                and
+                <md>
+                    <mrow>b_n = \frac{1}{2\pi} \int_0^{2\pi} e^{(u + v) \cos \theta} \cos \{(v - u) \sin \theta - n\theta\}\, d\theta.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 5·61 -->
+    <section xml:id="ch5-section-singularities">
+        <title>The nature of the singularities of one-valued functions</title>
+
+        <p>
+            Consider first a function <m>f(z)</m> which is analytic throughout a closed
+            region <m>S</m>, except at a single point <m>a</m> inside the region.
+        </p>
+
+        <p>
+            Let it be possible to define a function <m>\phi (z)</m> such that
+        </p>
+
+        <p>
+            (i) <m>\phi (z)</m> is analytic throughout <m>S</m>,
+        </p>
+
+        <p>
+            (ii) when <m>z \neq a</m>, <m>f(z) = \phi (z) + \dfrac{B_1}{z - a} + \dfrac{B_2}{(z - a)^2} + \ldots + \dfrac{B_n}{(z - a)^n}</m>.
+        </p>
+
+        <p>
+            Then <m>f(z)</m> is said to have a <sq><em>pole of order <m>n</m> at <m>a</m></em></sq>; and the terms
+            <m>\dfrac{B_1}{z - a} + \dfrac{B_2}{(z - a)^2} + \ldots + \dfrac{B_n}{(z - a)^n}</m> are called the <em>principal part</em> of <m>f(z)</m> near <m>a</m>.
+            By the definition of a singularity (§ <xref ref="ch5-section-cauchy-definition" text="custom">5·12</xref>) a pole is a singularity. If <m>n = 1</m>,
+            the singularity is called a <em>simple</em> pole.
+        </p>
+
+        <p>
+            Any singularity of a one-valued function other than a pole is called an
+            <em>essential singularity</em>.
+        </p>
+
+        <p>
+            <!-- As printed: "powers of a" (zoom p114b), where z - a is meant. -->
+            If the essential singularity, <m>a</m>, is isolated (i.e. if a region, of which <m>a</m> is an
+            interior point, can be found containing no singularities other than <m>a</m>), then a
+            Laurent expansion can be found, in ascending and descending powers of <m>a</m>
+            valid when <m>\Delta \gt | z - a | \gt \delta</m>, where <m>\Delta</m> depends on the other singularities of the
+            function, and <m>\delta</m> is arbitrarily small. Hence the <sq>principal part</sq> of a function
+            near an isolated essential singularity consists of an infinite series.
+        </p>
+
+        <p>
+            It should be noted that a pole is, by definition, an isolated singularity, so
+            that all singularities which are not isolated (e.g. the limiting point of a
+            sequence of poles) are essential singularities.
+        </p>
+
+        <p>
+            <!-- Small type in the original. -->
+            There does not exist, in general, an expansion of a function valid near a non-isolated
+            singularity in the way that Laurent's expansion is valid near an isolated singularity.
+        </p>
+
+        <!-- Original: Corollary (of § 5·61), small type -->
+        <corollary xml:id="ch5-corollary-pole">
+            <statement>
+                <p>
+                    If <m>f(z)</m> has a pole of order <m>n</m> at <m>a</m>, and <m>\psi (z) = (z - a)^n f(z)</m> <m>(z \neq a)</m>,
+                    <m>\psi (a) = \lim\limits_{z \to a} (z - a)^n f(z)</m>, then <m>\psi (z)</m> is analytic at <m>a</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Example 1 (of § 5·61) -->
+        <example xml:id="ch5-example-singularities-1">
+            <p>
+                A function is not bounded near an isolated essential singularity.
+            </p>
+            <p>
+                [Prove that if the function were bounded near <m>z = a</m>, the coefficients of negative powers
+                of <m>z - a</m> would all vanish.]
+            </p>
+        </example>
+
+        <!-- page 103 (PDF 115) -->
+        <!-- Original: Example 2 (of § 5·61) -->
+        <example xml:id="ch5-example-singularities-2">
+            <p>
+                Find the singularities of the function <m>e^{\frac{c}{z - a}} / \{e^{\frac{z}{a}} - 1\}</m>.
+            </p>
+            <p>
+                At <m>z = 0</m>, the numerator is analytic, and the denominator has a simple zero. Hence
+                the function has a simple pole at <m>z = 0</m>.
+            </p>
+            <p>
+                Similarly there is a simple pole at each of the points <m>2n\pi ia</m> <m>(n = \pm 1, \pm 2, \pm 3, \ldots)</m>; the
+                denominator is analytic and does not vanish for other values of <m>z</m>.
+            </p>
+            <p>
+                At <m>z = a</m>, the numerator has an isolated singularity, so Laurent's Theorem is applicable,
+                and the coefficients in the Laurent expansion may be obtained from the quotient
+                <md>
+                    <mrow>\frac{1 + \dfrac{c}{z - a} + \dfrac{c^2}{2!\, (z - a)^2} + \ldots}{e \left(1 + \dfrac{z - a}{a} + \ldots\right) - 1},</mrow>
+                </md>
+                which gives an expansion involving all positive and negative powers of <m>(z - a)</m>. So there is
+                an essential singularity at <m>z = a</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 5·61) -->
+        <example xml:id="ch5-example-singularities-3">
+            <p>
+                Shew that the function defined by the series
+                <md>
+                    <mrow>\sum_{n=1}^{\infty} \frac{nz^{n-1} \{(1 + n^{-1})^n - 1\}}{(z^n - 1) \{z^n - (1 + n^{-1})^n\}}</mrow>
+                </md>
+                has simple poles at the points <m>z = (1 + n^{-1})\, e^{2ki\pi/n}</m>, <m>(k = 0, 1, 2, \ldots n - 1;\ n = 1, 2, 3, \ldots)</m>.
+            </p>
+            <p>
+                (Math. Trip. 1899.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 5·62 -->
+    <section xml:id="ch5-section-infinity">
+        <title>The <sq>point at infinity</sq></title>
+
+        <p>
+            The behaviour of a function <m>f(z)</m> as <m>| z | \to \infty</m> can be treated in a similar
+            way to its behaviour as <m>z</m> tends to a finite limit.
+        </p>
+
+        <p>
+            If we write <m>z = \dfrac{1}{z'}</m>, so that large values of <m>z</m> are represented by small
+            values of <m>z'</m> in the <m>z'</m>-plane, there is a one-one correspondence between
+            <m>z</m> and <m>z'</m>, provided that neither is zero; and to make the correspondence
+            complete it is sometimes convenient to say that when <m>z'</m> is the origin, <m>z</m> is
+            the <sq>point at infinity.</sq> But the reader must be careful to observe that this
+            is <em>not</em> a definite point, and any proposition about it is really a proposition
+            concerning the point <m>z' = 0</m>.
+        </p>
+
+        <p>
+            Let <m>f(z) = \phi (z')</m>. Then <m>\phi (z')</m> is not defined <em>at</em> <m>z' = 0</m>, but its behaviour
+            near <m>z' = 0</m> is determined by its Taylor (or Laurent) expansion in powers
+            of <m>z'</m>; and we define <m>\phi (0)</m> as <m>\lim\limits_{z' \to 0} \phi (z')</m> if that limit exists. For instance
+            the function <m>\phi (z')</m> may have a zero of order <m>m</m> at the point <m>z' = 0</m>; in this
+            case the Taylor expansion of <m>\phi (z')</m> will be of the form
+            <md>
+                <mrow>Az'^m + Bz'^{m+1} + Cz'^{m+2} + \ldots,</mrow>
+            </md>
+            and so the expansion of <m>f(z)</m> valid for sufficiently large values of <m>| z |</m> will be
+            of the form
+            <md>
+                <mrow>f(z) = \frac{A}{z^m} + \frac{B}{z^{m+1}} + \frac{C}{z^{m+2}} + \ldots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In this case, <m>f(z)</m> is said to have a <em>zero of order <m>m</m> at <sq>infinity.</sq></em>
+        </p>
+
+        <p>
+            <!-- page 104 (PDF 116) -->
+            Again, the function <m>\phi (z')</m> may have a pole of order <m>m</m> at the point <m>z' = 0</m>;
+            in this case
+            <md>
+                <mrow>\phi (z') = \frac{A}{z'^m} + \frac{B}{z'^{m-1}} + \frac{C}{z'^{m-2}} + \ldots + \frac{L}{z'} + M + Nz' + Pz'^2 + \ldots;</mrow>
+            </md>
+            and so, for sufficiently large values of <m>| z |</m>, <m>f(z)</m> can be expanded in the form
+            <md>
+                <mrow>f(z) = Az^m + Bz^{m-1} + Cz^{m-2} + \ldots + Lz + M + \frac{N}{z} + \frac{P}{z^2} + \ldots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In this case, <m>f(z)</m> is said to have a <em>pole of order <m>m</m> at <sq>infinity.</sq></em>
+        </p>
+
+        <p>
+            Similarly <m>f(z)</m> is said to have an <em>essential singularity</em> at infinity, if <m>\phi (z')</m>
+            has an essential singularity at the point <m>z' = 0</m>. Thus the function <m>e^z</m> has an
+            essential singularity at infinity, since the function <m>e^{\frac{1}{z'}}</m> or
+            <md>
+                <mrow>1 + \frac{1}{z'} + \frac{1}{2!\, z'^2} + \frac{1}{3!\, z'^3} + \ldots</mrow>
+            </md>
+            has an essential singularity at <m>z' = 0</m>.
+        </p>
+
+        <!-- Original: Example (of § 5·62) -->
+        <example xml:id="ch5-example-infinity">
+            <p>
+                Discuss the function represented by the series
+                <md>
+                    <mrow>\sum_{n=0}^{\infty} \frac{1}{n!} \frac{1}{1 + a^{2n} z^2}, \qquad (a \gt 1).</mrow>
+                </md>
+            </p>
+            <p>
+                The function represented by this series has singularities at <m>z = \dfrac{i}{a^n}</m> and <m>z = -\dfrac{i}{a^n}</m>,
+                <m>(n = 1, 2, 3, \ldots)</m>, since at each of these points the denominator of one of the terms in the
+                series is zero. These singularities are on the imaginary axis, and have <m>z = 0</m> as a limiting
+                point; so no Taylor or Laurent expansion can be formed for the function valid throughout
+                any region of which the origin is an interior point.
+            </p>
+            <p>
+                For values of <m>z</m>, other than these singularities, the series converges absolutely, since the
+                limit of the ratio of the <m>(n + 1)</m>th term to the <m>n</m>th is <m>\lim\limits_{n \to \infty} (n + 1)^{-1} a^{-2} = 0</m>. The function is
+                an even function of <m>z</m> (i.e. is unchanged if the sign of <m>z</m> be changed), tends to zero as
+                <m>| z | \to \infty</m>, and is analytic on and outside a circle <m>C</m> of radius greater than unity and centre
+                at the origin. So, for points outside this circle, it can be expanded in the form
+                <md>
+                    <mrow>\frac{b_2}{z^2} + \frac{b_4}{z^4} + \frac{b_6}{z^6} + \ldots,</mrow>
+                </md>
+                where, by Laurent's Theorem,
+                <md>
+                    <mrow>b_{2k} = \frac{1}{2\pi i} \int_C z^{2k-1} \sum_{n=0}^{\infty} \frac{1}{n!} \frac{a^{-2n}}{a^{-2n} + z^2}\, dz.</mrow>
+                </md>
+            </p>
+            <p>
+                Now
+                <md>
+                    <mrow>\sum_{n=0}^{\infty} \frac{a^{-2n} z^{2k-1}}{n!\, (a^{-2n} + z^2)} = \sum_{n=0}^{\infty} \sum_{m=0}^{\infty} \frac{z^{2k-3} a^{-2n}}{n!} (-)^m a^{-2nm} z^{-2m}.</mrow>
+                </md>
+            </p>
+            <p>
+                This double series converges absolutely when <m>| z | \gt 1</m>, and if it be rearranged in powers
+                of <m>z</m> it converges uniformly.
+            </p>
+            <p>
+                <!-- The lower part of this page is printed faint (zoom p116c, 500 dpi); the readings below are clear at that magnification. -->
+                Since the coefficient of <m>z^{-1}</m> is <m>\sum\limits_{n=0}^{\infty} \dfrac{(-)^{k-1} a^{-2kn}}{n!}</m> and the only term which furnishes a non-zero
+                integral is the term in <m>z^{-1}</m>, we have
+                <md>
+                    <mrow>b_{2k} \amp= \frac{1}{2\pi i} \int_C \sum_{n=0}^{\infty} \frac{(-)^{k-1} a^{-2kn}}{n!} \frac{dz}{z}</mrow>
+                    <mrow>\amp= \sum_{n=0}^{\infty} \frac{(-)^{k-1}}{n!\, a^{2kn}}</mrow>
+                    <mrow>\amp= (-)^{k-1} e^{\frac{1}{a^{2k}}}.</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- page 105 (PDF 117) -->
+                Therefore, when <m>| z | \gt 1</m>, the function can be expanded in the form
+                <md>
+                    <mrow>\frac{e^{\frac{1}{a^2}}}{z^2} - \frac{e^{\frac{1}{a^4}}}{z^4} + \frac{e^{\frac{1}{a^6}}}{z^6} - \ldots.</mrow>
+                </md>
+            </p>
+            <p>
+                The function has a zero of the second order at infinity, since the expansion begins with
+                a term in <m>z^{-2}</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 5·63 -->
+    <section xml:id="ch5-section-liouville">
+        <title>Liouville's Theorem</title>
+
+        <!-- Original: unnumbered theorem (Liouville's Theorem), set in italics without a heading, page 105 (PDF 117) -->
+        <theorem xml:id="ch5-theorem-liouville">
+            <statement>
+                <p>
+                    <!-- The footnote mark * is printed on "Theorem" in the section heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+                    Let <m>f(z)</m> be<!-- Original: footnote * (on the heading) --><fn>This theorem (first published in 1844 by Cauchy, <pubtitle>Comptes Rendus</pubtitle>, xix) was given this name
+                    by Borchardt (<pubtitle>Crelle</pubtitle>, lxxxviii), who heard it in Liouville's lectures in 1847.</fn> analytic for all values of <m>z</m> and let <m>| f(z) | \lt K</m> for all values
+                    of <m>z</m>, where <m>K</m> is a constant (so that <m>| f(z) |</m> is bounded as <m>| z | \to \infty</m>). Then
+                    <m>f(z)</m> is a constant.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let <m>z</m>, <m>z'</m> be any two points and let <m>C</m> be a contour such that <m>z</m>, <m>z'</m> are
+            inside it. Then, by § <xref ref="ch5-section-integral-formula" text="custom">5·21</xref>,
+            <md>
+                <mrow>f(z') - f(z) = \frac{1}{2\pi i} \int_C \left\{\frac{1}{\zeta - z'} - \frac{1}{\zeta - z}\right\} f(\zeta)\, d\zeta;</mrow>
+            </md>
+            take <m>C</m> to be a circle whose centre is <m>z</m> and whose radius is <m>\rho \geqslant 2 | z' - z |</m>; on
+            <m>C</m> write <m>\zeta = z + \rho e^{i\theta}</m>; since <m>| \zeta - z' | \geqslant \frac{1}{2} \rho</m> when <m>\zeta</m> is on <m>C</m> it follows from § 4·62<!-- XREF: ch4, § 4·62 -->
+            that
+            <md>
+                <mrow>| f(z') - f(z) | \amp= \left| \frac{1}{2\pi} \int_C \frac{z' - z}{(\zeta - z')(\zeta - z)} f(\zeta)\, d\zeta \right|</mrow>
+                <mrow>\amp\lt \frac{1}{2\pi} \int_0^{2\pi} \frac{| z' - z | \cdot K}{\frac{1}{2} \rho}\, d\theta</mrow>
+                <mrow>\amp\lt 2 | z' - z | K\rho^{-1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Make <m>\rho \to \infty</m>, keeping <m>z</m> and <m>z'</m> fixed; then it is obvious that <m>f(z') - f(z) = 0</m>;
+            that is to say, <m>f(z)</m> is constant.
+        </p>
+
+        <p>
+            <!-- Small type in the original. -->
+            As will be seen in the next article, and again frequently in the latter half of this
+            volume, Liouville's theorem furnishes short and convenient proofs for some of the most
+            important results in Analysis.
+        </p>
+    </section>
+
+    <!-- Original: § 5·64 -->
+    <section xml:id="ch5-section-no-essential">
+        <title>Functions with no essential singularities</title>
+
+        <p>
+            We shall now shew that
+        </p>
+
+        <!-- Original: unnumbered theorem, set in italics in the paragraph without a heading, page 105 (PDF 117) -->
+        <theorem xml:id="ch5-theorem-rational">
+            <statement>
+                <p>
+                    the only one-valued functions which have no
+                    singularities, except poles, at any point (including <m>\infty</m>) are rational functions.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For let <m>f(z)</m> be such a function; let its singularities in the finite part
+            of the plane be at the points <m>c_1, c_2, \ldots c_k</m>: and let the principal part (§ <xref ref="ch5-section-singularities" text="custom">5·61</xref>)
+            of its expansion at the pole <m>c_r</m> be
+            <md>
+                <mrow>\frac{a_{r,1}}{z - c_r} + \frac{a_{r,2}}{(z - c_r)^2} + \ldots + \frac{a_{r,n_r}}{(z - c_r)^{n_r}}.</mrow>
+            </md>
+            Let the principal part of its expansion at the pole at infinity be
+            <md>
+                <mrow>a_1 z + a_2 z^2 + \ldots + a_n z^n;</mrow>
+            </md>
+            if there is not a pole at infinity, then all the coefficients in this expansion
+            will be zero.
+        </p>
+
+        <p>
+            <!-- page 106 (PDF 118) -->
+            Now the function
+            <md>
+                <mrow>f(z) - \sum_{r=1}^{k} \left\{\frac{a_{r,1}}{z - c_r} + \frac{a_{r,2}}{(z - c_r)^2} + \ldots + \frac{a_{r,n_r}}{(z - c_r)^{n_r}}\right\} - a_1 z - a_2 z^2 - \ldots - a_n z^n</mrow>
+            </md>
+            has clearly no singularities at the points <m>c_1, c_2, \ldots c_k</m>, or at infinity; it is
+            therefore analytic everywhere and is bounded as <m>| z | \to \infty</m>, and so, by
+            Liouville's Theorem, is a constant; that is,
+            <md>
+                <mrow>f(z) = C + a_1 z + a_2 z^2 + \ldots + a_n z^n + \sum_{r=1}^{k} \left\{\frac{a_{r,1}}{z - c_r} + \frac{a_{r,2}}{(z - c_r)^2} + \ldots + \frac{a_{r,n_r}}{(z - c_r)^{n_r}}\right\},</mrow>
+            </md>
+            where <m>C</m> is constant; <m>f(z)</m> is therefore a rational function, and the theorem is
+            established.
+        </p>
+
+        <p>
+            It is evident from Liouville's theorem (combined with § 3·61 corollary (ii)<!-- XREF: ch3, § 3·61 corollary (ii) -->)
+            that a function which is analytic everywhere (including <m>\infty</m>) is merely a
+            constant. Functions which are analytic everywhere <em>except at</em> <m>\infty</m> are of
+            considerable importance; they are known as <em>integral functions</em><!-- Original: footnote * --><fn>French, <foreign>fonction entière</foreign>; German, <foreign>ganze Funktion</foreign>.</fn>. Examples
+            of such functions are <m>e^z</m>, <m>\sin z</m>, <m>e^{e^z}</m>. From § <xref ref="ch5-section-taylor" text="custom">5·4</xref> it is apparent that there is no
+            finite radius of convergence of a Taylor's series which represents an integral
+            function; and from the result of this section it is evident that all integral
+            functions (except mere polynomials) have essential singularities at <m>\infty</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 5·7 -->
+    <section xml:id="ch5-section-many-valued">
+        <title>Many-valued functions</title>
+
+        <p>
+            In all the previous work, the functions under consideration have had a
+            unique value (or limit) corresponding to each value (other than singularities)
+            of <m>z</m>.
+        </p>
+
+        <p>
+            But functions may be defined which have more than one value for each
+            value of <m>z</m>; thus if <m>z = r (\cos \theta + i \sin \theta)</m>, the function <m>z^{\frac{1}{2}}</m> has the two values
+            <md>
+                <mrow>r^{\frac{1}{2}} \left(\cos \frac{1}{2} \theta + i \sin \frac{1}{2} \theta\right), \quad r^{\frac{1}{2}} \left\{\cos \frac{1}{2} (\theta + 2\pi) + i \sin \frac{1}{2} (\theta + 2\pi)\right\};</mrow>
+            </md>
+            and the function <m>\operatorname{arc\,tan} x</m> (<m>x</m> real) has an unlimited number of values, viz.
+            <m>\operatorname{Arc\,tan} x + n\pi</m>, where <m>-\frac{1}{2} \pi \lt \operatorname{Arc\,tan} x \lt \frac{1}{2} \pi</m> and <m>n</m> is any integer; further
+            examples of many-valued functions are <m>\log z</m>, <m>z^{-\frac{5}{3}}</m>, <m>\sin (z^{\frac{1}{2}})</m>.
+        </p>
+
+        <p>
+            Either of the two functions which <m>z^{\frac{1}{2}}</m> represents is, however, analytic
+            except at <m>z = 0</m>, and we can apply to them the theorems of this chapter; and
+            the two functions are called <sq><em>branches</em> of the many-valued function <m>z^{\frac{1}{2}}</m>.</sq>
+            There will be certain points in general at which two or more branches
+            coincide or at which one branch has an infinite limit; these points are called
+            <sq>branch-points.</sq> Thus <m>z^{\frac{1}{2}}</m> has a branch-point at <m>O</m>; and, if we consider the
+            change in <m>z^{\frac{1}{2}}</m> as <m>z</m> describes a circle counter-clockwise round <m>O</m>, we see that <m>\theta</m>
+            <!-- page 107 (PDF 119) -->
+            increases by <m>2\pi</m>, <m>r</m> remains unchanged, and <em>either branch of the function passes
+            over into the other branch.</em> This will be found to be a general characteristic
+            of branch-points. It is not the purpose of this book to give a full discussion
+            of the properties of many-valued functions, as we shall always have to
+            consider particular branches of functions in regions not containing branch-points,
+            so that there will be comparatively little difficulty in seeing whether
+            or not Cauchy's Theorem may be applied.
+        </p>
+
+        <p>
+            <!-- Small type in the original. -->
+            Thus we cannot apply Cauchy's Theorem to such a function as <m>z^{\frac{3}{2}}</m> when the path of
+            integration is a circle surrounding the origin; but it is permissible to apply it to one of
+            the branches of <m>z^{\frac{3}{2}}</m> when the path of integration is like that shewn in § 6·24<!-- XREF: ch6, § 6·24 -->, for throughout
+            the contour and its interior the function has a single definite value.
+        </p>
+
+        <!-- Original: Example (of § 5·7) -->
+        <example xml:id="ch5-example-many-valued">
+            <p>
+                Prove that if the different values of <m>a^z</m>, corresponding to a given value of <m>z</m>,
+                are represented on an Argand diagram, the representative points will be the vertices of an
+                equiangular polygon inscribed in an equiangular spiral, the angle of the spiral being
+                independent of <m>a</m>.
+            </p>
+            <p>
+                (Math. Trip. 1899.)
+            </p>
+        </example>
+
+        <p>
+            <!-- Small type in the original, from here to the end of the section. -->
+            The idea of the different <em>branches</em> of a function helps us to understand such a paradox
+            as the following.
+        </p>
+
+        <p>
+            Consider the function
+            <md>
+                <mrow>y = x^x,</mrow>
+            </md>
+            for which
+            <md>
+                <mrow>\frac{dy}{dx} = x^x (1 + \log x).</mrow>
+            </md>
+        </p>
+
+        <p>
+            When <m>x</m> is negative and real, <m>\dfrac{dy}{dx}</m> is not real. But if <m>x</m> is negative and of the form
+            <m>\dfrac{p}{2q + 1}</m> (where <m>p</m> and <m>q</m> are positive or negative integers), <m>y</m> is real.
+        </p>
+
+        <p>
+            If therefore we draw the real curve
+            <md>
+                <mrow>y = x^x,</mrow>
+            </md>
+            we have for negative values of <m>x</m> a set of conjugate points, one point corresponding to each
+            rational value of <m>x</m> with an odd denominator; and thus we might think of proceeding to
+            form the tangent as the limit of the chord, just as if the curve were continuous; and
+            thus <m>\dfrac{dy}{dx}</m>, when derived from the inclination of the tangent to the axis of <m>x</m>, would appear
+            to be real. The question thus arises, Why does the ordinary process of differentiation
+            give a non-real value for <m>\dfrac{dy}{dx}</m>? The explanation is, that these conjugate points do not all
+            arise from the same <em>branch</em> of the function <m>y = x^x</m>. We have in fact
+            <md>
+                <mrow>y = e^{x \log x + 2k\pi ix},</mrow>
+            </md>
+            where <m>k</m> is any integer. To each value of <m>k</m> corresponds one branch of the function <m>y</m>.
+            Now in order to get a real value of <m>y</m> when <m>x</m> is negative, we have to choose a suitable
+            value for <m>k</m>: and <em>this value of <m>k</m> varies as we go from one conjugate point to an adjacent one.</em>
+            So the conjugate points do not represent values of <m>y</m> arising from the same branch of the
+            function <m>y = x^x</m>, and consequently we cannot expect the value of <m>\dfrac{dy}{dx}</m> when evaluated
+            for a definite branch to be given by the tangent of the inclination to the axis of <m>x</m> of the
+            line joining two arbitrarily close members of the series of conjugate points.
+        </p>
+    </section>
+
+    <!-- page 108 (PDF 120) -->
+    <!-- Original: unnumbered "References.", page 108 (PDF 120) -->
+    <!-- Small capitals in the authors' names and in the roman numerals are set in ordinary case. -->
+    <references xml:id="ch5-references">
+        <title>References</title>
+
+        <biblio type="raw" xml:id="ch5-biblio-goursat">E. Goursat, <pubtitle>Cours d'Analyse</pubtitle>, Chs. xiv and xvi.</biblio>
+        <biblio type="raw" xml:id="ch5-biblio-hadamard">J. Hadamard, <pubtitle>La Série de Taylor et son prolongement analytique</pubtitle> (Scientia).</biblio>
+        <biblio type="raw" xml:id="ch5-biblio-lindelof">E. Lindelöf, <pubtitle>Le Calcul des Résidus</pubtitle> (Borel Tracts).</biblio>
+        <biblio type="raw" xml:id="ch5-biblio-vallee-poussin">C. J. de la Vallée Poussin, <pubtitle>Cours d'Analyse Infinitésimale</pubtitle>, Ch. x.</biblio>
+        <biblio type="raw" xml:id="ch5-biblio-borel">E. Borel, <pubtitle>Leçons sur les Fonctions Entières</pubtitle>.</biblio>
+        <biblio type="raw" xml:id="ch5-biblio-watson">G. N. Watson, <pubtitle>Complex Integration and Cauchy's Theorem</pubtitle> (Camb. Math. Tracts).</biblio>
+    </references>
+
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 108 (PDF 120) -->
+    <exercises xml:id="ch5-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch5-example-1">
+            <statement>
+                <p>
+                    Obtain the expansion
+                    <md>
+                        <mrow>f(z) = f(a) + 2 \left\{\frac{z - a}{2} f' \left(\frac{z + a}{2}\right) + \frac{(z - a)^3}{2^3 \cdot 3!} f''' \left(\frac{z + a}{2}\right) + \frac{(z - a)^5}{2^5 \cdot 5!} f^{(5)} \left(\frac{z + a}{2}\right) + \ldots\right\},</mrow>
+                    </md>
+                    and determine the circumstances and range of its validity.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch5-example-2">
+            <statement>
+                <p>
+                    Obtain, under suitable circumstances, the expansion
+                    <md>
+                        <mrow>f(z) \amp= f(a) + \frac{z - a}{m} \left[f' \left(a + \frac{z - a}{2m}\right) + f' \left\{a + \frac{3 (z - a)}{2m}\right\} + \ldots + f' \left\{a + \frac{(2m - 1)(z - a)}{2m}\right\}\right]</mrow>
+                        <mrow>\amp\qquad + \frac{2}{3!} \left(\frac{z - a}{2m}\right)^3 \left[f''' \left(a + \frac{z - a}{2m}\right) + f''' \left\{a + \frac{3 (z - a)}{2m}\right\} + \ldots + f''' \left\{a + \frac{(2m - 1)(z - a)}{2m}\right\}\right]</mrow>
+                        <mrow>\amp\qquad + \frac{2}{5!} \left(\frac{z - a}{2m}\right)^5 \left[f^{(5)} \left(a + \frac{z - a}{2m}\right) + f^{(5)} \left\{a + \frac{3 (z - a)}{2m}\right\} + \ldots + f^{(5)} \left\{a + \frac{(2m - 1)(z - a)}{2m}\right\}\right]</mrow>
+                        <mrow>\amp\qquad + \ldots.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Corey.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch5-example-3">
+            <statement>
+                <p>
+                    Shew that for the series
+                    <md>
+                        <mrow>\sum_{n=0}^{\infty} \frac{1}{z^n + z^{-n}},</mrow>
+                    </md>
+                    the region of convergence consists of two distinct areas, namely outside and inside a circle
+                    of radius unity, and that in each of these the series represents one function and represents
+                    it completely.
+                </p>
+                <p>
+                    (Weierstrass.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch5-example-4">
+            <statement>
+                <p>
+                    Shew that the function
+                    <md>
+                        <mrow>\sum_{n=0}^{\infty} x^{n!}</mrow>
+                    </md>
+                    tends to infinity as <m>x \to \exp (2\pi ip/m!)</m> along the radius through the point; where <m>m</m> is any
+                    integer and <m>p</m> takes the values <m>0, 1, 2, \ldots (m! - 1)</m>.
+                </p>
+                <p>
+                    Deduce that the function cannot be continued beyond the unit circle. (Lerch.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 5 -->
+        <exercise xml:id="ch5-example-5">
+            <statement>
+                <p>
+                    Shew that, if <m>z^2 - 1</m> is not a positive real number, then
+                    <md>
+                        <mrow>(1 - z^2)^{-\frac{1}{2}} \amp= 1 + \frac{1}{2} z^2 + \frac{1 \cdot 3}{2 \cdot 4} z^4 + \ldots + \frac{1 \cdot 3 \ldots (2n - 1)}{2 \cdot 4 \ldots 2n} z^{2n}</mrow>
+                        <mrow>\amp\qquad + \frac{3 \cdot 5 \ldots (2n + 1)}{2 \cdot 4 \ldots (2n)} (1 - z^2)^{-\frac{1}{2}} \int_0^z t^{2n+1} (1 - t^2)^{-\frac{1}{2}}\, dt.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Jacobi and Scheibner.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 109 (PDF 121) -->
+        <!-- Original: Example 6 -->
+        <exercise xml:id="ch5-example-6">
+            <statement>
+                <p>
+                    Shew that, if <m>z - 1</m> is not a positive real number, then
+                    <md>
+                        <mrow>(1 - z)^{-m} \amp= 1 + \frac{m}{1} z + \frac{m (m + 1)}{2!} z^2 + \ldots + \frac{m (m + 1) \ldots (m + n - 1)}{n!} z^n</mrow>
+                        <mrow>\amp\qquad + \frac{m (m + 1) \ldots (m + n)}{n!} (1 - z)^{-m} \int_0^z t^n (1 - t)^{m-1}\, dt.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Jacobi and Scheibner.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 7 -->
+        <exercise xml:id="ch5-example-7">
+            <statement>
+                <p>
+                    Shew that, if <m>z</m> and <m>1 - z</m> are not negative real numbers, then
+                    <md>
+                        <mrow>(1 - z^2)^{-\frac{1}{2}} \int_0^z t^m (1 - t^2)^{-\frac{1}{2}}\, dt \amp= \frac{z^{m+1}}{m + 1} \left\{1 + \frac{m + 2}{m + 3} z^2 + \ldots + \frac{(m + 2) \ldots (m + 2n - 2)}{(m + 3) \ldots (m + 2n - 1)} z^{2n-2}\right\}</mrow>
+                        <mrow>\amp\qquad + (1 - z^2)^{-\frac{1}{2}} \frac{(m + 2)(m + 4) \ldots (m + 2n)}{(m + 1)(m + 3) \ldots (m + 2n - 1)} \int_0^z t^{m+2n} (1 - t^2)^{-\frac{1}{2}}\, dt.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Jacobi and Scheibner.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 8 -->
+        <exercise xml:id="ch5-example-8">
+            <statement>
+                <p>
+                    <!-- As printed: plain a (not a_0) in this example (zoom p121c, 325 dpi). -->
+                    If, in the expansion of <m>(a + a_1 z + a_2 z^2)^m</m> by the multinomial theorem, the remainder
+                    after <m>n</m> terms be denoted by <m>R_n (z)</m>, so that
+                    <md>
+                        <mrow>(a + a_1 z + a_2 z^2)^m = A_0 + A_1 z + A_2 z^2 + \ldots + A_{n-1} z^{n-1} + R_n (z),</mrow>
+                    </md>
+                    shew that
+                    <md>
+                        <mrow>R_n (z) = (a + a_1 z + a_2 z^2)^m \int_0^z \frac{naA_n t^{n-1} + (2m - n + 1) a_2 A_{n-1} t^n}{(a + a_1 t + a_2 t^2)^{m+1}}\, dt.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Jacobi and Scheibner.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 9 -->
+        <exercise xml:id="ch5-example-9">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>(a_0 + a_1 z + a_2 z^2)^{-m-1} \int_0^z (a_0 + a_1 t + a_2 t^2)^m\, dt</mrow>
+                    </md>
+                    be expanded in ascending powers of <m>z</m> in the form
+                    <md>
+                        <mrow>A_1 z + A_2 z^2 + \ldots,</mrow>
+                    </md>
+                    shew that the remainder after <m>(n - 1)</m> terms is
+                    <md>
+                        <mrow>(a_0 + a_1 z + a_2 z^2)^{-m-1} \int_0^z (a_0 + a_1 t + a_2 t^2)^m \{na_0 A_n - (2m + n + 1) a_2 A_{n-1} t\} t^{n-1}\, dt.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Jacobi and Scheibner.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 10 -->
+        <exercise xml:id="ch5-example-10">
+            <statement>
+                <p>
+                    Shew that the series
+                    <md>
+                        <mrow>\sum_{n=0}^{\infty} \{1 + \lambda_n (z) e^z\} \frac{d^n \phi (z)}{dz^n},</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>\lambda_n (z) = -1 + z - \frac{z^2}{2!} + \frac{z^3}{3!} - \ldots + (-)^n \frac{z^n}{n!},</mrow>
+                    </md>
+                    and where <m>\phi (z)</m> is analytic near <m>z = 0</m>, is convergent near the point <m>z = 0</m>; and shew that if
+                    the sum of the series be denoted by <m>f(z)</m>, then <m>f(z)</m> satisfies the differential equation
+                    <md>
+                        <mrow>f'(z) = f(z) - \phi (z).</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Pincherle.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 11 -->
+        <exercise xml:id="ch5-example-11">
+            <statement>
+                <p>
+                    Shew that the arithmetic mean of the squares of the moduli of all the values of
+                    the series <m>\sum\limits_{0}^{\infty} a_k z^k</m> on a circle <m>| z | = r</m>, situated within its circle of convergence, is equal
+                    to the sum of the squares of the moduli of the separate terms.
+                </p>
+                <p>
+                    (Gutzmer.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 12 -->
+        <exercise xml:id="ch5-example-12">
+            <statement>
+                <p>
+                    <!-- The series is printed faint (zoom p121d, 600 dpi); z^{m-1} stands on the line, as a factor, not in the exponent. -->
+                    Shew that the series
+                    <md>
+                        <mrow>\sum_{m=1}^{\infty} e^{-2 (am)^{\frac{1}{2}}} z^{m-1}</mrow>
+                    </md>
+                    <!-- page 110 (PDF 122) -->
+                    converges when <m>| z | \lt 1</m>; and that, when <m>a \gt 0</m>, the function which it represents can also
+                    be represented when <m>| z | \lt 1</m> by the integral
+                    <md>
+                        <mrow>\left(\frac{a}{\pi}\right)^{\frac{1}{2}} \int_0^\infty \frac{e^{-a/x}}{e^x - z} \frac{dx}{x^{\frac{3}{2}}},</mrow>
+                    </md>
+                    and that it has no singularities except at the point <m>z = 1</m>.
+                </p>
+                <p>
+                    (Lerch, <pubtitle>Monatshefte für Math. und Phys.</pubtitle> viii.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 13 -->
+        <exercise xml:id="ch5-example-13">
+            <statement>
+                <p>
+                    <!-- The summation letters are Greek nu and nu' (zoom p122d, 464 dpi). -->
+                    Shew that the series
+                    <md>
+                        <mrow>\frac{2}{\pi} (z + z^{-1}) + \frac{2}{\pi} \sum \left\{\frac{z}{(1 - 2\nu - 2\nu' zi)(2\nu + 2\nu' zi)^2} + \frac{z^{-1}}{(1 - 2\nu - 2\nu' z^{-1} i)(2\nu + 2\nu' z^{-1} i)^2}\right\},</mrow>
+                    </md>
+                    in which the summation extends over all integral values of <m>\nu</m>, <m>\nu'</m>, except the combination
+                    <m>(\nu = 0, \nu' = 0)</m>, converges absolutely for all values of <m>z</m> except purely imaginary values; and
+                    that its sum is <m>+1</m> or <m>-1</m>, according as the real part of <m>z</m> is positive or negative.
+                </p>
+                <p>
+                    (Weierstrass.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 14 -->
+        <exercise xml:id="ch5-example-14">
+            <statement>
+                <p>
+                    Shew that <m>\sin \left\{u \left(z + \dfrac{1}{z}\right)\right\}</m> can be expanded in a series of the type
+                    <md>
+                        <mrow>a_0 + a_1 z + a_2 z^2 + \ldots + \frac{b_1}{z} + \frac{b_2}{z^2} + \ldots,</mrow>
+                    </md>
+                    in which the coefficients, both of <m>z^n</m> and of <m>z^{-n}</m>, are
+                    <md>
+                        <mrow>\frac{1}{2\pi} \int_0^{2\pi} \sin (2u \cos \theta) \cos n\theta\, d\theta.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 15 -->
+        <exercise xml:id="ch5-example-15">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>f(z) = \sum_{n=1}^{\infty} \frac{z^2}{n^2 z^2 + a^2},</mrow>
+                    </md>
+                    shew that <m>f(z)</m> is finite and continuous for all real values of <m>z</m>, but cannot be expanded as
+                    a Maclaurin's series in ascending powers of <m>z</m>; and explain this apparent anomaly.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
