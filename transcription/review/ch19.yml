@@ -1,0 +1,10 @@
+entry: ch19
+decisions:
+  - pdf_page: 413
+    where: "§ 19·22, second line of the display after 'an even periodic integral function of η and'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed at 300 dpi: the final differential is clearly printed d∂ (open-topped curl, unlike the θ in φ(θ) beside it), a misprint for dθ. Kept as printed (d\\partial) with an XML comment, following the file's practice for other misprints."
+summary: "One finding (claude); codex found none. The silently corrected misprint d∂ on PDF 413 is now kept as printed with a comment; nothing else changed."
