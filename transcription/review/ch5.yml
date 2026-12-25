@@ -1,0 +1,10 @@
+entry: ch5
+decisions:
+  - pdf_page: 107
+    where: "§ 5·4, Example 4, display labelled (A)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "the page prints a comma after the label (A); added before \\tag, as the other entries place punctuation printed after a label"
+summary: "The single finding, a comma dropped after display (A) on PDF 107, was confirmed on the scan and fixed. Nothing else was reported or found."
