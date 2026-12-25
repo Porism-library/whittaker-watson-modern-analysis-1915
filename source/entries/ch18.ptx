@@ -2,7 +2,1376 @@
 <!-- Original: XVIII. The equations of mathematical physics -->
 <chapter xml:id="ch18" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The equations of mathematical physics</title>
-    <p>
-        Not yet transcribed (printed pages 379-396).
-    </p>
+    <!-- page 379 (PDF 391) -->
+    <!-- The book's sections 18·1, 18·2, 18·3, 18·31, ..., 18·611 are all sections here, numbered by PreTeXt in sequence; every reference to them is an xref carrying the printed label. -->
+    <!-- No displayed equation in this chapter carries a number. -->
+
+    <!-- Original: § 18·1 -->
+    <section xml:id="ch18-section-differential-equations">
+        <title>The differential equations of mathematical physics</title>
+
+        <p>
+            The functions which have been introduced in the preceding chapters are
+            of importance in the applications of mathematics to physical investigations.
+            Such applications are outside the province of this book; but most of them
+            depend essentially on the fact that, by means of these functions, it is possible
+            to construct solutions of certain partial differential equations, of which the
+            following are among the most important:
+        </p>
+
+        <p>
+            (I) <em>Laplace's equation</em>
+            <md>
+                <mrow>\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2} = 0,</mrow>
+            </md>
+            which was originally introduced in a memoir<!-- Original: footnote * --><fn><pubtitle>Mém. de l'Acad. des Sciences</pubtitle>, 1787 (published 1789), p. 252.</fn> on Saturn's rings.
+        </p>
+
+        <!-- Small type in the original (from "If (x, y, z)" to "given potentials.") -->
+        <p>
+            If <m>(x, y, z)</m> be the rectangular coordinates of any point in space, this equation is
+            satisfied by the following functions which occur in various branches of mathematical
+            physics:
+        </p>
+
+        <p>
+            (i) The gravitational potential in regions not occupied by attracting matter.
+        </p>
+
+        <p>
+            (ii) The electrostatic potential in a uniform dielectric, in the theory of electrostatics.
+        </p>
+
+        <p>
+            (iii) The magnetic potential in free aether, in the theory of magnetostatics.
+        </p>
+
+        <p>
+            (iv) The electric potential, in the theory of the steady flow of electric currents in
+            solid conductors.
+        </p>
+
+        <p>
+            (v) The temperature, in the theory of thermal equilibrium in solids.
+        </p>
+
+        <p>
+            (vi) The velocity potential at points of a homogeneous liquid moving irrotationally,
+            in hydrodynamical problems.
+        </p>
+
+        <p>
+            Notwithstanding the physical differences of these theories, the mathematical investigations
+            are much the same for all of them: thus, the problem of thermal equilibrium in a
+            solid when the points of its surface are maintained at given temperatures is mathematically
+            identical with the problem of determining the electric intensity in a region
+            when the points of its boundary are maintained at given potentials.
+        </p>
+
+        <!-- page 380 (PDF 392) -->
+        <p>
+            (II) <em>The equation of wave motions</em>
+            <md>
+                <mrow>\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2} = \frac{1}{c^2} \frac{\partial^2 V}{\partial t^2}.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            This equation is of general occurrence in investigations of undulatory disturbances
+            propagated with velocity <m>c</m> independent of the wave length; for example, in the theory of
+            electric waves and the electro-magnetic theory of light, it is the equation satisfied by each
+            component of the electric or magnetic vector; in the theory of elastic vibrations, it
+            is the equation satisfied by each component of the displacement; and in the theory
+            of sound, it is the equation satisfied by the velocity potential in a perfect gas.
+        </p>
+
+        <p>
+            (III) <em>The equation of conduction of heat</em>
+            <md>
+                <mrow>\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2} = \frac{1}{k} \frac{\partial V}{\partial t}.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            This is the equation satisfied by the temperature at a point of a homogeneous isotropic
+            body; the constant <m>k</m> is proportional to the heat conductivity of the body and inversely
+            proportional to its specific heat and density.
+        </p>
+
+        <p>
+            (IV) A particular case of the preceding equation (II), when the
+            variable <m>z</m> is absent, is
+            <md>
+                <mrow>\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} = \frac{1}{c^2} \frac{\partial^2 V}{\partial t^2}.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            This is the equation satisfied by the displacement in the theory of transverse vibrations
+            of a membrane; the equation also occurs in the theory of wave motion in two dimensions.
+        </p>
+
+        <p>
+            (V) <em>The equation of telegraphy</em>
+            <md>
+                <mrow>LK \frac{\partial^2 V}{\partial t^2} + KR \frac{\partial V}{\partial t} = \frac{\partial^2 V}{\partial x^2}.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            This is the equation satisfied by the potential in a telegraph cable when the inductance
+            <m>L</m>, the capacity <m>K</m>, and the resistance <m>R</m> per unit length are taken into account.
+        </p>
+
+        <p>
+            It would not be possible, within the limits of this chapter, to attempt
+            an exhaustive account of the theories of these and the other differential
+            equations of mathematical physics; but, by considering selected typical
+            cases, we shall expound some of the principal methods employed, with
+            special reference to the uses of the transcendental functions.
+        </p>
+    </section>
+
+    <!-- Original: § 18·2 -->
+    <section xml:id="ch18-section-boundary-conditions">
+        <title>Boundary conditions</title>
+
+        <p>
+            A problem which arises very frequently is the determination, for one of the
+            equations of § <xref ref="ch18-section-differential-equations" text="custom">18·1</xref>, of a solution which is subject to certain boundary conditions;
+            thus we may desire to find the temperature at any point inside a
+            homogeneous isotropic conducting solid in thermal equilibrium when the
+            points of its outer surface are maintained at given temperatures. This
+            amounts to finding a solution of Laplace's equation at points inside a given
+            surface, when the value of the solution at points on the surface is given.
+        </p>
+
+        <p>
+            A more complicated problem of a similar nature occurs in discussing
+            small oscillations of a liquid in a basin, the liquid being exposed to the
+            atmosphere; in this problem we are given, effectively, the velocity potential
+            <!-- page 381 (PDF 393) -->
+            at points of the free surface and the normal derivate of the velocity potential
+            where the liquid is in contact with the basin.
+        </p>
+
+        <!-- Relation signs on PDF 393 zoomed (p393a, p393d): slanted \leqslant in "0 ⩽ x ⩽ l" and in the condition of § 18·3. -->
+        <p>
+            The nature of the boundary conditions, necessary to determine a solution
+            uniquely, varies very much with the form of differential equation considered,
+            even in the case of equations which, at first sight, seem very much alike.
+            Thus a solution of the equation
+            <md>
+                <mrow>\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} = 0</mrow>
+            </md>
+            (which occurs in the problem of thermal equilibrium in a conducting
+            cylinder) is uniquely determined at points inside a closed curve in the
+            <m>xy</m>-plane by a knowledge of the value of <m>V</m> at points on the curve; but
+            in the case of the equation
+            <md>
+                <mrow>\frac{\partial^2 V}{\partial x^2} - \frac{1}{c^2} \frac{\partial^2 V}{\partial t^2} = 0</mrow>
+            </md>
+            (which effectively only differs from the former in a change of sign), occurring
+            in connexion with transverse vibrations of a stretched string, where <m>V</m>
+            denotes the displacement at time <m>t</m> at distance <m>x</m> from the end of the
+            string, it is physically evident that a solution is determined uniquely only if
+            <em>both</em> <m>V</m> and <m>\dfrac{\partial V}{\partial t}</m> are given for all values of <m>x</m> such that <m>0 \leqslant x \leqslant l</m>, when <m>t = 0</m>
+            (where <m>l</m> denotes the length of the string).
+        </p>
+
+        <p>
+            Physical intuitions will usually indicate the nature of the boundary
+            conditions which are necessary to determine a solution of a differential
+            equation uniquely; but the existence theorems which are necessary from
+            the point of view of the pure mathematician are usually very tedious and
+            difficult<!-- Original: footnote * --><fn>See e.g. Forsyth, <pubtitle>Theory of Functions</pubtitle>, pp. 442<ndash/>459, where an apparently simple problem
+            is discussed.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: § 18·3 -->
+    <section xml:id="ch18-section-general-solution-laplace">
+        <title>A general solution of Laplace's equation</title>
+
+        <p>
+            <!-- The footnote mark † is printed on the heading ("Laplace's equation†"); the note is hung on the first words of the section. -->
+            It is possible<!-- Original: footnote † --><fn>Whittaker, <pubtitle>Math. Ann.</pubtitle> lvii. (1902), p. 333.</fn> to construct a general solution of Laplace's equation in
+            the form of a definite integral. This solution can be employed in solving
+            problems involving boundary conditions of a certain type.
+        </p>
+
+        <p>
+            Let <m>V(x, y, z)</m> be a solution of Laplace's equation which can be expanded
+            into a power series in three variables valid for points of <m>(x, y, z)</m> sufficiently
+            near a given point <m>(x_0, y_0, z_0)</m>. Accordingly we write
+            <md>
+                <mrow>x = x_0 + X, \quad y = y_0 + Y, \quad z = z_0 + Z;</mrow>
+            </md>
+            and we assume the expansion
+            <md>
+                <mrow>V = a_0 + a_1 X + b_1 Y + c_1 Z + a_2 X^2 + b_2 Y^2 + c_2 Z^2 \amp</mrow>
+                <mrow>\amp + 2d_2 YZ + 2e_2 ZX + 2f_2 XY + \ldots,</mrow>
+            </md>
+            it being supposed that this series is absolutely convergent whenever
+            <md>
+                <mrow>|X|^2 + |Y|^2 + |Z|^2 \leqslant a,</mrow>
+            </md>
+            <!-- page 382 (PDF 394) -->
+            where <m>a</m> is some positive constant<!-- Original: footnote * --><fn>The functions of applied mathematics satisfy this condition.</fn>. If this expansion exists, <m>V</m> is said to
+            be analytic at <m>(x_0, y_0, z_0)</m>. It can be proved by the methods of §§ 3·7<!-- XREF: ch3, § 3·7 -->, 4·7<!-- XREF: ch4, § 4·7 -->
+            that the series converges uniformly throughout the domain indicated and
+            may be differentiated term-by-term with regard to <m>X</m>, <m>Y</m> or <m>Z</m> any number of
+            times at points inside the domain.
+        </p>
+
+        <p>
+            If we substitute the expansion in Laplace's equation, which may be
+            written
+            <md>
+                <mrow>\frac{\partial^2 V}{\partial X^2} + \frac{\partial^2 V}{\partial Y^2} + \frac{\partial^2 V}{\partial Z^2} = 0,</mrow>
+            </md>
+            and equate to zero (§ 3·73<!-- XREF: ch3, § 3·73 -->) the coefficients of the various powers of <m>X</m>, <m>Y</m>
+            and <m>Z</m>, we get an infinite set of linear relations between the coefficients,
+            of which
+            <md>
+                <mrow>a_2 + b_2 + c_2 = 0</mrow>
+            </md>
+            may be taken as typical.
+        </p>
+
+        <p>
+            There are <m>\frac{1}{2} n (n - 1)</m> of these relations<!-- Original: footnote † --><fn>If <m>a_{r, s, t}</m> (where <m>r + s + t = n</m>) be the coefficient of <m>X^r Y^s Z^t</m> in <m>V</m>, and if the terms of degree
+            <m>n - 2</m> in <m>\dfrac{\partial^2 V}{\partial X^2} + \dfrac{\partial^2 V}{\partial Y^2} + \dfrac{\partial^2 V}{\partial Z^2}</m> be arranged primarily in powers of <m>X</m> and secondarily in powers of <m>Y</m>,
+            the coefficient <m>a_{r, s, t}</m> does not occur in any term after <m>X^{r-2} Y^s Z^t</m> (or <m>X^r Y^{s-2} Z^t</m> if <m>r = 0</m> or <m>1</m>), and
+            hence the relations are all linearly independent.</fn> between the <m>\frac{1}{2} (n + 2)(n + 1)</m>
+            coefficients of the terms of degree <m>n</m> in the expansion of <m>V</m>, so that there
+            are only <m>\frac{1}{2} (n + 2)(n + 1) - \frac{1}{2} n (n - 1) = 2n + 1</m> independent coefficients in
+            the terms of degree <m>n</m> in <m>V</m>. Hence the terms of degree <m>n</m> in <m>V</m> must be
+            a linear combination of <m>2n + 1</m> linearly independent particular solutions of
+            Laplace's equation, these solutions being each of degree <m>n</m> in <m>X</m>, <m>Y</m> and <m>Z</m>.
+        </p>
+
+        <p>
+            To find a set of such solutions, consider <m>(Z + iX \cos u + iY \sin u)^n</m>; it is
+            a solution of Laplace's equation which may be expanded in a series of sines
+            and cosines of multiples of <m>u</m>, thus:
+            <md>
+                <mrow>\sum_{m=0}^{n} g_m(X, Y, Z) \cos mu + \sum_{m=1}^{n} h_m(X, Y, Z) \sin mu,</mrow>
+            </md>
+            the functions <m>g_m(X, Y, Z)</m> and <m>h_m(X, Y, Z)</m> being independent of <m>u</m>. The
+            highest power of <m>Z</m> in <m>g_m(X, Y, Z)</m> and <m>h_m(X, Y, Z)</m> is <m>Z^{n-m}</m> and the former
+            function is an even function of <m>Y</m>, the latter an odd function; hence
+            the functions are linearly independent. They therefore form a set of
+            <m>2n + 1</m> functions of the type sought.
+        </p>
+
+        <p>
+            Now by Fourier's rule<!-- Original: footnote ‡ --><fn><m>2\pi</m> must be written for <m>\pi</m> in the coefficient of <m>g_0(X, Y, Z)</m>.</fn> (§ 9·12<!-- XREF: ch9, § 9·12 -->)
+            <md>
+                <mrow>\pi g_m(X, Y, Z) \amp = \int_{-\pi}^{\pi} (Z + iX \cos u + iY \sin u)^n \cos mu \, du,</mrow>
+                <mrow>\pi h_m(X, Y, Z) \amp = \int_{-\pi}^{\pi} (Z + iX \cos u + iY \sin u)^n \sin mu \, du,</mrow>
+            </md>
+            <!-- page 383 (PDF 395) -->
+            and so any linear combination of the <m>2n + 1</m> solutions can be written in the
+            form
+            <md>
+                <mrow>\int_{-\pi}^{\pi} (Z + iX \cos u + iY \sin u)^n f_n(u) \, du,</mrow>
+            </md>
+            where <m>f_n(u)</m> is a rational function of <m>e^{iu}</m>.
+        </p>
+
+        <p>
+            Now it is readily verified that, if the terms of degree <m>n</m> in the expression
+            assumed for <m>V</m> be written in this form, the series of terms under the integral
+            sign converges uniformly if <m>|X|^2 + |Y|^2 + |Z|^2</m> be sufficiently small, and so
+            (§ 4·7<!-- XREF: ch4, § 4·7 -->) we may write
+            <md>
+                <mrow>V = \int_{-\pi}^{\pi} \sum_{n=0}^{\infty} (Z + iX \cos u + iY \sin u)^n f_n(u) \, du.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But any expression of this form may be written
+            <md>
+                <mrow>V = \int_{-\pi}^{\pi} F(Z + iX \cos u + iY \sin u, u) \, du,</mrow>
+            </md>
+            where <m>F</m> is a function such that differentiations with regard to <m>X</m>, <m>Y</m> or <m>Z</m>
+            under the sign of integration are permissible. And, conversely, if <m>F</m> be any
+            function of this type, <m>V</m> is a solution of Laplace's equation.
+        </p>
+
+        <p>
+            This result may be written
+            <md>
+                <mrow>V = \int_{-\pi}^{\pi} f(z + ix \cos u + iy \sin u, u) \, du,</mrow>
+            </md>
+            on absorbing the terms <m>-z_0 - ix_0 \cos u - iy_0 \sin u</m> into the second variable;
+            and, if differentiations under the sign of integration are permissible, this
+            gives a general solution of Laplace's equation; that is to say, every solution
+            of Laplace's equation which is analytic throughout the interior of some
+            sphere is expressible by an integral of the form given.
+        </p>
+
+        <!-- Small type in the original (from "This result is the three-dimensional analogue" to the end of the Note) -->
+        <p>
+            This result is the three-dimensional analogue of the theorem that
+            <md>
+                <mrow>V = f(x + iy) + g(x - iy)</mrow>
+            </md>
+            is the general solution of
+            <md>
+                <mrow>\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            [Note. A distinction has to be drawn between the primitive of an ordinary differential
+            equation and general integrals of a partial differential equation of order higher than the
+            first<!-- Original: footnote * --><fn>For a discussion of general integrals of such equations, see Forsyth, <pubtitle>Theory of Differential
+            Equations</pubtitle>, Part iv. (Vol. vi.) Chap. xii.</fn>.
+        </p>
+
+        <p>
+            Two apparently distinct primitives are always directly transformable into one another
+            by means of suitable relations between the constants; thus in the case of <m>\dfrac{d^2 y}{dx^2} + y = 0</m>, we
+            can obtain the primitive <m>C \sin(x + \epsilon)</m> from <m>A \cos x + B \sin x</m> by defining <m>C</m> and <m>\epsilon</m> by the
+            equations <m>C \sin\epsilon = A</m>, <m>C \cos\epsilon = B</m>. On the other hand, every solution of Laplace's equation
+            is expressible in each of the forms
+            <md>
+                <mrow>\int_{-\pi}^{\pi} f(x \cos t + y \sin t + iz, t) \, dt, \quad \int_{-\pi}^{\pi} g(y \cos u + z \sin u + ix, u) \, du;</mrow>
+            </md>
+            <!-- page 384 (PDF 396) -->
+            but if these are known to be the same solution, there appears to be no general analytical
+            relation, connecting the functions <m>f</m> and <m>g</m>, which will directly transform one form of
+            the solution into the other.]
+        </p>
+
+        <!-- Small type in the original (the examples) -->
+        <!-- Original: Example 1 (of § 18·3) -->
+        <example xml:id="ch18-example-general-solution-laplace-1">
+            <p>
+                Shew that the potential of a particle of unit mass at <m>(a, b, c)</m> is
+                <md>
+                    <mrow>\frac{1}{2\pi} \int_{-\pi}^{\pi} \frac{du}{(z - c) + i(x - a) \cos u + i(y - b) \sin u}</mrow>
+                </md>
+                at all points for which <m>z \gt c</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 18·3) -->
+        <example xml:id="ch18-example-general-solution-laplace-2">
+            <p>
+                Shew that a general solution of Laplace's equation of zero degree in
+                <m>x</m>, <m>y</m>, <m>z</m> is
+                <md>
+                    <mrow>\int_{-\pi}^{\pi} \log(x \cos t + y \sin t + iz) \, g(t) \, dt, \quad \text{if} \quad \int_{-\pi}^{\pi} g(t) \, dt = 0.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Express the solutions <m>\dfrac{x}{z + r}</m> and <m>\log \dfrac{r + z}{r - z}</m> in this form, where <m>r^2 = x^2 + y^2 + z^2</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 18·3) -->
+        <!-- a / alpha on PDF 396: the constant a of (i) and (ii) zoomed (p396a, p396c): a thin, wide letter with a stem, Latin a. -->
+        <example xml:id="ch18-example-general-solution-laplace-3">
+            <p>
+                Shew that, in the case of the equation
+                <md>
+                    <mrow>p^{\frac{1}{2}} + q^{\frac{1}{2}} = x + y</mrow>
+                </md>
+                <m>\left(\text{where } p = \dfrac{\partial z}{\partial x}, \ q = \dfrac{\partial z}{\partial y}\right)</m>, integrals of Charpit's subsidiary equations (see Forsyth, <pubtitle>Differential
+                Equations</pubtitle>, Chap. ix.) are
+                <md>
+                    <mrow>\amp \text{(i)} \quad p^{\frac{1}{2}} - x = y - q^{\frac{1}{2}} = a,</mrow>
+                    <mrow>\amp \text{(ii)} \quad p = q + a^2.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Deduce that the corresponding general integrals are derived from
+                <md>
+                    <mrow>\amp \text{(i)} \quad \left.\begin{aligned} \amp z = \tfrac{1}{3} (x + a)^3 + \tfrac{1}{3} (y - a)^3 + F(a) \\ \amp 0 = (x + a)^2 - (y - a)^2 + F'(a) \end{aligned}\right\},</mrow>
+                    <mrow>\amp \text{(ii)} \quad \left.\begin{aligned} \amp 4z = \tfrac{1}{3} (x + y)^3 + 2a^2 (x - y) - a^4 (x + y)^{-1} + G(a) \\ \amp 0 = 4a (x - y) - 4a^3 (x + y)^{-1} + G'(a) \end{aligned}\right\},</mrow>
+                </md>
+                and thence obtain a differential equation determining the function <m>G(a)</m> in terms of the
+                function <m>F(a)</m> when the two general integrals are the same.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 18·31 -->
+    <section xml:id="ch18-section-legendre-solutions">
+        <title>Solutions of Laplace's equation involving Legendre functions</title>
+
+        <!-- Relation sign in "0 ⩽ m ⩽ n" read on the page image: slanted \leqslant, as elsewhere on PDF 393 and 398. -->
+        <p>
+            If an expansion for <m>V</m>, of the form assumed in § <xref ref="ch18-section-general-solution-laplace" text="custom">18·3</xref>, exists when
+            <md>
+                <mrow>x_0 = y_0 = z_0 = 0,</mrow>
+            </md>
+            we have seen that we can express <m>V</m> as a series of expressions of the type
+            <md>
+                <mrow>\int_{-\pi}^{\pi} (z + ix \cos u + iy \sin u)^n \cos mu \, du, \quad \int_{-\pi}^{\pi} (z + ix \cos u + iy \sin u)^n \sin mu \, du,</mrow>
+            </md>
+            where <m>n</m> and <m>m</m> are integers such that <m>0 \leqslant m \leqslant n</m>.
+        </p>
+
+        <p>
+            We shall now examine these expressions more closely.
+        </p>
+
+        <p>
+            If we take polar coordinates, defined by the equations
+            <md>
+                <mrow>x = r \sin\theta \cos\phi, \quad y = r \sin\theta \sin\phi, \quad z = r \cos\theta,</mrow>
+            </md>
+            <!-- page 385 (PDF 397) -->
+            we have
+            <md>
+                <mrow>\amp \int_{-\pi}^{\pi} (z + ix \cos u + iy \sin u)^n \cos mu \, du</mrow>
+                <mrow>\amp \qquad = r^n \int_{-\pi}^{\pi} \{\cos\theta + i \sin\theta \cos(u - \phi)\}^n \cos mu \, du</mrow>
+                <mrow>\amp \qquad = r^n \int_{-\pi-\phi}^{\pi-\phi} \{\cos\theta + i \sin\theta \cos\psi\}^n \cos m(\phi + \psi) \, d\psi</mrow>
+                <mrow>\amp \qquad = r^n \int_{-\pi}^{\pi} \{\cos\theta + i \sin\theta \cos\psi\}^n \cos m(\phi + \psi) \, d\psi</mrow>
+                <mrow>\amp \qquad = r^n \cos m\phi \int_{-\pi}^{\pi} \{\cos\theta + i \sin\theta \cos\psi\}^n \cos m\psi \, d\psi,</mrow>
+            </md>
+            since the integrand is a periodic function of <m>\psi</m> and
+            <md>
+                <mrow>(\cos\theta + i \sin\theta \cos\psi)^n \sin m\psi</mrow>
+            </md>
+            is an odd function of <m>\psi</m>. Therefore (§ 15·61<!-- XREF: ch15, § 15·61 -->), with Ferrers' definition of the
+            associated Legendre function,
+            <md>
+                <mrow>\int_{-\pi}^{\pi} (z + ix \cos u + iy \sin u)^n \cos mu \, du = \frac{2\pi i^m \,.\, n\,!}{(n + m)\,!} r^n P_n^m(\cos\theta) \cos m\phi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Similarly
+            <md>
+                <mrow>\int_{-\pi}^{\pi} (z + ix \cos u + iy \sin u)^n \sin mu \, du = \frac{2\pi i^m \,.\, n\,!}{(n + m)\,!} r^n P_n^m(\cos\theta) \sin m\phi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>Therefore <m>r^n P_n^m(\cos\theta) \cos m\phi</m> and <m>r^n P_n^m(\cos\theta) \sin m\phi</m> are polynomials
+            in <m>x</m>, <m>y</m>, <m>z</m> and are particular solutions of Laplace's equation.</em> Further, by
+            § <xref ref="ch18-section-general-solution-laplace" text="custom">18·3</xref>, <em>every solution of Laplace's equation, which is analytic near the origin,
+            can be expressed in the form</em>
+            <md>
+                <mrow>V = \sum_{n=0}^{\infty} r^n \left\{A_n P_n(\cos\theta) + \sum_{m=1}^{n} \left(A_n^{(m)} \cos m\phi + B_n^{(m)} \sin m\phi\right) P_n^m(\cos\theta)\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Any expression of the form
+            <md>
+                <mrow>A_n P_n(\cos\theta) + \sum_{m=1}^{n} \left(A_n^{(m)} \cos m\phi + B_n^{(m)} \sin m\phi\right) P_n^m(\cos\theta),</mrow>
+            </md>
+            where <m>n</m> is a positive integer, is called a <em>surface harmonic</em> of degree <m>n</m>;
+            a surface harmonic of degree <m>n</m> multiplied by <m>r^n</m> is called a <em>solid harmonic</em>
+            of degree <m>n</m>.
+        </p>
+
+        <!-- Small type in the original (the next two paragraphs and the example) -->
+        <p>
+            A solid harmonic of degree <m>n</m> is evidently a homogeneous polynomial of degree <m>n</m> in
+            <m>x</m>, <m>y</m>, <m>z</m> and it satisfies Laplace's equation.
+        </p>
+
+        <p>
+            It is evident that, if a change of rectangular coordinates<!-- Original: footnote * --><fn>The operator <m>\dfrac{\partial^2}{\partial x^2} + \dfrac{\partial^2}{\partial y^2} + \dfrac{\partial^2}{\partial z^2}</m> is invariant for changes of rectangular axes.</fn> is made by rotating the axes
+            about the origin, a solid harmonic (or a surface harmonic) of degree <m>n</m> transforms into
+            a solid harmonic (or a surface harmonic) of degree <m>n</m> in the new coordinates.
+        </p>
+
+        <!-- page 386 (PDF 398) -->
+        <!-- Original: unnumbered Example (of § 18·31) -->
+        <example xml:id="ch18-example-legendre-solutions">
+            <p>
+                If coordinates <m>r</m>, <m>\theta</m>, <m>\phi</m> are defined by the equations
+                <md>
+                    <mrow>x = r \cos\theta, \quad y = (r^2 - 1)^{\frac{1}{2}} \sin\theta \cos\phi, \quad z = (r^2 - 1)^{\frac{1}{2}} \sin\theta \sin\phi,</mrow>
+                </md>
+                shew that <m>P_n^m(r) P_n^m(\cos\theta) \cos m\phi</m> satisfies Laplace's equation.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 18·4 -->
+    <section xml:id="ch18-section-sphere-boundary">
+        <title>The solution of Laplace's equation which satisfies assigned boundary conditions at the surface of a sphere</title>
+
+        <!-- Relation signs on PDF 398 zoomed (p398a, p398c): slanted \leqslant, plain <. -->
+        <p>
+            We have seen (§ <xref ref="ch18-section-legendre-solutions" text="custom">18·31</xref>) that any solution of Laplace's equation which
+            is analytic near the origin can be expanded in the form
+            <md>
+                <mrow>V(r, \theta, \phi) = \sum_{n=0}^{\infty} r^n \Bigl\{A_n P_n(\cos\theta) \amp</mrow>
+                <mrow>\amp + \sum_{m=1}^{n} \left(A_n^{(m)} \cos m\phi + B_n^{(m)} \sin m\phi\right) P_n^m(\cos\theta)\Bigr\};</mrow>
+            </md>
+            and, from § 3·7<!-- XREF: ch3, § 3·7 -->, it is evident that if it converges for a given value of <m>r</m>,
+            say <m>a</m>, for all values of <m>\theta</m> and <m>\phi</m> such that <m>0 \leqslant \theta \leqslant \pi</m>, <m>0 \leqslant \phi \leqslant 2\pi</m>, it converges
+            absolutely and uniformly when <m>r \lt a</m>.
+        </p>
+
+        <p>
+            To determine the constants, we must know the boundary conditions
+            which <m>V</m> must satisfy. A boundary condition of frequent occurrence is
+            that <m>V</m> is a given bounded integrable function of <m>\theta</m> and <m>\phi</m>, say <m>f(\theta, \phi)</m>, on
+            the surface of a given sphere, which we take to have radius <m>a</m>, and <m>V</m> is
+            analytic at points inside this sphere.
+        </p>
+
+        <p>
+            We then have to determine the coefficients <m>A_n</m>, <m>A_n^{(m)}</m>, <m>B_n^{(m)}</m> from the
+            equation
+            <md>
+                <mrow>f(\theta, \phi) = \sum_{n=0}^{\infty} a^n \left\{A_n P_n(\cos\theta) + \sum_{m=1}^{n} \left(A_n^{(m)} \cos m\phi + B_n^{(m)} \sin m\phi\right) P_n^m(\cos\theta)\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Assuming that this series converges uniformly<!-- Original: footnote * --><fn>This is usually the case in physical problems.</fn> throughout the domain
+            <md>
+                <mrow>0 \leqslant \theta \leqslant \pi, \quad 0 \leqslant \phi \leqslant 2\pi,</mrow>
+            </md>
+            multiplying by
+            <md>
+                <mrow>P_n^m(\cos\theta) \genfrac{}{}{0pt}{}{\cos}{\sin} m\phi,</mrow>
+            </md>
+            integrating term-by-term (§ 4·7<!-- XREF: ch4, § 4·7 -->) and using the results of §§ 15·14<!-- XREF: ch15, § 15·14 -->, 15·51<!-- XREF: ch15, § 15·51 --> on
+            the integral properties of Legendre functions, we find that
+            <md>
+                <mrow>\int_{-\pi}^{\pi} \int_0^{\pi} f(\theta', \phi') P_n^m(\cos\theta') \cos m\phi' \sin\theta' \, d\theta' \, d\phi' \amp = \pi a^n \frac{2}{2n + 1} \,.\, \frac{(n + m)\,!}{(n - m)\,!} A_n^{(m)},</mrow>
+                <mrow>\int_{-\pi}^{\pi} \int_0^{\pi} f(\theta', \phi') P_n^m(\cos\theta') \sin m\phi' \sin\theta' \, d\theta' \, d\phi' \amp = \pi a^n \frac{2}{2n + 1} \,.\, \frac{(n + m)\,!}{(n - m)\,!} B_n^{(m)},</mrow>
+                <mrow>\int_{-\pi}^{\pi} \int_0^{\pi} f(\theta', \phi') P_n(\cos\theta') \sin\theta' \, d\theta' \, d\phi' \amp = 2\pi a^n \frac{2}{2n + 1} A_n.</mrow>
+            </md>
+        </p>
+
+        <!-- page 387 (PDF 399) -->
+        <p>
+            Therefore, when <m>r \lt a</m>,
+            <md>
+                <mrow>V(r, \theta, \phi) = \sum_{n=0}^{\infty} \frac{2n + 1}{4\pi} \left(\frac{r}{a}\right)^n \int_{-\pi}^{\pi} \int_0^{\pi} f(\theta', \phi') \Bigl\{P_n(\cos\theta) P_n(\cos\theta') \amp</mrow>
+                <mrow>\amp + 2 \sum_{m=1}^{n} \frac{(n - m)\,!}{(n + m)\,!} P_n^m(\cos\theta) P_n^m(\cos\theta') \cos m(\phi - \phi')\Bigr\} \sin\theta' \, d\theta' \, d\phi'.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The series which is here integrated term-by-term converges uniformly
+            when <m>r \lt a</m>, since the expression under the integral sign is a bounded
+            function of <m>\theta</m>, <m>\theta'</m>, <m>\phi</m>, <m>\phi'</m>, and so (§ 4·7<!-- XREF: ch4, § 4·7 -->)
+            <md>
+                <mrow>4\pi V(r, \theta, \phi) = \int_{-\pi}^{\pi} \int_0^{\pi} f(\theta', \phi') \sum_{n=0}^{\infty} (2n + 1) \left(\frac{r}{a}\right)^n \Bigl\{P_n(\cos\theta) P_n(\cos\theta') \amp</mrow>
+                <mrow>\amp + 2 \sum_{m=1}^{n} \frac{(n - m)\,!}{(n + m)\,!} P_n^m(\cos\theta) P_n^m(\cos\theta') \cos m(\phi - \phi')\Bigr\} \sin\theta' \, d\theta' \, d\phi'.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now suppose that we take the line <m>(\theta, \phi)</m> as a new polar axis and let
+            <m>(\theta_1', \phi_1')</m> be the new coordinates of the line whose old coordinates were <m>(\theta', \phi')</m>;
+            we consequently have to replace <m>P_n(\cos\theta)</m> by 1 and <m>P_n^m(\cos\theta)</m> by zero; and
+            so we get
+            <md>
+                <mrow>4\pi V(r, \theta, \phi) \amp = \int_{-\pi}^{\pi} \int_0^{\pi} f(\theta', \phi') \sum_{n=0}^{\infty} (2n + 1) \left(\frac{r}{a}\right)^n P_n(\cos\theta_1') \sin\theta_1' \, d\theta_1' \, d\phi_1'</mrow>
+                <mrow>\amp = \int_{-\pi}^{\pi} \int_0^{\pi} f(\theta', \phi') \sum_{n=0}^{\infty} (2n + 1) \left(\frac{r}{a}\right)^n P_n(\cos\theta_1') \sin\theta' \, d\theta' \, d\phi'.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If, in this formula, we make use of the result of example 23<!-- XREF: ch15, Miscellaneous Examples, example 23 --> of Chapter <xref ref="ch15" text="custom">xv</xref>
+            (p. 326<!-- XREF: ch15, Miscellaneous Examples, page 326 (PDF 338), example 23 -->), we get
+            <md>
+                <mrow>4\pi V(r, \theta, \phi) = \int_{-\pi}^{\pi} \int_0^{\pi} f(\theta', \phi') \frac{a(a^2 - r^2) \sin\theta' \, d\theta' \, d\phi'}{(r^2 - 2ar \cos\theta_1' + a^2)^{\frac{3}{2}}},</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\amp 4\pi V(r, \theta, \phi)</mrow>
+                <mrow>\amp \qquad = a(a^2 - r^2) \int_{-\pi}^{\pi} \int_0^{\pi} \frac{f(\theta', \phi') \sin\theta' \, d\theta' \, d\phi'}{[r^2 - 2ar \{\cos\theta \cos\theta' + \sin\theta \sin\theta' \cos(\phi - \phi')\} + a^2]^{\frac{3}{2}}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In this compact formula the Legendre functions have ceased to appear
+            explicitly.
+        </p>
+
+        <!-- Small type in the original (from "The last formula" to the end of the Note on PDF 400) -->
+        <p>
+            The last formula can be obtained by the theory of <em>Green's functions</em>. For properties
+            of such functions the reader is referred to Thomson and Tait, <pubtitle>Natural Philosophy</pubtitle>,
+            §§ 499<ndash/>519.
+        </p>
+
+        <!-- chi on PDF 399-400: a Greek letter with a stroke descending below the line, crossing (zoom p399d); written \chi. -->
+        <p>
+            [Note. From the integrals for <m>V(r, \theta, \phi)</m> involving Legendre functions of <m>\cos\theta_1'</m> and
+            of <m>\cos\theta</m>, <m>\cos\theta'</m> respectively, we can obtain a new proof of the addition theorem for the
+            Legendre polynomial.
+        </p>
+
+        <p>
+            For let
+            <md>
+                <mrow>\chi_n(\theta', \phi') = P_n(\cos\theta_1') - \Bigl\{P_n(\cos\theta) P_n(\cos\theta') \amp</mrow>
+                <mrow>\amp + 2 \sum_{m=1}^{n} \frac{(n - m)\,!}{(n + m)\,!} P_n^m(\cos\theta) P_n^m(\cos\theta') \cos m(\phi - \phi')\Bigr\},</mrow>
+            </md>
+            <!-- page 388 (PDF 400) -->
+            and we get, on comparing the two formulae for <m>V(r, \theta, \phi)</m>,
+            <md>
+                <mrow>0 = \int_{-\pi}^{\pi} \int_0^{\pi} f(\theta', \phi') \sum_{n=0}^{\infty} (2n + 1) \left(\frac{r}{a}\right)^n \chi_n(\theta', \phi') \sin\theta' \, d\theta' \, d\phi'.</mrow>
+            </md>
+            If we take <m>f(\theta', \phi')</m> to be a surface harmonic of degree <m>n</m>, the term involving <m>r^n</m> is the only
+            one which occurs in the integrated series; and in particular, if we take <m>f(\theta', \phi') = \chi_n(\theta', \phi')</m>,
+            we get
+            <md>
+                <mrow>\int_{-\pi}^{\pi} \int_0^{\pi} \{\chi_n(\theta', \phi')\}^2 \sin\theta' \, d\theta' \, d\phi' = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since the integrand is continuous and is not negative it must be zero; and so
+            <m>\chi_n(\theta', \phi') \equiv 0</m>; that is to say we have proved the formula
+            <md>
+                <mrow>P_n(\cos\theta_1') = P_n(\cos\theta) P_n(\cos\theta') + 2 \sum_{m=1}^{n} \frac{(n - m)\,!}{(n + m)\,!} P_n^m(\cos\theta) P_n^m(\cos\theta') \cos m(\phi - \phi'),</mrow>
+            </md>
+            wherein it is obvious that
+            <md>
+                <mrow>\cos\theta_1' = \cos\theta \cos\theta' + \sin\theta \sin\theta' \cos(\phi - \phi'),</mrow>
+            </md>
+            from geometrical considerations.
+        </p>
+
+        <p>
+            We have thus obtained a physical proof of a theorem proved elsewhere<!-- Original: footnote * --><fn>The absence of the factor <m>(-)^m</m> which occurs in § 15·7<!-- XREF: ch15, § 15·7 --> is due to the fact that the functions
+            now employed are Ferrers' associated functions.</fn> (§ 15·7<!-- XREF: ch15, § 15·7 -->) by
+            purely analytical reasoning.]
+        </p>
+
+        <!-- Original: Example 1 (of § 18·4) -->
+        <example xml:id="ch18-example-sphere-boundary-1">
+            <p>
+                Find the solution of Laplace's equation analytic inside the sphere <m>r = 1</m>
+                which has the value <m>\sin 3\theta \cos\phi</m> at the surface of the sphere.
+                <md>
+                    <mrow>[\tfrac{8}{15} r^3 P_3^1(\cos\theta) \cos\phi - \tfrac{1}{5} r P_1^1(\cos\theta) \cos\phi.]</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 18·4) -->
+        <example xml:id="ch18-example-sphere-boundary-2">
+            <p>
+                Let <m>f_n(r, \theta, \phi)</m> be equal to a homogeneous polynomial of degree <m>n</m>
+                in <m>x</m>, <m>y</m>, <m>z</m>. Shew that
+                <md>
+                    <mrow>\int_{-\pi}^{\pi} \int_0^{\pi} f_n(a, \theta, \phi) P_n\{\cos\theta \cos\theta' + \sin\theta \sin\theta' \cos(\phi - \phi')\} a^2 \sin\theta \, d\theta \, d\phi \amp</mrow>
+                    <mrow>\amp = \frac{4\pi a^2}{2n + 1} f_n(a, \theta', \phi').</mrow>
+                </md>
+            </p>
+
+            <p>
+                [Take the direction <m>(\theta', \phi')</m> as a new polar axis.]
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 18·5 -->
+    <section xml:id="ch18-section-bessel-solutions">
+        <title>Solutions of Laplace's equation which involve Bessel coefficients</title>
+
+        <p>
+            A particular case of the result of § <xref ref="ch18-section-general-solution-laplace" text="custom">18·3</xref> is that
+            <md>
+                <mrow>\int_{-\pi}^{\pi} e^{k(z + ix \cos u + iy \sin u)} \cos mu \, du</mrow>
+            </md>
+            is a solution of Laplace's equation, <m>k</m> being any constant and <m>m</m> being any
+            integer.
+        </p>
+
+        <!-- In the first integral of the three-line display the minus sign of the lower limit -π is faint (zoom p400c); in the second and third lines the v of "cos v" in the exponent is worn and looks like r (zoom p400d, 600 dpi); read as v, the variable of integration. -->
+        <p>
+            Taking cylindrical-polar coordinates <m>(\rho, \phi, z)</m> defined by the equations
+            <md>
+                <mrow>x = \rho \cos\phi, \quad y = \rho \sin\phi,</mrow>
+            </md>
+            the above solution becomes
+            <md>
+                <mrow>e^{kz} \int_{-\pi}^{\pi} e^{ik\rho \cos(u - \phi)} \cos mu \, du \amp = e^{kz} \int_{-\pi}^{\pi} e^{ik\rho \cos v} \cos m(v + \phi) \,.\, dv</mrow>
+                <mrow>\amp = 2e^{kz} \int_0^{\pi} e^{ik\rho \cos v} \cos mv \cos m\phi \, dv</mrow>
+                <mrow>\amp = 2e^{kz} \cos(m\phi) \int_0^{\pi} e^{ik\rho \cos v} \cos mv \, dv,</mrow>
+            </md>
+            <!-- page 389 (PDF 401) -->
+            and so, using § <xref ref="ch17-section-bessel-coefficients" text="custom">17·1</xref> <xref ref="ch17-example-bessel-coefficients-3" text="custom">example 3</xref>, <em>we see that <m>2\pi i^m e^{kz} \cos(m\phi) \,.\, J_m(k\rho)</m> is a
+            solution of Laplace's equation analytic near the origin.</em>
+        </p>
+
+        <p>
+            Similarly, from the expression
+            <md>
+                <mrow>\int_{-\pi}^{\pi} e^{k(z + ix \cos u + iy \sin u)} \sin mu \, du,</mrow>
+            </md>
+            where <m>m</m> is an integer, <em>we deduce that <m>2\pi i^m e^{kz} \sin(m\phi) \,.\, J_m(k\rho)</m> is a solution
+            of Laplace's equation.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 18·51 -->
+    <section xml:id="ch18-section-membrane">
+        <title>The periods of vibration of a uniform membrane</title>
+
+        <!-- The whole of § 18·51 is in small type in the original. -->
+        <p>
+            <!-- The footnote mark * is printed on the heading ("membrane*"); the note is hung on the first words of the section. -->
+            The equation<!-- Original: footnote * --><fn>Poisson, <pubtitle>Mém. de l'Académie</pubtitle>, viii.; Bourget, <pubtitle>Ann. de l'École Normale</pubtitle>, iii. For a detailed
+            discussion of vibrations of membranes, see also Rayleigh, <pubtitle>Theory of Sound</pubtitle>, Chapter ix.</fn> satisfied by the displacement <m>V</m> at time <m>t</m> of a point <m>(x, y)</m> of a uniform
+            plane membrane vibrating harmonically is
+            <md>
+                <mrow>\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} = \frac{1}{c^2} \frac{\partial^2 V}{\partial t^2},</mrow>
+            </md>
+            where <m>c</m> is a constant depending on the tension and density of the membrane. The
+            equation can be reduced to Laplace's equation by the change of variable given by <m>z = cti</m>.
+            It follows, from § <xref ref="ch18-section-bessel-solutions" text="custom">18·5</xref>, that expressions of the form
+            <md>
+                <mrow>J_m(k\rho) \genfrac{}{}{0pt}{}{\cos}{\sin} m\phi \genfrac{}{}{0pt}{}{\cos}{\sin} ckt</mrow>
+            </md>
+            satisfy the equation of motion of the membrane.
+        </p>
+
+        <p>
+            <em>Take as a particular case a drum, that is to say a membrane with a fixed circular
+            boundary of radius <m>R</m>.</em>
+        </p>
+
+        <p>
+            Then one possible type of vibration is given by the equation
+            <md>
+                <mrow>V = J_m(k\rho) \cos m\phi \cos ckt,</mrow>
+            </md>
+            provided that <m>V = 0</m> when <m>\rho = R</m>; so that we have to choose <m>k</m> to satisfy the equation
+            <md>
+                <mrow>J_m(kR) = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This equation to determine <m>k</m> has an infinite number of real roots (§ 17·3 example 3<!-- XREF: ch17, § 17·3, example 3 -->),
+            <m>k_1, k_2, k_3, \ldots</m> say. A possible type of vibration is then given by
+            <md>
+                <mrow>V = J_m(k_r \rho) \cos m\phi \cos ck_r t. \qquad (r = 1, 2, 3, \ldots)</mrow>
+            </md>
+            This is a periodic motion with period <m>2\pi/(ck_r)</m>; and so the calculation of the periods
+            depends essentially on calculating the zeros of Bessel coefficients (see § <xref ref="ch17-section-tabulation" text="custom">17·9</xref>).
+        </p>
+
+        <!-- Original: unnumbered Example (of § 18·51) -->
+        <example xml:id="ch18-example-membrane">
+            <p>
+                The equation of motion of air in a circular cylinder vibrating perpendicularly
+                to the axis <m>OZ</m> of the cylinder is
+                <md>
+                    <mrow>\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} = \frac{1}{c^2} \frac{\partial^2 V}{\partial t^2},</mrow>
+                </md>
+                <m>V</m> denoting the velocity potential. If the cylinder have radius <m>R</m>, the boundary condition
+                is that <m>\dfrac{\partial V}{\partial \rho} = 0</m> when <m>\rho = R</m>. Shew that the determination of the free periods depends on
+                finding the zeros of <m>J_m'(\zeta) = 0</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- page 390 (PDF 402) -->
+    <!-- Original: § 18·6 -->
+    <section xml:id="ch18-section-general-solution-wave">
+        <title>A general solution of the equation of wave motions</title>
+
+        <p>
+            It may be shewn<!-- Original: footnote * --><fn>See the paper previously cited, <pubtitle>Math. Ann.</pubtitle> lvii. pp. 342<ndash/>345, or <pubtitle>Messenger of Mathematics</pubtitle>,
+            xxxvi. pp. 98<ndash/>106.</fn> by the methods of § <xref ref="ch18-section-general-solution-laplace" text="custom">18·3</xref> that <em>a general solution of
+            the equation of wave motions</em>
+            <md>
+                <mrow>\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2} = \frac{1}{c^2} \frac{\partial^2 V}{\partial t^2}</mrow>
+            </md>
+            <em>is</em>
+            <md>
+                <mrow>V = \int_{-\pi}^{\pi} \int_{-\pi}^{\pi} f(x \sin u \cos v + y \sin u \sin v + z \cos u + ct, u, v) \, du \, dv,</mrow>
+            </md>
+            where <m>f</m> is a function (of three variables) of the type considered in § <xref ref="ch18-section-general-solution-laplace" text="custom">18·3</xref>.
+        </p>
+
+        <p>
+            Regarding an integral as a limit of a sum, we see that a physical
+            interpretation of this equation is that the velocity potential <m>V</m> is produced
+            by a number of plane waves, the disturbance represented by the element
+            <md>
+                <mrow>f(x \sin u \cos v + y \sin u \sin v + z \cos u + ct, u, v) \, \delta u \, \delta v</mrow>
+            </md>
+            being propagated in the direction <m>(\sin u \cos v, \sin u \sin v, \cos u)</m> with velocity <m>c</m>.
+            <em>The solution therefore represents an aggregate of plane waves travelling in
+            all directions with velocity <m>c</m>.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 18·61 -->
+    <section xml:id="ch18-section-wave-bessel">
+        <title>Solutions of the equation of wave motions which involve Bessel functions</title>
+
+        <p>
+            We shall now obtain a class of particular solutions of the equation of
+            wave motions, useful for the solution of certain special problems.
+        </p>
+
+        <p>
+            In physical investigations, it is desirable to have the time occurring by
+            means of a factor <m>\sin ckt</m> or <m>\cos ckt</m>, where <m>k</m> is constant. This suggests that
+            we should consider solutions of the type
+            <md>
+                <mrow>V = \int_{-\pi}^{\pi} \int_0^{\pi} e^{ik(x \sin u \cos v + y \sin u \sin v + z \cos u + ct)} f(u, v) \, du \, dv.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            Physically this means that we consider motions in which all the elementary waves
+            have the same period.
+        </p>
+
+        <p>
+            Now let the polar coordinates of <m>(x, y, z)</m> be <m>(r, \theta, \phi)</m> and let <m>(\omega, \psi)</m> be the
+            polar coordinates of the direction <m>(u, v)</m> referred to new axes such that
+            the polar axis is the direction <m>(\theta, \phi)</m>, and the plane <m>\psi = 0</m> passes through
+            <m>OZ</m>; so that
+            <md>
+                <mrow>\cos\omega \amp = \cos\theta \cos u + \sin\theta \sin u \cos(\phi - v),</mrow>
+                <mrow>\sin u \sin(\phi - v) \amp = \sin\omega \sin\psi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Also, take the arbitrary function <m>f(u, v)</m> to be <m>S_n(u, v) \sin u</m>, where <m>S_n</m>
+            denotes a surface harmonic in <m>u</m>, <m>v</m> of degree <m>n</m>; so that we may write
+            <md>
+                <mrow>S_n(u, v) = \bar{S}_n(\theta, \phi; \omega, \psi),</mrow>
+            </md>
+            where (§ <xref ref="ch18-section-legendre-solutions" text="custom">18·31</xref>) <m>\bar{S}_n</m> is a surface harmonic in <m>\omega</m>, <m>\psi</m> of degree <m>n</m>.
+        </p>
+
+        <!-- page 391 (PDF 403) -->
+        <p>
+            We thus get
+            <md>
+                <mrow>V = e^{ikct} \int_{-\pi}^{\pi} \int_0^{\pi} e^{ikr \cos\omega} \bar{S}_n(\theta, \phi; \omega, \psi) \sin\omega \, d\omega \, d\psi.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now we may write (§ <xref ref="ch18-section-legendre-solutions" text="custom">18·31</xref>)
+            <md>
+                <mrow>\bar{S}_n(\theta, \phi; \omega, \psi) = A_n(\theta, \phi) \,.\, P_n(\cos\omega) \amp</mrow>
+                <mrow>\amp + \sum_{m=1}^{n} \left\{A_n^{(m)}(\theta, \phi) \cos m\psi + B_n^{(m)}(\theta, \phi) \sin m\psi\right\} P_n^m(\cos\omega),</mrow>
+            </md>
+            where <m>A_n(\theta, \phi)</m>, <m>A_n^{(m)}(\theta, \phi)</m> and <m>B_n^{(m)}(\theta, \phi)</m> are independent of <m>\psi</m> and <m>\omega</m>.
+        </p>
+
+        <p>
+            Performing the integration with respect to <m>\psi</m>, we get
+            <md>
+                <mrow>V \amp = 2\pi e^{ikct} A_n(\theta, \phi) \int_0^{\pi} e^{ikr \cos\omega} P_n(\cos\omega) \sin\omega \, d\omega</mrow>
+                <mrow>\amp = 2\pi e^{ikct} A_n(\theta, \phi) \int_{-1}^{1} e^{ikr\mu} P_n(\mu) \, d\mu</mrow>
+                <mrow>\amp = 2\pi e^{ikct} A_n(\theta, \phi) \int_{-1}^{1} e^{ikr\mu} \frac{1}{2^n \,.\, n\,!} \frac{d^n}{d\mu^n} (\mu^2 - 1)^n \, d\mu,</mrow>
+            </md>
+            by Rodrigues' formula (§ 15·11<!-- XREF: ch15, § 15·11 -->); on integrating by parts <m>n</m> times and using
+            Hankel's integral (§ 17·3 corollary<!-- XREF: ch17, § 17·3, corollary -->), we obtain the equation
+            <md>
+                <mrow>V \amp = \frac{2\pi}{2^n \,.\, n\,!} e^{ikct} A_n(\theta, \phi) (ikr)^n \int_{-1}^{1} e^{ikr\mu} (1 - \mu^2)^n \, d\mu</mrow>
+                <mrow>\amp = (2\pi)^{\frac{3}{2}} i^n e^{ikct} (kr)^{-\frac{1}{2}} J_{n+\frac{1}{2}}(kr) A_n(\theta, \phi),</mrow>
+            </md>
+            and so <m>V</m> is a constant multiple of <m>e^{ikct} r^{-\frac{1}{2}} J_{n+\frac{1}{2}}(kr) A_n(\theta, \phi)</m>.
+        </p>
+
+        <p>
+            Now the equation of wave motions is unaffected if we multiply <m>x</m>, <m>y</m>, <m>z</m>
+            and <m>t</m> by the same constant factor, i.e. if we multiply <m>r</m> and <m>t</m> by the same
+            constant factor leaving <m>\theta</m> and <m>\phi</m> unaltered; so that <m>A_n(\theta, \phi)</m> may be taken
+            to be independent of the arbitrary constant <m>k</m> which multiplies <m>r</m> and <m>t</m>.
+        </p>
+
+        <p>
+            Hence <m>\displaystyle\lim_{k \to 0} e^{ikct} r^{-\frac{1}{2}} k^{-n-\frac{1}{2}} J_{n+\frac{1}{2}}(kr) A_n(\theta, \phi)</m> is a solution of the equation
+            of wave motions; and therefore <m>r^n A_n(\theta, \phi)</m> is a solution (independent of <m>t</m>)
+            of the equation of wave motions, and is consequently a solution of Laplace's
+            equation; it is, accordingly, permissible to take <m>A_n(\theta, \phi)</m> to be any surface
+            harmonic of degree <m>n</m>; <em>and so we obtain the result that</em>
+            <md>
+                <mrow>r^{-\frac{1}{2}} J_{n+\frac{1}{2}}(kr) P_n^m(\cos\theta) \genfrac{}{}{0pt}{}{\cos}{\sin} m\phi \genfrac{}{}{0pt}{}{\cos}{\sin} ckt</mrow>
+            </md>
+            <em>is a particular solution of the equation of wave motions.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 18·611 -->
+    <section xml:id="ch18-section-physical-problem">
+        <title>Application of § <xref ref="ch18-section-wave-bessel" text="custom">18·61</xref> to a physical problem</title>
+
+        <!-- The whole of § 18·611 is in small type in the original. -->
+        <p>
+            The solution just obtained for the equation of wave motions may be used in the
+            following manner to determine the periods of free vibration of air contained in a rigid
+            sphere.
+        </p>
+
+        <!-- page 392 (PDF 404) -->
+        <p>
+            The velocity potential <m>V</m> satisfies the equation of wave motions and the boundary
+            condition is that <m>\dfrac{\partial V}{\partial r} = 0</m> when <m>r = a</m>, where <m>a</m> is the radius of the sphere. Hence
+            <md>
+                <mrow>V = r^{-\frac{1}{2}} J_{n+\frac{1}{2}}(kr) P_n^m(\cos\theta) \genfrac{}{}{0pt}{}{\cos}{\sin} m\phi \genfrac{}{}{0pt}{}{\cos}{\sin} ckt</mrow>
+            </md>
+            gives a possible motion if <m>k</m> is so chosen that
+            <md>
+                <mrow>\frac{d}{dr} \left\{r^{-\frac{1}{2}} J_{n+\frac{1}{2}}(kr)\right\}_{r=a} = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This equation determines <m>k</m>; on using § 17·24<!-- XREF: ch17, § 17·24 -->, we see that it may be written in
+            the form
+            <md>
+                <mrow>\tan ka = f_n(ka),</mrow>
+            </md>
+            where <m>f_n(ka)</m> is a rational function of <m>ka</m>.
+        </p>
+
+        <p>
+            In particular the radial vibrations, in which <m>V</m> is independent of <m>\theta</m> and <m>\phi</m>, are given by
+            taking <m>n = 0</m>; then the equation to determine <m>k</m> becomes simply
+            <md>
+                <mrow>\tan ka = ka;</mrow>
+            </md>
+            and the pitches of the fundamental radial vibrations correspond to the roots of this
+            equation.
+        </p>
+    </section>
+
+    <!-- Original: unnumbered "References.", page 392 (PDF 404) -->
+    <!-- Small capitals in the authors' names are not kept. -->
+    <references xml:id="ch18-references">
+        <title>References</title>
+        <biblio type="raw" xml:id="ch18-biblio-fourier">J. Fourier, <pubtitle>Théorie Analytique de la Chaleur.</pubtitle> (Translated by A. Freeman.)</biblio>
+        <biblio type="raw" xml:id="ch18-biblio-thomson-tait">W. Thomson and P. G. Tait, <pubtitle>Natural Philosophy.</pubtitle></biblio>
+        <biblio type="raw" xml:id="ch18-biblio-rayleigh">Lord Rayleigh, <pubtitle>Theory of Sound.</pubtitle></biblio>
+        <biblio type="raw" xml:id="ch18-biblio-pockels">F. Pockels, <pubtitle>Über die partielle Differentialgleichung <m>\Delta u + k^2 u = 0</m>.</pubtitle> (Leipzig, 1891.)</biblio>
+        <biblio type="raw" xml:id="ch18-biblio-burkhardt">H. Burkhardt, <pubtitle>Entwickelungen nach oscillirenden Funktionen.</pubtitle> (Leipzig, 1908.)</biblio>
+        <biblio type="raw" xml:id="ch18-biblio-bateman-wave-motion">H. Bateman, <pubtitle>Electrical and Optical Wave-motion.</pubtitle></biblio>
+        <biblio type="raw" xml:id="ch18-biblio-whittaker">E. T. Whittaker, <pubtitle>History of the Theories of Aether and Electricity.</pubtitle></biblio>
+        <biblio type="raw" xml:id="ch18-biblio-love">A. E. H. Love, <pubtitle>Proc. London Math. Soc.</pubtitle> xxx. pp. 308<ndash/>321.</biblio>
+        <biblio type="raw" xml:id="ch18-biblio-bateman-proc">H. Bateman, <pubtitle>Proc. London Math. Soc.</pubtitle> (2) i. pp. 451<ndash/>458.</biblio>
+        <biblio type="raw" xml:id="ch18-biblio-filon">L. N. G. Filon, <pubtitle>Philosophical Magazine</pubtitle> (6) vi. (1903), pp. 193<ndash/>213.</biblio>
+    </references>
+
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 392 (PDF 404) -->
+    <exercises xml:id="ch18-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch18-example-1">
+            <statement>
+                <p>
+                    If <m>V</m> be a solution of Laplace's equation which is symmetrical with respect to <m>OZ</m>,
+                    and if <m>V = f\{z\}</m> on <m>OZ</m>, shew that if <m>f\{\zeta\}</m> be a function which is analytic for a suitable
+                    range of values of the complex variable <m>\zeta</m>, then
+                    <md>
+                        <mrow>V = \frac{1}{\pi} \int_0^{\pi} f\{z + i(x^2 + y^2)^{\frac{1}{2}} \cos\phi\} \, d\phi</mrow>
+                    </md>
+                    at any point of a certain three-dimensional region.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 393 (PDF 405) -->
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch18-example-2">
+            <statement>
+                <p>
+                    Deduce from example <xref ref="ch18-example-1" text="custom">1</xref> that the potential of a uniform circular ring of radius <m>c</m>
+                    and of mass <m>M</m> lying in the plane <m>XOY</m> with its centre at the origin is
+                    <md>
+                        <mrow>M\pi^{-1} \int_0^{\pi} [c^2 + \{z + i(x^2 + y^2)^{\frac{1}{2}} \cos\phi\}^2]^{-\frac{1}{2}} \, d\phi.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch18-example-3">
+            <statement>
+                <p>
+                    If <m>u</m> be determined as a function of <m>x</m>, <m>y</m> and <m>z</m> by means of the equation
+                    <md>
+                        <mrow>Ax + By + Cz = 1,</mrow>
+                    </md>
+                    where <m>A</m>, <m>B</m>, <m>C</m> are functions of <m>u</m> such that
+                    <md>
+                        <mrow>A^2 + B^2 + C^2 = 0,</mrow>
+                    </md>
+                    shew that (subject to certain general conditions) any function of <m>u</m> is a solution of
+                    Laplace's equation.
+                    (Forsyth, <pubtitle>Messenger of Mathematics</pubtitle>, xxvii.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch18-example-4">
+            <statement>
+                <p>
+                    <m>A</m>, <m>B</m> are two points outside a sphere whose centre is <m>C</m>. A layer of attracting
+                    matter on the surface of the sphere is such that its surface density <m>\sigma_P</m> at <m>P</m> is given by
+                    the formula
+                    <md>
+                        <mrow>\sigma_P \propto (AP \,.\, BP)^{-1}.</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    Shew that the total quantity of matter is unaffected by varying <m>A</m> and <m>B</m> so long as
+                    <m>CA \,.\, CB</m> and <m>A\hat{C}B</m> are unaltered; and prove that this result is equivalent to the theorem
+                    that the surface integral of two harmonics of different degrees taken over the sphere
+                    is zero.
+                    (Sylvester.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 5 -->
+        <exercise xml:id="ch18-example-5">
+            <statement>
+                <p>
+                    Let <m>V(x, y, z)</m> be the potential function defined analytically as due to particles
+                    of masses <m>\lambda + i\mu</m>, <m>\lambda - i\mu</m> at the points <m>(a + ia', b + ib', c + ic')</m> and <m>(a - ia', b - ib', c - ic')</m>
+                    respectively. Shew that <m>V(x, y, z)</m> is infinite at all points of a certain real circle, and
+                    if the point <m>(x, y, z)</m> describes a circuit intertwined once with this circle the initial and
+                    final values of <m>V(x, y, z)</m> are numerically equal, but opposite in sign.
+                    (Appell.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 6 -->
+        <!-- Relation signs "a < r < A" and "r > c or r < c" (Ex. 7), "r > m", "r < m" (Ex. 8) read on zooms (p405g): plain < and >. -->
+        <exercise xml:id="ch18-example-6">
+            <statement>
+                <p>
+                    Find the solution of Laplace's equation analytic in the region for which <m>a \lt r \lt A</m>,
+                    it being given that on the spheres <m>r = a</m> and <m>r = A</m> the solution reduces to
+                    <md>
+                        <mrow>\sum_{n=0}^{\infty} c_n P_n(\cos\theta), \quad \sum_{n=0}^{\infty} C_n P_n(\cos\theta),</mrow>
+                    </md>
+                    respectively.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 7 -->
+        <exercise xml:id="ch18-example-7">
+            <statement>
+                <p>
+                    Let <m>O'</m> have coordinates <m>(0, 0, c)</m>, and let
+                    <md>
+                        <mrow>P\hat{O}Z = \theta, \quad P\hat{O'}Z = \theta', \quad PO = r, \quad PO' = r'.</mrow>
+                    </md>
+                    Shew that
+                    <!-- As printed (zoom p405e, 600 dpi), the second line has P_1 and P_2 where the first line has P_{n+1} and P_{n+2}. Kept. -->
+                    <md>
+                        <mrow>\frac{P_n(\cos\theta')}{r'^{n+1}} \amp = \frac{P_n(\cos\theta)}{r^{n+1}} + (n + 1) \frac{cP_{n+1}(\cos\theta)}{r^{n+2}} + \frac{(n + 1)(n + 2)}{2\,!} \frac{c^2 P_{n+2}(\cos\theta)}{r^{n+3}} + \ldots,</mrow>
+                        <mrow>\text{or} \qquad \amp = (-)^n \left\{\frac{1}{c^{n+1}} + (n + 1) \frac{rP_1(\cos\theta)}{c^{n+2}} + \frac{(n + 1)(n + 2)}{2\,!} \frac{r^2 P_2(\cos\theta)}{c^{n+3}} + \ldots\right\},</mrow>
+                    </md>
+                    according as <m>r \gt c</m> or <m>r \lt c</m>.
+                </p>
+
+                <p>
+                    <!-- "r'^n P_n'(cos θ)" as printed (zoom p405h, 600 dpi). -->
+                    Obtain a similar expansion for <m>r'^n P_n'(\cos\theta)</m>.
+                    (Trinity, 1893.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 8 -->
+        <exercise xml:id="ch18-example-8">
+            <statement>
+                <p>
+                    At a point <m>(r, \theta, \phi)</m> outside a uniform oblate spheroid whose semi-axes are <m>a</m>, <m>b</m> and
+                    whose density is <m>\rho</m>, shew that the potential is
+                    <md>
+                        <mrow>4\pi\rho a^2 b \left[\frac{1}{3r} - \frac{m^2}{3 \,.\, 5} \frac{P_2(\cos\theta)}{r^3} + \frac{m^4}{5 \,.\, 7} \frac{P_4(\cos\theta)}{r^5} - \ldots\right],</mrow>
+                    </md>
+                    where <m>m^2 = a^2 - b^2</m> and <m>r \gt m</m>. Obtain the potential at points for which <m>r \lt m</m>.
+                    (St John's, 1899.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 394 (PDF 406) -->
+        <!-- Original: Example 9 -->
+        <exercise xml:id="ch18-example-9">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>e^{ir\cos\theta} = \sum_{n=0}^{\infty} i^n (2\pi)^{\frac{1}{2}} (2n + 1) r^{-\frac{1}{2}} P_n(\cos\theta) J_{n+\frac{1}{2}}(r).</mrow>
+                    </md>
+                    (Bauer, <pubtitle>Crelle</pubtitle>, lvi.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 10* -->
+        <exercise xml:id="ch18-example-10">
+            <statement>
+                <p>
+                    <!-- The footnote mark * is printed after the example number ("10*."); the note is hung on the first word of the example. -->
+                    Shew<!-- Original: footnote * --><fn>Examples <xref ref="ch18-example-10" text="custom">10</xref>, <xref ref="ch18-example-11" text="custom">11</xref>, <xref ref="ch18-example-12" text="custom">12</xref> and <xref ref="ch18-example-14" text="custom">14</xref> are most easily proved by using Lamé's result (<pubtitle>Journal de
+                    l'École Polyt.</pubtitle> xiv.) that if <m>(\lambda, \mu, \nu)</m> be orthogonal coordinates for which the line-element is given
+                    by the formula <m>(\delta x)^2 + (\delta y)^2 + (\delta z)^2 = (H_1 \delta\lambda)^2 + (H_2 \delta\mu)^2 + (H_3 \delta\nu)^2</m>, Laplace's equation in these
+                    coordinates is<!-- The footnote sets this equation on a line of its own; PreTeXt allows no display inside fn, so it is inline here. --> <m>\displaystyle\frac{\partial}{\partial\lambda} \left(\frac{H_2 H_3}{H_1} \frac{\partial V}{\partial\lambda}\right) + \frac{\partial}{\partial\mu} \left(\frac{H_3 H_1}{H_2} \frac{\partial V}{\partial\mu}\right) + \frac{\partial}{\partial\nu} \left(\frac{H_1 H_2}{H_3} \frac{\partial V}{\partial\nu}\right) = 0.</m>
+                    A simple method (due to W. Thomson, <pubtitle>Camb. Math. Journal</pubtitle>, iv.) of proving this result is
+                    reproduced by Lamb, <pubtitle>Hydrodynamics</pubtitle> (1906), p. 141.</fn> that if <m>x \pm iy = h \cosh(\xi \pm i\eta)</m>, the equation of two-dimensional wave motions
+                    in the coordinates <m>\xi</m> and <m>\eta</m> is
+                    <md>
+                        <mrow>\frac{\partial^2 V}{\partial \xi^2} + \frac{\partial^2 V}{\partial \eta^2} = \frac{h^2}{c^2} (\cosh^2 \xi - \cos^2 \eta) \frac{\partial^2 V}{\partial t^2}.</mrow>
+                    </md>
+                    (Lamé.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 11 -->
+        <exercise xml:id="ch18-example-11">
+            <statement>
+                <p>
+                    Let
+                    <md>
+                        <mrow>x = (c + r \cos\theta) \cos\phi, \quad y = (c + r \cos\theta) \sin\phi, \quad z = r \sin\theta;</mrow>
+                    </md>
+                    shew that the surfaces for which <m>r</m>, <m>\theta</m>, <m>\phi</m> respectively are constant form an orthogonal
+                    system; and shew that Laplace's equation in the coordinates <m>r</m>, <m>\theta</m>, <m>\phi</m> is
+                    <md>
+                        <mrow>\frac{\partial}{\partial r} \left\{r(c + r \cos\theta) \frac{\partial V}{\partial r}\right\} + \frac{1}{r} \frac{\partial}{\partial \theta} \left\{(c + r \cos\theta) \frac{\partial V}{\partial \theta}\right\} + \frac{r}{c + r \cos\theta} \frac{\partial^2 V}{\partial \phi^2} = 0.</mrow>
+                    </md>
+                    (W. D. Niven.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 12 -->
+        <!-- a / alpha on PDF 406: the point "α" in "the points α, γ", "αP̂γ" and "Pα/Pγ" zoomed (p406f, 600 dpi): a squat, heavy letter of the weight of γ beside it, unlike the thin a of "a² + ε" in Example 14 (p406d); written \alpha (conventions: small-type α). -->
+        <exercise xml:id="ch18-example-12">
+            <statement>
+                <p>
+                    Let <m>P</m> have Cartesian coordinates <m>(x, y, z)</m> and polar coordinates <m>(r, \theta, \phi)</m>. Let
+                    the plane <m>POZ</m> meet the circle <m>x^2 + y^2 = k^2</m>, <m>z = 0</m> in the points <m>\alpha</m>, <m>\gamma</m>; and let
+                    <md>
+                        <mrow>\alpha\hat{P}\gamma = \omega, \quad \log(P\alpha/P\gamma) = \sigma.</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    Shew that Laplace's equation in the coordinates <m>\sigma</m>, <m>\omega</m>, <m>\phi</m> is
+                    <md>
+                        <mrow>\frac{\partial}{\partial\sigma} \left\{\frac{\sinh\sigma}{\cosh\sigma - \cos\omega} \frac{\partial V}{\partial\sigma}\right\} + \frac{\partial}{\partial\omega} \left\{\frac{\sinh\sigma}{\cosh\sigma - \cos\omega} \frac{\partial V}{\partial\omega}\right\} + \frac{1}{\sinh\sigma (\cosh\sigma - \cos\omega)} \frac{\partial^2 V}{\partial\phi^2} = 0;</mrow>
+                    </md>
+                    and shew that a solution is
+                    <md>
+                        <mrow>V = (\cosh\sigma - \cos\omega)^{\frac{1}{2}} \cos n\omega \cos m\phi \, P^m_{n-\frac{1}{2}}(\cosh\sigma).</mrow>
+                    </md>
+                    (Hicks, <pubtitle>Phil. Trans.</pubtitle> clxxii. p. 617 et seq.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 13 -->
+        <exercise xml:id="ch18-example-13">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>(R^2 + \rho^2 - 2R\rho \cos\phi + c^2)^{-\frac{1}{2}} = \sum_{m=0}^{\infty} \frac{e^{-\frac{1}{2} m\pi i}}{\pi} \int_0^{\infty} dk \int_{-\pi}^{\pi} e^{-ck} J_m(k\rho) e^{ikR\cos u} \cos mu \, du,</mrow>
+                    </md>
+                    and deduce an expression for the potential of a particle in terms of Bessel functions.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 14 -->
+        <exercise xml:id="ch18-example-14">
+            <statement>
+                <p>
+                    Shew that if <m>a</m>, <m>b</m>, <m>c</m> are constants and <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> are confocal coordinates, defined as
+                    the roots of the equation in <m>\epsilon</m>
+                    <md>
+                        <mrow>\frac{x^2}{a^2 + \epsilon} + \frac{y^2}{b^2 + \epsilon} + \frac{z^2}{c^2 + \epsilon} = 0,</mrow>
+                    </md>
+                    then Laplace's equation may be written
+                    <md>
+                        <mrow>\Delta_\lambda (\mu - \nu) \frac{\partial}{\partial\lambda} \left\{\Delta_\lambda \frac{\partial V}{\partial\lambda}\right\} + \Delta_\mu (\nu - \lambda) \frac{\partial}{\partial\mu} \left\{\Delta_\mu \frac{\partial V}{\partial\mu}\right\} + \Delta_\nu (\lambda - \mu) \frac{\partial}{\partial\nu} \left\{\Delta_\nu \frac{\partial V}{\partial\nu}\right\} = 0,</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>\Delta_\lambda = (a^2 + \lambda)^{\frac{1}{2}} (b^2 + \lambda)^{\frac{1}{2}} (c^2 + \lambda)^{\frac{1}{2}}.</mrow>
+                    </md>
+                    (Lamé.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 395 (PDF 407) -->
+        <!-- Original: Example 15 -->
+        <exercise xml:id="ch18-example-15">
+            <statement>
+                <p>
+                    Shew that a general solution of the equation of wave motions is
+                    <md>
+                        <mrow>V = \int_{-\pi}^{\pi} F(x \cos\theta + y \sin\theta + iz, \ y + iz \sin\theta + ct \cos\theta, \ \theta) \, d\theta.</mrow>
+                    </md>
+                    (Bateman.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 16 -->
+        <exercise xml:id="ch18-example-16">
+            <statement>
+                <p>
+                    If <m>U = f(x, y, z, t)</m> be a solution of
+                    <md>
+                        <mrow>\frac{1}{a^2} \frac{\partial U}{\partial t} = \frac{\partial^2 U}{\partial x^2} + \frac{\partial^2 U}{\partial y^2} + \frac{\partial^2 U}{\partial z^2},</mrow>
+                    </md>
+                    prove that another solution of the equation is
+                    <md>
+                        <mrow>U = t^{-\frac{3}{2}} f\left(\frac{x}{t}, \frac{y}{t}, \frac{z}{t}, -\frac{1}{t}\right) \exp\left(-\frac{x^2 + y^2 + z^2}{4a^2 t}\right).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 17 -->
+        <exercise xml:id="ch18-example-17">
+            <statement>
+                <p>
+                    Shew that a general solution of the equation of wave motions, when the motion is
+                    independent of <m>\phi</m>, is
+                    <md>
+                        <mrow>\amp \int_{-\pi}^{\pi} f(z + i\rho \cos\theta, \ ct + \rho \sin\theta) \, d\theta</mrow>
+                        <mrow>\amp \qquad + \int_0^b \int_{-\pi}^{\pi} \operatorname{arc\,sinh} \left(\frac{a + z + ct \cos\theta}{\rho \sin\theta}\right) F(a, \theta) \, d\theta \, da,</mrow>
+                    </md>
+                    where <m>\rho</m>, <m>\phi</m>, <m>z</m> are cylindrical coordinates and <m>a</m>, <m>b</m> are arbitrary constants.
+                    (Bateman.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 18 -->
+        <exercise xml:id="ch18-example-18">
+            <statement>
+                <p>
+                    If <m>V = f(x, y, z)</m> is a solution of Laplace's equation, shew that
+                    <md>
+                        <mrow>V = \frac{1}{(x - iy)^{\frac{1}{2}}} f\left(\frac{r^2 - a^2}{2(x - iy)}, \frac{r^2 + a^2}{2i(x - iy)}, \frac{az}{x - iy}\right)</mrow>
+                    </md>
+                    is another solution.
+                    (Bateman.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 19 -->
+        <exercise xml:id="ch18-example-19">
+            <statement>
+                <p>
+                    If <m>U = f(x, y, z, t)</m> is a solution of the equation of wave motions, shew that
+                    another solution is
+                    <md>
+                        <mrow>U = \frac{1}{z - ct} f\left(\frac{x}{z - ct}, \frac{y}{z - ct}, \frac{r^2 - 1}{2(z - ct)}, \frac{r^2 + 1}{2c(z - ct)}\right).</mrow>
+                    </md>
+                    (Bateman.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 20 -->
+        <!-- The P-symbol's first column (middle and bottom rows) zoomed at 900 dpi (p407g, p407h, p407i): a thin Latin a, identical with the a of the top row and unlike the heavy alpha of the exponents l^{-α} λ^{-α'}; kept as printed (a, a'), though the exponents call for alpha, alpha'. -->
+        <exercise xml:id="ch18-example-20">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>l \amp = x - iy, \amp m \amp = z + iw, \amp n \amp = x^2 + y^2 + z^2 + w^2,</mrow>
+                        <mrow>\lambda \amp = x + iy, \amp \mu \amp = z - iw, \amp \nu \amp = -1,</mrow>
+                    </md>
+                    so that
+                    <md>
+                        <mrow>l\lambda + m\mu + n\nu = 0,</mrow>
+                    </md>
+                    shew that any homogeneous solution, of degree zero, of
+                    <md>
+                        <mrow>\frac{\partial^2 U}{\partial x^2} + \frac{\partial^2 U}{\partial y^2} + \frac{\partial^2 U}{\partial z^2} + \frac{\partial^2 U}{\partial w^2} = 0</mrow>
+                    </md>
+                    satisfies
+                    <md>
+                        <mrow>\frac{\partial^2 U}{\partial l \, \partial\lambda} + \frac{\partial^2 U}{\partial m \, \partial\mu} + \frac{\partial^2 U}{\partial n \, \partial\nu} = 0;</mrow>
+                    </md>
+                    and obtain a solution of this equation in the form
+                    <md>
+                        <mrow>l^{-\alpha} \lambda^{-\alpha'} m^{-\beta} \mu^{-\beta'} n^{-\gamma} \nu^{-\gamma'} P \left\{\begin{matrix} a, \amp b, \amp c \amp \\ a, \amp \beta, \amp \gamma, \amp \zeta \\ a', \amp \beta', \amp \gamma' \amp \end{matrix}\right\},</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>l\lambda = (b - c)(\zeta - a), \quad m\mu = (c - a)(\zeta - b), \quad n\nu = (a - b)(\zeta - c).</mrow>
+                    </md>
+                    (Bateman, <pubtitle>Proc. London Math. Soc.</pubtitle> (2) vii.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 396 (PDF 408) -->
+        <!-- Original: Example 21* -->
+        <exercise xml:id="ch18-example-21">
+            <statement>
+                <p>
+                    <!-- The footnote mark * is printed after the example number ("21*."); the note is hung on the first word of the example. -->
+                    If<!-- Original: footnote * --><fn>The functions introduced in examples <xref ref="ch18-example-21" text="custom">21</xref> and <xref ref="ch18-example-22" text="custom">22</xref> are known as <em>internal</em> and <em>external
+                    spheroidal harmonics</em> respectively.</fn> <m>(r, \theta, \phi)</m> are spheroidal coordinates, defined by the equations
+                    <md>
+                        <mrow>x = c(r^2 + 1)^{\frac{1}{2}} \sin\theta \cos\phi, \quad y = c(r^2 + 1)^{\frac{1}{2}} \sin\theta \sin\phi, \quad z = cr \cos\theta,</mrow>
+                    </md>
+                    where <m>x</m>, <m>y</m>, <m>z</m> are rectangular coordinates and <m>c</m> is a constant, shew that, when <m>n</m> and <m>m</m> are
+                    integers,
+                    <md>
+                        <mrow>\int_{-\pi}^{\pi} P_n\left(\frac{x \cos t + y \sin t + iz}{c}\right) \genfrac{}{}{0pt}{}{\cos}{\sin} mt \, dt = 2\pi \frac{(n - m)\,!}{(n + m)\,!} P_n^m(ir) P_n^m(\cos\theta) \genfrac{}{}{0pt}{}{\cos}{\sin} m\phi.</mrow>
+                    </md>
+                    (Blades, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> xxxiii.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 22 -->
+        <exercise xml:id="ch18-example-22">
+            <statement>
+                <p>
+                    <!-- "z ≠ 0" is printed with the old sign =|= (an equals sign with a vertical stroke), set as \neq. -->
+                    With the notation of example <xref ref="ch18-example-21" text="custom">21</xref>, shew that, if <m>z \neq 0</m>,
+                    <md>
+                        <mrow>\int_{-\pi}^{\pi} Q_n\left(\frac{x \cos t + y \sin t + iz}{c}\right) \genfrac{}{}{0pt}{}{\cos}{\sin} mt \, dt = 2\pi \frac{(n - m)\,!}{(n + m)\,!} Q_n^m(ir) P_n^m(\cos\theta) \genfrac{}{}{0pt}{}{\cos}{\sin} m\phi.</mrow>
+                    </md>
+                    (Jeffery.)
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
