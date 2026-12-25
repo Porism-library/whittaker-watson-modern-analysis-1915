@@ -2,7 +2,2927 @@
 <!-- Original: XX. Elliptic functions. General theorems and the Weierstrassian functions -->
 <chapter xml:id="ch20" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Elliptic functions. General theorems and the Weierstrassian functions</title>
-    <p>
-        Not yet transcribed (printed pages 422-454).
-    </p>
+    <!-- page 422 (PDF 434) -->
+    <!-- The book's sections 20·1, 20·11, 20·12, ... are all sections here, numbered by PreTeXt in sequence; every reference to them is an xref carrying the printed label. -->
+    <!-- Small type in the original (notes, remarks, examples) is marked by a comment where it begins. -->
+
+    <!-- Original: § 20·1 -->
+    <section xml:id="ch20-section-doubly-periodic">
+        <title>Doubly-periodic functions</title>
+
+        <p>
+            A most important property of the circular functions <m>\sin z</m>, <m>\cos z</m>, <m>\tan z</m>, <m>\ldots</m>
+            is that, if <m>f(z)</m> denote any one of them,
+            <md>
+                <mrow>f(z + 2\pi) = f(z),</mrow>
+            </md>
+            and hence <m>f(z + 2n\pi) = f(z)</m>, for all integer values of <m>n</m>. It is on account
+            of this property that the circular functions are frequently described as
+            <em>periodic functions</em> with period <m>2\pi</m>. To distinguish them from the functions
+            which will be discussed in this and the two following chapters, they are
+            called <em>singly-periodic functions</em>.
+        </p>
+
+        <p>
+            Let <m>\omega_1</m>, <m>\omega_2</m> be<!-- A speck over the e of "be" (PDF 434) reads as an accent; it is not one. --> any two numbers (real or complex) <em>whose ratio is not purely
+            real</em>. A function which satisfies the equations
+            <md>
+                <mrow>f(z + 2\omega_1) = f(z), \quad f(z + 2\omega_2) = f(z),</mrow>
+            </md>
+            for all values of <m>z</m> for which <m>f(z)</m> exists, is called a <em>doubly-periodic</em> function
+            of <m>z</m>, with periods <m>2\omega_1</m>, <m>2\omega_2</m>. A doubly-periodic function which is analytic
+            (except at poles), and which has no singularities other than poles in the
+            finite part of the plane, is called an <em>elliptic function</em>.
+        </p>
+
+        <!-- Small type in the original (the Note) -->
+        <p>
+            [Note. What is now known as an <em>elliptic integral</em><!-- Original: footnote * --><fn>A brief discussion of elliptic integrals will be found in §§ 22·7<!-- XREF: ch22, § 22·7 --><ndash/>22·741<!-- XREF: ch22, § 22·741 -->.</fn> occurs in the researches of Jakob
+            Bernoulli on the Elastica. Maclaurin, Fagnano, Legendre, and others considered such
+            integrals in connexion with the problem of rectifying an arc of an ellipse; the idea of
+            <sq>inverting</sq> an elliptic integral (§ 21·7<!-- XREF: ch21, § 21·7 -->) to obtain an elliptic function is due to Abel,
+            Jacobi and Gauss.]
+        </p>
+
+        <p>
+            The periods <m>2\omega_1</m>, <m>2\omega_2</m> play much the same part in the theory of elliptic
+            functions as is played by the single period in the case of the circular
+            functions.
+        </p>
+
+        <p>
+            Before actually constructing any elliptic functions, and, indeed, before
+            establishing the existence of such functions, it is convenient to prove some
+            <!-- page 423 (PDF 435) -->
+            general theorems (§§ <xref ref="ch20-section-period-parallelograms" text="custom">20·11</xref><mdash/><xref ref="ch20-section-zeros-poles" text="custom">20·14</xref>) concerning properties common to all
+            elliptic functions; this procedure, though not strictly logical, is convenient
+            because a large number of the properties of particular elliptic functions can
+            be obtained at once by an appeal to these theorems.
+        </p>
+
+        <!-- Original: Example (of § 20·1), small type -->
+        <example xml:id="ch20-example-doubly-periodic">
+            <p>
+                The differential coefficient of an elliptic function is itself an elliptic
+                function.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 20·11 -->
+    <section xml:id="ch20-section-period-parallelograms">
+        <title>Period-parallelograms</title>
+
+        <p>
+            The study of elliptic functions is much facilitated by the geometrical
+            representation afforded by the Argand diagram.
+        </p>
+
+        <p>
+            Suppose that in the plane of the variable <m>z</m> we mark the points <m>0</m>, <m>2\omega_1</m>,
+            <m>2\omega_2</m>, <m>2\omega_1 + 2\omega_2</m>, and, generally, all the points whose complex coordinates are
+            of the form <m>2m\omega_1 + 2n\omega_2</m>, where <m>m</m> and <m>n</m> are integers.
+        </p>
+
+        <p>
+            Join in succession consecutive points of the set <m>0</m>, <m>2\omega_1</m>, <m>2\omega_1 + 2\omega_2</m>, <m>2\omega_2</m>, <m>0</m>,
+            and we obtain a parallelogram. If there is no point <m>\omega</m> inside or on the
+            boundary of this parallelogram (the vertices excepted) such that
+            <md>
+                <mrow>f(z + \omega) = f(z)</mrow>
+            </md>
+            for all values of <m>z</m>, this parallelogram is called a <em>fundamental period-parallelogram</em>
+            for an elliptic function with periods <m>2\omega_1</m>, <m>2\omega_2</m>.
+        </p>
+
+        <p>
+            It is clear that the <m>z</m>-plane may be covered with a network of parallelograms
+            equal to the fundamental period-parallelogram and similarly situated,
+            each of the points <m>2m\omega_1 + 2n\omega_2</m> being a vertex of four parallelograms.
+        </p>
+
+        <p>
+            These parallelograms are called <em>period-parallelograms</em>, or <em>meshes</em>; for all
+            values of <m>z</m>, the points <m>z</m>, <m>z + 2\omega_1</m>, <m>\ldots</m> <m>z + 2m\omega_1 + 2n\omega_2</m>, <m>\ldots</m> manifestly occupy
+            corresponding positions in the meshes; any pair of such points are said to
+            be <em>congruent</em> to one another. The congruence of two points <m>z</m>, <m>z'</m> is expressed
+            by the notation <m>z' \equiv z \ (\text{mod. } 2\omega_1, 2\omega_2)</m>.
+        </p>
+
+        <p>
+            From the fundamental property of elliptic functions, it follows that an
+            elliptic function assumes the same value at every one of a set of congruent
+            points; and so <em>its values in any mesh are a mere repetition of its values in
+            any other mesh</em>.
+        </p>
+
+        <p>
+            For purposes of integration it is not convenient to deal with the actual
+            meshes if they have singularities of the integrand on their boundaries; on
+            account of the periodic properties of elliptic functions nothing is lost by
+            taking as a contour, not an actual mesh, but a parallelogram obtained
+            by translating a mesh (without rotation) in such a way that none of the poles
+            of the integrands considered are on the sides of the parallelogram. Such a
+            parallelogram is called a <em>cell</em>. Obviously the values assumed by an elliptic
+            function in a cell are a mere repetition of its values in any mesh.
+        </p>
+
+        <p>
+            A set of poles (or zeros) of an elliptic function in any given cell is called
+            an <em>irreducible</em> set; all other poles (or zeros) of the function are congruent to
+            one or other of them.
+        </p>
+    </section>
+
+    <!-- page 424 (PDF 436) -->
+    <!-- Original: § 20·12 -->
+    <section xml:id="ch20-section-simple-properties">
+        <title>Simple properties of elliptic functions</title>
+
+        <!-- Original: (I), an italic statement with no heading -->
+        <theorem xml:id="ch20-theorem-poles-finite">
+            <title>(I)</title>
+            <statement>
+                <p>
+                    The number of poles of an elliptic function in any cell is finite.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For, if not, the poles would have a limit point, by the two-dimensional
+            analogue of § 2·21<!-- XREF: ch2, § 2·21 -->. This point is (§ 5·61<!-- XREF: ch5, § 5·61 -->) an essential singularity of the
+            function; and so, by definition, the function is not an elliptic function.
+        </p>
+
+        <!-- Original: (II), an italic statement with no heading -->
+        <theorem xml:id="ch20-theorem-zeros-finite">
+            <title>(II)</title>
+            <statement>
+                <p>
+                    The number of zeros of an elliptic function in any cell is finite.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For, if not, the reciprocal of the function would have an infinite number
+            of poles in the cell, and would therefore have an essential singularity; and
+            this point would be an essential singularity of the original function, which
+            would therefore not be an elliptic function. [This argument presupposes
+            that the function is not identically zero.]
+        </p>
+
+        <!-- Original: (III), an italic statement with no heading -->
+        <theorem xml:id="ch20-theorem-residues">
+            <title>(III)</title>
+            <statement>
+                <p>
+                    The sum of the residues of an elliptic function, <m>f(z)</m>, at its poles in
+                    any cell is zero.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let <m>C</m> be the contour formed by the edges of the cell, and let the corners
+            of the cell be <m>t</m>, <m>t + 2\omega_1</m>, <m>t + 2\omega_1 + 2\omega_2</m>, <m>t + 2\omega_2</m>.
+        </p>
+
+        <!-- Small type in the original (the Note, two paragraphs) -->
+        <p>
+            [Note. In future, the periods of an elliptic function will not be called <m>2\omega_1</m>, <m>2\omega_2</m>
+            indifferently; but that one will be called <m>2\omega_1</m> which makes the ratio <m>\omega_2/\omega_1</m> <em>have a positive
+            imaginary part</em>; and then if <m>C</m> be described in the sense indicated by the order of the
+            corners given above, the description of <m>C</m> is <em>counter-clockwise</em>.
+        </p>
+
+        <p>
+            Throughout the chapter, we shall denote by the symbol <m>C</m> the contour formed by
+            the edges of a cell.]
+        </p>
+
+        <p>
+            The sum of the residues of <m>f(z)</m> at its poles inside <m>C</m> is
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_C f(z)\, dz = \frac{1}{2\pi i} \left\{\int_t^{t+2\omega_1} + \int_{t+2\omega_1}^{t+2\omega_1+2\omega_2} + \int_{t+2\omega_1+2\omega_2}^{t+2\omega_2} + \int_{t+2\omega_2}^{t}\right\} f(z)\, dz.</mrow>
+            </md>
+            In the second and third integrals write <m>z + 2\omega_1</m>, <m>z + 2\omega_2</m> respectively for<!-- As printed, "for f(z)" (zooms p436for, p436for3); the sense asks for "for z". A faint speck stands at the end of the line after "for". -->
+            <m>f(z)</m>, and the right-hand side becomes
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_t^{t+2\omega_1} \{f(z) - f(z + 2\omega_2)\}\, dz - \frac{1}{2\pi i} \int_t^{t+2\omega_2} \{f(z) - f(z + 2\omega_1)\}\, dz,</mrow>
+            </md>
+            and each of these integrals vanishes in virtue of the periodic properties of
+            <m>f(z)</m>; and so <m>\int_C f(z)\, dz = 0</m>, and the theorem is established.
+        </p>
+
+        <!-- Original: (IV) Liouville's theorem*, an italic statement; the footnote mark is printed after "theorem" in the heading and is hung here on the statement's first words -->
+        <theorem xml:id="ch20-theorem-liouville">
+            <title>(IV) Liouville's theorem</title>
+            <statement>
+                <p>
+                    An elliptic function<!-- Original: footnote *, printed on "Liouville's theorem" --><fn>This modification of the theorem of § 5·63<!-- XREF: ch5, § 5·63 --> is the result on which Liouville based his
+                    lectures on elliptic functions.</fn>, <m>f(z)</m>, with no poles in a
+                    cell is merely a constant.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For if <m>f(z)</m> has no poles inside the cell, it is analytic (and consequently
+            bounded) inside and on the boundary of the cell (§ 3·61<!-- XREF: ch3, § 3·61 --> corollary ii); that is
+            to say, there is a number <m>K</m> such that <m>|f(z)| \lt K</m> when <m>z</m> is inside or on the
+            boundary of the cell. From the periodic properties of <m>f(z)</m> it follows that
+            <!-- page 425 (PDF 437) -->
+            <m>f(z)</m> is analytic and <m>|f(z)| \lt K</m> for all values of <m>z</m>; and so (§ 5·63<!-- XREF: ch5, § 5·63 -->) <m>f(z)</m> is a
+            constant.
+        </p>
+
+        <p>
+            It will be seen later that a very large number of theorems concerning
+            elliptic functions can be proved by the aid of this result.
+        </p>
+    </section>
+
+    <!-- Original: § 20·13 -->
+    <section xml:id="ch20-section-order">
+        <title>The order of an elliptic function</title>
+
+        <p>
+            It will now be shewn that, if <m>f(z)</m> be an elliptic function and <m>c</m> be any
+            constant, <em>the number of roots of the equation</em>
+            <md>
+                <mrow>f(z) = c</mrow>
+            </md>
+            <em>which lie in any cell depends only on <m>f(z)</m>, and not on <m>c</m></em>; this number is
+            called the <em>order</em> of the elliptic function, and is equal to the number of poles
+            of <m>f(z)</m> in the cell.
+        </p>
+
+        <p>
+            By § 6·31<!-- XREF: ch6, § 6·31 -->, the difference between the number of zeros and the number
+            of poles of <m>f(z) - c</m> which lie in the cell <m>C</m> is
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_C \frac{f'(z)}{f(z) - c}\, dz.</mrow>
+            </md>
+            Since <m>f'(z + 2\omega_1) = f'(z + 2\omega_2) = f'(z)</m>, by dividing the contour into four
+            parts, precisely as in § <xref ref="ch20-section-simple-properties" text="custom">20·12</xref> (<xref ref="ch20-theorem-residues" text="custom">III</xref>), it follows that this integral is zero.
+        </p>
+
+        <p>
+            Therefore the number of zeros of <m>f(z) - c</m> is equal to the number of
+            poles of <m>f(z) - c</m>; but any pole of <m>f(z) - c</m> is obviously a pole of <m>f(z)</m> and
+            conversely; hence the number of zeros of <m>f(z) - c</m> is equal to the number
+            of poles of <m>f(z)</m>, which is independent of <m>c</m>; the required result is therefore
+            established.
+        </p>
+
+        <!-- Small type in the original (the Note) -->
+        <p>
+            [Note. In determining the order of an elliptic function by counting the number of
+            its irreducible poles, it is obvious, from § 6·31<!-- XREF: ch6, § 6·31 -->, that each pole has to be reckoned according
+            to its multiplicity.]
+        </p>
+
+        <p>
+            The order of an elliptic function is <em>never less than</em> 2; for an elliptic
+            function of order 1 would have a single irreducible pole; and if this point
+            actually were a pole (and not an ordinary point) the residue there would
+            not be zero, which is contrary to the result of § <xref ref="ch20-section-simple-properties" text="custom">20·12</xref> (<xref ref="ch20-theorem-residues" text="custom">III</xref>).
+        </p>
+
+        <p>
+            So far as singularities are concerned, the simplest elliptic functions are
+            those of order 2. Such functions may be divided into two classes, (i) those
+            which have a single irreducible double pole, at which the residue is zero in
+            accordance with § <xref ref="ch20-section-simple-properties" text="custom">20·12</xref> (<xref ref="ch20-theorem-residues" text="custom">III</xref>); (ii) those which have two simple poles at which
+            the residues are numerically equal but opposite in sign by § <xref ref="ch20-section-simple-properties" text="custom">20·12</xref> (<xref ref="ch20-theorem-residues" text="custom">III</xref>).
+        </p>
+
+        <p>
+            Functions belonging to these respective classes will be discussed in this
+            chapter and in Chapter <xref ref="ch22" text="custom">xxii</xref> under the names of Weierstrassian and
+            Jacobian elliptic functions respectively; and it will be shewn that any
+            elliptic function is expressible in terms of functions of either of these
+            types.
+        </p>
+    </section>
+
+    <!-- page 426 (PDF 438) -->
+    <!-- Original: § 20·14 -->
+    <section xml:id="ch20-section-zeros-poles">
+        <title>Relation between the zeros and poles of an elliptic function</title>
+
+        <p>
+            We shall now shew that <em>the sum of the affixes of a set of irreducible
+            zeros of an elliptic function is congruent to the sum of the affixes of a set of
+            irreducible poles</em>.
+        </p>
+
+        <p>
+            For, with the notation previously employed, it follows, from § 6·31<!-- XREF: ch6, § 6·31 -->, that
+            the difference between the sums in question is
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_C \frac{zf'(z)}{f(z)}\, dz \amp = \frac{1}{2\pi i} \left\{\int_t^{t+2\omega_1} + \int_{t+2\omega_1}^{t+2\omega_1+2\omega_2} + \int_{t+2\omega_1+2\omega_2}^{t+2\omega_2} + \int_{t+2\omega_2}^{t}\right\} \frac{zf'(z)}{f(z)}\, dz</mrow>
+                <mrow>\amp = \frac{1}{2\pi i} \int_t^{t+2\omega_1} \left\{\frac{zf'(z)}{f(z)} - \frac{(z + 2\omega_2) f'(z + 2\omega_2)}{f(z + 2\omega_2)}\right\} dz</mrow>
+                <mrow>\amp \qquad\qquad - \frac{1}{2\pi i} \int_t^{t+2\omega_2} \left\{\frac{zf'(z)}{f(z)} - \frac{(z + 2\omega_1) f'(z + 2\omega_1)}{f(z + 2\omega_1)}\right\} dz</mrow>
+                <mrow>\amp = \frac{1}{2\pi i} \left\{- 2\omega_2 \int_t^{t+2\omega_1} \frac{f'(z)}{f(z)}\, dz + 2\omega_1 \int_t^{t+2\omega_2} \frac{f'(z)}{f(z)}\, dz\right\}</mrow>
+                <mrow>\amp = \frac{1}{2\pi i} \left\{- 2\omega_2 \Big[\log f(z)\Big]_t^{t+2\omega_1} + 2\omega_1 \Big[\log f(z)\Big]_t^{t+2\omega_2}\right\},</mrow>
+            </md>
+            on making use of the substitutions used in § <xref ref="ch20-section-simple-properties" text="custom">20·12</xref> (<xref ref="ch20-theorem-residues" text="custom">III</xref>) and of the periodic
+            properties of <m>f(z)</m> and <m>f'(z)</m>.
+        </p>
+
+        <p>
+            Now <m>f(z)</m> has the same values at the points <m>t + 2\omega_1</m>, <m>t + 2\omega_2</m> as at <m>t</m>, so
+            the values of <m>\log f(z)</m> at these points can only differ from the value of <m>f(z)</m>
+            at <m>t</m> by integer multiples of <m>2\pi i</m>, say <m>-2n\pi i</m>, <m>2m\pi i</m>; then we have
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_C \frac{zf'(z)}{f(z)}\, dz = 2m\omega_1 + 2n\omega_2,</mrow>
+            </md>
+            and so the sum of the affixes of the zeros minus the sum of the affixes of
+            the poles is a period; and this is the result which had to be established.
+        </p>
+    </section>
+
+    <!-- Original: § 20·2 -->
+    <section xml:id="ch20-section-construction">
+        <title>The construction of an elliptic function. Definition of <m>\wp(z)</m></title>
+
+        <p>
+            It was seen in § <xref ref="ch20-section-doubly-periodic" text="custom">20·1</xref> that elliptic functions may be expected to have
+            some properties analogous to those of the circular functions. It is therefore
+            natural to introduce elliptic functions into analysis by some definition
+            analogous to one of the definitions which may be made the foundation
+            of the theory of circular functions.
+        </p>
+
+        <p>
+            One mode of developing the theory of the circular functions is to start
+            from the series <m>\sum\limits_{m=-\infty}^{\infty} (z - m\pi)^{-2}</m>; calling this series <m>(\sin z)^{-2}</m>, it is possible
+            to deduce all the known properties of <m>\sin z</m>; the method of doing so is briefly
+            indicated in § <xref ref="ch20-section-circular-illustration" text="custom">20·222</xref>.
+        </p>
+
+        <!-- page 427 (PDF 439) -->
+        <p>
+            The analogous method of founding the theory of elliptic functions is to
+            define the function <m>\wp(z)</m> by the equation<!-- Original: footnote * --><fn>Throughout the chapter <m>\sum\limits_{m,n}</m> will be written to denote a summation over all integer values
+            of <m>m</m> and <m>n</m>, a prime being inserted (<m>\sum\limits_{m,n}{}^{\prime}</m>) when the term for which <m>m = n = 0</m> has to be omitted
+            from the summation. It is also customary to write <m>\wp'(z)</m> for the derivate of <m>\wp(z)</m>. The use of
+            the prime in two senses will not cause confusion.</fn>
+            <md>
+                <mrow>\wp(z) = \frac{1}{z^2} + \sum_{m,n}{}^{\prime} \left\{\frac{1}{(z - 2m\omega_1 - 2n\omega_2)^2} - \frac{1}{(2m\omega_1 + 2n\omega_2)^2}\right\},</mrow>
+            </md>
+            where <m>\omega_1</m>, <m>\omega_2</m> satisfy the conditions laid down in §§ <xref ref="ch20-section-doubly-periodic" text="custom">20·1</xref>, <xref ref="ch20-section-simple-properties" text="custom">20·12</xref> (<xref ref="ch20-theorem-residues" text="custom">III</xref>); the
+            summation extends over all integer values (positive, negative and zero) of
+            <m>m</m> and <m>n</m>, simultaneous zero values of <m>m</m> and <m>n</m> excepted.
+        </p>
+
+        <p>
+            For brevity, we write <m>\Omega_{m,n}</m> in place of <m>2m\omega_1 + 2n\omega_2</m>, so that
+            <md>
+                <mrow>\wp(z) = z^{-2} + \sum_{m,n}{}^{\prime} \{(z - \Omega_{m,n})^{-2} - \Omega_{m,n}^{-2}\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            When <m>m</m> and <m>n</m> are such that <m>|\Omega_{m,n}|</m> is large, the general term of the
+            series defining <m>\wp(z)</m> is <m>O(|\Omega_{m,n}|^{-3})</m>, and so (§ 3·4<!-- XREF: ch3, § 3·4 -->) the series converges
+            absolutely and uniformly (with regard to <m>z</m>) except near its poles, namely
+            the points <m>\Omega_{m,n}</m>.
+        </p>
+
+        <p>
+            Therefore (§ 5·3<!-- XREF: ch5, § 5·3 -->), <m>\wp(z)</m> is analytic throughout the whole <m>z</m>-plane except
+            at the points <m>\Omega_{m,n}</m>, where it has double poles.
+        </p>
+
+        <p>
+            The introduction of this function <m>\wp(z)</m> is due to Weierstrass<!-- Original: footnote † --><fn><pubtitle>Werke</pubtitle>, ii. pp. 245<ndash/>255. The subject-matter of the greater part of this chapter is due to
+            Weierstrass, and is contained in his lectures, of which an account has been published by Schwarz.
+            See also Cayley, <pubtitle>Liouville</pubtitle>, x. (1845), and Eisenstein, <pubtitle>Crelle</pubtitle>, xxxv. (1847).</fn>; we now
+            proceed to discuss properties of <m>\wp(z)</m>, and in the course of the investigation
+            it will appear that <m>\wp(z)</m> is an elliptic function with periods <m>2\omega_1</m>, <m>2\omega_2</m>.
+        </p>
+
+        <!-- Small type in the original (the remark and the Example of § 20·2) -->
+        <p>
+            For purposes of numerical computation the series for <m>\wp(z)</m> is useless on account of the
+            slowness of its convergence. Elliptic functions free from this defect will be obtained in
+            Chapter <xref ref="ch21" text="custom">xxi</xref>.
+        </p>
+
+        <!-- Original: Example (of § 20·2) -->
+        <example xml:id="ch20-example-construction">
+            <p>
+                Prove that
+                <md>
+                    <mrow>\wp(z) = \left(\frac{\pi}{2\omega_1}\right)^2 \left[-\tfrac{1}{3} + \sum_{n=-\infty}^{\infty} \operatorname{cosec}^2 \left(\frac{z - 2n\omega_2}{2\omega_1} \pi\right) - \sum_{n=-\infty}^{\infty}{}^{\prime} \operatorname{cosec}^2 \frac{n\omega_2}{\omega_1} \pi\right].</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 20·21 -->
+    <section xml:id="ch20-section-periodicity">
+        <title>Periodicity and other properties of <m>\wp(z)</m></title>
+
+        <p>
+            Since the series for <m>\wp(z)</m> is a uniformly convergent series of analytic
+            functions, term-by-term differentiation is legitimate (§ 5·3<!-- XREF: ch5, § 5·3 -->), and so
+            <md>
+                <mrow>\wp'(z) = \frac{d}{dz} \wp(z) = -2 \sum_{m,n} \frac{1}{(z - \Omega_{m,n})^3}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>The function <m>\wp'(z)</m> is an</em> odd <em>function of <m>z</m></em>; for, from the definition of
+            <m>\wp'(z)</m>, we at once get
+            <md>
+                <mrow>\wp'(-z) = 2 \sum_{m,n} (z + \Omega_{m,n})^{-3}.</mrow>
+            </md>
+            <!-- page 428 (PDF 440) -->
+            But the set of points <m>-\Omega_{m,n}</m> is the same as the set <m>\Omega_{m,n}</m> and so the
+            terms of <m>\wp'(-z)</m> are just the same as those of <m>-\wp'(z)</m>, but in a different
+            order. But, the series for <m>\wp'(z)</m> being absolutely convergent (§ 3·4<!-- XREF: ch3, § 3·4 -->), the
+            derangement of the terms does not affect its sum, and therefore
+            <!-- As printed, the right-hand side has no prime: "- ℘(z)" (zoom p440odd); the sense asks for -℘′(z). -->
+            <md>
+                <mrow>\wp'(-z) = -\wp(z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            In like manner, the terms of the absolutely convergent series
+            <md>
+                <mrow>\sum_{m,n}{}^{\prime} \{(z + \Omega_{m,n})^{-2} - \Omega_{m,n}^{-2}\}</mrow>
+            </md>
+            are the terms of the series
+            <md>
+                <mrow>\sum_{m,n}{}^{\prime} \{(z - \Omega_{m,n})^{-2} - \Omega_{m,n}^{-2}\}</mrow>
+            </md>
+            in a different order, and hence
+            <md>
+                <mrow>\wp(-z) = \wp(z);</mrow>
+            </md>
+            <em>that is to say, <m>\wp(z)</m> is an</em> even <em>function of <m>z</m></em>.
+        </p>
+
+        <p>
+            Further,
+            <md>
+                <mrow>\wp'(z + 2\omega_1) = -2 \sum_{m,n} (z - \Omega_{m,n} + 2\omega_1)^{-3};</mrow>
+            </md>
+            but the set of points <m>\Omega_{m,n} - 2\omega_1</m> is the same as the set <m>\Omega_{m,n}</m>, so the series
+            for <m>\wp'(z + 2\omega_1)</m> is a derangement of the series for <m>\wp'(z)</m>. The series being
+            absolutely convergent, we have
+            <md>
+                <mrow>\wp'(z + 2\omega_1) = \wp'(z);</mrow>
+            </md>
+            that is to say, <m>\wp'(z)</m> <em>has the period</em> <m>2\omega_1</m>; in like manner it has the period <m>2\omega_2</m>.
+        </p>
+
+        <p>
+            Since <m>\wp'(z)</m> is analytic except at its poles, it follows from this result that
+            <em><m>\wp'(z)</m> is an elliptic function</em>.
+        </p>
+
+        <p>
+            If now we integrate the equation <m>\wp'(z + 2\omega_1) = \wp'(z)</m>, we get
+            <md>
+                <mrow>\wp(z + 2\omega_1) = \wp(z) + A,</mrow>
+            </md>
+            where <m>A</m> is constant. Putting <m>z = -\omega_1</m> and using the fact that <m>\wp(z)</m> is an
+            even function, we get <m>A = 0</m>, so that
+            <md>
+                <mrow>\wp(z + 2\omega_1) = \wp(z);</mrow>
+            </md>
+            in like manner <m>\wp(z + 2\omega_2) = \wp(z)</m>.
+        </p>
+
+        <p>
+            Since <m>\wp(z)</m> has no singularities but poles, it follows from these two results
+            that <em><m>\wp(z)</m> is an elliptic function</em>.
+        </p>
+
+        <!-- Small type in the original (the remark on other methods, and the Example of § 20·21) -->
+        <p>
+            There are other methods of introducing both the circular and elliptic functions into
+            analysis; for the circular functions the following may be noticed:
+        </p>
+
+        <p>
+            (1) The geometrical definition in which <m>\sin z</m> is the ratio of the side opposite the angle
+            <m>z</m> to the hypotenuse in a right-angled triangle of which one angle is <m>z</m>. This is the definition
+            given in elementary text-books on Trigonometry; from our point of view it has various
+            disadvantages, some of which are stated in the <xref ref="appendix" text="custom">Appendix</xref>.
+        </p>
+
+        <p>
+            (2) The definition by the power series
+            <md>
+                <mrow>\sin z = z - \frac{z^3}{3\,!} + \frac{z^5}{5\,!} - \ldots.</mrow>
+            </md>
+        </p>
+
+        <!-- page 429 (PDF 441) -->
+        <p>
+            (3) The definition by the product
+            <md>
+                <mrow>\sin z = z \left(1 - \frac{z^2}{\pi^2}\right) \left(1 - \frac{z^2}{2^2\pi^2}\right) \left(1 - \frac{z^2}{3^2\pi^2}\right) \ldots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            (4) The definition by <sq>inversion</sq> of an integral
+            <md>
+                <mrow>z = \int_0^{\sin z} (1 - t^2)^{-\frac{1}{2}}\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The periodicity properties follow easily from (4) by taking suitable paths of integration
+            (cf. Forsyth, <pubtitle>Theory of Functions</pubtitle>, pp. 213<ndash/>222), but it is extremely difficult to prove that
+            <m>\sin z</m> defined in this way is an analytic function.
+        </p>
+
+        <p>
+            The reader will see later (§§ 22·82<!-- XREF: ch22, § 22·82 -->, 22·1<!-- XREF: ch22, § 22·1 -->, <xref ref="ch20-section-sigma" text="custom">20·42</xref>, <xref ref="ch20-section-differential-equation" text="custom">20·22</xref> and § <xref ref="ch20-section-sigma-quotient" text="custom">20·53</xref> <xref ref="ch20-example-sigma-quotient-4" text="custom">example 4</xref>) that
+            elliptic functions may be defined by definitions analogous to each of these, with corresponding
+            disadvantages in the cases of the first and fourth.
+        </p>
+
+        <!-- Original: Example (of § 20·21) -->
+        <example xml:id="ch20-example-periodicity">
+            <p>
+                Deduce the periodicity of <m>\wp(z)</m> directly from its definition as a double series.
+                [It is not difficult to justify the necessary derangement.]
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 20·22 -->
+    <section xml:id="ch20-section-differential-equation">
+        <title>The differential equation satisfied by <m>\wp(z)</m></title>
+
+        <p>
+            We shall now obtain an equation satisfied by <m>\wp(z)</m>, which will prove to
+            be of great importance in the theory of the function.
+        </p>
+
+        <p>
+            The function <m>\wp(z) - z^{-2}</m>, which is equal to <m>\sum\limits_{m,n}{}^{\prime} \{(z - \Omega_{m,n})^{-2} - \Omega_{m,n}^{-2}\}</m>, is
+            analytic in a region of which the origin is an internal point, and it is an
+            even function of <m>z</m>. Consequently, by Taylor's theorem, we have an expansion
+            of the form
+            <md>
+                <mrow>\wp(z) - z^{-2} = \frac{1}{20} g_2 z^2 + \frac{1}{28} g_3 z^4 + O(z^6)</mrow>
+            </md>
+            valid for sufficiently small values of <m>|z|</m>. It is easy to see that
+            <md>
+                <mrow>g_2 = 60 \sum_{m,n}{}^{\prime} \Omega_{m,n}^{-4}, \quad g_3 = 140 \sum_{m,n}{}^{\prime} \Omega_{m,n}^{-6}.</mrow>
+            </md>
+            Thus
+            <md>
+                <mrow>\wp(z) = z^{-2} + \frac{1}{20} g_2 z^2 + \frac{1}{28} g_3 z^4 + O(z^6);</mrow>
+            </md>
+            differentiating this result, we have
+            <md>
+                <mrow>\wp'(z) = -2z^{-3} + \frac{1}{10} g_2 z + \frac{1}{7} g_3 z^3 + O(z^5).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Cubing and squaring these respectively, we get
+            <md>
+                <mrow>\wp^3(z) \amp = z^{-6} + \frac{3}{20} g_2 z^{-2} + \frac{3}{28} g_3 + O(z^2),</mrow>
+                <mrow>\wp'^2(z) \amp = 4z^{-6} - \frac{2}{5} g_2 z^{-2} - \frac{4}{7} g_3 + O(z^2).</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>\wp'^2(z) - 4\wp^3(z) = -g_2 z^{-2} - g_3 + O(z^2),</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\wp'^2(z) - 4\wp^3(z) + g_2 \wp(z) + g_3 = O(z^2).</mrow>
+            </md>
+        </p>
+
+        <p>
+            That is to say, the function <m>\wp'^2(z) - 4\wp^3(z) + g_2 \wp(z) + g_3</m>, which is
+            obviously an elliptic function, is analytic at the origin, and consequently
+            it is also analytic at all congruent points. But such points are the only
+            possible singularities of the function, <em>and so it is an elliptic function with
+            no singularities</em>; it is therefore a constant (§ <xref ref="ch20-section-simple-properties" text="custom">20·12</xref>, <xref ref="ch20-theorem-liouville" text="custom">IV</xref>).
+        </p>
+
+        <p>
+            On making <m>z \to 0</m>, we see that this constant is zero.
+        </p>
+
+        <!-- page 430 (PDF 442) -->
+        <p>
+            <em>Thus, finally, the function <m>\wp(z)</m> satisfies the differential equation</em>
+            <md>
+                <mrow>\wp'^2(z) = 4\wp^3(z) - g_2 \wp(z) - g_3,</mrow>
+            </md>
+            where <m>g_2</m> and <m>g_3</m> (called the <em>invariants</em>) are given by the equations
+            <md>
+                <mrow>g_2 = 60 \sum_{m,n}{}^{\prime} \Omega_{m,n}^{-4}, \quad g_3 = 140 \sum_{m,n}{}^{\prime} \Omega_{m,n}^{-6}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Conversely, given the equation
+            <md>
+                <mrow>\left(\frac{dy}{dz}\right)^2 = 4y^3 - g_2 y - g_3,</mrow>
+            </md>
+            <em>if numbers <m>\omega_1</m>, <m>\omega_2</m> can be determined</em><!-- Original: footnote * --><fn>The difficult problem of determining <m>\omega_1</m> and <m>\omega_2</m> when <m>g_2</m> and <m>g_3</m> are given is solved in
+            § 21·73<!-- XREF: ch21, § 21·73 -->.</fn> <em>such that</em>
+            <md>
+                <mrow>g_2 = 60 \sum_{m,n}{}^{\prime} \Omega_{m,n}^{-4}, \quad g_3 = 140 \sum_{m,n}{}^{\prime} \Omega_{m,n}^{-6},</mrow>
+            </md>
+            then the general solution of the differential equation is
+            <md>
+                <mrow>y = \wp(\pm z + \alpha),</mrow>
+            </md>
+            where <m>\alpha</m> is the constant of integration. This may be seen by taking a new
+            dependent variable <m>u</m> defined by the equation<!-- Original: footnote † --><fn>This equation in <m>u</m> always has solutions, by § <xref ref="ch20-section-order" text="custom">20·13</xref>.</fn> <m>y = \wp(u)</m>, when the differential
+            equation reduces to <m>\left(\frac{du}{dz}\right)^2 = 1</m>.
+        </p>
+
+        <p>
+            Since <m>\wp(z)</m> is an even function of <m>z</m>, we have <m>y = \wp(z \pm \alpha)</m>, and so the
+            solution of the equation can be written in the form
+            <md>
+                <mrow>y = \wp(z + \alpha)</mrow>
+            </md>
+            without loss of generality.
+        </p>
+
+        <!-- Original: Example (of § 20·22), small type -->
+        <example xml:id="ch20-example-differential-equation">
+            <p>
+                Deduce from the differential equation that, if
+                <md>
+                    <mrow>\wp(z) = z^{-2} + \sum_{n=1}^{\infty} c_{2n} z^{2n},</mrow>
+                </md>
+                then
+                <md>
+                    <mrow>c_2 = g_2/2^2 \,.\, 5, \qquad c_4 = g_3/2^2 \,.\, 7, \qquad c_6 = g_2^2/2^4 \,.\, 3 \,.\, 5^2,</mrow>
+                    <mrow>c_8 = \frac{3g_2 g_3}{2^4 \,.\, 5 \,.\, 7 \,.\, 11}, \quad c_{10} = \frac{g_2^3}{2^5 \,.\, 3 \,.\, 5^3 \,.\, 13} + \frac{g_3^2}{2^4 \,.\, 7^2 \,.\, 13}, \quad c_{12} = \frac{g_2^2 g_3}{2^5 \,.\, 3 \,.\, 5^2 \,.\, 7 \,.\, 11}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 20·221 -->
+    <section xml:id="ch20-section-integral-formula">
+        <title>The integral formula for <m>\wp(z)</m></title>
+
+        <p>
+            Consider the equation
+            <md>
+                <mrow>z = \int_{\zeta}^{\infty} (4t^3 - g_2 t - g_3)^{-\frac{1}{2}}\, dt,</mrow>
+            </md>
+            determining <m>z</m> in terms of <m>\zeta</m>; the path of integration may be any curve which
+            does not pass through a zero of <m>4t^3 - g_2 t - g_3</m>.
+        </p>
+
+        <p>
+            On differentiation, we get
+            <md>
+                <mrow>\left(\frac{d\zeta}{dz}\right)^2 = 4\zeta^3 - g_2 \zeta - g_3,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\zeta = \wp(z + \alpha),</mrow>
+            </md>
+            where <m>\alpha</m> is a constant.
+        </p>
+
+        <!-- page 431 (PDF 443) -->
+        <p>
+            Make <m>\zeta \to \infty</m>; then <m>z \to 0</m>, since the integral converges, and so <m>\alpha</m> is a pole
+            of the function <m>\wp</m>; i.e., <m>\alpha</m> is of the form <m>\Omega_{m,n}</m>, and so <m>\zeta = \wp(z + \Omega_{m,n}) = \wp(z)</m>.
+        </p>
+
+        <p>
+            The result that the equation <m>z = \int_{\zeta}^{\infty} (4t^3 - g_2 t - g_3)^{-\frac{1}{2}}\, dt</m> is equivalent to
+            the equation <m>\zeta = \wp(z)</m> is sometimes written in the form
+            <md>
+                <mrow>z = \int_{\wp(z)}^{\infty} (4t^3 - g_2 t - g_3)^{-\frac{1}{2}}\, dt.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 20·222, set in small type throughout -->
+    <section xml:id="ch20-section-circular-illustration">
+        <title>An illustration from the theory of the circular functions</title>
+
+        <p>
+            The theorems obtained in §§ <xref ref="ch20-section-construction" text="custom">20·2</xref><ndash/><xref ref="ch20-section-integral-formula" text="custom">20·221</xref> may be illustrated by the corresponding
+            results in the theory of the circular functions. Thus we may deduce the properties
+            of the function <m>\operatorname{cosec}^2 z</m> from the series <m>\sum\limits_{m=-\infty}^{\infty} (z - m\pi)^{-2}</m> in the following manner:
+        </p>
+
+        <p>
+            Denote the series by <m>f(z)</m>; the series converges absolutely and uniformly<!-- Original: footnote * --><fn>By comparison with the series <m>\sum\limits_{m=-\infty}^{\infty}{}^{\prime} m^{-2}</m>.</fn> (with regard
+            to <m>z</m>) except near the points <m>m\pi</m> at which it obviously has double poles. Except at these
+            points, <m>f(z)</m> is analytic. The effect of adding any multiple of <m>\pi</m> to <m>z</m> is to give a series
+            whose terms are the same as those occurring in the original series; since the series
+            converges absolutely, the sum of the series is unaffected, and so <em><m>f(z)</m> is a periodic function
+            of <m>z</m> with period <m>\pi</m></em>.
+        </p>
+
+        <p>
+            Now consider the behaviour of <m>f(z)</m> in the strip for which <m>-\frac{1}{2}\pi \leqslant R(z) \leqslant \frac{1}{2}\pi</m>. From
+            the periodicity of <m>f(z)</m>, the value of <m>f(z)</m> at any point in the plane is equal to its value at
+            the corresponding point of the strip. In the strip <m>f(z)</m> has one singularity, namely <m>z = 0</m>;
+            and <m>f(z)</m> is bounded as <m>z \to \infty</m> in the strip, because the terms of the series for <m>f(z)</m> are
+            small compared with the corresponding terms of the comparison series <m>\sum\limits_{m=-\infty}^{\infty}{}^{\prime} m^{-2}</m>.
+        </p>
+
+        <p>
+            In a domain including the point <m>z = 0</m>, <m>f(z) - z^{-2}</m> is analytic, and is an even function;
+            and consequently there is a Maclaurin expansion
+            <md>
+                <mrow>f(z) - z^{-2} = \sum_{n=0}^{\infty} a_{2n} z^{2n},</mrow>
+            </md>
+            valid when <m>|z| \lt \pi</m>. It is easily seen that
+            <md>
+                <mrow>a_{2n} = 2\pi^{-2n} (2n + 1) \sum_{m=1}^{\infty} m^{-2n-2},</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>a_0 = \tfrac{1}{3}, \quad a_2 = 6\pi^{-4} \sum_{m=1}^{\infty} m^{-4} = \tfrac{1}{15}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence, for small values of <m>|z|</m>,
+            <md>
+                <mrow>f(z) = z^{-2} + \tfrac{1}{3} + \tfrac{1}{15} z^2 + O(z^4).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Differentiating this result twice, and also squaring it, we have
+            <md>
+                <mrow>f''(z) \amp = 6z^{-4} + \tfrac{2}{15} + O(z^2),</mrow>
+                <mrow>f^2(z) \amp = z^{-4} + \tfrac{2}{3} z^{-2} + \tfrac{11}{45} + O(z^2).</mrow>
+            </md>
+            It follows that
+            <md>
+                <mrow>f''(z) - 6f^2(z) + 4f(z) = O(z^2).</mrow>
+            </md>
+        </p>
+
+        <p>
+            That is to say, the function <m>f''(z) - 6f^2(z) + 4f(z)</m> is analytic at the origin and it is
+            obviously periodic. Since its only possible singularities are at the points <m>m\pi</m>, it follows
+            from the periodic property of the function that it is an integral function.
+        </p>
+
+        <!-- page 432 (PDF 444) -->
+        <p>
+            Further, it is bounded as <m>z \to \infty</m> in the strip <m>-\frac{1}{2}\pi \leqslant R(z) \leqslant \frac{1}{2}\pi</m>, since <m>f(z)</m> is bounded
+            and so is<!-- Original: footnote * --><fn>The series for <m>f''(z)</m> may be compared with <m>\sum\limits_{m=-\infty}^{\infty}{}^{\prime} m^{-4}</m>.</fn> <m>f''(z)</m>. Hence <m>f''(z) - 6f^2(z) + 4f(z)</m> is bounded in the strip, and therefore from
+            its periodicity it is bounded everywhere. By Liouville's theorem (§ 5·63<!-- XREF: ch5, § 5·63 -->) it is therefore
+            a constant. By making <m>z \to 0</m>, we see that the constant is zero. Hence the function
+            <m>\operatorname{cosec}^2 z</m> satisfies the equation
+            <md>
+                <mrow>f''(z) = 6f^2(z) - 4f(z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Multiplying by <m>2f'(z)</m> and integrating, we get
+            <md>
+                <mrow>f'^2(z) = 4f^2(z) \{f(z) - 1\} + c,</mrow>
+            </md>
+            where <m>c</m> is a constant, which is easily seen to be zero on making use of the power series
+            for <m>f'(z)</m> and <m>f(z)</m>.
+        </p>
+
+        <p>
+            We thence deduce that
+            <md>
+                <mrow>2z = \int_{f(z)}^{\infty} t^{-1} (t - 1)^{-\frac{1}{2}}\, dt,</mrow>
+            </md>
+            when an appropriate path of integration is chosen.
+        </p>
+
+        <!-- Original: Example 1 (of § 20·222) -->
+        <example xml:id="ch20-example-circular-illustration-1">
+            <p>
+                If <m>y = \wp(z)</m> and dashes denote differentiations with regard to <m>z</m>, shew that
+                <md>
+                    <mrow>\frac{3y''^2}{4y'^4} - \frac{y'''}{2y'^3} = \tfrac{3}{16} \{(y - e_1)^{-2} + (y - e_2)^{-2} + (y - e_3)^{-2}\} - \tfrac{3}{8} y (y - e_1)^{-1} (y - e_2)^{-1} (y - e_3)^{-1},</mrow>
+                </md>
+                where <m>e_1</m>, <m>e_2</m>, <m>e_3</m> are the roots of the equation <m>4t^3 - g_2 t - g_3 = 0</m>.
+            </p>
+
+            <p>
+                [We have
+                <md>
+                    <mrow>y'^2 \amp = 4y^3 - g_2 y - g_3</mrow>
+                    <mrow>\amp = 4 (y - e_1)(y - e_2)(y - e_3).</mrow>
+                </md>
+            </p>
+
+            <p>
+                Differentiating logarithmically and dividing by <m>y'</m>, we have
+                <md>
+                    <mrow>2y''/y'^2 = \sum_{r=1}^{3} (y - e_r)^{-1}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Differentiating again, we have
+                <md>
+                    <mrow>\frac{2y'''}{y'^3} - \frac{4y''^2}{y'^4} = -\sum_{r=1}^{3} (y - e_r)^{-2}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Adding this equation multiplied by <m>\frac{1}{4}</m> to the square of the preceding equation,
+                multiplied by <m>\frac{1}{16}</m>, we readily obtain the desired result.
+            </p>
+
+            <p>
+                It should be noted that the left-hand side of the equation is half the Schwarzian
+                derivative<!-- Original: footnote † --><fn>Cayley, <pubtitle>Camb. Phil. Trans.</pubtitle> xiii. p. 5.</fn> of <m>z</m> with respect to <m>y</m>; and so <m>z</m> is the quotient of two solutions of the
+                equation
+                <md>
+                    <mrow>\frac{d^2 v}{dy^2} + \left\{\frac{3}{16} \sum_{r=1}^{3} (y - e_r)^{-2} - \frac{3}{8} y \prod_{r=1}^{3} (y - e_r)^{-1}\right\} v = 0.]</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 20·222) -->
+        <example xml:id="ch20-example-circular-illustration-2">
+            <p>
+                Obtain the <sq>properties of homogeneity</sq> of the function <m>\wp(z)</m>; namely that
+                <md>
+                    <mrow>\wp\left(\lambda z \;\middle|\; \begin{matrix} \lambda\omega_1 \\ \lambda\omega_2 \end{matrix}\right) = \lambda^{-2} \wp\left(z \;\middle|\; \begin{matrix} \omega_1 \\ \omega_2 \end{matrix}\right), \quad \wp(\lambda z;\, \lambda^{-4} g_2,\, \lambda^{-6} g_3) = \lambda^{-2} \wp(z,\, g_2,\, g_3),</mrow>
+                </md>
+                where <m>\wp\left(z \;\middle|\; \begin{matrix} \omega_1 \\ \omega_2 \end{matrix}\right)</m> denotes the function formed with periods <m>2\omega_1</m>, <m>2\omega_2</m> and <m>\wp(z;\, g_2,\, g_3)</m>
+                denotes the function formed with invariants <m>g_2</m>, <m>g_3</m>.
+            </p>
+
+            <p>
+                [The former is a direct consequence of the definition of <m>\wp(z)</m> by a double series; the
+                latter may then be derived from the double series defining the <m>g</m> invariants.]
+            </p>
+        </example>
+    </section>
+
+    <!-- page 433 (PDF 445) -->
+    <!-- Original: § 20·3 -->
+    <section xml:id="ch20-section-addition-theorem">
+        <title>The addition-theorem for the function <m>\wp(z)</m></title>
+
+        <p>
+            The function <m>\wp(z)</m> possesses what is known as an <em>addition-theorem</em>; that
+            is to say, there exists a formula expressing <m>\wp(z + y)</m> as an algebraic function
+            of <m>\wp(z)</m> and <m>\wp(y)</m> for general values<!-- Original: footnote * --><fn>It is, of course, unnecessary to consider the special cases when <m>y</m>, or <m>z</m>, or <m>y + z</m> is a period.</fn> of <m>z</m> and <m>y</m>.
+        </p>
+
+        <p>
+            Consider the equations
+            <md>
+                <mrow>\wp'(z) = A\wp(z) + B, \quad \wp'(y) = A\wp(y) + B,</mrow>
+            </md>
+            which determine <m>A</m> and <m>B</m> in terms of <m>z</m> and <m>y</m> unless <m>\wp(z) = \wp(y)</m>, i.e. unless<!-- Original: footnote † --><fn>The function <m>\wp(z) - \wp(y)</m>, <em>qua</em> function of <m>z</m>, has double poles at points congruent to <m>z = 0</m>,
+            and no other singularities; it therefore (§ <xref ref="ch20-section-order" text="custom">20·13</xref>) has only two irreducible zeros; and the points
+            congruent to <m>z = \pm y</m> therefore give <em>all</em> the zeros of <m>\wp(z) - \wp(y)</m>.</fn>
+            <m>z \equiv \pm y \ (\text{mod. } 2\omega_1, 2\omega_2)</m>.
+        </p>
+
+        <p>
+            Now consider
+            <md>
+                <mrow>\wp'(\zeta) - A\wp(\zeta) - B,</mrow>
+            </md>
+            <em>qua</em> function of <m>\zeta</m>. It has a triple pole at <m>\zeta = 0</m> and consequently it has
+            three, and only three, irreducible zeros, by § <xref ref="ch20-section-order" text="custom">20·13</xref>; the sum of these is a
+            period, by § <xref ref="ch20-section-zeros-poles" text="custom">20·14</xref>, and as <m>\zeta = z</m>, <m>\zeta = y</m> are two zeros, the third irreducible zero
+            must be congruent to <m>-z - y</m>. Hence <m>-z - y</m> is a zero of <m>\wp'(\zeta) - A\wp(\zeta) - B</m>,
+            and so
+            <md>
+                <mrow>\wp'(-z - y) = A\wp(-z - y) + B.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Eliminating <m>A</m> and <m>B</m> from this equation and the equations by which <m>A</m>
+            and <m>B</m> were defined, we have
+            <md>
+                <mrow>\begin{vmatrix} \wp(z) \amp \wp'(z) \amp 1 \\ \wp(y) \amp \wp'(y) \amp 1 \\ \wp(z + y) \amp -\wp'(z + y) \amp 1 \end{vmatrix} = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since the derived functions occurring in this result can be expressed
+            algebraically in terms of <m>\wp(z)</m>, <m>\wp(y)</m>, <m>\wp(z + y)</m> respectively (§ <xref ref="ch20-section-differential-equation" text="custom">20·22</xref>), this
+            result really expresses <m>\wp(z + y)</m> algebraically in terms of <m>\wp(z)</m> and <m>\wp(y)</m>.
+            It is therefore an <em>addition-theorem</em>.
+        </p>
+
+        <p>
+            Other methods of obtaining the addition-theorem are indicated in § <xref ref="ch20-section-duplication" text="custom">20·311</xref>
+            examples <xref ref="ch20-example-duplication-1" text="custom">1</xref> and <xref ref="ch20-example-duplication-2" text="custom">2</xref>, and § <xref ref="ch20-section-abel-method" text="custom">20·312</xref>.
+        </p>
+
+        <p>
+            A symmetrical form of the addition-theorem may be noticed, namely
+            that, if <m>u + v + w = 0</m>, then
+            <md>
+                <mrow>\begin{vmatrix} \wp(u) \amp \wp'(u) \amp 1 \\ \wp(v) \amp \wp'(v) \amp 1 \\ \wp(w) \amp \wp'(w) \amp 1 \end{vmatrix} = 0.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 20·31 -->
+    <section xml:id="ch20-section-addition-theorem-another">
+        <title>Another form of the addition-theorem</title>
+
+        <p>
+            Retaining the notation of § <xref ref="ch20-section-addition-theorem" text="custom">20·3</xref>, we see that the values of <m>\zeta</m>, which make
+            <m>\wp'(\zeta) - A\wp(\zeta) - B</m> vanish, are congruent to one of the points <m>z</m>, <m>y</m>, <m>-z - y</m>.
+        </p>
+
+        <!-- page 434 (PDF 446) -->
+        <p>
+            Hence <m>\wp'^2(\zeta) - \{A\wp(\zeta) + B\}^2</m> vanishes when <m>\zeta</m> is congruent to any of the
+            points <m>z</m>, <m>y</m>, <m>-z - y</m>. And so
+            <md>
+                <mrow>4\wp^3(\zeta) - A^2 \wp^2(\zeta) - (2AB + g_2) \wp(\zeta) - (B^2 + g_3)</mrow>
+            </md>
+            vanishes when <m>\wp(\zeta)</m> is equal to any one of <m>\wp(z)</m>, <m>\wp(y)</m>, <m>\wp(z + y)</m>.
+        </p>
+
+        <p>
+            For general values of <m>z</m> and <m>y</m>, <m>\wp(z)</m>, <m>\wp(y)</m> and <m>\wp(z + y)</m> are unequal and
+            so they are all the roots of the equation
+            <md>
+                <mrow>4Z^3 - A^2 Z^2 - (2AB + g_2) Z - (B^2 + g_3) = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Consequently, by the ordinary formula for the sum of the roots of a cubic
+            equation,
+            <md>
+                <mrow>\wp(z) + \wp(y) + \wp(z + y) = \frac{1}{4} A^2,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\wp(z + y) = \frac{1}{4} \left\{\frac{\wp'(z) - \wp'(y)}{\wp(z) - \wp(y)}\right\}^2 - \wp(z) - \wp(y),</mrow>
+            </md>
+            on solving the equations by which <m>A</m> and <m>B</m> were defined.
+        </p>
+
+        <p>
+            This result expresses <m>\wp(z + y)</m> explicitly in terms of functions of <m>z</m> and
+            of <m>y</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 20·311 -->
+    <section xml:id="ch20-section-duplication">
+        <title>The duplication formula for <m>\wp(z)</m></title>
+
+        <p>
+            The forms of the addition-theorem which have been obtained are both
+            nugatory when <m>y = z</m>. But the result of § <xref ref="ch20-section-addition-theorem-another" text="custom">20·31</xref> is true in the case of any
+            given value of <m>z</m>, for general values of <m>y</m>. Taking the limiting form of the
+            result when <m>y</m> approaches <m>z</m>, we have
+            <md>
+                <mrow>\lim_{y \to z} \wp(z + y) = \frac{1}{4} \lim_{y \to z} \left\{\frac{\wp'(z) - \wp'(y)}{\wp(z) - \wp(y)}\right\}^2 - \wp(z) - \lim_{y \to z} \wp(y).</mrow>
+            </md>
+        </p>
+
+        <p>
+            From this equation, we see that, if <m>2z</m> is not a period, we have
+            <md>
+                <mrow>\wp(2z) \amp = \frac{1}{4} \lim_{h \to 0} \left\{\frac{\wp'(z) - \wp'(z + h)}{\wp(z) - \wp(z + h)}\right\}^2 - 2\wp(z)</mrow>
+                <mrow>\amp = \frac{1}{4} \lim_{h \to 0} \left\{\frac{-h\wp''(z) + O(h^2)}{-h\wp'(z) + O(h^2)}\right\}^2 - 2\wp(z),</mrow>
+            </md>
+            on applying Taylor's theorem to <m>\wp(z + h)</m>, <m>\wp'(z + h)</m>; and so
+            <md>
+                <mrow>\wp(2z) = \frac{1}{4} \left\{\frac{\wp''(z)}{\wp'(z)}\right\}^2 - 2\wp(z),</mrow>
+            </md>
+            unless <m>2z</m> is a period. This result is called the <em>duplication formula</em>.
+        </p>
+
+        <!-- Original: Example 1 (of § 20·311), small type -->
+        <example xml:id="ch20-example-duplication-1">
+            <p>
+                Prove that
+                <md>
+                    <mrow>\frac{1}{4} \left\{\frac{\wp'(z) - \wp'(y)}{\wp(z) - \wp(y)}\right\}^2 - \wp(z) - \wp(z + y),</mrow>
+                </md>
+                <em>qua</em> function of <m>z</m>, has no singularities at points congruent with <m>z = 0</m>, <m>\pm y</m>; and, by making
+                use of Liouville's theorem, deduce the addition-theorem.
+            </p>
+        </example>
+
+        <!-- page 435 (PDF 447) -->
+        <!-- Original: Example 2 (of § 20·311) -->
+        <example xml:id="ch20-example-duplication-2">
+            <p>
+                Apply the process indicated in <xref ref="ch20-example-duplication-1" text="custom">example 1</xref> to the function
+                <md>
+                    <mrow>\begin{vmatrix} \wp(z) \amp \wp'(z) \amp 1 \\ \wp(y) \amp \wp'(y) \amp 1 \\ \wp(z + y) \amp -\wp'(z + y) \amp 1 \end{vmatrix},</mrow>
+                </md>
+                and deduce the addition-theorem.
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 20·311) -->
+        <example xml:id="ch20-example-duplication-3">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\wp(z + y) + \wp(z - y) = \{\wp(z) - \wp(y)\}^{-2} [\{2\wp(z)\wp(y) - \tfrac{1}{2} g_2\} \{\wp(z) + \wp(y)\} - g_3].</mrow>
+                </md>
+            </p>
+
+            <p>
+                [By the addition-theorem we have
+                <md>
+                    <mrow>\wp(z + y) + \wp(z - y) \amp = \frac{1}{4} \left\{\frac{\wp'(z) - \wp'(y)}{\wp(z) - \wp(y)}\right\}^2 - \wp(z) - \wp(y) + \frac{1}{4} \left\{\frac{\wp'(z) + \wp'(y)}{\wp(z) - \wp(y)}\right\}^2 - \wp(z) - \wp(y)</mrow>
+                    <mrow>\amp = \frac{1}{2} \frac{\wp'^2(z) + \wp'^2(y)}{\{\wp(z) - \wp(y)\}^2} - 2\{\wp(z) + \wp(y)\}.</mrow>
+                </md>
+                Replacing <m>\wp'^2(z)</m> and <m>\wp'^2(y)</m> by <m>4\wp^3(z) - g_2\wp(z) - g_3</m> and <m>4\wp^3(y) - g_2\wp(y) - g_3</m> respectively,
+                and reducing, we obtain the required result.]
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 20·311) -->
+        <example xml:id="ch20-example-duplication-4">
+            <p>
+                Shew, by Liouville's theorem, that
+                <md>
+                    <mrow>\frac{d}{dz} \{\wp(z - a) \wp(z - b)\} = \wp(a - b) \{\wp'(z - a) + \wp'(z - b)\} - \wp'(a - b) \{\wp(z - a) - \wp(z - b)\}.</mrow>
+                </md>
+                (Trinity, 1905.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 20·312, set in small type throughout -->
+    <section xml:id="ch20-section-abel-method">
+        <title>Abel's method of proving the addition-theorem for <m>\wp(z)</m></title>
+
+        <p>
+            The following outline of a method<!-- Original: footnote *, printed on "Abel's" in the heading --><fn>See Abel, <pubtitle>Oeuvres</pubtitle>, i. pp. 145<ndash/>211.</fn> of establishing the addition-theorem for <m>\wp(z)</m> is
+            instructive, though a completely rigorous proof would be long and tedious.
+        </p>
+
+        <p>
+            Let the invariants of <m>\wp(z)</m> be <m>g_2</m>, <m>g_3</m>; take rectangular axes <m>OX</m>, <m>OY</m> in a plane, and
+            consider the intersections of the cubic curve
+            <md>
+                <mrow>y^2 = 4x^3 - g_2 x - g_3</mrow>
+            </md>
+            with a variable line
+            <md>
+                <mrow>y = mx + n.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If any point <m>(x_1, y_1)</m> be taken on the cubic, the equation in <m>z</m>
+            <md>
+                <mrow>\wp(z) - x_1 = 0</mrow>
+            </md>
+            has two solutions <m>+z_1</m>, <m>-z_1</m> (§ <xref ref="ch20-section-order" text="custom">20·13</xref>) and all other solutions are congruent to these two.
+        </p>
+
+        <p>
+            Since <m>\wp'^2(z) = 4\wp^3(z) - g_2\wp(z) - g_3</m>, we have <m>\wp'^2(z) = y_1^2</m>; choose <m>z_1</m> to be the solution for
+            which <m>\wp'(z_1) = +y_1</m>, not <m>-y_1</m>.
+        </p>
+
+        <p>
+            A number <m>z_1</m> thus chosen will be called the <em>parameter</em> of <m>(x_1, y_1)</m> on the cubic.
+        </p>
+
+        <p>
+            Now the abscissae <m>x_1</m>, <m>x_2</m>, <m>x_3</m> of the intersections of the cubic with the variable line
+            are the roots of
+            <md>
+                <mrow>\phi(x) \equiv 4x^3 - g_2 x - g_3 - (mx + n)^2 = 0,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\phi(x) \equiv 4 (x - x_1)(x - x_2)(x - x_3).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The variation <m>\delta x_r</m> in one of these abscissae due to the variation in position of the line
+            consequent on small changes <m>\delta m</m>, <m>\delta n</m> in the coefficients <m>m</m>, <m>n</m> is given by the equation
+            <md>
+                <mrow>\phi'(x_r)\, \delta x_r + \frac{\partial \phi}{\partial m}\, \delta m + \frac{\partial \phi}{\partial n}\, \delta n = 0,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\phi'(x_r)\, \delta x_r = 2 (mx_r + n)(x_r\, \delta m + \delta n),</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>\sum_{r=1}^{3} \frac{\delta x_r}{mx_r + n} = 2 \sum_{r=1}^{3} \frac{x_r\, \delta m + \delta n}{\phi'(x_r)},</mrow>
+            </md>
+            provided that <m>x_1</m>, <m>x_2</m>, <m>x_3</m> are unequal, so that <m>\phi'(x_r) \neq 0</m>.
+        </p>
+
+        <!-- page 436 (PDF 448) -->
+        <p>
+            Now, if we put <m>x (x\, \delta m + \delta n)/\phi(x)</m>, <em>qua</em> function of <m>x</m>, into partial fractions, the result is
+            <md>
+                <mrow>\sum_{r=1}^{3} A_r/(x - x_r),</mrow>
+            </md>
+            where
+            <md>
+                <mrow>A_r \amp = \lim_{x \to x_r} x (x\, \delta m + \delta n) \frac{x - x_r}{\phi(x)}</mrow>
+                <mrow>\amp = x_r (x_r\, \delta m + \delta n) \lim_{x \to x_r} (x - x_r)/\phi(x)</mrow>
+                <mrow>\amp = x_r (x_r\, \delta m + \delta n)/\phi'(x_r),</mrow>
+            </md>
+            by Taylor's theorem.
+        </p>
+
+        <p>
+            Putting <m>x = 0</m>, we get
+            <md>
+                <mrow>\sum_{r=1}^{3} \delta x_r/y_r = 0, \text{ i.e. } \sum_{r=1}^{3} \delta z_r = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            That is to say, <em>the sum of the parameters of the points of intersection is a constant
+            independent of the position of the line.</em>
+        </p>
+
+        <p>
+            Vary the line so that all the points of intersection move off to infinity (no two points
+            coinciding during this process), and it is evident that <m>z_1 + z_2 + z_3</m> is equal to the sum of the
+            parameters when the line is the line at infinity; but when the line is at infinity, each
+            parameter is a period of <m>\wp(z)</m> and therefore <m>z_1 + z_2 + z_3</m> is a period of <m>\wp(z)</m>.
+        </p>
+
+        <p>
+            Hence the sum of the parameters of three collinear points on the cubic is congruent to
+            zero. This result having been obtained, the determinantal form of the addition-theorem
+            follows as in § <xref ref="ch20-section-addition-theorem" text="custom">20·3</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 20·32 -->
+    <section xml:id="ch20-section-constants-e">
+        <title>The constants <m>e_1</m>, <m>e_2</m>, <m>e_3</m></title>
+
+        <p>
+            It will now be shewn that <m>\wp(\omega_1)</m>, <m>\wp(\omega_2)</m>, <m>\wp(\omega_3)</m>, (where <m>\omega_3 = -\omega_1 - \omega_2</m>), are
+            all unequal; and if their values be <m>e_1</m>, <m>e_2</m>, <m>e_3</m>, then <m>e_1</m>, <m>e_2</m>, <m>e_3</m> are the roots of the
+            equation <m>4t^3 - g_2 t - g_3 = 0</m>.
+        </p>
+
+        <p>
+            First consider <m>\wp'(\omega_1)</m>. Since <m>\wp'(z)</m> is an odd periodic function, we have
+            <md>
+                <mrow>\wp'(\omega_1) = -\wp'(-\omega_1) = -\wp'(2\omega_1 - \omega_1) = -\wp'(\omega_1),</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\wp'(\omega_1) = 0.</mrow>
+            </md>
+            Similarly
+            <md>
+                <mrow>\wp'(\omega_2) = \wp'(\omega_3) = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since <m>\wp'(z)</m> is an elliptic function whose only singularities are triple poles
+            at points congruent to the origin, <m>\wp'(z)</m> has three, and only three (§ <xref ref="ch20-section-order" text="custom">20·13</xref>),
+            irreducible zeros. Therefore the only zeros of <m>\wp'(z)</m> are points congruent to
+            <m>\omega_1</m>, <m>\omega_2</m>, <m>\omega_3</m>.
+        </p>
+
+        <p>
+            Next consider <m>\wp(z) - e_1</m>. This vanishes at <m>\omega_1</m> and, since <m>\wp'(\omega_1) = 0</m>, it has
+            a double zero at <m>\omega_1</m>. Since <m>\wp(z)</m> has only two irreducible poles, it follows
+            from § <xref ref="ch20-section-order" text="custom">20·13</xref> that the only zeros of <m>\wp(z) - e_1</m> are congruent to <m>\omega_1</m>. In like
+            manner, the only zeros of <m>\wp(z) - e_2</m>, <m>\wp(z) - e_3</m> are double zeros at points congruent
+            to <m>\omega_2</m>, <m>\omega_3</m> respectively.
+        </p>
+
+        <p>
+            Hence <m>e_1 \neq e_2 \neq e_3</m>. For if <m>e_1 = e_2</m>, then <m>\wp(z) - e_1</m> has a zero at <m>\omega_2</m>, which is
+            a point not congruent to <m>\omega_1</m>.
+        </p>
+
+        <p>
+            Also, since <m>\wp'^2(z) = 4\wp^3(z) - g_2\wp(z) - g_3</m> and since <m>\wp'(z)</m> vanishes at <m>\omega_1</m>, <m>\omega_2</m>,
+            <m>\omega_3</m>, it follows that <m>4\wp^3(z) - g_2\wp(z) - g_3</m> vanishes when <m>\wp(z) = e_1</m>, <m>e_2</m> or <m>e_3</m>.
+        </p>
+
+        <p>
+            That is to say, <m>e_1</m>, <m>e_2</m>, <m>e_3</m> are the roots of the equation
+            <md>
+                <mrow>4t^3 - g_2 t - g_3 = 0.</mrow>
+            </md>
+        </p>
+
+        <!-- page 437 (PDF 449) -->
+        <p>
+            From the well-known formulae connecting roots of equations with their
+            coefficients, it follows that
+            <md>
+                <mrow>e_1 + e_2 + e_3 \amp = 0,</mrow>
+                <mrow>e_2 e_3 + e_3 e_1 + e_1 e_2 \amp = -\frac{1}{4} g_2,</mrow>
+                <mrow>e_1 e_2 e_3 \amp = \frac{1}{4} g_3.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Example 1 (of § 20·32), small type; a speck stands in the margin before "Example" (zoom p449star3), not an asterisk -->
+        <example xml:id="ch20-example-constants-e-1">
+            <p>
+                When <m>g_2</m> and <m>g_3</m> are real and the discriminant <m>g_2^3 - 27g_3^2</m> is positive, shew
+                that <m>e_1</m>, <m>e_2</m>, <m>e_3</m> are all real; choosing them so that <m>e_1 \gt e_2 \gt e_3</m>, shew that
+                <md>
+                    <mrow>\omega_1 = \int_{e_1}^{\infty} (4t^3 - g_2 t - g_3)^{-\frac{1}{2}}\, dt,</mrow>
+                </md>
+                and
+                <md>
+                    <mrow>\omega_3 = -i \int_{-\infty}^{e_3} (g_3 + g_2 t - 4t^3)^{-\frac{1}{2}}\, dt,</mrow>
+                </md>
+                so that <m>\omega_1</m> is real and <m>\omega_3</m> a pure imaginary.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 20·32); a speck in the margin before it, as before Example 1 -->
+        <example xml:id="ch20-example-constants-e-2">
+            <p>
+                Shew that, in the circumstances of <xref ref="ch20-example-constants-e-1" text="custom">example 1</xref>, <m>\wp(z)</m> is real on the perimeter
+                of the rectangle whose corners are <m>0</m>, <m>\omega_3</m>, <m>\omega_1 + \omega_3</m>, <m>\omega_1</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 20·33 -->
+    <section xml:id="ch20-section-half-period">
+        <title>The addition of a half-period to the argument of <m>\wp(z)</m></title>
+
+        <p>
+            From the form of the addition-theorem given in § <xref ref="ch20-section-addition-theorem-another" text="custom">20·31</xref>, we have
+            <md>
+                <mrow>\wp(z + \omega_1) + \wp(z) + \wp(\omega_1) = \frac{1}{4} \left\{\frac{\wp'(z) - \wp'(\omega_1)}{\wp(z) - \wp(\omega_1)}\right\}^2,</mrow>
+            </md>
+            and so, since
+            <md>
+                <mrow>\wp'^2(z) = 4 \prod_{r=1}^{3} \{\wp(z) - e_r\},</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\wp(z + \omega_1) = \frac{\{\wp(z) - e_2\}\{\wp(z) - e_3\}}{\wp(z) - e_1} - \wp(z) - e_1,</mrow>
+            </md>
+            i.e.
+            <md>
+                <mrow>\wp(z + \omega_1) = e_1 + \frac{(e_1 - e_2)(e_1 - e_3)}{\wp(z) - e_1},</mrow>
+            </md>
+            on using the result
+            <md>
+                <mrow>\sum_{r=1}^{3} e_r = 0;</mrow>
+            </md>
+            this formula expresses <m>\wp(z + \omega_1)</m> in terms of <m>\wp(z)</m>.
+        </p>
+
+        <!-- Original: Example 1 (of § 20·33), small type -->
+        <example xml:id="ch20-example-half-period-1">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\wp(\tfrac{1}{2}\omega_1) = e_1 \pm \{(e_1 - e_2)(e_1 - e_3)\}^{\frac{1}{2}}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 20·33) -->
+        <example xml:id="ch20-example-half-period-2">
+            <p>
+                From the formula for <m>\wp(z + \omega_2)</m> combined with the result of <xref ref="ch20-example-half-period-1" text="custom">example 1</xref>,
+                shew that
+                <md>
+                    <mrow>\wp(\tfrac{1}{2}\omega_1 + \omega_2) = e_1 \mp \{(e_1 - e_2)(e_1 - e_3)\}^{\frac{1}{2}}.</mrow>
+                </md>
+                (Math. Trip. 1913.)
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 20·33) -->
+        <example xml:id="ch20-example-half-period-3">
+            <p>
+                Shew that the value of <m>\wp'(z)\wp'(z + \omega_1)\wp'(z + \omega_2)\wp'(z + \omega_3)</m> is equal to
+                the discriminant of the equation <m>4t^3 - g_2 t - g_3 = 0</m>.
+            </p>
+
+            <p>
+                [Differentiating the result of § <xref ref="ch20-section-half-period" text="custom">20·33</xref>, we have
+                <md>
+                    <mrow>\wp'(z + \omega_1) = -(e_1 - e_2)(e_1 - e_3) \wp'(z) \{\wp(z) - e_1\}^{-2};</mrow>
+                </md>
+                from this and analogous results, we have
+                <md>
+                    <mrow>\amp \wp'(z) \wp'(z + \omega_1) \wp'(z + \omega_2) \wp'(z + \omega_3)</mrow>
+                    <mrow>\amp \qquad = (e_1 - e_2)^2 (e_2 - e_3)^2 (e_3 - e_1)^2 \wp'^4(z) \prod_{r=1}^{3} \{\wp(z) - e_r\}^{-2}</mrow>
+                    <mrow>\amp \qquad = 16 (e_1 - e_2)^2 (e_2 - e_3)^2 (e_3 - e_1)^2,</mrow>
+                </md>
+                which is the discriminant <m>g_2^3 - 27g_3^2</m> in question.]
+            </p>
+        </example>
+
+        <!-- page 438 (PDF 450) -->
+        <!-- Original: Example 4 (of § 20·33) -->
+        <example xml:id="ch20-example-half-period-4">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\wp'(\tfrac{1}{2}\omega_1) = -2 \{(e_1 - e_2)(e_1 - e_3)\}^{\frac{1}{2}} \{(e_1 - e_2)^{\frac{1}{2}} + (e_1 - e_3)^{\frac{1}{2}}\}.</mrow>
+                </md>
+                (Math. Trip. 1913.)
+            </p>
+        </example>
+
+        <!-- Original: Example 5 (of § 20·33) -->
+        <example xml:id="ch20-example-half-period-5">
+            <p>
+                Shew that, with appropriate interpretations of the radicals,
+                <md>
+                    <mrow>\amp \{\wp(2z) - e_2\}^{\frac{1}{2}} \{\wp(2z) - e_3\}^{\frac{1}{2}} + \{\wp(2z) - e_3\}^{\frac{1}{2}} \{\wp(2z) - e_1\}^{\frac{1}{2}}</mrow>
+                    <mrow>\amp \qquad + \{\wp(2z) - e_1\}^{\frac{1}{2}} \{\wp(2z) - e_2\}^{\frac{1}{2}} = \wp(z) - \wp(2z).</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 20·4 -->
+    <section xml:id="ch20-section-zeta">
+        <title>Quasi-periodic functions. The function <m>\zeta(z)</m></title>
+
+        <p>
+            We shall next introduce the function<!-- Original: footnote *, printed on "function" in the heading --><fn>This function should not, of course, be confused with the Zeta-function of Riemann,
+            discussed in Chapter <xref ref="ch13" text="custom">xiii</xref>.</fn> <m>\zeta(z)</m> defined by the equation
+            <md>
+                <mrow>\frac{d\zeta(z)}{dz} = -\wp(z),</mrow>
+            </md>
+            coupled with the condition <m>\lim\limits_{z \to 0} \{\zeta(z) - z^{-1}\} = 0</m>.
+        </p>
+
+        <p>
+            Since the series for <m>\wp(z) - z^{-2}</m> converges uniformly throughout any
+            domain from which the neighbourhoods of the points<!-- Original: footnote † --><fn>The symbol <m>\Omega'_{m,n}</m> is used to denote all the points <m>\Omega_{m,n}</m> with the exception of the origin
+            (cf. § <xref ref="ch20-section-construction" text="custom">20·2</xref>).</fn> <m>\Omega'_{m,n}</m> are excluded, we
+            may integrate term-by-term (§ 4·7<!-- XREF: ch4, § 4·7 -->) and get
+            <md>
+                <mrow>\zeta(z) - z^{-1} \amp = -\int_0^z \{\wp(z) - z^{-2}\}\, dz</mrow>
+                <mrow>\amp = -\sum_{m,n}{}^{\prime} \int_0^z \{(z - \Omega_{m,n})^{-2} - \Omega_{m,n}^{-2}\}\, dz,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\zeta(z) = \frac{1}{z} + \sum_{m,n}{}^{\prime} \left\{\frac{1}{z - \Omega_{m,n}} + \frac{1}{\Omega_{m,n}} + \frac{z}{\Omega_{m,n}^2}\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The reader will easily see that the general term of this series is
+            <md>
+                <mrow>O(|\Omega_{m,n}|^{-3}) \text{ as } |\Omega_{m,n}| \to \infty;</mrow>
+            </md>
+            and hence (cf. § <xref ref="ch20-section-construction" text="custom">20·2</xref>), <m>\zeta(z)</m> is an analytic function of <m>z</m> over the whole <m>z</m>-plane
+            except at simple poles (the residue at each pole being <m>+1</m>) at all the points
+            of the set <m>\Omega_{m,n}</m>.
+        </p>
+
+        <p>
+            It is evident that
+            <md>
+                <mrow>-\zeta(-z) = \frac{1}{z} + \sum_{m,n}{}^{\prime} \left\{\frac{1}{z + \Omega_{m,n}} - \frac{1}{\Omega_{m,n}} + \frac{z}{\Omega_{m,n}^2}\right\},</mrow>
+            </md>
+            and as this series consists of the terms of the series for <m>\zeta(z)</m>, deranged in the
+            same way as in the corresponding series of § <xref ref="ch20-section-periodicity" text="custom">20·21</xref>, we have, by § 2·52<!-- XREF: ch2, § 2·52 -->,
+            <md>
+                <mrow>\zeta(-z) = -\zeta(z),</mrow>
+            </md>
+            that is to say, <em><m>\zeta(z)</m> is an odd function of <m>z</m></em>.
+        </p>
+
+        <!-- page 439 (PDF 451) -->
+        <!-- Small type in the original (the remark closing § 20·4) -->
+        <p>
+            Following up the analogy of § <xref ref="ch20-section-circular-illustration" text="custom">20·222</xref>, we may compare <m>\zeta(z)</m> with the function <m>\cot z</m>
+            defined by the series <m>z^{-1} + \sum\limits_{m=-\infty}^{\infty}{}^{\prime} \{(z - m\pi)^{-1} + (m\pi)^{-1}\}</m>, the equation <m>\frac{d}{dz} \cot z = -\operatorname{cosec}^2 z</m>
+            corresponding to <m>\frac{d}{dz} \zeta(z) = -\wp(z)</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 20·41 -->
+    <section xml:id="ch20-section-zeta-quasi-periodicity">
+        <title>The quasi-periodicity of the function <m>\zeta(z)</m></title>
+
+        <p>
+            The heading of § <xref ref="ch20-section-zeta" text="custom">20·4</xref> was an anticipation of the result, which will now be
+            proved, that <m>\zeta(z)</m> is not a doubly-periodic function of <m>z</m>; and the effect on
+            <m>\zeta(z)</m> of increasing <m>z</m> by <m>2\omega_1</m> or by <m>2\omega_2</m> will be considered. It is evident from
+            § <xref ref="ch20-section-simple-properties" text="custom">20·12</xref> (<xref ref="ch20-theorem-residues" text="custom">III</xref>) that <m>\zeta(z)</m> cannot be an elliptic function, in view of the fact that
+            the residue of <m>\zeta(z)</m> at every pole is <m>+1</m>.
+        </p>
+
+        <p>
+            If now we integrate the equation
+            <md>
+                <mrow>\wp(z + 2\omega_1) = \wp(z),</mrow>
+            </md>
+            we get
+            <md>
+                <mrow>\zeta(z + 2\omega_1) = \zeta(z) + 2\eta_1,</mrow>
+            </md>
+            where <m>2\eta_1</m> is the constant introduced by integration; putting <m>z = -\omega_1</m>, and
+            taking account of the fact that <m>\zeta(z)</m> is an odd function, we have
+            <md>
+                <mrow>\eta_1 = \zeta(\omega_1).</mrow>
+            </md>
+            In like manner,
+            <md>
+                <mrow>\zeta(z + 2\omega_2) = \zeta(z) + 2\eta_2,</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\eta_2 = \zeta(\omega_2).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Example 1 (of § 20·41), small type -->
+        <example xml:id="ch20-example-zeta-quasi-periodicity-1">
+            <p>
+                Prove by Liouville's theorem that, if <m>x + y + z = 0</m>, then
+                <md>
+                    <mrow>\{\zeta(x) + \zeta(y) + \zeta(z)\}^2 + \zeta'(x) + \zeta'(y) + \zeta'(z) = 0.</mrow>
+                </md>
+                (Frobenius u. Stickelberger, <pubtitle>Crelle</pubtitle>, lxxxviii.)
+            </p>
+
+            <p>
+                [This result is a pseudo-addition theorem. It is not a true addition-theorem since
+                <m>\zeta'(x)</m>, <m>\zeta'(y)</m>, <m>\zeta'(z)</m> are not algebraic functions of <m>\zeta(x)</m>, <m>\zeta(y)</m>, <m>\zeta(z)</m>.]
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 20·41) -->
+        <example xml:id="ch20-example-zeta-quasi-periodicity-2">
+            <p>
+                Prove by Liouville's theorem that
+                <md>
+                    <mrow>2 \begin{vmatrix} 1 \amp \wp(x) \amp \wp^2(x) \\ 1 \amp \wp(y) \amp \wp^2(y) \\ 1 \amp \wp(z) \amp \wp^2(z) \end{vmatrix} \div \begin{vmatrix} 1 \amp \wp(x) \amp \wp'(x) \\ 1 \amp \wp(y) \amp \wp'(y) \\ 1 \amp \wp(z) \amp \wp'(z) \end{vmatrix} = \zeta(x + y + z) - \zeta(x) - \zeta(y) - \zeta(z).</mrow>
+                </md>
+                Obtain a generalisation of this theorem involving <m>n</m> variables.
+                (Math. Trip. 1894.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 20·411 -->
+    <section xml:id="ch20-section-eta-relation">
+        <title>The relation between <m>\eta_1</m> and <m>\eta_2</m></title>
+
+        <p>
+            We shall now shew that
+            <md>
+                <mrow>\eta_1 \omega_2 - \eta_2 \omega_1 = \frac{1}{2} \pi i.</mrow>
+            </md>
+        </p>
+
+        <p>
+            To obtain this result consider <m>\int_C \zeta(z)\, dz</m> taken round the boundary of a
+            cell. There is one pole of <m>\zeta(z)</m> inside the cell, the residue there being <m>+1</m>.
+            Hence <m>\int_C \zeta(z)\, dz = 2\pi i</m>.
+        </p>
+
+        <!-- page 440 (PDF 452) -->
+        <p>
+            Modifying the contour integral in the manner of § <xref ref="ch20-section-simple-properties" text="custom">20·12</xref>, we get
+            <md>
+                <mrow>2\pi i \amp = \int_t^{t+2\omega_1} \{\zeta(z) - \zeta(z + 2\omega_2)\}\, dz - \int_t^{t+2\omega_2} \{\zeta(z) - \zeta(z + 2\omega_1)\}\, dz</mrow>
+                <mrow>\amp = -2\eta_2 \int_t^{t+2\omega_1} dt + 2\eta_1 \int_t^{t+2\omega_2} dt,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>2\pi i = -4\eta_2 \omega_1 + 4\eta_1 \omega_2,</mrow>
+            </md>
+            which is the required result.
+        </p>
+    </section>
+
+    <!-- Original: § 20·42 -->
+    <section xml:id="ch20-section-sigma">
+        <title>The function <m>\sigma(z)</m></title>
+
+        <p>
+            We shall next introduce the function <m>\sigma(z)</m>, defined by the equation
+            <md>
+                <mrow>\frac{d}{dz} \log \sigma(z) = \zeta(z)</mrow>
+            </md>
+            coupled with the condition <m>\lim\limits_{z \to 0} \{\sigma(z)/z\} = 1</m>.
+        </p>
+
+        <p>
+            On account of the uniformity of convergence of the series for <m>\zeta(z)</m>, except
+            near the poles of <m>\zeta(z)</m>, we may integrate the series term-by-term. Doing so,
+            and taking the exponential of each side of the resulting equation, we get
+            <md>
+                <mrow>\sigma(z) = z \prod_{m,n}{}^{\prime} \left\{\left(1 - \frac{z}{\Omega_{m,n}}\right) \exp\left(\frac{z}{\Omega_{m,n}} + \frac{z^2}{2\Omega_{m,n}^2}\right)\right\};</mrow>
+            </md>
+            the constant of integration has been adjusted in accordance with the condition
+            stated.
+        </p>
+
+        <p>
+            By the methods employed in §§ <xref ref="ch20-section-construction" text="custom">20·2</xref>, <xref ref="ch20-section-periodicity" text="custom">20·21</xref>, <xref ref="ch20-section-zeta" text="custom">20·4</xref>, the reader will easily
+            obtain the following results:
+        </p>
+
+        <p>
+            (I) The product for <m>\sigma(z)</m> converges absolutely and uniformly in any
+            bounded domain of values of <m>z</m>.
+        </p>
+
+        <p>
+            (II) The function <m>\sigma(z)</m> is an odd integral function of <m>z</m> with simple zeros
+            at all the points <m>\Omega_{m,n}</m>.
+        </p>
+
+        <p>
+            The function <m>\sigma(z)</m> may be compared with the function <m>\sin z</m> defined by
+            the product
+            <md>
+                <mrow>z \prod_{m=-\infty}^{\infty}{}^{\prime} \left\{\left(1 - \frac{z}{m\pi}\right) e^{z/(m\pi)}\right\},</mrow>
+            </md>
+            the relation <m>\frac{d}{dz} \log \sin z = \cot z</m> corresponding to <m>\frac{d}{dz} \log \sigma(z) = \zeta(z)</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 20·421 -->
+    <section xml:id="ch20-section-sigma-quasi-periodicity">
+        <title>The quasi-periodicity of the function <m>\sigma(z)</m></title>
+
+        <p>
+            If we integrate the equation
+            <md>
+                <mrow>\zeta(z + 2\omega_1) = \zeta(z) + 2\eta_1,</mrow>
+            </md>
+            we get
+            <md>
+                <mrow>\sigma(z + 2\omega_1) = c e^{2\eta_1 z} \sigma(z),</mrow>
+            </md>
+            where <m>c</m> is the constant of integration; to determine <m>c</m>, we put <m>z = -\omega_1</m>, and
+            then
+            <md>
+                <mrow>\sigma(\omega_1) = -c e^{-2\eta_1 \omega_1} \sigma(\omega_1).</mrow>
+            </md>
+        </p>
+
+        <!-- page 441 (PDF 453) -->
+        <p>
+            Consequently
+            <md>
+                <mrow>c = -e^{2\eta_1 \omega_1},</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\sigma(z + 2\omega_1) = -e^{2\eta_1 (z + \omega_1)} \sigma(z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            In like manner
+            <md>
+                <mrow>\sigma(z + 2\omega_2) = -e^{2\eta_2 (z + \omega_2)} \sigma(z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            These results exhibit the behaviour of <m>\sigma(z)</m> when <m>z</m> is increased by a
+            period of <m>\wp(z)</m>.
+        </p>
+
+        <p>
+            If, as in § <xref ref="ch20-section-constants-e" text="custom">20·32</xref>, we write <m>\omega_3 = -\omega_1 - \omega_2</m>, then three other Sigma-functions
+            are defined by the equations
+            <md>
+                <mrow>\sigma_r(z) = e^{-\eta_r z} \sigma(z + \omega_r)/\sigma(\omega_r) \qquad (r = 1, 2, 3).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The four Sigma-functions are analogous to the four Theta-functions discussed
+            in Chapter <xref ref="ch21" text="custom">xxi</xref> (see § 21·9<!-- XREF: ch21, § 21·9 -->).
+        </p>
+
+        <!-- Small type in the original (the Examples of § 20·421). The dots in the margin before Examples 1, 2 and 3 (zoom p453ex) are specks, not the book's marks, and are not transcribed. -->
+        <!-- Original: Example 1 (of § 20·421) -->
+        <example xml:id="ch20-example-sigma-quasi-periodicity-1">
+            <p>
+                Shew that, if <m>m</m> and <m>n</m> are any integers,
+                <md>
+                    <mrow>\sigma(z + 2m\omega_1 + 2n\omega_2) = (-)^{m+n} \sigma(z) \exp \{(2m\eta_1 + 2n\eta_2) z + 2m^2 \eta_1 \omega_1 + 4mn \eta_1 \omega_2 + 2n^2 \eta_2 \omega_2\},</mrow>
+                </md>
+                and deduce that <m>\eta_1 \omega_2 - \eta_2 \omega_1</m> is an integer multiple of <m>\frac{1}{2}\pi i</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 20·421) -->
+        <example xml:id="ch20-example-sigma-quasi-periodicity-2">
+            <p>
+                Shew that, if <m>q = \exp(\pi i \omega_2/\omega_1)</m>, so that <m>|q| \lt 1</m>, and if
+                <md>
+                    <mrow>F(z) = \exp\left(\frac{\eta_1 z^2}{2\omega_1}\right) \sin\left(\frac{\pi z}{2\omega_1}\right) \prod_{n=1}^{\infty} \left\{1 - 2q^{2n} \cos \frac{\pi z}{\omega_1} + q^{4n}\right\},</mrow>
+                </md>
+                then <m>F(z)</m> is an integral function with the same zeros as <m>\sigma(z)</m> and also <m>F(z)/\sigma(z)</m> is a
+                doubly-periodic function of <m>z</m> with periods <m>2\omega_1</m>, <m>2\omega_2</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 20·421) -->
+        <example xml:id="ch20-example-sigma-quasi-periodicity-3">
+            <p>
+                Deduce from <xref ref="ch20-example-sigma-quasi-periodicity-2" text="custom">example 2</xref>, by using Liouville's theorem, that
+                <md>
+                    <mrow>\sigma(z) = \frac{2\omega_1}{\pi} \exp\left(\frac{\eta_1 z^2}{2\omega_1}\right) \sin\left(\frac{\pi z}{2\omega_1}\right) \prod_{n=1}^{\infty} \left\{\frac{1 - 2q^{2n} \cos(\pi z/\omega_1) + q^{4n}}{(1 - q^{2n})^2}\right\}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 20·421) -->
+        <example xml:id="ch20-example-sigma-quasi-periodicity-4">
+            <p>
+                Obtain the result of <xref ref="ch20-example-sigma-quasi-periodicity-3" text="custom">example 3</xref> by expressing each factor on the right as
+                a singly infinite product.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 20·5 -->
+    <section xml:id="ch20-section-formulae">
+        <title>Formulae expressing any elliptic function in terms of Weierstrassian functions with the same periods</title>
+
+        <p>
+            There are various formulae analogous to the expression of any rational
+            fraction as (I) a quotient of two sets of products of linear factors, (II) a sum
+            of partial fractions; of the first type there are two formulae involving Sigma-functions
+            and Weierstrassian elliptic functions respectively; of the second
+            type there is a formula involving derivates of Zeta-functions. These formulae
+            will now be obtained.
+        </p>
+    </section>
+
+    <!-- Original: § 20·51 -->
+    <section xml:id="ch20-section-wp-expression">
+        <title>The expression of any elliptic function in terms of <m>\wp(z)</m> and <m>\wp'(z)</m></title>
+
+        <p>
+            Let <m>f(z)</m> be any elliptic function, and let <m>\wp(z)</m> be the Weierstrassian
+            elliptic function formed with the same periods <m>2\omega_1</m>, <m>2\omega_2</m>.
+        </p>
+
+        <p>
+            We first write
+            <md>
+                <mrow>f(z) = \frac{1}{2} [f(z) + f(-z)] + \frac{1}{2} [\{f(z) - f(-z)\} \{\wp'(z)\}^{-1}] \wp'(z).</mrow>
+            </md>
+        </p>
+
+        <!-- page 442 (PDF 454) -->
+        <p>
+            The functions
+            <md>
+                <mrow>f(z) + f(-z), \quad \{f(z) - f(-z)\} \{\wp'(z)\}^{-1}</mrow>
+            </md>
+            are both <em>even</em> functions, and they are obviously elliptic functions when <m>f(z)</m> is
+            an elliptic function.
+        </p>
+
+        <p>
+            The solution of the problem before us is therefore effected <em>if we can
+            express any even elliptic function <m>\phi(z)</m>, say, in terms of <m>\wp(z)</m></em>.
+        </p>
+
+        <p>
+            Let <m>a</m> be a zero of <m>\phi(z)</m> in any cell; then the point in the cell congruent
+            to <m>-a</m> will also be a zero. The irreducible zeros of <m>\phi(z)</m> may therefore be
+            arranged in two sets, say <m>a_1</m>, <m>a_2</m>, <m>\ldots</m> <m>a_n</m> and certain points congruent to <m>-a_1</m>,
+            <m>-a_2</m>, <m>\ldots</m> <m>-a_n</m>.
+        </p>
+
+        <p>
+            In like manner, the irreducible poles may be arranged in two sets, say
+            <m>b_1</m>, <m>b_2</m>, <m>\ldots</m> <m>b_n</m>, and certain points congruent to <m>-b_1</m>, <m>-b_2</m>, <m>\ldots</m> <m>-b_n</m>.
+        </p>
+
+        <p>
+            Consider now the function<!-- Original: footnote * --><fn>If any one of the points <m>a_r</m> or <m>b_r</m> is congruent to the origin, we omit the corresponding
+            factor <m>\wp(z) - \wp(a_r)</m> or <m>\wp(z) - \wp(b_r)</m>. The zero (or pole) of the product and the zero (or pole)
+            of <m>\phi(z)</m> at the origin are then of the same order of multiplicity. In this product, and in that of
+            § <xref ref="ch20-section-sigma-quotient" text="custom">20·53</xref>, factors corresponding to multiple zeros and poles have to be repeated the appropriate
+            number of times.</fn>
+            <md>
+                <mrow>\frac{1}{\phi(z)} \prod_{r=1}^{n} \left\{\frac{\wp(z) - \wp(a_r)}{\wp(z) - \wp(b_r)}\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            It is an elliptic function of <m>z</m>, and clearly it has no poles; for the zeros of
+            <m>\phi(z)</m> are zeros<!-- Original: footnote † --><fn>Of the same order of multiplicity.</fn> of the numerator of the product, and the zeros of the
+            denominator of the product are poles<!-- A second footnote mark † is printed here, after "poles"; the one footnote ("Of the same order of multiplicity.") serves both marks and is attached to the first. --> of <m>\phi(z)</m>. Consequently by Liouville's
+            theorem it is a constant, <m>A_1</m>, say.
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>\phi(z) = A_1 \prod_{r=1}^{n} \left\{\frac{\wp(z) - \wp(a_r)}{\wp(z) - \wp(b_r)}\right\},</mrow>
+            </md>
+            that is to say, <m>\phi(z)</m> has been expressed as a rational function of <m>\wp(z)</m>.
+        </p>
+
+        <p>
+            Carrying out this process with each of the functions
+            <md>
+                <mrow>f(z) + f(-z), \quad \{f(z) - f(-z)\} \{\wp'(z)\}^{-1},</mrow>
+            </md>
+            we obtain the theorem that <em>any elliptic function <m>f(z)</m> can be expressed in terms
+            of the Weierstrassian elliptic functions <m>\wp(z)</m> and <m>\wp'(z)</m> with the same periods,
+            the expression being rational in <m>\wp(z)</m> and linear in <m>\wp'(z)</m></em>.
+        </p>
+    </section>
+
+    <!-- Original: § 20·52 -->
+    <section xml:id="ch20-section-zeta-combination">
+        <title>The expression of any elliptic function as a linear combination of Zeta-functions and their derivates</title>
+
+        <p>
+            Let <m>f(z)</m> be any elliptic function with periods <m>2\omega_1</m>, <m>2\omega_2</m>. Let a set of
+            irreducible poles of <m>f(z)</m> be <m>a_1</m>, <m>a_2</m>, <m>\ldots</m> <m>a_n</m>, and let the principal part (§ 5·61<!-- XREF: ch5, § 5·61 -->)
+            of <m>f(z)</m> near the pole <m>a_k</m> be
+            <md>
+                <mrow>\frac{c_{k,1}}{z - a_k} + \frac{c_{k,2}}{(z - a_k)^2} + \ldots + \frac{c_{k,r_k}}{(z - a_k)^{r_k}}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 443 (PDF 455) -->
+        <p>
+            Then we can shew that
+            <md>
+                <mrow>f(z) = A_2 + \sum_{k=1}^{n} \left\{c_{k,1} \zeta(z - a_k) - c_{k,2} \zeta'(z - a_k) + \ldots\right.</mrow>
+                <mrow>\qquad\qquad\qquad \left. + \frac{(-)^{r_k - 1} c_{k,r_k}}{(r_k - 1)\,!} \zeta^{(r_k - 1)}(z - a_k)\right\},</mrow>
+            </md>
+            where <m>A_2</m> is a constant, and <m>\zeta^{(s)}(z)</m> denotes <m>\frac{d^s}{dz^s} \zeta(z)</m>.
+        </p>
+
+        <p>
+            Denoting the summation on the right by <m>F(z)</m>, we see that
+            <md>
+                <mrow>F(z + 2\omega_1) - F(z) = \sum_{k=1}^{n} 2\eta_1 c_{k,1},</mrow>
+            </md>
+            by § <xref ref="ch20-section-zeta-quasi-periodicity" text="custom">20·41</xref>, since all the derivates of the Zeta-functions are periodic.
+        </p>
+
+        <p>
+            But <m>\sum\limits_{k=1}^{n} c_{k,1}</m> is the sum of the residues of <m>f(z)</m> at all of its poles in a cell,
+            and is consequently (§ <xref ref="ch20-section-simple-properties" text="custom">20·12</xref>) zero.
+        </p>
+
+        <p>
+            Therefore <m>F(z)</m> has period <m>2\omega_1</m>, and similarly it has period <m>2\omega_2</m>; and so
+            <m>f(z) - F(z)</m> is an elliptic function.
+        </p>
+
+        <p>
+            Moreover <m>F(z)</m> has been so constructed that <m>f(z) - F(z)</m> has no poles at
+            the points <m>a_1</m>, <m>a_2</m>, <m>\ldots</m> <m>a_n</m>; and hence it has no poles in a certain cell. It is
+            consequently a constant, <m>A_2</m>, by Liouville's theorem.
+        </p>
+
+        <p>
+            <em>Thus the function <m>f(z)</m> can be expanded in the form</em>
+            <md>
+                <mrow>A_2 + \sum_{k=1}^{n} \sum_{s=1}^{r_k} \frac{(-)^{s-1}}{(s - 1)\,!} c_{k,s} \zeta^{(s-1)}(z - a_k).</mrow>
+            </md>
+        </p>
+
+        <p>
+            This result is of importance in the problem of integrating an elliptic
+            function <m>f(z)</m> when the principal part of its expansion at each of its poles is
+            known; for we obviously have
+            <md>
+                <mrow>\int^z f(z)\, dz = A_2 z + \sum_{k=1}^{n} \left[c_{k,1} \log \sigma(z - a_k)\right.</mrow>
+                <mrow>\qquad\qquad\qquad \left. + \sum_{s=2}^{r_k} \frac{(-)^{s-1}}{(s - 1)\,!} c_{k,s} \zeta^{(s-2)}(z - a_k)\right] + C,</mrow>
+            </md>
+            where <m>C</m> is a constant of integration.
+        </p>
+
+        <!-- Original: Example (of § 20·52), small type; a dot in the margin before it (zoom p455ex) is a speck, not transcribed -->
+        <example xml:id="ch20-example-zeta-combination">
+            <p>
+                Shew by the method of this article that
+                <md>
+                    <mrow>\wp^2(z) = \tfrac{1}{6} \wp''(z) + \tfrac{1}{12} g_2,</mrow>
+                </md>
+                and deduce that
+                <md>
+                    <mrow>\int^z \wp^2(z)\, dz = \tfrac{1}{6} \wp'(z) + \tfrac{1}{12} g_2 z + C,</mrow>
+                </md>
+                where <m>C</m> is a constant of integration.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 20·53 -->
+    <section xml:id="ch20-section-sigma-quotient">
+        <title>The expression of any elliptic function as a quotient of Sigma-functions</title>
+
+        <p>
+            Let <m>f(z)</m> be any elliptic function, with periods <m>2\omega_1</m> and <m>2\omega_2</m>, and let a set
+            of irreducible zeros of <m>f(z)</m> be <m>a_1</m>, <m>a_2</m>, <m>\ldots</m> <m>a_n</m>. Then (§ <xref ref="ch20-section-zeros-poles" text="custom">20·14</xref>) we can choose a
+            <!-- page 444 (PDF 456) -->
+            set of poles <m>b_1</m>, <m>b_2</m>, <m>\ldots</m> <m>b_n</m> such that all poles of <m>f(z)</m> are congruent to one or
+            other of them and<!-- Original: footnote † --><fn>Multiple zeros or poles are, of course, to be reckoned according to their degree of multiplicity;
+            to determine <m>b_1</m>, <m>b_2</m>, <m>\ldots</m> <m>b_n</m>, we choose <m>b_1</m>, <m>b_2</m>, <m>\ldots</m> <m>b_{n-1}</m>, <m>b_n'</m> to be the set of poles in the cell in
+            which <m>a_1</m>, <m>a_2</m>, <m>\ldots</m> <m>a_n</m> lie, and then choose <m>b_n</m>, congruent to <m>b_n'</m>, in such a way that the required
+            equation is satisfied.</fn>
+            <md>
+                <mrow>a_1 + a_2 + \ldots + a_n = b_1 + b_2 + \ldots + b_n.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Consider now the function
+            <md>
+                <mrow>\prod_{r=1}^{n} \frac{\sigma(z - a_r)}{\sigma(z - b_r)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This product obviously has the same poles and zeros as <m>f(z)</m>; also the
+            effect of increasing <m>z</m> by <m>2\omega_1</m> is to multiply the function by
+            <md>
+                <mrow>\prod_{r=1}^{n} \frac{\exp\{2\eta_1 (z - a_r)\}}{\exp\{2\eta_1 (z - b_r)\}} = 1.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The function therefore has period <m>2\omega_1</m> (and in like manner it has period
+            <m>2\omega_2</m>), and so the quotient
+            <md>
+                <mrow>f(z) \div \prod_{r=1}^{n} \frac{\sigma(z - a_r)}{\sigma(z - b_r)}</mrow>
+            </md>
+            is an elliptic function with no zeros or poles. By Liouville's theorem, it must
+            be a constant, <m>A_3</m> say.
+        </p>
+
+        <p>
+            Thus the function <m>f(z)</m> can be expressed in the form
+            <md>
+                <mrow>f(z) = A_3 \prod_{r=1}^{n} \frac{\sigma(z - a_r)}{\sigma(z - b_r)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            An elliptic function is consequently determinate (save for a multiplicative
+            constant) when its periods and a set of irreducible zeros and poles are
+            known.
+        </p>
+
+        <!-- Original: Example 1 (of § 20·53), small type -->
+        <example xml:id="ch20-example-sigma-quotient-1">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\wp(z) - \wp(y) = -\frac{\sigma(z + y)\sigma(z - y)}{\sigma^2(z)\sigma^2(y)}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 20·53) -->
+        <example xml:id="ch20-example-sigma-quotient-2">
+            <p>
+                Deduce by differentiation, from <xref ref="ch20-example-sigma-quotient-1" text="custom">example 1</xref>, that
+                <md>
+                    <mrow>\frac{1}{2} \frac{\wp'(z) - \wp'(y)}{\wp(z) - \wp(y)} = \zeta(z + y) - \zeta(z) - \zeta(y),</mrow>
+                </md>
+                and by further differentiation obtain the addition-theorem for <m>\wp(z)</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 20·53) -->
+        <example xml:id="ch20-example-sigma-quotient-3">
+            <p>
+                If <m>\sum\limits_{r=1}^{n} a_r = \sum\limits_{r=1}^{n} b_r</m>, shew that
+                <md>
+                    <mrow>\sum_{r=1}^{n} \frac{\sigma(a_r - b_1)\sigma(a_r - b_2) \ldots \sigma(a_r - b_n)}{\sigma(a_r - a_1)\sigma(a_r - a_2) \ldots \ast \ldots \sigma(a_r - a_n)} = 0,</mrow>
+                </md>
+                the <m>\ast</m> denoting that the vanishing factor <m>\sigma(a_r - a_r)</m> is to be omitted.
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 20·53) -->
+        <example xml:id="ch20-example-sigma-quotient-4">
+            <p>
+                Shew that
+                <md>
+                    <mrow>\wp(z) - e_r = \sigma_r^2(z)/\sigma^2(z) \qquad (r = 1, 2, 3).</mrow>
+                </md>
+            </p>
+
+            <p>
+                [It is customary to <em>define</em> <m>\{\wp(z) - e_r\}^{\frac{1}{2}}</m> to mean <m>\sigma_r(z)/\sigma(z)</m>, not <m>-\sigma_r(z)/\sigma(z)</m>.]
+            </p>
+        </example>
+
+        <!-- page 445 (PDF 457) -->
+        <!-- Original: Example 5 (of § 20·53) -->
+        <example xml:id="ch20-example-sigma-quotient-5">
+            <p>
+                Establish the <sq>three-term equation,</sq> namely,
+                <md>
+                    <mrow>\amp \sigma(z + a)\sigma(z - a)\sigma(b + c)\sigma(b - c) + \sigma(z + b)\sigma(z - b)\sigma(c + a)\sigma(c - a)</mrow>
+                    <mrow>\amp \qquad + \sigma(z + c)\sigma(z - c)\sigma(a + b)\sigma(a - b) = 0.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 20·54 -->
+    <section xml:id="ch20-section-algebraic-relation">
+        <title>The connexion between any two elliptic functions with the same periods</title>
+
+        <p>
+            We shall now prove the important result that <em>an algebraic relation exists
+            between any two elliptic functions, <m>f(z)</m> and <m>\phi(z)</m>, with the same periods</em>.
+        </p>
+
+        <p>
+            For, by § <xref ref="ch20-section-wp-expression" text="custom">20·51</xref>, we can express <m>f(z)</m> and <m>\phi(z)</m> as rational functions of the
+            Weierstrassian functions <m>\wp(z)</m> and <m>\wp'(z)</m> with the same periods, so that
+            <md>
+                <mrow>f(z) = R_1 \{\wp(z), \wp'(z)\}, \qquad \phi(z) = R_2 \{\wp(z), \wp'(z)\},</mrow>
+            </md>
+            where <m>R_1</m> and <m>R_2</m> denote rational functions of two variables.
+        </p>
+
+        <p>
+            Eliminating <m>\wp(z)</m> and <m>\wp'(z)</m> algebraically from these two equations and
+            <md>
+                <mrow>\wp'^2(z) = 4\wp^3(z) - g_2 \wp(z) - g_3,</mrow>
+            </md>
+            we obtain an algebraic relation connecting <m>f(z)</m> and <m>\phi(z)</m>; and the theorem
+            is proved.
+        </p>
+
+        <p>
+            A particular case of the proposition is that every elliptic function is connected
+            with its derivate by an algebraic relation.
+        </p>
+
+        <p>
+            If now we take the orders of the elliptic functions <m>f(z)</m> and <m>\phi(z)</m> to be <m>m</m>
+            and <m>n</m> respectively, then, corresponding to any given value of <m>f(z)</m> there is
+            (§ <xref ref="ch20-section-order" text="custom">20·13</xref>) a set of <m>m</m> irreducible values of <m>z</m>, and consequently there are <m>m</m>
+            values (in general distinct) of <m>\phi(z)</m>. So, corresponding to each value of <m>f</m>, there
+            are <m>m</m> values of <m>\phi</m> and, similarly, to each value of <m>\phi</m> correspond <m>n</m> values of <m>f</m>.
+        </p>
+
+        <p>
+            The relation between <m>f(z)</m> and <m>\phi(z)</m> is therefore (in general) of degree <m>m</m>
+            in <m>\phi</m> and <m>n</m> in <m>f</m>.
+        </p>
+
+        <p>
+            The relation <em>may</em> be of lower degree. Thus, if <m>f(z) = \wp(z)</m>, of order 2, and
+            <m>\phi(z) = \wp^2(z)</m>, of order 4, the relation is <m>f^2 = \phi</m>.
+        </p>
+
+        <p>
+            As an illustration of the general result take <m>f(z) = \wp(z)</m>, of order 2, and
+            <m>\phi(z) = \wp'(z)</m>, of order 3. The relation should be of degree 2 in <m>\phi</m> and of
+            degree 3 in <m>f</m>; this is, in fact, the case, for the relation is <m>\phi^2 = 4f^3 - g_2 f - g_3</m>.
+        </p>
+
+        <!-- Original: Example (of § 20·54), small type -->
+        <example xml:id="ch20-example-algebraic-relation">
+            <p>
+                If <m>u</m>, <m>v</m>, <m>w</m> are three elliptic functions of their argument of the second order
+                with the same periods, shew that, in general, there exist two distinct relations which are
+                linear in each of <m>u</m>, <m>v</m>, <m>w</m>, namely
+                <!-- In the second line the v of "B'vw" has a faint left stroke and looks like c (zoom p457bv2); read as v, as in the first line. -->
+                <md>
+                    <mrow>A\, uvw + B\, vw + C\, wu + D\, uv + E\, u + F\, v + G\, w + H \amp = 0,</mrow>
+                    <mrow>A' uvw + B' vw + C' wu + D' uv + E' u + F' v + G' w + H' \amp = 0,</mrow>
+                </md>
+                where <m>A</m>, <m>B</m>, <m>\ldots</m>, <m>H'</m> are constants.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 20·6 -->
+    <section xml:id="ch20-section-integration-quartic">
+        <title>On the integration of <m>\{a_0 x^4 + 4a_1 x^3 + 6a_2 x^2 + 4a_3 x + a_4\}^{-\frac{1}{2}}</m></title>
+
+        <p>
+            It will now be shewn that certain problems of integration, which are
+            insoluble by means of elementary functions only, can be solved by the introduction
+            of the function <m>\wp(z)</m>.
+        </p>
+
+        <!-- page 446 (PDF 458) -->
+        <p>
+            Let <m>a_0 x^4 + 4a_1 x^3 + 6a_2 x^2 + 4a_3 x + a_4 \equiv f(x)</m> be any quartic polynomial
+            which has no repeated factors; and let its invariants<!-- Original: footnote * --><fn>Burnside and Panton, <pubtitle>Theory of Equations</pubtitle>, ii. p. 113.</fn> be
+            <md>
+                <mrow>g_2 \amp \equiv a_0 a_4 - 4a_1 a_3 + 3a_2^2,</mrow>
+                <mrow>g_3 \amp \equiv a_0 a_2 a_4 + 2a_1 a_2 a_3 - a_2^3 - a_0 a_3^2 - a_1^2 a_4.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Let <m>z = \int_{x_0}^{x} \{f(t)\}^{-\frac{1}{2}}\, dt</m>, where <m>x_0</m> is any root of the equation <m>f(x) = 0</m>; then,
+            <em>if the function <m>\wp(z)</m> be constructed</em><!-- Original: footnote † --><fn>See § 21·73<!-- XREF: ch21, § 21·73 -->.</fn> <em>with the invariants <m>g_2</m> and <m>g_3</m>, it is possible
+            to express <m>x</m> as a rational function of <m>\wp(z;\, g_2,\, g_3)</m></em>.
+        </p>
+
+        <!-- Small type in the original (the Note) -->
+        <p>
+            [Note. The reason for assuming that <m>f(x)</m> has no repeated factors is that, when <m>f(x)</m>
+            has a repeated factor, the integration can be effected with the aid of circular or logarithmic
+            functions only. For the same reason, the case in which <m>a_0 = a_1 = 0</m> need not be considered.]
+        </p>
+
+        <p>
+            By Taylor's theorem, we have
+            <md>
+                <mrow>f(t) = 4A_3 (t - x_0) + 6A_2 (t - x_0)^2 + 4A_1 (t - x_0)^3 + A_0 (t - x_0)^4,</mrow>
+            </md>
+            (since <m>f(x_0) = 0</m>), where
+            <md>
+                <mrow>A_0 = a_0, \quad A_1 \amp = a_0 x_0 + a_1,</mrow>
+                <mrow>A_2 \amp = a_0 x_0^2 + 2a_1 x_0 + a_2,</mrow>
+                <mrow>A_3 \amp = a_0 x_0^3 + 3a_1 x_0^2 + 3a_2 x_0 + a_3.</mrow>
+            </md>
+        </p>
+
+        <p>
+            On writing <m>(t - x_0)^{-1} = \tau</m>, <m>(x - x_0)^{-1} = \xi</m>, we have
+            <md>
+                <mrow>z = \int_{\xi}^{\infty} \{4A_3 \tau^3 + 6A_2 \tau^2 + 4A_1 \tau + A_0\}^{-\frac{1}{2}}\, d\tau.</mrow>
+            </md>
+        </p>
+
+        <p>
+            To remove the second term in the cubic involved, write<!-- Original: footnote ‡ --><fn>This substitution is legitimate since <m>A_3 \neq 0</m>; for the equation <m>A_3 = 0</m> involves <m>f(x) = 0</m>
+            having <m>x = x_0</m> as a repeated root.</fn>
+            <md>
+                <mrow>\tau = A_3^{-1} (\sigma - \tfrac{1}{2} A_2), \quad \xi = A_3^{-1} (s - \tfrac{1}{2} A_2),</mrow>
+            </md>
+            and we get
+            <md>
+                <mrow>z = \int_{s}^{\infty} \{4\sigma^3 - (3A_2^2 - 4A_1 A_3) \sigma - (2A_1 A_2 A_3 - A_2^3 - A_0 A_3^2)\}^{-\frac{1}{2}}\, d\sigma.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The reader will verify, without difficulty, that
+            <md>
+                <mrow>3A_2^2 - 4A_1 A_3 \text{ and } 2A_1 A_2 A_3 - A_2^3 - A_0 A_3^2</mrow>
+            </md>
+            are respectively equal to <m>g_2</m> and <m>g_3</m>, the invariants of the original quartic
+            and so
+            <md>
+                <mrow>s = \wp(z;\, g_2,\, g_3).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now
+            <md>
+                <mrow>x = x_0 + A_3 \{s - \tfrac{1}{2} A_2\}^{-1},</mrow>
+            </md>
+            and hence
+            <md>
+                <mrow>x = x_0 + \tfrac{1}{4} f'(x_0) \{\wp(z;\, g_2,\, g_3) - \tfrac{1}{24} f''(x_0)\}^{-1},</mrow>
+            </md>
+            so that <m>x</m> has been expressed as a rational function of <m>\wp(z;\, g_2,\, g_3)</m>.
+        </p>
+
+        <!-- page 447 (PDF 459) -->
+        <p>
+            This formula for <m>x</m> is to be regarded as the integral equivalent of the
+            relation
+            <md>
+                <mrow>z = \int_{x_0}^{x} \{f(t)\}^{-\frac{1}{2}}\, dt.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Example 1 (of § 20·6), small type -->
+        <example xml:id="ch20-example-integration-quartic-1">
+            <p>
+                With the notation of this article, shew that
+                <md>
+                    <mrow>\{f(x)\}^{\frac{1}{2}} = \frac{f'(x_0) \wp'(z)}{4 \{\wp(z) - \frac{1}{24} f''(x_0)\}^2}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 20·6); a speck in the margin before it, not transcribed -->
+        <example xml:id="ch20-example-integration-quartic-2">
+            <p>
+                Shew that if
+                <md>
+                    <mrow>z = \int_a^x \{f(t)\}^{-\frac{1}{2}}\, dt,</mrow>
+                </md>
+                where <m>a</m> is <em>any</em> constant, not necessarily a zero of <m>f(x)</m>, and <m>f(x)</m> is a quartic polynomial
+                with no repeated factors, then
+                <md>
+                    <mrow>x = a + \frac{\{f(a)\}^{\frac{1}{2}} \wp'(z) + \frac{1}{2} f'(a) \{\wp(z) - \frac{1}{24} f''(a)\} + \frac{1}{24} f(a) f'''(a)}{2 \{\wp(z) - \frac{1}{24} f''(a)\}^2 - \frac{1}{48} f(a) f^{\mathrm{iv}}(a)},</mrow>
+                </md>
+                the function <m>\wp(z)</m> being formed with the invariants of the quartic <m>f(x)</m>.
+                (Weierstrass.)
+            </p>
+
+            <p>
+                [This result was first published in 1865, in an Inaugural-dissertation at Berlin by
+                Biermann, who ascribed it to Weierstrass.]
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 20·6) -->
+        <example xml:id="ch20-example-integration-quartic-3">
+            <p>
+                Shew that, with the notation of <xref ref="ch20-example-integration-quartic-2" text="custom">example 2</xref>,
+                <md>
+                    <mrow>\wp(z) = \frac{\{f(x) f(a)\}^{\frac{1}{2}} + f(a)}{2 (x - a)^2} + \frac{f'(a)}{4 (x - a)} + \frac{f''(a)}{24},</mrow>
+                </md>
+                and
+                <!-- As printed, the second fraction in the second brace has denominator (x - a)^2 with no 4, unlike the first brace (zoom p459ex3b). -->
+                <md>
+                    <mrow>\wp'(z) = \left\{\frac{f(x)}{(x - a)^3} - \frac{f'(x)}{4 (x - a)^2}\right\} \{f(a)\}^{\frac{1}{2}} - \left\{\frac{f(a)}{(x - a)^3} - \frac{f'(a)}{(x - a)^2}\right\} \{f(x)\}^{\frac{1}{2}}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 20·7 -->
+    <section xml:id="ch20-section-uniformisation">
+        <title>The uniformisation of curves of genus unity</title>
+
+        <p>
+            The theorem<!-- Original: footnote *, printed on "uniformisation" in the heading --><fn>This term employs the word <em>uniform</em> in the sense <em>one-valued</em>. To prevent confusion with
+            the idea of uniformity as explained in Chapter <xref ref="ch3" text="custom">iii</xref>, throughout the present work we have used the
+            phrase <sq>one-valued function</sq> as being preferable to <sq>uniform function.</sq></fn> of § <xref ref="ch20-section-integration-quartic" text="custom">20·6</xref> may be stated somewhat differently thus:
+        </p>
+
+        <!-- Original: an italic statement with no heading -->
+        <theorem xml:id="ch20-theorem-uniformisation">
+            <statement>
+                <p>
+                    If the variables <m>x</m> and <m>y</m> are connected by an equation of the form
+                    <md>
+                        <mrow>y^2 = a_0 x^4 + 4a_1 x^3 + 6a_2 x^2 + 4a_3 x + a_4,</mrow>
+                    </md>
+                    then they can be expressed as one-valued functions of a variable <m>z</m> by the
+                    equations
+                    <md>
+                        <mrow>\left.\begin{aligned} x \amp = x_0 + \tfrac{1}{4} f'(x_0) \{\wp(z) - \tfrac{1}{24} f''(x_0)\}^{-1} \\ y \amp = \tfrac{1}{4} f'(x_0) \wp'(z) \{\wp(z) - \tfrac{1}{24} f''(x_0)\}^{-2} \end{aligned}\right\},</mrow>
+                    </md>
+                    where <m>f(x) = a_0 x^4 + 4a_1 x^3 + 6a_2 x^2 + 4a_3 x + a_4</m>, <m>x_0</m> is any zero of <m>f(x)</m>, and the
+                    function <m>\wp(z)</m> is formed with the invariants of the quartic; and <m>z</m> is such that
+                    <m>z = \int_{x_0}^{x} \{f(t)\}^{-\frac{1}{2}}\, dt</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            It is obvious that <m>y</m> is a two-valued function of <m>x</m> and <m>x</m> is a four-valued
+            function of <m>y</m>; and the fact, that <m>x</m> and <m>y</m> can be expressed as <em>one-valued</em>
+            <!-- page 448 (PDF 460) -->
+            functions of the variable <m>z</m>, makes this variable <m>z</m> of considerable importance
+            in the theory of algebraic equations of the type considered; <m>z</m> is called the
+            <em>uniformising variable</em> of the equation
+            <md>
+                <mrow>y^2 = a_0 x^4 + 4a_1 x^3 + 6a_2 x^2 + 4a_3 x + a_4.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original (the remarks closing § 20·7) -->
+        <p>
+            The reader who is acquainted with the theory of algebraic plane curves will be aware
+            that they are classified according to their <em>deficiency</em> or <em>genus</em><!-- Original: footnote * --><fn>French <em>genre</em>, German <em>Geschlecht</em>.</fn>, a number whose geometrical
+            interpretation is that it is the difference between the number of double points possessed
+            by the curve and the maximum number of double points which can be possessed by a
+            curve of the same degree as the given curve.
+        </p>
+
+        <p>
+            Curves whose deficiency is zero are called <em>unicursal curves</em>. If <m>f(x, y) = 0</m> is the equation
+            of a unicursal curve, it is well known<!-- Original: footnote † --><fn>See Salmon, <pubtitle>Higher Plane Curves</pubtitle>, Chapter ii.</fn> that <m>x</m> and <m>y</m> can be expressed as <em>rational functions
+            of a parameter</em>. Since rational functions are one-valued, this parameter is a <em>uniformising
+            variable</em> for the curve in question.
+        </p>
+
+        <p>
+            Next consider curves of genus unity; let <m>f(x, y) = 0</m> be such a curve; then it has
+            been shewn by Clebsch<!-- Original: footnote ‡ --><fn><pubtitle>Crelle</pubtitle>, lxiv. pp. 210<ndash/>270. A proof of the result of Clebsch is given by Forsyth, <pubtitle>Theory of
+            Functions</pubtitle>, pp. 536<ndash/>538. See also Cayley, <pubtitle>Proc. London Math. Soc.</pubtitle> iv. pp. 347<ndash/>352.</fn> that <m>x</m> and <m>y</m> can be expressed as rational functions of <m>\xi</m> and <m>\eta</m>
+            where <m>\eta^2</m> is a polynomial in <m>\xi</m> of degree three or four. Then, by § <xref ref="ch20-section-integration-quartic" text="custom">20·6</xref>, <m>\xi</m> and <m>\eta</m> can be
+            expressed as rational functions of <m>\wp(z)</m> and <m>\wp'(z)</m> (these functions being formed with
+            suitable invariants), and so <m>x</m> and <m>y</m> can be expressed as one-valued (elliptic) functions of <m>z</m>,
+            which is therefore a uniformising variable for the equation under consideration.
+        </p>
+
+        <p>
+            When the genus of the algebraic curve <m>f(x, y) = 0</m> is greater than unity, the uniformisation
+            can be effected by means of what are known as <em>automorphic functions</em>. Two classes
+            of such functions of genus greater than unity have been constructed, the first by Weber
+            (<pubtitle>Göttinger Nach.</pubtitle>, 1886), the other by Whittaker (<pubtitle>Phil. Trans.</pubtitle> cxcii. pp. 1<ndash/>32, 1898).
+            The analogue of the period-parallelogram is known as the <sq>fundamental polygon.</sq> In the
+            case of Weber's functions this polygon is <sq>multiply-connected,</sq> i.e. it consists of a region
+            containing islands which have to be regarded as not belonging to it; whereas in the case
+            of the second class of functions, the polygon is <sq>simply-connected,</sq> i.e. it contains no
+            such islands. The latter class of functions may therefore be regarded as a more
+            immediate generalisation of elliptic functions. Cf. Ford, <pubtitle>Introduction to theory of Automorphic
+            Functions</pubtitle> (Edinburgh Math. Tracts, No. 6).
+        </p>
+    </section>
+
+    <!-- Original: unnumbered "References.", page 448 (PDF 460) -->
+    <!-- Small capitals in the authors' names are not kept. -->
+    <references xml:id="ch20-references">
+        <title>References</title>
+        <!-- The dash in "245 255" did not print (zoom p460ref1); supplied. -->
+        <biblio type="raw" xml:id="ch20-biblio-weierstrass">K. Weierstrass, <pubtitle>Werke</pubtitle>, Bd. i. pp. 1<ndash/>49, Bd. ii. pp. 245<ndash/>255, 257<ndash/>309.</biblio>
+        <biblio type="raw" xml:id="ch20-biblio-briot-bouquet">C. Briot et J. C. Bouquet, <pubtitle>Théorie des fonctions elliptiques.</pubtitle></biblio>
+        <biblio type="raw" xml:id="ch20-biblio-schwarz">H. A. Schwarz, <pubtitle>Formeln und Lehrsätze zum Gebrauche der elliptischen Funktionen, Nach Vorlesungen und Aufzeichnungen des Herrn Prof. K. Weierstrass.</pubtitle></biblio>
+        <biblio type="raw" xml:id="ch20-biblio-daniels">A. L. Daniels, <sq>Notes on Weierstrass' methods,</sq> <pubtitle>American Journal</pubtitle>, vi. pp. 177<ndash/>182, 253<ndash/>269; vii. pp. 82<ndash/>99.</biblio>
+        <biblio type="raw" xml:id="ch20-biblio-liouville">J. Liouville (Lectures published by C. W. Borchardt), <pubtitle>Crelle</pubtitle>, lxxx. pp. 277<ndash/>311.</biblio>
+        <biblio type="raw" xml:id="ch20-biblio-enneper">A. Enneper, <pubtitle>Elliptische Funktionen.</pubtitle> (Zweite Auflage, von F. Müller, Halle 1890.)</biblio>
+        <biblio type="raw" xml:id="ch20-biblio-tannery-molk">J. Tannery et J. Molk, <pubtitle>Fonctions Elliptiques.</pubtitle></biblio>
+    </references>
+
+    <!-- page 449 (PDF 461) -->
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 449 (PDF 461) -->
+    <exercises xml:id="ch20-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch20-example-1">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\wp(z + y) - \wp(z - y) = -\wp'(z) \wp'(y) \{\wp(z) - \wp(y)\}^{-2}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch20-example-2">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\wp(z) - \wp(z + y + w) = 2 \frac{\partial}{\partial z} \frac{\Sigma \wp^2(z) \{\wp(y) - \wp(w)\}}{\Sigma \wp'(z) \{\wp(y) - \wp(w)\}},</mrow>
+                    </md>
+                    where, on the right-hand side, the subject of differentiation is symmetrical in <m>z</m>, <m>y</m>, and <m>w</m>.
+                    (Math. Trip. 1897.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch20-example-3">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\begin{vmatrix} \wp'''(z - y) \amp \wp'''(y - w) \amp \wp'''(w - z) \\ \wp''(z - y) \amp \wp''(y - w) \amp \wp''(w - z) \\ \wp(z - y) \amp \wp(y - w) \amp \wp(w - z) \end{vmatrix} = \tfrac{1}{2} g_2 \begin{vmatrix} \wp'''(z - y) \amp \wp'''(y - w) \amp \wp'''(w - z) \\ \wp(z - y) \amp \wp(y - w) \amp \wp(w - z) \\ 1 \amp 1 \amp 1 \end{vmatrix}.</mrow>
+                    </md>
+                    (Trinity, 1898.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch20-example-4">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>y = \wp(z) - e_1, \quad y' = \frac{dy}{dz},</mrow>
+                    </md>
+                    shew that <m>y</m> is one of the values of
+                    <md>
+                        <mrow>\left\{y' \left(y - \frac{1}{4} \frac{d^2}{dz^2} \log y'\right)^{\frac{1}{2}} + (e_1 - e_2)(e_1 - e_3)\right\}^{\frac{1}{2}}.</mrow>
+                    </md>
+                    (Math. Trip. 1897.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 5 -->
+        <exercise xml:id="ch20-example-5">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\Sigma \{\wp(z) - e\} \{\wp(y) - \wp(w)\}^2 \{\wp(y + w) - e\}^{\frac{1}{2}} \{\wp(y - w) - e\}^{\frac{1}{2}} = 0,</mrow>
+                    </md>
+                    where the sign of summation refers to the three arguments <m>z</m>, <m>y</m>, <m>w</m>, and <m>e</m> is any one of the
+                    roots <m>e_1</m>, <m>e_2</m>, <m>e_3</m>.
+                    (Math. Trip. 1896.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 6 -->
+        <exercise xml:id="ch20-example-6">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\frac{\wp'(z + \omega_1)}{\wp'(z)} = -\left\{\frac{\wp(\frac{1}{2}\omega_1) - \wp(\omega_1)}{\wp(z) - \wp(\omega_1)}\right\}^2.</mrow>
+                    </md>
+                    (Math. Trip. 1894.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 7 -->
+        <exercise xml:id="ch20-example-7">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\wp(2z) - \wp(\omega_1) = \{\wp'(z)\}^{-2} \{\wp(z) - \wp(\tfrac{1}{2}\omega_1)\}^2 \{\wp(z) - \wp(\omega_2 + \tfrac{1}{2}\omega_1)\}^2.</mrow>
+                    </md>
+                    (Math. Trip. 1894.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 8 -->
+        <exercise xml:id="ch20-example-8">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\wp(u + v) \wp(u - v) = \frac{\{\wp(u)\wp(v) + \frac{1}{4} g_2\}^2 + g_3 \{\wp(u) + \wp(v)\}}{\{\wp(u) - \wp(v)\}^2}.</mrow>
+                    </md>
+                    (Trinity, 1908.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 9 -->
+        <exercise xml:id="ch20-example-9">
+            <statement>
+                <p>
+                    If <m>\wp(u)</m> have primitive periods <m>2\omega_1</m>, <m>2\omega_2</m> and
+                    <md>
+                        <mrow>f(u) = \{\wp(u) - \wp(\omega_2)\}^{\frac{1}{2}},</mrow>
+                    </md>
+                    while <m>\wp_1(u)</m> and <m>f_1(u)</m> are similarly constructed with periods <m>2\omega_1/n</m> and <m>2\omega_2</m>, prove that
+                    <md>
+                        <mrow>\wp_1(u) = \wp(u) + \sum_{m=1}^{n-1} \{\wp(u + 2m\omega_1/n) - \wp(2m\omega_1/n)\},</mrow>
+                    </md>
+                    and
+                    <md>
+                        <mrow>f_1(u) = \frac{\prod\limits_{m=0}^{n-1} f(u + 2m\omega_1/n)}{\prod\limits_{m=1}^{n-1} f(2m\omega_1/n)}.</mrow>
+                    </md>
+                    (Math. Trip. 1914.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 450 (PDF 462) -->
+        <!-- Original: Example 10 -->
+        <exercise xml:id="ch20-example-10">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>x = \wp(u + a), \quad y = \wp(u - a),</mrow>
+                    </md>
+                    where <m>a</m> is constant, shew that the curve on which <m>(x, y)</m> lies is
+                    <md>
+                        <mrow>(xy + cx + cy + \tfrac{1}{4} g_2)^2 = 4 (x + y + c)(cxy - \tfrac{1}{4} g_3),</mrow>
+                    </md>
+                    where <m>c = \wp(2a)</m>.
+                    (Burnside, <pubtitle>Messenger</pubtitle>, xxi.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 11 -->
+        <exercise xml:id="ch20-example-11">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>2\wp''^3(u) - 3g_2 \wp''^2(u) + g_2^3 = 27 \{\wp'^2(u) + g_3\}^2.</mrow>
+                    </md>
+                    (Trinity, 1909.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 12 -->
+        <exercise xml:id="ch20-example-12">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>z = \int_{-\infty}^{x} (x^4 + 6cx^2 + e^2)^{-\frac{1}{2}}\, dx,</mrow>
+                    </md>
+                    verify that
+                    <md>
+                        <mrow>x = \frac{\frac{1}{2} \wp'(z)}{\wp(z) + c},</mrow>
+                    </md>
+                    the elliptic function being formed with the roots <m>-c</m>, <m>\frac{1}{2}(c + e)</m>, <m>\frac{1}{2}(c - e)</m>.
+                    (Trinity, 1905.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 13 -->
+        <exercise xml:id="ch20-example-13">
+            <statement>
+                <p>
+                    If <m>m</m> be any constant, prove that
+                    <md>
+                        <mrow>\amp \frac{1}{\wp'(y)} \int \frac{e^{m\{\wp(z) - \wp(y)\}} \wp'^2(z)\, dz}{\wp(z) - \wp(y)} + \wp'(z) \int \frac{e^{m\{\wp(z) - \wp(y)\}}\, dy}{\wp(z) - \wp(y)}</mrow>
+                        <mrow>\amp \qquad\qquad = -\frac{1}{2} \Sigma \iint \frac{e^{m\{\wp(z) - \wp(y)\}} \wp'^2(z)\, dz\, dy}{\{\wp(z) - e_1\}\{\wp(y) - e_1\}},</mrow>
+                    </md>
+                    where the summation refers to the values of <m>\wp(z)</m> for which <m>\wp'(z)</m> is zero; and the integrals
+                    are indefinite.
+                    (Math. Trip. 1897.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 14 -->
+        <exercise xml:id="ch20-example-14">
+            <statement>
+                <p>
+                    Let
+                    <md>
+                        <mrow>R(x) = Ax^4 + Bx^3 + Cx^2 + Dx + E,</mrow>
+                    </md>
+                    and let <m>\xi = \phi(x)</m> be the function defined by the equation
+                    <md>
+                        <mrow>x = \int^{\xi} \{R(\xi)\}^{-\frac{1}{2}}\, d\xi,</mrow>
+                    </md>
+                    where the lower limit of the integral is arbitrary. Shew that
+                    <!-- As printed, the left-hand denominator is phi(x + y) - phi(a), with x, while every other fraction has a (zoom p462c2). -->
+                    <md>
+                        <mrow>\frac{2\phi'(a)}{\phi(x + y) - \phi(a)} \amp = \frac{\phi'(a + y) + \phi'(a)}{\phi(a + y) - \phi(a)} + \frac{\phi'(a - y) + \phi'(a)}{\phi(a - y) - \phi(a)} - \frac{\phi'(a + y) - \phi'(x)}{\phi(a + y) - \phi(x)}</mrow>
+                        <mrow>\amp \qquad - \frac{\phi'(a - y) - \phi'(x)}{\phi(a - y) - \phi(x)}.</mrow>
+                    </md>
+                    (Hermite, <pubtitle>Proc. Math. Congress</pubtitle>, Chicago, 1896, p. 105.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 15 -->
+        <exercise xml:id="ch20-example-15">
+            <statement>
+                <p>
+                    Shew that, when the change of variables
+                    <md>
+                        <mrow>\xi' = \xi/\eta, \quad \eta' = \xi^3/\eta^2</mrow>
+                    </md>
+                    is applied to the equations
+                    <md>
+                        <mrow>\eta^2 + \eta(1 + p\xi) + \xi^3 = 0, \quad du - \frac{d\xi}{2\eta + 1 + p\xi} = 0,</mrow>
+                    </md>
+                    they transform into the similar equations
+                    <md>
+                        <mrow>\eta'^2 + \eta'(1 + p\xi') + \xi'^3 = 0, \quad du - \frac{d\xi'}{2\eta' + 1 + p\xi'} = 0.</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    Shew that the result of performing this change of variables three times in succession
+                    is a return to the original variables <m>\xi</m>, <m>\eta</m>; and hence prove that, if <m>\xi</m> and <m>\eta</m> be denoted as
+                    functions of <m>u</m> by <m>E(u)</m> and <m>F(u)</m> respectively, then
+                    <md>
+                        <mrow>E(u + A) = \frac{E(u)}{F(u)}, \quad F(u + A) = \frac{E^3(u)}{F^2(u)},</mrow>
+                    </md>
+                    where <m>A</m> is one-third of a period of the functions <m>E(u)</m> and <m>F(u)</m>.
+                </p>
+
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>E(u) = \frac{p^2}{12} - \wp(u;\, g_2,\, g_3),</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>g_2 = 2p + \frac{1}{12} p^4, \quad g_3 = -1 - \frac{1}{6} p^3 - \frac{1}{216} p^6.</mrow>
+                    </md>
+                    (De Brun, <pubtitle>Öfversigt af K. Vet. Akad., Stockholm</pubtitle>, liv.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 451 (PDF 463) -->
+        <!-- Original: Example 16 -->
+        <exercise xml:id="ch20-example-16">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\wp'(z) = \frac{2\sigma(z + \omega_1)\sigma(z + \omega_2)\sigma(z - \omega_1 - \omega_2)}{\sigma^3(z)\sigma(\omega_1)\sigma(\omega_2)\sigma(\omega_1 + \omega_2)},</mrow>
+                    </md>
+                    and
+                    <md>
+                        <mrow>\wp''(z) = \frac{6\sigma(z + a)\sigma(z - a)\sigma(z + c)\sigma(z - c)}{\sigma^4(z)\sigma^2(a)\sigma^2(c)},</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>\wp(a) = (\tfrac{1}{12} g_2)^{\frac{1}{2}}, \quad \wp(c) = -(\tfrac{1}{12} g_2)^{\frac{1}{2}}.</mrow>
+                    </md>
+                    (Math. Trip. 1913.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 17 -->
+        <exercise xml:id="ch20-example-17">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\wp(z - a)\wp(z - b) \amp = \wp(a - b) \{\wp(z - a) + \wp(z - b) - \wp(a) - \wp(b)\}</mrow>
+                        <mrow>\amp \qquad + \wp'(a - b) \{\zeta(z - a) - \zeta(z - b) + \zeta(a) - \zeta(b)\}</mrow>
+                        <mrow>\amp \qquad + \wp(a)\wp(b).</mrow>
+                    </md>
+                    (Math. Trip. 1895.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 18 -->
+        <exercise xml:id="ch20-example-18">
+            <statement>
+                <p>
+                    Shew that
+                    <!-- The prime on the first ℘ of the first numerator did not print clearly: the space for it is there and a trace of it at the top of the ℘ (zooms p463c, p463d). Read as ℘′(u), as the second fraction has ℘′(v). -->
+                    <md>
+                        <mrow>\frac{1}{2} \left\{\frac{\wp'(u) + \wp'(w)}{\wp(u) - \wp(w)} - \frac{\wp'(v) + \wp'(w)}{\wp(v) - \wp(w)}\right\} = -\zeta(w - u) + \zeta(w - v) + \zeta(v) - \zeta(u).</mrow>
+                    </md>
+                    (Math. Trip. 1910.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 19 -->
+        <exercise xml:id="ch20-example-19">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\amp \zeta(u_1) + \zeta(u_2) + \zeta(u_3) - \zeta(u_1 + u_2 + u_3)</mrow>
+                        <mrow>\amp \qquad = \frac{2 \{\wp(u_1) - \wp(u_2)\}\{\wp(u_2) - \wp(u_3)\}\{\wp(u_3) - \wp(u_1)\}}{\wp'(u_1)\{\wp(u_2) - \wp(u_3)\} + \wp'(u_2)\{\wp(u_3) - \wp(u_1)\} + \wp'(u_3)\{\wp(u_1) - \wp(u_2)\}}.</mrow>
+                    </md>
+                    (Math. Trip. 1912.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 20 -->
+        <exercise xml:id="ch20-example-20">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\frac{\sigma(x + y + z)\sigma(x - y)\sigma(y - z)\sigma(z - x)}{\sigma^3(x)\sigma^3(y)\sigma^3(z)} = \frac{1}{2} \begin{vmatrix} 1 \amp \wp(x) \amp \wp'(x) \\ 1 \amp \wp(y) \amp \wp'(y) \\ 1 \amp \wp(z) \amp \wp'(z) \end{vmatrix}.</mrow>
+                    </md>
+                    Obtain the addition-theorem for the function <m>\wp(z)</m> from this result.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 21 -->
+        <exercise xml:id="ch20-example-21">
+            <statement>
+                <p>
+                    Shew by induction, or otherwise, that
+                    <md>
+                        <mrow>\begin{vmatrix} 1 \amp \wp(z_0) \amp \wp'(z_0) \ldots \wp^{(n-1)}(z_0) \\ 1 \amp \wp(z_1) \amp \wp'(z_1) \ldots \wp^{(n-1)}(z_1) \\ \cdots \amp \cdots\cdots \amp \cdots\cdots\cdots\cdots \\ \cdots \amp \cdots\cdots \amp \cdots\cdots\cdots\cdots \\ 1 \amp \wp(z_n) \amp \wp'(z_n) \ldots \wp^{(n-1)}(z_n) \end{vmatrix} = (-)^{\frac{1}{2}n(n-1)} 1\,!\, 2\,! \ldots n\,! \frac{\sigma(z_0 + z_1 + \ldots + z_n) \Pi\sigma(z_\lambda - z_\mu)}{\sigma^{n+1}(z_0) \ldots \sigma^{n+1}(z_n)},</mrow>
+                    </md>
+                    where the product is taken for pairs of all integral values of <m>\lambda</m> and <m>\mu</m> from 0 to <m>n</m>, such
+                    that <m>\lambda \lt \mu</m>.
+                    (Frobenius u. Stickelberger<!-- Original: footnote * --><fn>See also Hermite, <pubtitle>Crelle</pubtitle>, lxxxii. p. 346.</fn>, <pubtitle>Crelle</pubtitle>, lxxxiii. p. 179.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 22 -->
+        <exercise xml:id="ch20-example-22">
+            <statement>
+                <p>
+                    Express
+                    <md>
+                        <mrow>\begin{vmatrix} 1 \amp \wp(x) \amp \wp^2(x) \amp \wp'(x) \\ 1 \amp \wp(y) \amp \wp^2(y) \amp \wp'(y) \\ 1 \amp \wp(z) \amp \wp^2(z) \amp \wp'(z) \\ 1 \amp \wp(u) \amp \wp^2(u) \amp \wp'(u) \end{vmatrix}</mrow>
+                    </md>
+                    as a fraction whose numerator and denominator are products of Sigma-functions.
+                </p>
+
+                <!-- page 452 (PDF 464) -->
+                <!-- The first of the four letters set beside beta, gamma, delta is read as alpha: in the small type it is squat and of their weight (book convention on a / alpha). -->
+                <p>
+                    Deduce that if <m>\alpha = \wp(x)</m>, <m>\beta = \wp(y)</m>, <m>\gamma = \wp(z)</m>, <m>\delta = \wp(u)</m>, where <m>x + y + z + u = 0</m>, then
+                    <md>
+                        <mrow>\amp (e_2 - e_3) \{(\alpha - e_1)(\beta - e_1)(\gamma - e_1)(\delta - e_1)\}^{\frac{1}{2}}</mrow>
+                        <mrow>\amp + (e_3 - e_1) \{(\alpha - e_2)(\beta - e_2)(\gamma - e_2)(\delta - e_2)\}^{\frac{1}{2}}</mrow>
+                        <mrow>\amp + (e_1 - e_2) \{(\alpha - e_3)(\beta - e_3)(\gamma - e_3)(\delta - e_3)\}^{\frac{1}{2}} = (e_2 - e_3)(e_3 - e_1)(e_1 - e_2).</mrow>
+                    </md>
+                    (Math. Trip. 1911.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 23 -->
+        <exercise xml:id="ch20-example-23">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>2\zeta(2u) - 4\zeta(u) \amp = \frac{\wp''(u)}{\wp'(u)},</mrow>
+                        <mrow>3\zeta(3u) - 9\zeta(u) \amp = \frac{\wp'^3(u)}{\wp^4(u) - \frac{1}{2} g_2 \wp^2(u) - g_3 \wp(u) - \frac{1}{48} g_2^2}.</mrow>
+                    </md>
+                    (Math. Trip. 1905.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 24 -->
+        <exercise xml:id="ch20-example-24">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\frac{\sigma(2u)}{\sigma^4(u)} = -\wp'(u), \quad \frac{\sigma(3u)}{\sigma^9(u)} = 3\wp(u)\wp'^2(u) - \tfrac{1}{4} \wp''^2(u),</mrow>
+                    </md>
+                    and prove that <m>\sigma(nu)/\{\sigma(u)\}^{n^2}</m> is a doubly-periodic function of <m>u</m>.
+                    (Math. Trip. 1912.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 25 -->
+        <exercise xml:id="ch20-example-25">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>\zeta(z - a) - \zeta(z - b) - \zeta(a - b) + \zeta(2a - 2b) = \frac{\sigma(z - 2a + b)\sigma(z - 2b + a)}{\sigma(2b - 2a)\sigma(z - a)\sigma(z - b)}.</mrow>
+                    </md>
+                    (Math. Trip. 1895.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 26 -->
+        <exercise xml:id="ch20-example-26">
+            <statement>
+                <p>
+                    Shew that, if <m>z_1 + z_2 + z_3 + z_4 = 0</m>, then
+                    <md>
+                        <mrow>\{\Sigma\zeta(z_r)\}^3 = 3 \{\Sigma\zeta(z_r)\} \{\Sigma\wp(z_r)\} + \Sigma\wp'(z_r),</mrow>
+                    </md>
+                    the summations being taken for <m>r = 1, 2, 3, 4</m>. (Math. Trip. 1897.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 27 -->
+        <exercise xml:id="ch20-example-27">
+            <statement>
+                <p>
+                    Shew that every elliptic function of order <m>n</m> can be expressed as the quotient of
+                    two expressions of the form
+                    <md>
+                        <mrow>a_1 \wp(z + b) + a_2 \wp'(z + b) + \ldots + a_n \wp^{(n-1)}(z + b),</mrow>
+                    </md>
+                    where <m>b</m>, <m>a_1</m>, <m>a_2</m>, <m>\ldots</m> <m>a_n</m> are constants. (Painlevé, <pubtitle>Bulletin de la Soc. Math.</pubtitle> xxvii.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 28 -->
+        <exercise xml:id="ch20-example-28">
+            <statement>
+                <p>
+                    Taking
+                    <md>
+                        <mrow>e_1 \gt e_2 \gt e_3, \quad \wp(\omega) = e_1, \quad \wp(\omega') = e_3,</mrow>
+                    </md>
+                    consider the values assumed by
+                    <md>
+                        <mrow>\zeta(u) - u\zeta(\omega')/\omega'</mrow>
+                    </md>
+                    as <m>u</m> passes along the perimeter of the rectangle whose corners are <m>-\omega</m>, <m>\omega</m>, <m>\omega + \omega'</m>, <m>-\omega + \omega'</m>.
+                    (Math. Trip. 1914.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 29 -->
+        <exercise xml:id="ch20-example-29">
+            <statement>
+                <p>
+                    Obtain an integral of the equation
+                    <md>
+                        <mrow>\frac{1}{w} \frac{d^2 w}{dz^2} = 6\wp(z) + 3b</mrow>
+                    </md>
+                    in the form
+                    <md>
+                        <mrow>\frac{d}{dz} \left[\frac{\sigma(z + c)}{\sigma(z)\sigma(c)} \exp\left\{\frac{z\wp'(c)}{b - 2\wp(c)} - z\zeta(c)\right\}\right],</mrow>
+                    </md>
+                    where <m>c</m> is defined by the equation
+                    <md>
+                        <mrow>(b^2 - 3g_2) \wp(c) = 3 (b^3 + g_3).</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    Also, obtain another integral in the form
+                    <md>
+                        <mrow>\frac{\sigma(z + a_1)\sigma(z + a_2)}{\sigma^2(z)} \exp\{-z\zeta(a_1) - z\zeta(a_2)\},</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>\wp(a_1) + \wp(a_2) = b, \quad \wp'(a_1) + \wp'(a_2) = 0,</mrow>
+                    </md>
+                    and neither <m>a_1 + a_2</m> nor <m>a_1 - a_2</m> is congruent to a period. (Math. Trip. 1912.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 453 (PDF 465) -->
+        <!-- Original: Example 30 -->
+        <exercise xml:id="ch20-example-30">
+            <statement>
+                <p>
+                    Prove that
+                    <md>
+                        <mrow>g(z) = \frac{\sigma(z + z_1)\sigma(z + z_2)\sigma(z + z_3)\sigma(z + z_4)}{\sigma\{2z + \frac{1}{2}(z_1 + z_2 + z_3 + z_4)\}}</mrow>
+                    </md>
+                    is a doubly-periodic function of <m>z</m>, such that
+                    <md>
+                        <mrow>\amp g(z) + g(z + \omega_1) + g(z + \omega_2) + g(z + \omega_1 + \omega_2)</mrow>
+                        <mrow>\amp \qquad = -2\sigma\{\tfrac{1}{2}(z_2 + z_3 - z_1 - z_4)\} \sigma\{\tfrac{1}{2}(z_3 + z_1 - z_2 - z_4)\} \sigma\{\tfrac{1}{2}(z_1 + z_2 - z_3 - z_4)\}.</mrow>
+                    </md>
+                    (Math. Trip. 1893.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 31 -->
+        <exercise xml:id="ch20-example-31">
+            <statement>
+                <!-- The pole written beside beta is read as alpha: squat, of beta's weight (zoom p465c; book convention on a / alpha). -->
+                <p>
+                    If <m>f(z)</m> be a doubly-periodic function of the third order, with poles at <m>z = c_1</m>, <m>z = c_2</m>,
+                    <m>z = c_3</m>, and if <m>\phi(z)</m> be a doubly-periodic function of the second order with the same periods
+                    and poles at <m>z = \alpha</m>, <m>z = \beta</m>, its value in the neighbourhood of <m>z = \alpha</m> being
+                    <md>
+                        <mrow>\phi(z) = \frac{\lambda}{z - \alpha} + \lambda_1 (z - \alpha) + \lambda_2 (z - \alpha)^2 + \ldots,</mrow>
+                    </md>
+                    prove that
+                    <md>
+                        <mrow>\tfrac{1}{2}\lambda^2 \{f''(\alpha) - f''(\beta)\} - \lambda \{f'(\alpha) + f'(\beta)\} \sum_1^3 \phi(c_1) + \{f(\alpha) - f(\beta)\} \left\{3\lambda\lambda_1 + \sum_1^3 \phi(c_2)\phi(c_3)\right\} = 0.</mrow>
+                    </md>
+                    (Math. Trip. 1894.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 32 -->
+        <exercise xml:id="ch20-example-32">
+            <statement>
+                <p>
+                    If <m>\lambda(z)</m> be an elliptic function with two poles <m>a_1</m>, <m>a_2</m>, and if <m>z_1</m>, <m>z_2</m>, <m>\ldots</m> <m>z_{2n}</m> be <m>2n</m>
+                    constants subject only to the condition
+                    <md>
+                        <mrow>z_1 + z_2 + \ldots + z_{2n} = n (a_1 + a_2),</mrow>
+                    </md>
+                    shew that the determinant whose <m>n</m>th row is
+                    <md>
+                        <mrow>1,\ \lambda(z_i),\ \lambda^2(z_i),\ \ldots\ \lambda^n(z_i),\ \lambda_1(z_i),\ \lambda(z_i)\lambda_1(z_i),\ \lambda^2(z_i)\lambda_1(z_i),\ \ldots\ \lambda^{n-2}(z_i)\lambda_1(z_i)</mrow>
+                    </md>
+                    [where <m>\lambda_1(z_i)</m> denotes the result of writing <m>z_i</m> for <m>z</m> in the derivate of <m>\lambda(z)</m>], vanishes
+                    identically. (Math. Trip. 1893.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 33 -->
+        <exercise xml:id="ch20-example-33">
+            <statement>
+                <p>
+                    Deduce from <xref ref="ch20-example-21" text="custom">example 21</xref> by a limiting process, or otherwise prove, that
+                    <md>
+                        <mrow>\begin{vmatrix} \wp'(z) \amp \wp''(z) \ldots \wp^{(n-1)}(z) \\ \wp''(z) \amp \wp'''(z) \ldots \wp^{(n)}(z) \\ \cdots\cdots \amp \cdots\cdots\cdots\cdots \\ \cdots\cdots \amp \cdots\cdots\cdots\cdots \\ \wp^{(n-1)}(z) \amp \wp^{(n)}(z) \ldots \wp^{(2n-3)}(z) \end{vmatrix} = (-)^{n-1} \{1\,!\; 2\,! \ldots (n - 1)\,!\}^2 \sigma(nu)/\{\sigma(u)\}^{n^2}.</mrow>
+                    </md>
+                    (Kiepert, <pubtitle>Crelle</pubtitle>, lxxvi.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 34 -->
+        <exercise xml:id="ch20-example-34">
+            <statement>
+                <p>
+                    Shew that, provided certain conditions of inequality are satisfied,
+                    <md>
+                        <mrow>\frac{\sigma(z + y)}{\sigma(z)\sigma(y)} e^{\frac{-\eta_1 zy}{\omega_1}} = \frac{\pi}{2\omega_1} \left(\cot \frac{\pi z}{2\omega_1} + \cot \frac{\pi y}{2\omega_1}\right) + \frac{2\pi}{\omega_1} \Sigma q^{2mn} \sin \frac{\pi}{\omega_1} (mz + ny),</mrow>
+                    </md>
+                    where the summation applies to all positive integer values of <m>m</m> and <m>n</m>, and <m>q = \exp(\pi i \omega_2/\omega_1)</m>.
+                    (Math. Trip. 1895.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 35 -->
+        <exercise xml:id="ch20-example-35">
+            <statement>
+                <p>
+                    Assuming the formula
+                    <md>
+                        <mrow>\sigma(z) = e^{\frac{\eta_1 z^2}{2\omega_1}} \,.\, \frac{2\omega_1}{\pi} \sin \frac{\pi z}{2\omega_1} \prod_1^{\infty} \frac{1 - 2q^{2s} \cos \frac{\pi z}{\omega_1} + q^{4s}}{(1 - q^{2s})^2},</mrow>
+                    </md>
+                    prove that
+                    <md>
+                        <mrow>\wp(z) = -\frac{\eta_1}{\omega_1} + \left(\frac{\pi}{2\omega_1}\right)^2 \operatorname{cosec}^2 \frac{\pi z}{2\omega_1} - 2 \left(\frac{\pi}{\omega_1}\right)^2 \sum_1^{\infty} \frac{sq^{2s}}{1 - q^{2s}} \cos \frac{s\pi z}{\omega_1},</mrow>
+                    </md>
+                    when <m>z</m> satisfies the inequalities
+                    <md>
+                        <mrow>-2R\left(\frac{\omega_2}{i\omega_1}\right) \lt R\left(\frac{z}{i\omega_1}\right) \lt 2R\left(\frac{\omega_2}{i\omega_1}\right).</mrow>
+                    </md>
+                    (Math. Trip. 1896.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 454 (PDF 466) -->
+        <!-- Original: Example 36 -->
+        <exercise xml:id="ch20-example-36">
+            <statement>
+                <p>
+                    Shew that if <m>2\varpi</m> be any expression of the form <m>2m\omega_1 + 2n\omega_2</m> and if
+                    <md>
+                        <mrow>x = \wp(\tfrac{2}{5}\varpi) + \wp(\tfrac{4}{5}\varpi),</mrow>
+                    </md>
+                    then <m>x</m> is a root of the sextic
+                    <md>
+                        <mrow>x^6 - 5g_2 x^4 - 40g_3 x^3 - 5g_2^2 x^2 - 8g_2 g_3 x - 5g_3^2 = 0,</mrow>
+                    </md>
+                    and obtain all the roots of the sextic. (Trinity, 1898.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 37 -->
+        <exercise xml:id="ch20-example-37">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\int \{(x^2 - a)(x^2 - b)\}^{-\frac{1}{4}}\, dx = -\frac{1}{2} \log \frac{\sigma(z - z_0)}{\sigma(z + z_0)} + \frac{i}{2} \log \frac{\sigma(z - iz_0)}{\sigma(z + iz_0)},</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>x^2 = a + \frac{1}{6} \frac{1}{\wp^2(z) - \wp^2(z_0)}, \quad g_2 = \frac{2b}{3a(a - b)}, \quad g_3 = 0, \quad \wp^2(z_0) = \frac{1}{6(a - b)}.</mrow>
+                    </md>
+                    (Dolbnia, <pubtitle>Darboux' Bulletin</pubtitle> (2), xix.)
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
