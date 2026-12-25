@@ -440,7 +440,7 @@
         <!-- Small type in the original, from here to the end of § 2·3 -->
         <p>
             Infinite series were used by Lord Brouncker in <pubtitle>Phil. Trans.</pubtitle> 1668, and the expressions
-            <em>convergent</em> and <em>divergent</em> were introduced by James Gregory, Professor of Mathematics
+            convergent and divergent were introduced by James Gregory, Professor of Mathematics
             at Edinburgh, in the same year. But the great mathematicians of the 18th century used
             infinite series freely without, for the most part, considering the question of their convergence.
             Thus Euler gave the sum of the series
@@ -1798,7 +1798,7 @@
             <p>
                 Shew that the infinite product
                 <md>
-                    <!-- The fraction bar of the first factor, sin z over z, is not printed on PDF 45; it is supplied, as the other factors have one. -->
+                    <!-- The fraction bars of the first and last factors, sin z over z and sin (1/4)z over (1/4)z, do not print on PDF 45; they are supplied, as the other factors have one. -->
                     <mrow>\frac{\sin z}{z} \,.\, \frac{\sin \frac{1}{2}z}{\frac{1}{2}z} \,.\, \frac{\sin \frac{1}{3}z}{\frac{1}{3}z} \,.\, \frac{\sin \frac{1}{4}z}{\frac{1}{4}z} \ldots</mrow>
                 </md>
                 is absolutely convergent for all values of <m>z</m>.
@@ -2307,7 +2307,7 @@
                     In the series whose general term is
                     <md>
                         <!-- nu: the curved Greek letter, as in the suffixes mu, nu of § 2·5 (the OCR reads v). -->
-                        <mrow>u_n = q^{n - \nu} x^{\frac{1}{2}\nu(\nu + 1)}, \qquad (0 \lt q \lt 1 \lt x)</mrow>
+                        <mrow>u_n = q^{n - \nu} \,.\, x^{\frac{1}{2}\nu(\nu + 1)}, \qquad (0 \lt q \lt 1 \lt x)</mrow>
                     </md>
                     where <m>\nu</m> denotes the number of digits in the expression of <m>n</m> in the ordinary decimal scale
                     of notation, shew that
