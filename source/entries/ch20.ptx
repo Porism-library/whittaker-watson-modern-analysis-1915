@@ -2060,7 +2060,7 @@
 
         <p>
             Let <m>z = \int_{x_0}^{x} \{f(t)\}^{-\frac{1}{2}}\, dt</m>, where <m>x_0</m> is any root of the equation <m>f(x) = 0</m>; then,
-            <em>if the function <m>\wp(z)</m> be constructed</em><!-- Original: footnote † --><fn>See § 21·73<!-- XREF: ch21, § 21·73 -->.</fn> <em>with the invariants <m>g_2</m> and <m>g_3</m>, it is possible
+            if the function <m>\wp(z)</m> be constructed<!-- Original: footnote † --><fn>See § 21·73<!-- XREF: ch21, § 21·73 -->.</fn> with the invariants <m>g_2</m> and <m>g_3</m>, <em>it is possible
             to express <m>x</m> as a rational function of <m>\wp(z;\, g_2,\, g_3)</m></em>.
         </p>
 
