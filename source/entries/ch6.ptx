@@ -2,7 +2,1301 @@
 <!-- Original: VI. The theory of residues; application to the evaluation of definite integrals -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The theory of residues; application to the evaluation of definite integrals</title>
-    <p>
-        Not yet transcribed (printed pages 111-124).
-    </p>
+    <!-- page 111 (PDF 123) -->
+    <!-- The book's sections 6·1, 6·2, 6·21, 6·22, 6·221, ..., 6·4 are all sections here, numbered by PreTeXt in sequence; every reference to them is an xref carrying the printed label. -->
+    <!-- Examples, notes and other passages in small type in the original are marked with a comment where they are not examples. -->
+
+    <!-- Original: § 6·1 -->
+    <section xml:id="ch6-section-residues">
+        <title>Residues</title>
+
+        <p>
+            If the function <m>f(z)</m> has a pole of order <m>m</m> at <m>z = a</m>, then, by the definition
+            of a pole, an equation of the form
+            <md>
+                <mrow>f(z) = \frac{a_{-m}}{(z - a)^m} + \frac{a_{-m+1}}{(z - a)^{m-1}} + \ldots + \frac{a_{-1}}{z - a} + \phi (z),</mrow>
+            </md>
+            where <m>\phi (z)</m> is analytic near and at <m>a</m>, is true near <m>a</m>.
+        </p>
+
+        <p>
+            The coefficient <m>a_{-1}</m> in this expansion is called the <em>residue</em> of the function
+            <m>f(z)</m> relative to the pole <m>a</m>.
+        </p>
+
+        <p>
+            <!-- The circle and the subscripts of the integrals are a heavy Greek alpha (zoom p123a), unlike the italic a of the centre. -->
+            <!-- "so" at the end of the line prints as "sc" (a broken o, zoom p123c). -->
+            Consider now the value of the integral <m>\int_\alpha f(z)\, dz</m>, where the path of
+            integration is a circle<!-- Original: footnote * --><fn>The existence of such a circle is implied in the definition of a pole as an isolated
+            singularity.</fn> <m>\alpha</m>, whose centre is the point <m>a</m> and whose radius <m>\rho</m> is so
+            small that <m>\phi (z)</m> is analytic inside and on the circle.
+        </p>
+
+        <p>
+            We have
+            <md>
+                <mrow>\int_\alpha f(z)\, dz = \sum_{r=m}^{r=1} a_{-r} \int_\alpha \frac{dz}{(z - a)^r} + \int_\alpha \phi (z)\, dz.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now <m>\int_\alpha \phi (z)\, dz = 0</m> by § 5·2<!-- XREF: ch5, § 5·2 -->; and (putting <m>z - a = \rho e^{i\theta}</m>) we have, if <m>r \neq 1</m>,
+            <md>
+                <mrow>\int_\alpha \frac{dz}{(z - a)^r} = \int_0^{2\pi} \frac{\rho e^{i\theta} i\, d\theta}{\rho^r e^{ri\theta}} = \rho^{-r+1} \int_0^{2\pi} e^{(1-r) i\theta} i\, d\theta = \rho^{-r+1} \left[\frac{e^{(1-r) i\theta}}{1 - r}\right]_0^{2\pi} = 0.</mrow>
+            </md>
+            But, when <m>r = 1</m>, we have
+            <md>
+                <mrow>\int_\alpha \frac{dz}{z - a} = \int_0^{2\pi} i\, d\theta = 2\pi i.</mrow>
+            </md>
+            Hence finally
+            <md>
+                <mrow>\int_\alpha f(z)\, dz = 2\pi i a_{-1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now let <m>C</m> be any contour, containing in the region interior to it a number
+            of poles <m>a, b, c, \ldots</m> of a function <m>f(z)</m>, with residues <m>a_{-1}, b_{-1}, c_{-1}, \ldots</m> respectively:
+            and suppose that the function <m>f(z)</m> is analytic throughout <m>C</m> and its
+            interior, except at these poles.
+        </p>
+
+        <p>
+            <!-- page 112 (PDF 124) -->
+            Surround the points <m>a, b, c, \ldots</m> by circles <m>\alpha, \beta, \gamma, \ldots</m> so small that their
+            respective centres are the only singularities inside or on each circle; then the
+            function <m>f(z)</m> is analytic in the closed region bounded by <m>C, \alpha, \beta, \gamma, \ldots</m>.
+        </p>
+
+        <p>
+            Hence, by § 5·2 corollary 3<!-- XREF: ch5, § 5·2 corollary 3 -->,
+            <md>
+                <mrow>\int_C f(z)\, dz \amp= \int_\alpha f(z)\, dz + \int_\beta f(z)\, dz + \ldots</mrow>
+                <mrow>\amp= 2\pi i a_{-1} + 2\pi i b_{-1} + \ldots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Thus we have the <em>theorem of residues</em>, namely that
+        </p>
+
+        <!-- Original: unnumbered theorem (the theorem of residues), set in italics inside the sentence "Thus we have the theorem of residues, namely that ...", page 112 (PDF 124) -->
+        <theorem xml:id="ch6-theorem-residues">
+            <statement>
+                <p>
+                    if <m>f(z)</m> be analytic
+                    throughout a contour <m>C</m> and its interior except at a number of poles inside the
+                    contour, then
+                    <md>
+                        <mrow>\int_C f(z)\, dz = 2\pi i \Sigma R,</mrow>
+                    </md>
+                    where <m>\Sigma R</m> denotes the sum of the residues of the function <m>f(z)</m> at those of its
+                    poles which are situated within the contour <m>C</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This is an extension of the theorem of § 5·21<!-- XREF: ch5, § 5·21 -->.
+        </p>
+
+        <!-- Original: unnumbered Note, headed "Note." in small capitals, small type, page 112 (PDF 124) -->
+        <note xml:id="ch6-note-simple-pole">
+            <p>
+                If <m>a</m> is a <em>simple</em> pole of <m>f(z)</m> the residue of <m>f(z)</m> at that pole is <m>\lim_{z \to a} \{(z - a) f(z)\}</m>.
+            </p>
+        </note>
+    </section>
+
+    <!-- Original: § 6·2 -->
+    <section xml:id="ch6-section-evaluation">
+        <title>The evaluation of definite integrals</title>
+
+        <p>
+            We shall now apply the result of § <xref ref="ch6-section-residues" text="custom">6·1</xref> to evaluating various classes
+            of definite integrals; the methods to be employed in any particular case may
+            usually be seen from the following typical examples.
+        </p>
+    </section>
+
+    <!-- Original: § 6·21 -->
+    <section xml:id="ch6-section-periodic">
+        <title>The evaluation of the integrals of certain periodic functions taken between the limits 0 and <m>2\pi</m></title>
+
+        <p>
+            An integral of the type
+            <md>
+                <mrow>\int_0^{2\pi} R (\cos \theta, \sin \theta)\, d\theta,</mrow>
+            </md>
+            where the integrand is a rational function of <m>\cos \theta</m> and <m>\sin \theta</m> finite on the
+            range of integration, can be evaluated by writing <m>e^{i\theta} = z</m>; since
+            <md>
+                <mrow>\cos \theta = \frac{1}{2} (z + z^{-1}), \quad \sin \theta = \frac{1}{2i} (z - z^{-1}),</mrow>
+            </md>
+            the integral takes the form <m>\int_C S(z)\, dz</m>, where <m>S(z)</m> is a rational function of <m>z</m>
+            finite on the path of integration <m>C</m>, the circle of radius unity whose centre is
+            the origin.
+        </p>
+
+        <p>
+            Therefore, by § <xref ref="ch6-section-residues" text="custom">6·1</xref>, <em>the integral is equal to <m>2\pi i</m> times the sum of the residues
+            of <m>S(z)</m> at those of its poles which are inside that circle.</em>
+        </p>
+
+        <!-- Small type in the original: Examples 1-4 of § 6·21 (PDF 124-125). -->
+        <!-- Original: Example 1 (of § 6·21) -->
+        <example xml:id="ch6-example-periodic-1">
+            <p>
+                <!-- The scan is faint here (zoom p124a): the minus sign in (1 - pz) does not show; the mathematics and the next page's limit require it. -->
+                If <m>0 \lt p \lt 1</m>,
+                <md>
+                    <mrow>\int_0^{2\pi} \frac{d\theta}{1 - 2p \cos \theta + p^2} = \int_C \frac{dz}{i (1 - pz) (z - p)}.</mrow>
+                </md>
+                <!-- page 113 (PDF 125) -->
+                The only pole of the integrand inside the circle is a simple pole at <m>p</m>; and the residue
+                there is
+                <md>
+                    <mrow>\lim_{z \to p} \frac{z - p}{i (1 - pz) (z - p)} = \frac{1}{i (1 - p^2)}.</mrow>
+                </md>
+                Hence
+                <md>
+                    <mrow>\int_0^{2\pi} \frac{d\theta}{1 - 2p \cos \theta + p^2} = \frac{2\pi}{1 - p^2}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 6·21) -->
+        <example xml:id="ch6-example-periodic-2">
+            <p>
+                If <m>0 \lt p \lt 1</m>,
+                <md>
+                    <mrow>\int_0^{2\pi} \frac{\cos^2 3\theta}{1 - 2p \cos 2\theta + p^2}\, d\theta \amp= \int_C \frac{dz}{iz} \left(\frac{1}{2} z^3 + \frac{1}{2} z^{-3}\right)^2 \frac{1}{(1 - pz^2) (1 - pz^{-2})}</mrow>
+                    <mrow>\amp= 2\pi \Sigma R,</mrow>
+                </md>
+                where <m>\Sigma R</m> denotes the sum of the residues of <m>\dfrac{(z^6 + 1)^2}{4z^5 (1 - pz^2) (z^2 - p)}</m> at its poles inside <m>C</m>; these
+                poles are <m>0, -p^{\frac{1}{2}}, p^{\frac{1}{2}}</m>; and the residues at them are <m>\displaystyle -\frac{1 + p^2 + p^4}{4p^3}, \frac{(p^3 + 1)^2}{8p^3 (1 - p^2)}, \frac{(p^3 + 1)^2}{8p^3 (1 - p^2)}</m>;
+                and hence the integral is equal to
+                <md>
+                    <mrow>\frac{\pi (1 - p + p^2)}{1 - p}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 6·21) -->
+        <example xml:id="ch6-example-periodic-3">
+            <p>
+                If <m>n</m> be a positive integer,
+                <md>
+                    <mrow>\int_0^{2\pi} e^{\cos \theta} \cos (n\theta - \sin \theta)\, d\theta = \frac{2\pi}{n!}, \quad \int_0^{2\pi} e^{\cos \theta} \sin (n\theta - \sin \theta)\, d\theta = 0.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 6·21) -->
+        <example xml:id="ch6-example-periodic-4">
+            <p>
+                If <m>a \gt b \gt 0</m>,
+                <md>
+                    <mrow>\int_0^{2\pi} \frac{d\theta}{(a + b \cos \theta)^2} = \frac{2\pi a}{(a^2 - b^2)^{\frac{3}{2}}}, \quad \int_0^{2\pi} \frac{d\theta}{(a + b \cos^2 \theta)^2} = \frac{\pi (2a + b)}{a^{\frac{3}{2}} (a + b)^{\frac{3}{2}}}.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 6·22 -->
+    <section xml:id="ch6-section-infinite-limits">
+        <title>The evaluation of certain types of integrals taken between the limits <m>-\infty</m> and <m>+\infty</m></title>
+
+        <p>
+            <!-- The lower limit -\infty of the first integral is faint (zoom p125c); read from the sense and from the integrals below. -->
+            We shall now evaluate <m>\int_{-\infty}^\infty Q(x)\, dx</m>, where <m>Q(z)</m> is a function such that
+            (i) it is analytic when the imaginary part of <m>z</m> is positive or zero (except at a
+            finite number of poles), (ii) it has no poles on the real axis and (iii) as <m>| z | \to \infty</m>,
+            <m>zQ(z) \to 0</m> uniformly for all values of <m>\arg z</m> such that <m>0 \leqslant \arg z \leqslant \pi</m>; provided
+            that (iv) when <m>x</m> is real, <m>xQ(x) \to 0</m>, as <m>x \to \pm \infty</m>, in such a way<!-- Original: footnote * --><fn>
+            <!-- In the integral, the upper limit is a faint infinity sign and no lower limit can be seen (zoom p125d). -->
+            The condition <m>xQ(x) \to 0</m> is not in itself sufficient to secure the convergence of <m>\int^\infty Q(x)\, dx</m>;
+            consider <m>Q(x) = (x \log x)^{-1}</m>.</fn> that
+            <m>\int_0^\infty Q(x)\, dx</m> and <m>\int_{-\infty}^0 Q(x)\, dx</m> both converge.
+        </p>
+
+        <p>
+            Given <m>\epsilon</m>, we can choose <m>\rho_0</m> (independent of <m>\arg z</m>) such that <m>| zQ(z) | \lt \epsilon/\pi</m>
+            whenever <m>| z | \gt \rho_0</m> and <m>0 \leqslant \arg z \leqslant \pi</m>.
+        </p>
+
+        <p>
+            Consider <m>\int_C Q(z)\, dz</m> taken round a contour <m>C</m> consisting of the part of the
+            real axis joining the points <m>\pm \rho</m> (where <m>\rho \gt \rho_0</m>) and a semicircle <m>\Gamma</m>, of radius <m>\rho</m>,
+            having its centre at the origin, above the real axis.
+        </p>
+
+        <p>
+            <!-- page 114 (PDF 126) -->
+            Then, by § <xref ref="ch6-section-residues" text="custom">6·1</xref>, <m>\int_C Q(z)\, dz = 2\pi i \Sigma R</m>, where <m>\Sigma R</m> denotes the sum of the
+            residues of <m>Q(z)</m> at its poles above the real axis<!-- Original: footnote * --><fn><m>Q(z)</m> has no poles above the real axis outside the contour.</fn>.
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>\left| \int_{-\rho}^\rho Q(z)\, dz - 2\pi i \Sigma R \right| = \left| \int_\Gamma Q(z)\, dz \right|.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In the last integral write <m>z = \rho e^{i\theta}</m>, and then
+            <md>
+                <mrow>\left| \int_\Gamma Q(z)\, dz \right| \amp= \left| \int_0^\pi Q(\rho e^{i\theta}) \rho e^{i\theta} i\, d\theta \right|</mrow>
+                <mrow>\amp\lt \int_0^\pi (\epsilon/\pi)\, d\theta</mrow>
+                <mrow>\amp= \epsilon,</mrow>
+            </md>
+            by § 4·62<!-- XREF: ch4, § 4·62 -->.
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>\lim_{\rho \to \infty} \int_{-\rho}^\rho Q(z)\, dz = 2\pi i \Sigma R.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But the meaning of <m>\int_{-\infty}^\infty Q(x)\, dx</m> is <m>\lim_{\rho, \sigma \to \infty} \int_{-\rho}^\sigma Q(x)\, dx</m>; and since
+            <m>\lim_{\sigma \to \infty} \int_0^\sigma Q(x)\, dx</m> and <m>\lim_{\rho \to \infty} \int_{-\rho}^0 Q(x)\, dx</m> both exist, this double limit is the
+            same as <m>\lim_{\rho \to \infty} \int_{-\rho}^\rho Q(x)\, dx</m>.
+        </p>
+
+        <p>
+            Hence we have proved that
+            <md>
+                <mrow>\int_{-\infty}^\infty Q(x)\, dx = 2\pi i \Sigma R.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This theorem is particularly useful in the special case when <m>Q(x)</m> is a
+            rational function.
+        </p>
+
+        <!-- Original: [Note. ...], a bracketed note headed "Note" in small capitals, page 114 (PDF 126). The brackets that enclose it are kept. -->
+        <note xml:id="ch6-note-condition-iv">
+            <p>
+                [Even if condition (iv) is not satisfied, we still have
+                <md>
+                    <mrow>\int_0^\infty \{Q(x) + Q(-x)\}\, dx = \lim_{\rho \to \infty} \int_{-\rho}^\rho Q(x)\, dx = 2\pi i \Sigma R.]</mrow>
+                </md>
+            </p>
+        </note>
+
+        <!-- Small type in the original: Examples 1-3 of § 6·22 (PDF 126). -->
+        <!-- Original: Example 1 (of § 6·22) -->
+        <example xml:id="ch6-example-infinite-limits-1">
+            <p>
+                The only pole of <m>(z^2 + 1)^{-3}</m> in the upper half plane is a pole at <m>z = i</m> with
+                residue there <m>-\frac{3}{16} i</m>. Therefore
+                <md>
+                    <mrow>\int_{-\infty}^\infty \frac{dx}{(x^2 + 1)^3} = \frac{3}{8} \pi.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 6·22) -->
+        <example xml:id="ch6-example-infinite-limits-2">
+            <p>
+                If <m>a \gt 0</m>, <m>b \gt 0</m>, shew that
+                <md>
+                    <mrow>\int_{-\infty}^\infty \frac{x^4\, dx}{(a + bx^2)^4} = \frac{\pi}{16 a^{\frac{3}{2}} b^{\frac{5}{2}}}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 6·22) -->
+        <example xml:id="ch6-example-infinite-limits-3">
+            <p>
+                <!-- The lower limits -\infty of the first two integrals are faint (zoom p126c). -->
+                By integrating <m>\int e^{-\lambda z^2}\, dz</m> round a parallelogram whose corners are
+                <m>-R, R, R + ai, -R + ai</m> and making <m>R \to \infty</m>, shew that, if <m>\lambda \gt 0</m>, then
+                <md>
+                    <mrow>\int_{-\infty}^\infty e^{-\lambda x^2} \cos (2\lambda a x)\, dx = e^{-\lambda a^2} \int_{-\infty}^\infty e^{-\lambda x^2}\, dx = 2\lambda^{-\frac{1}{2}} e^{-\lambda a^2} \int_0^\infty e^{-x^2}\, dx.</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- page 115 (PDF 127) -->
+    <!-- Original: § 6·221 -->
+    <section xml:id="ch6-section-sines-cosines">
+        <title>Certain infinite integrals involving sines and cosines</title>
+
+        <p>
+            If <m>Q(z)</m> satisfies the conditions (i), (ii) and (iii) of § <xref ref="ch6-section-infinite-limits" text="custom">6·22</xref>, and <m>m \gt 0</m>, then
+            <m>Q(z) e^{miz}</m> also satisfies those conditions.
+        </p>
+
+        <p>
+            Hence <m>\int_0^\infty \{Q(x) e^{mix} + Q(-x) e^{-mix}\}\, dx</m> is equal to <m>2\pi i \Sigma R'</m>, where <m>\Sigma R'</m>
+            means the sum of the residues of <m>Q(z) e^{miz}</m> at its poles in the upper half plane;
+            and so
+        </p>
+
+        <p>
+            (i) If <m>Q(x)</m> is an even function, i.e. if <m>Q(-x) = Q(x)</m>,
+            <md>
+                <mrow>\int_0^\infty Q(x) \cos (mx)\, dx = \pi i \Sigma R'.</mrow>
+            </md>
+        </p>
+
+        <p>
+            (ii) If <m>Q(x)</m> is an odd function,
+            <md>
+                <mrow>\int_0^\infty Q(x) \sin (mx)\, dx = \pi \Sigma R'.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 6·222 -->
+    <section xml:id="ch6-section-jordan">
+        <title>Jordan's lemma</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "lemma" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            The results<!-- Original: footnote * (on the heading) --><fn>Jordan, <pubtitle>Cours d'Analyse</pubtitle>, t. ii. § 270.</fn> of § <xref ref="ch6-section-sines-cosines" text="custom">6·221</xref> are true if <m>Q(z)</m> be subject to the less stringent
+            condition <m>Q(z) \to 0</m> uniformly when <m>0 \leqslant \arg z \leqslant \pi</m> as <m>| z | \to \infty</m> in place of the
+            condition <m>zQ(z) \to 0</m> uniformly.
+        </p>
+
+        <p>
+            To prove this we require a theorem known as Jordan's lemma, viz.
+        </p>
+
+        <!-- Original: unnumbered lemma (Jordan's lemma), set in italics without a heading, page 115 (PDF 127); "arg z" in it is roman. -->
+        <lemma xml:id="ch6-lemma-jordan">
+            <statement>
+                <p>
+                    If <m>Q(z) \to 0</m> uniformly with regard to <m>\arg z</m> as <m>| z | \to \infty</m> when <m>0 \leqslant \arg z \leqslant \pi</m>,
+                    and if <m>Q(z)</m> is analytic when both <m>| z | \gt c</m> (a constant) and <m>0 \leqslant \arg z \leqslant \pi</m>, then
+                    <md>
+                        <mrow>\lim_{\rho \to \infty} \left(\int_\Gamma e^{miz} Q(z)\, dz\right) = 0,</mrow>
+                    </md>
+                    where <m>\Gamma</m> is a semicircle of radius <m>\rho</m> above the real axis with centre at the origin.
+                </p>
+            </statement>
+        </lemma>
+
+        <p>
+            Given <m>\epsilon</m>, choose <m>\rho_0</m> so that <m>| Q(z) | \lt \epsilon/\pi</m> when <m>|z| \gt \rho_0</m> and <m>0 \leqslant \arg z \leqslant \pi</m>;
+            then, if <m>\rho \gt \rho_0</m>,
+            <md>
+                <mrow>\left| \int_\Gamma e^{miz} Q(z)\, dz \right| = \left| \int_0^\pi e^{mi (\rho \cos \theta + i\rho \sin \theta)} Q(\rho e^{i\theta}) \rho e^{i\theta} i\, d\theta \right|.</mrow>
+            </md>
+            But <m>| e^{mi\rho \cos \theta} | = 1</m>, and so
+            <md>
+                <mrow>\left| \int_\Gamma e^{miz} Q(z)\, dz \right| \amp\lt \int_0^\pi (\epsilon/\pi) \rho e^{-m\rho \sin \theta}\, d\theta</mrow>
+                <mrow>\amp= (2\epsilon/\pi) \int_0^{\frac{1}{2}\pi} \rho e^{-m\rho \sin \theta}\, d\theta.</mrow>
+            </md>
+            Now <m>\sin \theta \geqslant 2\theta/\pi</m>, when<!-- Original: footnote † --><fn>This inequality appears obvious when we draw the graphs <m>y = \sin x</m>, <m>y = 2x/\pi</m>; it may be
+            proved by shewing that <m>(\sin \theta)/\theta</m> decreases as <m>\theta</m> increases from 0 to <m>\frac{1}{2}\pi</m>.</fn> <m>0 \leqslant \theta \leqslant \frac{1}{2} \pi</m>, and so
+            <md>
+                <mrow>\left| \int_\Gamma e^{miz} Q(z)\, dz \right| \amp\lt (2\epsilon/\pi) \int_0^{\frac{1}{2}\pi} \rho e^{-2m\rho\theta/\pi}\, d\theta</mrow>
+                <mrow>\amp\lt (2\epsilon/\pi) \,.\, (\pi/2m) \left[-e^{-2m\rho\theta/\pi}\right]_0^{\frac{1}{2}\pi}</mrow>
+                <mrow>\amp\lt \epsilon/m.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- page 116 (PDF 128) -->
+            Hence
+            <md>
+                <mrow>\lim_{\rho \to \infty} \int_\Gamma e^{miz} Q(z)\, dz = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This result is Jordan's lemma.
+        </p>
+
+        <p>
+            Now
+            <md>
+                <mrow>\int_0^\rho \{e^{mix} Q(x) + e^{-mix} Q(-x)\}\, dx = 2\pi i \Sigma R' - \int_\Gamma e^{miz} Q(z)\, dz,</mrow>
+            </md>
+            and, making <m>\rho \to \infty</m>, we see at once that
+            <md>
+                <mrow>\int_0^\infty \{e^{mix} Q(x) + e^{-mix} Q(-x)\}\, dx = 2\pi i \Sigma R',</mrow>
+            </md>
+            which is the result corresponding to the result of § <xref ref="ch6-section-sines-cosines" text="custom">6·221</xref>.
+        </p>
+
+        <!-- Small type in the original: Examples 1-6 of § 6·222 (PDF 128-129). -->
+        <!-- Original: Example 1 (of § 6·222) -->
+        <example xml:id="ch6-example-jordan-1">
+            <p>
+                Shew that, if <m>a \gt 0</m>, then
+                <md>
+                    <mrow>\int_0^\infty \frac{\cos x}{x^2 + a^2}\, dx = \frac{\pi}{2a} e^{-a}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 6·222) -->
+        <example xml:id="ch6-example-jordan-2">
+            <p>
+                Shew that, if <m>a \geqslant 0</m>, <m>b \geqslant 0</m>, then
+                <md>
+                    <mrow>\int_0^\infty \frac{\cos 2ax - \cos 2bx}{x^2}\, dx = \pi (b - a).</mrow>
+                </md>
+            </p>
+            <p>
+                (Take a contour consisting of a large semicircle of radius <m>\rho</m>, a small semicircle of
+                radius <m>\delta</m>, both having their centres at the origin, and the parts of the real axis joining their
+                ends; then make <m>\rho \to \infty</m>, <m>\delta \to 0</m>.)
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 6·222) -->
+        <example xml:id="ch6-example-jordan-3">
+            <p>
+                Shew that, if <m>b \gt 0</m>, <m>m \geqslant 0</m>, then
+                <md>
+                    <mrow>\int_0^\infty \frac{3x^2 - a^2}{(x^2 + b^2)^2} \cos mx\, dx = \frac{\pi e^{-mb}}{4b^3} \{3b^2 - a^2 - mb (3b^2 + a^2)\}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 6·222) -->
+        <example xml:id="ch6-example-jordan-4">
+            <p>
+                Shew that, if <m>k \gt 0</m>, <m>a \gt 0</m>, then
+                <md>
+                    <mrow>\int_0^\infty \frac{x \sin ax}{x^2 + k^2}\, dx = \tfrac{1}{2} \pi e^{-ka}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 5 (of § 6·222) -->
+        <example xml:id="ch6-example-jordan-5">
+            <p>
+                Shew that, if <m>m \geqslant 0</m>, <m>a \gt 0</m>, then
+                <md>
+                    <mrow>\int_0^\infty \frac{\sin mx}{x (x^2 + a^2)^2}\, dx = \frac{\pi}{2a^4} - \frac{\pi e^{-ma}}{4a^3} \left(m + \frac{2}{a}\right).</mrow>
+                </md>
+            </p>
+            <p>
+                (Take the contour of example <xref ref="ch6-example-jordan-2" text="custom">2</xref>.)
+            </p>
+        </example>
+
+        <!-- Original: Example 6 (of § 6·222) -->
+        <example xml:id="ch6-example-jordan-6">
+            <p>
+                Shew that, if the real part of <m>z</m> be positive,
+                <md>
+                    <mrow>\int_0^\infty (e^{-t} - e^{-tz}) \frac{dt}{t} = \log z.</mrow>
+                </md>
+            </p>
+            <p>
+                [We have
+                <md>
+                    <mrow>\int_0^\infty (e^{-t} - e^{-tz}) \frac{dt}{t} \amp= \lim_{\delta \to 0,\, \rho \to \infty} \left\{\int_\delta^\rho \frac{e^{-t}}{t}\, dt - \int_\delta^\rho \frac{e^{-tz}}{t}\, dt\right\}</mrow>
+                    <mrow>\amp= \lim_{\delta \to 0,\, \rho \to \infty} \left\{\int_\delta^\rho \frac{e^{-t}}{t}\, dt - \int_{\delta z}^{\rho z} \frac{e^{-u}}{u}\, du\right\}</mrow>
+                    <mrow>\amp= \lim_{\delta \to 0,\, \rho \to \infty} \left\{\int_\delta^{\delta z} \frac{e^{-t}}{t}\, dt - \int_\rho^{\rho z} \frac{e^{-t}}{t}\, dt\right\},</mrow>
+                </md>
+                since <m>t^{-1} e^{-t}</m> is analytic inside the quadrilateral whose corners are <m>\delta, \delta z, \rho z, \rho</m>.
+            </p>
+            <p>
+                <!-- page 117 (PDF 129) -->
+                Now <m>\int_\rho^{\rho z} t^{-1} e^{-t}\, dt \to 0</m> as <m>\rho \to \infty</m> when <m>R(z) \gt 0</m>; and
+                <md>
+                    <mrow>\int_\delta^{\delta z} t^{-1} e^{-t}\, dt = \log z - \int_\delta^{\delta z} t^{-1} (1 - e^{-t})\, dt \to \log z,</mrow>
+                </md>
+                since
+                <md>
+                    <mrow>t^{-1} (1 - e^{-t}) \to 1 \text{ as } t \to 0.]</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 6·23 -->
+    <!-- Small type in the original: the whole of § 6·23 (PDF 129). -->
+    <section xml:id="ch6-section-principal-values">
+        <title>Principal values of integrals</title>
+
+        <p>
+            It was assumed in §§ <xref ref="ch6-section-infinite-limits" text="custom">6·22</xref>, <xref ref="ch6-section-sines-cosines" text="custom">6·221</xref>, <xref ref="ch6-section-jordan" text="custom">6·222</xref> that the function <m>Q(x)</m> had no poles on the real
+            axis; if the function has a finite number of <em>simple</em> poles on the real axis, we can obtain
+            theorems corresponding to those already obtained, except that the integrals are all principal
+            values (§ 4·5<!-- XREF: ch4, § 4·5 -->) and <m>\Sigma R</m> has to be replaced by <m>\Sigma R + \frac{1}{2} \Sigma R_0</m>, where <m>\Sigma R_0</m> means the sum of
+            the residues at the poles on the real axis. To obtain this result we see that, instead of
+            the former contour, we have to take as contour a circle of radius <m>\rho</m> and the portions of the
+            real axis joining the points
+            <md>
+                <mrow>-\rho, a - \delta_1; \quad a + \delta_1, b - \delta_2; \quad b + \delta_2, c - \delta_3, \ldots</mrow>
+            </md>
+            <!-- A small mark after "with", like a raised asterisk (zoom p129c), is a speck: the page has no footnote for it. -->
+            and small semicircles above the real axis of radii <m>\delta_1, \delta_2, \ldots</m> with centres <m>a, b, c, \ldots</m>, where
+            <m>a, b, c, \ldots</m> are the poles of <m>Q(z)</m> on the real axis; and then we have to make <m>\delta_1, \delta_2, \ldots \to 0</m>;
+            call these semicircles <m>\gamma_1, \gamma_2, \ldots</m>. Then instead of the equation
+            <md>
+                <mrow>\int_{-\rho}^\rho Q(z)\, dz + \int_\Gamma Q(z)\, dz = 2\pi i \Sigma R,</mrow>
+            </md>
+            we get
+            <md>
+                <mrow>P \int_{-\rho}^\rho Q(z)\, dz + \sum_n \lim_{\delta_n \to 0} \int_{\gamma_n} Q(z)\, dz + \int_\Gamma Q(z)\, dz = 2\pi i \Sigma R.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Let <m>a'</m> be the residue of <m>Q(z)</m> at <m>a</m>; then writing <m>z = a + \delta_1 e^{i\theta}</m> on <m>\gamma_1</m> we get
+            <md>
+                <mrow>\int_{\gamma_1} Q(z)\, dz = \int_\pi^0 Q(a + \delta_1 e^{i\theta}) \delta_1 e^{i\theta} i\, d\theta.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But <m>Q(a + \delta_1 e^{i\theta}) \delta_1 e^{i\theta} \to a'</m> uniformly as <m>\delta_1 \to 0</m>; and therefore <m>\lim_{\delta_1 \to 0} \int_{\gamma_1} Q(z)\, dz = -\pi i a'</m>;
+            we thus get
+            <md>
+                <mrow>P \int_{-\rho}^\rho Q(z)\, dz + \int_\Gamma Q(z)\, dz = 2\pi i \Sigma R + \pi i \Sigma R_0,</mrow>
+            </md>
+            and hence, using the arguments of § <xref ref="ch6-section-infinite-limits" text="custom">6·22</xref>, we get
+            <md>
+                <mrow>P \int_{-\infty}^\infty Q(x)\, dx = 2\pi i (\Sigma R + \tfrac{1}{2} \Sigma R_0).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The reader will see at once that the theorems of §§ <xref ref="ch6-section-sines-cosines" text="custom">6·221</xref>, <xref ref="ch6-section-jordan" text="custom">6·222</xref> have precisely similar
+            generalisations.
+        </p>
+
+        <p>
+            The process employed above of inserting arcs of small circles so as to diminish the area
+            of the contour is called <em>indenting</em> the contour.
+        </p>
+    </section>
+
+    <!-- Original: § 6·24 -->
+    <section xml:id="ch6-section-x-power">
+        <title>Evaluation of integrals of the form <m>\int_0^\infty x^{a-1} Q(x)\, dx</m></title>
+
+        <p>
+            Let <m>Q(x)</m> be a rational function of <m>x</m> such that it has no poles on the
+            positive part of the real axis and <m>x^a Q(x) \to 0</m> both when <m>x \to 0</m> and when
+            <m>x \to \infty</m>.
+        </p>
+
+        <!-- page 118 (PDF 130) -->
+        <!-- The print has no number or caption for this figure; it stands beside the text, at the right. -->
+        <figure xml:id="ch6-figure-contour-x-power">
+            <caption/>
+            <image source="ch6-figure-1" width="45%">
+                <description><p>
+                    The contour C of section 6·24: a large circle of radius rho about the origin O, described
+                    counter-clockwise, cut along the positive real axis; a small circle of radius delta about O,
+                    described clockwise; and two straight lines close together along the positive real axis
+                    joining the two circles, the upper one directed outwards from the small circle to the
+                    large one, the lower one directed inwards. The point where the lines meet the large
+                    circle is marked rho. Arrows show the sense of description.
+                </p></description>
+            </image>
+        </figure>
+
+        <p>
+            Consider <m>\int (-z)^{a-1} Q(z)\, dz</m> taken round the contour <m>C</m> shewn in the figure
+            consisting of the arcs of circles of radii
+            <m>\rho</m>, <m>\delta</m> and the straight lines joining their
+            end points; <m>(-z)^{a-1}</m> is to be interpreted
+            as
+            <md>
+                <mrow>\exp \{(a - 1) \log (-z)\}</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\log (-z) = \log | z | + i \arg (-z),</mrow>
+            </md>
+            where
+            <md>
+                <mrow>-\pi \leqslant \arg (-z) \leqslant \pi;</mrow>
+            </md>
+            with these conventions the integrand is
+            one-valued and analytic on and within
+            the contour save at the poles of <m>Q(z)</m>.
+        </p>
+
+        <p>
+            Hence if <m>\Sigma r</m> denote the sum of the
+            residues of <m>(-z)^{a-1} Q(z)</m> at all its poles,
+            <md>
+                <mrow>\int_C (-z)^{a-1} Q(z)\, dz = 2\pi i \Sigma r.</mrow>
+            </md>
+        </p>
+
+        <p>
+            On the small circle write <m>-z = \delta e^{i\theta}</m>, and the integral along it becomes
+            <m>-\int_\pi^{-\pi} (-z)^a Q(z) i\, d\theta</m>, which tends to zero as <m>\delta \to 0</m>.
+        </p>
+
+        <p>
+            On the large semicircle write <m>-z = \rho e^{i\theta}</m>, and the integral along it becomes
+            <m>-\int_{-\pi}^\pi (-z)^a Q(z) i\, d\theta</m>, which tends to zero as <m>\rho \to \infty</m>.
+        </p>
+
+        <p>
+            On one of the lines we write <m>-z = xe^{\pi i}</m>, on the other <m>-z = xe^{-\pi i}</m> and
+            <m>(-z)^{a-1}</m> becomes <m>x^{a-1} e^{\pm (a-1) \pi i}</m>.
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>\lim_{(\delta \to 0,\, \rho \to \infty)} \int_\delta^\rho \{x^{a-1} e^{-(a-1) \pi i} Q(x) - x^{a-1} e^{(a-1) \pi i} Q(x)\}\, dx = 2\pi i \Sigma r;</mrow>
+            </md>
+            and therefore
+            <md>
+                <mrow>\int_0^\infty x^{a-1} Q(x)\, dx = \pi \cosec (a\pi) \Sigma r.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered Corollary (of § 6·24), headed "Corollary." in italics, page 118 (PDF 130) -->
+        <corollary xml:id="ch6-corollary-x-power">
+            <statement>
+                <p>
+                    If <m>Q(x)</m> have a number of simple poles on the positive part
+                    of the real axis, it may be shewn by indenting the contour that
+                    <md>
+                        <mrow>P \int_0^\infty x^{a-1} Q(x)\, dx = \pi \cosec (a\pi) \Sigma r - \pi \cot (a\pi) \Sigma r',</mrow>
+                    </md>
+                    where <m>\Sigma r'</m> is the sum of the residues of <m>z^{a-1} Q(z)</m> at these poles.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Small type in the original: Examples 1-4 of § 6·24 (PDF 130-131). -->
+        <!-- Original: Example 1 (of § 6·24) -->
+        <example xml:id="ch6-example-x-power-1">
+            <p>
+                If <m>0 \lt a \lt 1</m>,
+                <md>
+                    <mrow>\int_0^\infty \frac{x^{a-1}}{1 + x}\, dx = \pi \cosec a\pi, \quad P \int_0^\infty \frac{x^{a-1}}{1 - x}\, dx = \pi \cot a\pi.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- page 119 (PDF 131) -->
+        <!-- Original: Example 2 (of § 6·24) -->
+        <example xml:id="ch6-example-x-power-2">
+            <p>
+                <!-- The lower limit of the integral prints as a blot (zoom p131a); 0, as in the other examples of this section. The a is the Latin italic a, by its stem and foot (zoom p131b). -->
+                If <m>0 \lt z \lt 1</m> and <m>-\pi \lt a \lt \pi</m>,
+                <md>
+                    <mrow>\int_0^\infty \frac{t^{z-1}}{t + e^{ia}}\, dt = \frac{\pi e^{i (z-1) a}}{\sin \pi z}.</mrow>
+                </md>
+            </p>
+            <p>
+                (Minding.)
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 6·24) -->
+        <example xml:id="ch6-example-x-power-3">
+            <p>
+                Shew that, if <m>-1 \lt z \lt 3</m>, then
+                <md>
+                    <mrow>\int_0^\infty \frac{x^z}{(1 + x^2)^2}\, dx = \frac{\pi (1 - z)}{4 \cos \frac{1}{2} \pi z}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 6·24) -->
+        <example xml:id="ch6-example-x-power-4">
+            <p>
+                Shew that, if <m>-1 \lt p \lt 1</m> and <m>-\pi \lt \lambda \lt \pi</m>, then
+                <md>
+                    <mrow>\int_0^\infty \frac{x^{-p}\, dx}{1 + 2x \cos \lambda + x^2} = \frac{\pi}{\sin p\pi} \frac{\sin p\lambda}{\sin \lambda}.</mrow>
+                </md>
+            </p>
+            <p>
+                (Euler.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 6·3 -->
+    <!-- Small type in the original: the whole of §§ 6·3, 6·31 and 6·4 (PDF 131-133). -->
+    <section xml:id="ch6-section-cauchy-integral">
+        <title>Cauchy's integral</title>
+
+        <p>
+            We shall next discuss a class of contour-integrals which are sometimes found useful
+            in analytical investigations.
+        </p>
+
+        <p>
+            Let <m>C</m> be a contour in the <m>z</m>-plane, and let <m>f(z)</m> be a function analytic inside and on <m>C</m>.
+            Let <m>\phi (z)</m> be another function which is analytic inside and on <m>C</m> except at a finite number
+            of poles; let the zeros of <m>\phi (z)</m> in the interior<!-- Original: footnote * --><fn><m>\phi (z)</m> must not have any zeros or poles on <m>C</m>.</fn> of <m>C</m> be <m>a_1, a_2, \ldots</m>, and let their degrees of
+            multiplicity be <m>r_1, r_2, \ldots</m>; and let its poles in the interior of <m>C</m> be <m>b_1, b_2, \ldots</m>, and let their
+            degrees of multiplicity be <m>s_1, s_2, \ldots</m>.
+        </p>
+
+        <p>
+            Then, by the fundamental theorem of residues, <m>\dfrac{1}{2\pi i} \displaystyle\int_C f(z) \frac{\phi'(z)}{\phi (z)}\, dz</m> is equal to the sum
+            of the residues of <m>\dfrac{f(z) \phi'(z)}{\phi (z)}</m> at its poles inside <m>C</m>.
+        </p>
+
+        <p>
+            Now <m>\dfrac{f(z) \phi'(z)}{\phi (z)}</m> can have singularities only at the poles and zeros of <m>\phi (z)</m>. Near one
+            of the zeros, say <m>a_1</m>, we have
+            <md>
+                <mrow>\phi (z) = A (z - a_1)^{r_1} + B (z - a_1)^{r_1 + 1} + \ldots.</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow>\phi'(z) = A r_1 (z - a_1)^{r_1 - 1} + B (r_1 + 1) (z - a_1)^{r_1} + \ldots,</mrow>
+            </md>
+            and
+            <md>
+                <mrow>f(z) = f(a_1) + (z - a_1) f'(a_1) + \ldots.</mrow>
+            </md>
+            Therefore <m>\left\{\dfrac{f(z) \phi'(z)}{\phi (z)} - \dfrac{r_1 f(a_1)}{z - a_1}\right\}</m> is analytic at <m>a_1</m>.
+        </p>
+
+        <p>
+            Thus the residue of <m>\dfrac{f(z) \phi'(z)}{\phi (z)}</m>, at the point <m>z = a_1</m>, is <m>r_1 f(a_1)</m>.
+        </p>
+
+        <p>
+            Similarly the residue at <m>z = b_1</m> is <m>-s_1 f(b_1)</m>; for near <m>z = b_1</m>, we have
+            <md>
+                <mrow>\phi (z) = C (z - b_1)^{-s_1} + D (z - b_1)^{-s_1 + 1} + \ldots,</mrow>
+            </md>
+            and
+            <md>
+                <mrow>f(z) = f(b_1) + (z - b_1) f'(b_1) + \ldots,</mrow>
+            </md>
+            so <m>\dfrac{f(z) \phi'(z)}{\phi (z)} + \dfrac{s_1 f(b_1)}{z - b_1}</m> is analytic at <m>b_1</m>.
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_C f(z) \frac{\phi'(z)}{\phi (z)}\, dz = \Sigma r_1 f(a_1) - \Sigma s_1 f(b_1),</mrow>
+            </md>
+            the summations being extended over all the zeros and poles of <m>\phi (z)</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 6·31 -->
+    <section xml:id="ch6-section-number-of-roots">
+        <title>The number of roots of an equation contained within a contour</title>
+
+        <p>
+            The result of the preceding paragraph can be at once applied to find how many roots of
+            an equation <m>\phi (z) = 0</m> lie within a contour <m>C</m>.
+        </p>
+
+        <p>
+            For, on putting <m>f(z) = 1</m> in the preceding result, we obtain the result that
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_C \frac{\phi'(z)}{\phi (z)}\, dz</mrow>
+            </md>
+            is equal to the excess of the number of zeros over the number of poles of <m>\phi (z)</m> contained in
+            the interior of <m>C</m>, each pole and zero being reckoned according to its degree of multiplicity.
+        </p>
+
+        <!-- page 120 (PDF 132) -->
+        <!-- Original: Example 1 (of § 6·31) -->
+        <example xml:id="ch6-example-number-of-roots-1">
+            <p>
+                Shew that a polynomial <m>\phi (z)</m> of degree <m>m</m> has <m>m</m> roots.
+            </p>
+            <p>
+                <!-- The not-equal sign is printed with a vertical stroke through the two bars; written \neq. -->
+                Let
+                <md>
+                    <mrow>\phi (z) = a_0 z^m + a_1 z^{m-1} + \ldots + a_m, \quad (a_0 \neq 0).</mrow>
+                </md>
+                Then
+                <md>
+                    <mrow>\frac{\phi'(z)}{\phi (z)} = \frac{m a_0 z^{m-1} + \ldots + a_{m-1}}{a_0 z^m + \ldots + a_m}.</mrow>
+                </md>
+            </p>
+            <p>
+                Consequently, for large values of <m>|z|</m>,
+                <md>
+                    <mrow>\frac{\phi'(z)}{\phi (z)} = \frac{m}{z} + O \left(\frac{1}{z^2}\right).</mrow>
+                </md>
+            </p>
+            <p>
+                Thus, if <m>C</m> be a circle of radius <m>\rho</m> whose centre is at the origin, we have
+                <md>
+                    <mrow>\frac{1}{2\pi i} \int_C \frac{\phi'(z)}{\phi (z)}\, dz = \frac{m}{2\pi i} \int_C \frac{dz}{z} + \frac{1}{2\pi i} \int_C O \left(\frac{1}{z^2}\right) dz = m + \frac{1}{2\pi i} \int_C O \left(\frac{1}{z^2}\right) dz.</mrow>
+                </md>
+                But, as in § <xref ref="ch6-section-infinite-limits" text="custom">6·22</xref>,
+                <md>
+                    <mrow>\int_C O \left(\frac{1}{z^2}\right) dz \to 0</mrow>
+                </md>
+                as <m>\rho \to \infty</m>; and hence as <m>\phi (z)</m> has no poles in the interior of <m>C</m>, the total number of
+                zeros of <m>\phi (z)</m> is
+                <md>
+                    <mrow>\lim_{\rho \to \infty} \frac{1}{2\pi i} \int_C \frac{\phi'(z)}{\phi (z)}\, dz = m.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 6·31) -->
+        <example xml:id="ch6-example-number-of-roots-2">
+            <p>
+                If at all points of a contour <m>C</m> the inequality
+                <md>
+                    <mrow>|a_k z^k| \gt |a_0 + a_1 z + \ldots + a_{k-1} z^{k-1} + a_{k+1} z^{k+1} + \ldots + a_m z^m|</mrow>
+                </md>
+                is satisfied, then the contour contains <m>k</m> roots of the equation
+                <md>
+                    <mrow>a_m z^m + a_{m-1} z^{m-1} + \ldots + a_1 z + a_0 = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                For write
+                <md>
+                    <mrow>f(z) = a_m z^m + a_{m-1} z^{m-1} + \ldots + a_1 z + a_0.</mrow>
+                </md>
+                Then
+                <md>
+                    <mrow>f(z) \amp= a_k z^k \left(1 + \frac{a_m z^m + \ldots + a_{k+1} z^{k+1} + a_{k-1} z^{k-1} + \ldots + a_0}{a_k z^k}\right)</mrow>
+                    <mrow>\amp= a_k z^k (1 + U),</mrow>
+                </md>
+                <!-- The bound a is the Latin italic a, like the a_k beside it (zoom p132b), and so in the footnote. -->
+                where <m>| U | \leqslant a \lt 1</m> on the contour, <m>a</m> being independent<!-- Original: footnote * --><fn><m>| U |</m> is a continuous function of <m>z</m> on <m>C</m>, and so <em>attains</em> its upper bound (§ 3·62<!-- XREF: ch3, § 3·62 -->). Hence its
+                upper bound <m>a</m> must be less than 1.</fn> of <m>z</m>.
+            </p>
+            <p>
+                Therefore the number of roots of <m>f(z)</m> contained in <m>C</m>
+                <md>
+                    <mrow>= \frac{1}{2\pi i} \int_C \frac{f'(z)}{f(z)}\, dz = \frac{1}{2\pi i} \int_C \left(\frac{k}{z} + \frac{1}{1 + U} \frac{dU}{dz}\right) dz.</mrow>
+                </md>
+            </p>
+            <p>
+                But <m>\displaystyle\int_C \frac{dz}{z} = 2\pi i</m>; and, since <m>| U | \lt 1</m>, we can expand <m>(1 + U)^{-1}</m> in the uniformly convergent
+                series
+                <md>
+                    <mrow>1 - U + U^2 - U^3 + \ldots,</mrow>
+                </md>
+                so
+                <md>
+                    <mrow>\int_C \frac{1}{1 + U} \frac{dU}{dz}\, dz = [U - \tfrac{1}{2} U^2 + \tfrac{1}{3} U^3 - \ldots]_C = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Therefore the number of roots contained in <m>C</m> is equal to <m>k</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 6·31) -->
+        <example xml:id="ch6-example-number-of-roots-3">
+            <p>
+                Find how many roots of the equation
+                <md>
+                    <mrow>z^6 + 6z + 10 = 0</mrow>
+                </md>
+                lie in each quadrant of the Argand diagram.
+            </p>
+            <p>
+                (Clare, 1900.)
+            </p>
+        </example>
+    </section>
+
+    <!-- page 121 (PDF 133) -->
+    <!-- Original: § 6·4 -->
+    <section xml:id="ch6-section-derivate-zeros">
+        <title>Connexion between the zeros of a function and the zeros of its derivate</title>
+
+        <p>
+            Macdonald<!-- Original: footnote * --><fn><pubtitle>Proc. London Math. Soc.</pubtitle> xxix. (1898).</fn> has shewn that
+        </p>
+
+        <!-- Original: unnumbered theorem (Macdonald's), set in italics inside the sentence "Macdonald has shewn that ...", page 121 (PDF 133) -->
+        <theorem xml:id="ch6-theorem-macdonald">
+            <statement>
+                <p>
+                    if <m>f(z)</m> be a function of <m>z</m> analytic throughout the interior of
+                    a single closed contour <m>C</m>, defined by the equation <m>| f(z) | = M</m>, where <m>M</m> is a constant, then the
+                    number of zeros of <m>f(z)</m> in this region exceeds the number of zeros of the derived function
+                    <m>f'(z)</m> in the same region by unity.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            On <m>C</m> let <m>f(z) = Me^{i\theta}</m>; then at points on <m>C</m>
+            <md>
+                <mrow>f'(z) = Me^{i\theta} i \frac{d\theta}{dz}, \quad f''(z) = Me^{i\theta} \left\{i \frac{d^2\theta}{dz^2} - \left(\frac{d\theta}{dz}\right)^2\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence, by § <xref ref="ch6-section-number-of-roots" text="custom">6·31</xref>, the excess of the number of zeros of <m>f(z)</m> over the number of zeros
+            of <m>f'(z)</m> inside<!-- Original: footnote † --><fn><m>f'(z)</m> does not vanish on <m>C</m> unless <m>C</m> has a node or other singular point; for, if <m>f = \phi + i\psi</m>,
+            where <m>\phi</m> and <m>\psi</m> are real, since <m>\displaystyle i \frac{\partial f}{\partial x} = \frac{\partial f}{\partial y}</m>, it follows that if <m>f'(z) = 0</m> at any point, then
+            <m>\displaystyle\frac{\partial \phi}{\partial x}, \frac{\partial \phi}{\partial y}, \frac{\partial \psi}{\partial x}, \frac{\partial \psi}{\partial y}</m> all vanish; and these are sufficient conditions for a singular point on
+            <m>\phi^2 + \psi^2 = M^2</m>.</fn> <m>C</m> is
+            <md>
+                <mrow>\frac{1}{2\pi i} \int_C \frac{f'(z)}{f(z)}\, dz - \frac{1}{2\pi i} \int_C \frac{f''(z)}{f'(z)}\, dz = -\frac{1}{2\pi i} \int_C \left(\frac{d^2\theta}{dz^2} \bigg/ \frac{d\theta}{dz}\right) dz.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Let <m>s</m> be the arc of <m>C</m> measured from a fixed point and let <m>\psi</m> be the angle the tangent to
+            <m>C</m> makes with <m>Ox</m>; then
+            <md>
+                <mrow>-\frac{1}{2\pi i} \int_C \left(\frac{d^2\theta}{dz^2} \bigg/ \frac{d\theta}{dz}\right) dz \amp= -\frac{1}{2\pi i} \left[\log \frac{d\theta}{dz}\right]_C</mrow>
+                <mrow>\amp= -\frac{1}{2\pi i} \left[\log \frac{d\theta}{ds} - \log \frac{dz}{ds}\right]_C.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now <m>\displaystyle\log \frac{d\theta}{ds}</m> is purely real and its initial value is the same as its final value; and
+            <m>\displaystyle\log \frac{dz}{ds} = i\psi</m>; hence the excess of the number of zeros of <m>f(z)</m> over the number of zeros of
+            <m>f'(z)</m> is the change in <m>\psi/2\pi</m> in describing the curve <m>C</m>; and it is obvious<!-- Original: footnote ‡ --><fn>A formal proof could be given, but it would be long and difficult.</fn> that if <m>C</m> is any
+            ordinary curve, <m>\psi</m> increases by <m>2\pi</m> as the point of contact of the tangent describes the
+            curve <m>C</m>; this gives the required result.
+        </p>
+
+        <!-- Original: Example 1 (of § 6·4) -->
+        <example xml:id="ch6-example-derivate-zeros-1">
+            <p>
+                Deduce from Macdonald's result the theorem that a polynomial of degree
+                <m>n</m> has <m>n</m> zeros.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 6·4) -->
+        <example xml:id="ch6-example-derivate-zeros-2">
+            <p>
+                Deduce from Macdonald's result that if a function <m>f(z)</m>, analytic for real
+                values of <m>z</m>, has all its coefficients real, and all its zeros real and different, then between
+                two consecutive zeros of <m>f(z)</m> there is one zero and one only of <m>f'(z)</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: unnumbered "References.", page 121 (PDF 133) -->
+    <!-- Small capitals in the authors' names and in the roman numerals are set in ordinary case. -->
+    <references xml:id="ch6-references">
+        <title>References</title>
+
+        <biblio type="raw" xml:id="ch6-biblio-jordan">M. C. Jordan, <pubtitle>Cours d'Analyse</pubtitle>, t. ii. Chap. vi.</biblio>
+        <biblio type="raw" xml:id="ch6-biblio-goursat">E. Goursat, <pubtitle>Cours d'Analyse</pubtitle>, Chap. xiv.</biblio>
+        <biblio type="raw" xml:id="ch6-biblio-lindelof">E. Lindelöf, <pubtitle>Le Calcul des Résidus</pubtitle>, Chap. ii.</biblio>
+    </references>
+
+    <!-- page 122 (PDF 134) -->
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 122 (PDF 134) -->
+    <exercises xml:id="ch6-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch6-example-1">
+            <statement>
+                <p>
+                    A function <m>\phi (z)</m> is zero when <m>z = 0</m>, and is real when <m>z</m> is real, and is analytic when
+                    <m>|z| \leqslant 1</m>; if <m>f(x, y)</m> is the coefficient of <m>i</m> in <m>\phi (x + iy)</m>, prove that if <m>-1 \lt x \lt 1</m>,
+                    <md>
+                        <mrow>\int_0^{2\pi} \frac{x \sin \theta}{1 - 2x \cos \theta + x^2} f(\cos \theta, \sin \theta)\, d\theta = \pi \phi (x).</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Trinity, 1898.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch6-example-2">
+            <statement>
+                <p>
+                    By integrating <m>\dfrac{e^{\pm aiz}}{e^{2\pi z} - 1}</m> round a contour formed by the rectangle whose corners are
+                    <m>0, R, R + i, i</m> (the rectangle being indented at 0 and <m>i</m>) and making <m>R \to \infty</m>, shew that
+                    <md>
+                        <mrow>\int_0^\infty \frac{\sin ax}{e^{2\pi x} - 1}\, dx = \frac{1}{4} \frac{e^a + 1}{e^a - 1} - \frac{1}{2a}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Legendre.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch6-example-3">
+            <statement>
+                <p>
+                    By integrating <m>\log (-z) Q(z)</m> round the contour of § <xref ref="ch6-section-x-power" text="custom">6·24</xref>, where <m>Q(z)</m> is a rational
+                    function such that <m>zQ(z) \to 0</m> as <m>|z| \to 0</m> and as <m>|z| \to \infty</m>, shew that if <m>Q(z)</m> has no poles
+                    on the positive part of the real axis, <m>\int_0^\infty Q(x)\, dx</m> is equal to the sum of the residues of
+                    <m>\log (-z) Q(z)</m> at the poles of <m>Q(z)</m>; where the imaginary part of <m>\log (-z)</m> lies between <m>\pm \pi</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch6-example-4">
+            <statement>
+                <p>
+                    Shew that, if <m>a \gt 0</m>, <m>b \gt 0</m>,
+                    <md>
+                        <mrow>\int_0^\infty e^{a \cos bx} \sin (a \sin bx) \frac{dx}{x} = \tfrac{1}{2} \pi (e^a - 1).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 5 -->
+        <exercise xml:id="ch6-example-5">
+            <statement>
+                <p>
+                    <!-- The two lines are joined at the right by one large brace, followed by a full stop. -->
+                    Shew that
+                    <md>
+                        <mrow>\left.\begin{aligned} \int_0^{\frac{\pi}{2}} \frac{a \sin 2x}{1 - 2a \cos 2x + a^2}\, x\, dx \amp= \frac{1}{4} \pi \log (1 + a), \quad (-1 \lt a \lt 1) \\ \amp= \frac{1}{4} \pi \log (1 + a^{-1}), \quad (a^2 \gt 1) \end{aligned}\right\}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Cauchy.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 6 -->
+        <exercise xml:id="ch6-example-6">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\int_0^\infty \frac{\sin \phi_1 x}{x} \frac{\sin \phi_2 x}{x} \ldots \frac{\sin \phi_n x}{x} \cos a_1 x \ldots \cos a_m x \frac{\sin ax}{x}\, dx = \frac{\pi}{2} \phi_1 \phi_2 \ldots \phi_n,</mrow>
+                    </md>
+                    if <m>\phi_1, \phi_2, \ldots \phi_n, a_1, a_2, \ldots a_m</m> be real and <m>a</m> be positive and
+                    <md>
+                        <mrow>a \gt |\phi_1| + |\phi_2| + \ldots + |\phi_n| + |a_1| + \ldots + |a_m|.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Störmer.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 7 -->
+        <exercise xml:id="ch6-example-7">
+            <statement>
+                <p>
+                    <!-- The page prints u = f(z) and the u-plane (zoom p134d); the OCR reads w. -->
+                    If a point <m>z</m> describes a circle <m>C</m> of centre <m>a</m>, and if <m>f(z)</m> be analytic throughout
+                    <m>C</m> and its interior except at a number of poles inside <m>C</m>, then the point <m>u = f(z)</m> will
+                    describe a closed curve <m>\gamma</m> in the <m>u</m>-plane. Shew that if to each element of <m>\gamma</m> be attributed
+                    a mass proportional to the corresponding element of <m>C</m>, the centre of gravity of <m>\gamma</m> is the
+                    point <m>r</m>, where <m>r</m> is the sum of the residues of <m>\dfrac{f(z)}{z - a}</m> at its poles in the interior of <m>C</m>.
+                </p>
+                <p>
+                    (Amigues.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 8 -->
+        <exercise xml:id="ch6-example-8">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\int_{-\infty}^\infty \frac{dx}{(x^2 + b^2) (x^2 + a^2)^2} = \frac{\pi (2a + b)}{2a^3 b (a + b)^2}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 9 -->
+        <exercise xml:id="ch6-example-9">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\int_0^\infty \frac{dx}{(a + bx^2)^n} = \frac{\pi}{2^n b^{\frac{1}{2}}} \frac{1 \,.\, 3 \ldots (2n - 3)}{1 \,.\, 2 \ldots (n - 1)} \frac{1}{a^{n - \frac{1}{2}}}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 123 (PDF 135) -->
+        <!-- Original: Example 10 -->
+        <exercise xml:id="ch6-example-10">
+            <statement>
+                <p>
+                    If <m>F_n(x) = \prod_{m=1}^{n-1} \prod_{p=1}^{n-1} (1 - x^{mp})</m>, shew that the series
+                    <md>
+                        <mrow>f(x) = -\sum_{n=2}^\infty \frac{F_n(xn^{-1})}{(x^n n^{-n} - 1) n^{n-1}}</mrow>
+                    </md>
+                    is an analytic function when <m>x</m> is not a root of any of the equations <m>x^n = n^n</m>; and that the
+                    sum of the residues of <m>f(x)</m> contained in the ring-shaped space included between two
+                    circles whose centres are at the origin, one having a small radius and the other having
+                    a radius between <m>n</m> and <m>n + 1</m>, is equal to the number of prime numbers less than <m>n + 1</m>.
+                </p>
+                <p>
+                    (Laurent.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 11 -->
+        <exercise xml:id="ch6-example-11">
+            <statement>
+                <p>
+                    If <m>A</m> and <m>B</m> represent on the Argand diagram two given roots (real or imaginary)
+                    of the equation <m>f(z) = 0</m> of degree <m>n</m>, with real or imaginary coefficients, shew that there is
+                    at least one root of the equation <m>f'(z) = 0</m> within a circle whose centre is the middle point
+                    of <m>AB</m> and whose radius is <m>\frac{1}{2} AB \cot \dfrac{\pi}{n}</m>.
+                </p>
+                <p>
+                    (Grace, <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> xi.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 12 -->
+        <exercise xml:id="ch6-example-12">
+            <statement>
+                <p>
+                    <!-- The letter is the Greek nu, curled at the left and unlike the pointed italic v (zoom p135b). -->
+                    Shew that, if <m>0 \lt \nu \lt 1</m>,
+                    <md>
+                        <mrow>\frac{e^{2\pi i\nu x}}{1 - e^{2\pi ix}} = \frac{1}{2\pi i} \lim_{n \to \infty} \sum_{k=-n}^{n} \frac{e^{2k\nu\pi i}}{k - x}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    [Consider <m>\displaystyle\int \frac{e^{(2\nu - 1) z\pi i}}{\sin \pi z} \frac{dz}{z - x}</m> round a circle of radius <m>n + \frac{1}{2}</m>; and make <m>n \to \infty</m>.]
+                </p>
+                <p>
+                    (Kronecker.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 13 -->
+        <exercise xml:id="ch6-example-13">
+            <statement>
+                <p>
+                    Shew that, if <m>m \gt 0</m>, then
+                    <md>
+                        <mrow>\amp \int_0^\infty \frac{\sin^n mt}{t^n}\, dt</mrow>
+                        <mrow>\amp= \frac{\pi m^{n-1}}{2^n \,.\, (n - 1)!} \left\{n^{n-1} - \frac{n}{1} (n - 2)^{n-1} + \frac{n (n - 1)}{2!} (n - 4)^{n-1} - \frac{n (n - 1) (n - 2)}{3!} (n - 6)^{n-1} + \ldots\right\}.</mrow>
+                    </md>
+                    Discuss the discontinuity of the integral at <m>m = 0</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 14 -->
+        <exercise xml:id="ch6-example-14">
+            <statement>
+                <p>
+                    If <m>A + B + C + \ldots = 0</m> and <m>a, b, c, \ldots</m> are positive, shew that
+                    <md>
+                        <mrow>\int_0^\infty \frac{A \cos ax + B \cos bx + \ldots + K \cos kx}{x}\, dx = -A \log a - B \log b - \ldots - K \log k.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Wolstenholme.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 15 -->
+        <exercise xml:id="ch6-example-15">
+            <statement>
+                <p>
+                    By considering <m>\displaystyle\int \frac{e^{x (k + ti)}}{k + ti}\, dt</m> taken round a rectangle indented at the origin, shew
+                    that, if <m>k \gt 0</m>,
+                    <md>
+                        <mrow>i \lim_{\rho \to \infty} \int_{-\rho}^\rho \frac{e^{x (k + ti)}}{k + ti}\, dt = \pi i + \lim_{\rho \to \infty} P \int_{-\rho}^\rho \frac{e^{xti}}{t}\, dt,</mrow>
+                    </md>
+                    and thence deduce, by using the contour of § <xref ref="ch6-section-jordan" text="custom">6·222</xref> example <xref ref="ch6-example-jordan-2" text="custom">2</xref>, or its reflexion in the real
+                    axis (according as <m>x \geqslant 0</m> or <m>x \lt 0</m>), that
+                    <!-- A small mark after the numerator (zoom p135c) is a speck. -->
+                    <md>
+                        <mrow>\lim_{\rho \to \infty} \frac{1}{\pi} \int_{-\rho}^\rho \frac{e^{x (k + ti)}}{k + ti}\, dt = 2, 1 \text{ or } 0,</mrow>
+                    </md>
+                    according as <m>x \gt 0</m>, <m>x = 0</m> or <m>x \lt 0</m>.
+                </p>
+                <p>
+                    [This integral is known as Cauchy's <em>discontinuous factor</em>.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 16 -->
+        <exercise xml:id="ch6-example-16">
+            <statement>
+                <p>
+                    Shew that, if <m>0 \lt a \lt 2</m>, <m>b \gt 0</m>, <m>r \gt 0</m>, then
+                    <md>
+                        <mrow>\int_0^\infty x^{a-1} \sin (\tfrac{1}{2} a\pi - bx) \frac{r\, dx}{x^2 + r^2} = \tfrac{1}{2} \pi r^{a-1} e^{-br}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 124 (PDF 136) -->
+        <!-- Original: Example 17 -->
+        <exercise xml:id="ch6-example-17">
+            <statement>
+                <p>
+                    Let <m>t \gt 0</m> and let <m>\sum_{n=-\infty}^{\infty} e^{-n^2 \pi t} = \psi (t)</m>.
+                </p>
+                <p>
+                    <!-- Small vertical marks beside the integral sign and under psi(t) (zoom p136a) are specks, not the book's. -->
+                    By considering <m>\displaystyle\int \frac{e^{-z^2 \pi t}}{e^{2\pi iz} - 1}\, dz</m> round a rectangle whose corners are <m>\pm (N + \frac{1}{2}) \pm i</m>, where
+                    <m>N</m> is an integer, and making <m>N \to \infty</m>, shew that
+                    <md>
+                        <mrow>\psi (t) = \int_{-\infty - i}^{\infty - i} \frac{e^{-z^2 \pi t}}{e^{2\pi iz} - 1}\, dz - \int_{-\infty + i}^{\infty + i} \frac{e^{-z^2 \pi t}}{e^{2\pi iz} - 1}\, dz.</mrow>
+                    </md>
+                </p>
+                <p>
+                    By expanding these integrands in powers of <m>e^{-2\pi iz}</m>, <m>e^{2\pi iz}</m> respectively and integrating
+                    term-by-term, deduce from § <xref ref="ch6-section-infinite-limits" text="custom">6·22</xref> example <xref ref="ch6-example-infinite-limits-3" text="custom">3</xref> that
+                    <md>
+                        <mrow>\psi (t) = \frac{1}{(\pi t)^{\frac{1}{2}}} \psi (1/t) \int_{-\infty}^\infty e^{-x^2}\, dx.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Hence, by putting <m>t = 1</m> shew that
+                    <md>
+                        <mrow>\psi (t) = t^{-\frac{1}{2}} \psi (1/t).</mrow>
+                    </md>
+                </p>
+                <p>
+                    [This result is due to Jacobi, <pubtitle>Ges. Werke</pubtitle>, ii. p. 188.]
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 18 -->
+        <exercise xml:id="ch6-example-18">
+            <statement>
+                <p>
+                    <!-- Small vertical marks above the summation sign and above t^{-1/2} (zoom p136b) are specks. -->
+                    Shew that, if <m>t \gt 0</m>,
+                    <md>
+                        <mrow>\sum_{n=-\infty}^{\infty} e^{-n^2 \pi t - 2n\pi a t} = t^{-\frac{1}{2}} e^{\pi a^2 t} \left\{1 + 2 \sum_{n=1}^{\infty} e^{-n^2 \pi/t} \cos 2n\pi a\right\}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Jacobi; and Landsberg, <pubtitle>Crelle</pubtitle>, cxi.)
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
