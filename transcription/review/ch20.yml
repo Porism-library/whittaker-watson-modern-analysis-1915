@@ -1,0 +1,10 @@
+entry: ch20
+decisions:
+  - pdf_page: 458
+    where: "§ 20·6, paragraph beginning 'Let z = ∫ {f(t)}^{-1/2} dt'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "the scan sets 'if the function ℘(z) be constructed† with the invariants g2 and g3,' in roman; italics begin only at 'it is possible'. Emphasis moved accordingly."
+summary: "One finding, confirmed on the scan and fixed: an italic run on PDF 458 began too early. Nothing else to add."
