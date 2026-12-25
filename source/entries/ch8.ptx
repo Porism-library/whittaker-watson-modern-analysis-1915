@@ -2,7 +2,828 @@
 <!-- Original: VIII. Asymptotic expansions and summable series -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Asymptotic expansions and summable series</title>
-    <p>
-        Not yet transcribed (printed pages 150-159).
-    </p>
+    <!-- page 150 (PDF 162) -->
+    <!-- The book's sections 8·1, 8·2, 8·21, 8·3, 8·31, ..., 8·5 are all sections here, numbered by PreTeXt in sequence; every reference to them is an xref carrying the printed label. -->
+    <!-- Examples, notes and other passages in small type in the original are marked with a comment where they are not examples. -->
+
+    <!-- Original: § 8·1 -->
+    <section xml:id="ch8-section-simple-example">
+        <title>Simple example of an asymptotic expansion</title>
+
+        <p>
+            Consider the function <m>f(x) = \int_x^\infty t^{-1} e^{x-t}\, dt</m>, where <m>x</m> is real and positive,
+            and the path of integration is the real axis.
+        </p>
+
+        <p>
+            By repeated integrations by parts, we obtain
+            <md>
+                <mrow>f(x) = \frac{1}{x} - \frac{1}{x^2} + \frac{2!}{x^3} - \ldots + \frac{(-)^{n-1} (n - 1)!}{x^n} + (-)^n n! \int_x^\infty \frac{e^{x-t}\, dt}{t^{n+1}}.</mrow>
+            </md>
+            In connexion with the function <m>f(x)</m>, we therefore consider the expression
+            <md>
+                <mrow>u_n = \frac{(-)^{n-1} (n - 1)!}{x^n},</mrow>
+            </md>
+            and we shall write
+            <md>
+                <mrow>\sum_{m=1}^{n} u_m = \frac{1}{x} - \frac{1}{x^2} + \frac{2!}{x^3} - \ldots + \frac{(-)^n n!}{x^{n+1}} = S_n (x).</mrow>
+            </md>
+            Then we have <m>|u_m / u_{m-1}| = (m - 1) x^{-1} \to \infty</m> as <m>m \to \infty</m>. <em>The series <m>\Sigma u_m</m> is
+            therefore divergent for all values of <m>x</m>.</em> In spite of this, however, the series
+            can be used for the calculation of <m>f(x)</m>; this can be seen in the following way.
+        </p>
+
+        <p>
+            Take any fixed value for the number <m>n</m>, and calculate the value of <m>S_n</m>.
+            We have
+            <md>
+                <mrow>f(x) - S_n (x) = (-)^{n+1} (n + 1)! \int_x^\infty \frac{e^{x-t}\, dt}{t^{n+2}},</mrow>
+            </md>
+            and therefore, since <m>e^{x-t} \leqslant 1</m>,
+            <md>
+                <mrow>|f(x) - S_n (x)| = (n + 1)! \int_x^\infty \frac{e^{x-t}\, dt}{t^{n+2}} \lt (n + 1)! \int_x^\infty \frac{dt}{t^{n+2}} \lt \frac{n!}{x^{n+1}}.</mrow>
+            </md>
+            For values of <m>x</m> which are sufficiently large, the right-hand member of this
+            equation is very small. Thus if we take <m>x \geqslant 2n</m>, we have
+            <md>
+                <mrow>|f(x) - S_n (x)| \lt \frac{1}{2^{n+1} n^2},</mrow>
+            </md>
+            <!-- page 151 (PDF 163) -->
+            which for large values of <m>n</m> is very small. It follows therefore that <em>the value
+            of the function <m>f(x)</m> can be calculated with great accuracy for large values of <m>x</m>,
+            by taking the sum of a suitable number of terms of the series <m>\Sigma u_m</m>.</em>
+        </p>
+
+        <!-- Small type in the original: the next paragraph and its display (PDF 163). -->
+        <p>
+            Taking even fairly small values of <m>x</m> and <m>n</m>
+            <md>
+                <mrow>S_5 (10) = {\cdot}09152, \text{ and } 0 \lt f(10) - S_5 (10) \lt {\cdot}00012.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The series is on this account said to be an <em>asymptotic expansion</em> of the
+            function <m>f(x)</m>. The precise definition of an asymptotic expansion will now
+            be given.
+        </p>
+    </section>
+
+    <!-- Original: § 8·2 -->
+    <section xml:id="ch8-section-definition">
+        <title>Definition of an asymptotic expansion</title>
+
+        <p>
+            A divergent series
+            <md>
+                <mrow>A_0 + \frac{A_1}{z} + \frac{A_2}{z^2} + \ldots + \frac{A_n}{z^n} + \ldots,</mrow>
+            </md>
+            in which the sum of the first <m>(n + 1)</m> terms is <m>S_n (z)</m>, is said to be an <em>asymptotic
+            expansion</em> of a function <m>f(z)</m> for a given range of values of <m>\arg z</m>, if the
+            expression <m>R_n (z) = z^n \{f(z) - S_n (z)\}</m> satisfies the condition
+            <md>
+                <mrow>\lim_{|z| \to \infty} R_n (z) = 0 \quad (n \text{ fixed}),</mrow>
+            </md>
+            even though
+            <md>
+                <mrow>\lim_{n \to \infty} |R_n (z)| = \infty \quad (z \text{ fixed}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            When this is the case, we can make
+            <md>
+                <mrow>|z^n \{f(z) - S_n (z)\}| \lt \epsilon,</mrow>
+            </md>
+            where <m>\epsilon</m> is arbitrarily small, by taking <m>|z|</m> sufficiently large.
+        </p>
+
+        <p>
+            We denote the fact that the series is the asymptotic expansion of <m>f(z)</m> by
+            writing
+            <md>
+                <mrow>f(z) \sim \sum_{n=1}^{\infty} A_n z^{-n}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The definition which has just been given is due to Poincaré<!-- Original: footnote * --><fn><pubtitle>Acta Mathematica</pubtitle>, viii. (1886), pp. 295<ndash/>344.</fn>. Special
+            asymptotic expansions had, however, been discovered and used in the
+            eighteenth century by Stirling, Maclaurin and Euler. Asymptotic expansions
+            are of great importance in the theory of Linear Differential Equations,
+            and in Dynamical Astronomy; some applications will be given in subsequent
+            chapters of the present work.
+        </p>
+
+        <p>
+            <!-- The arrow in "n! x^{-1} -> 0" is broken in the print (zoom p163c), showing as two dots and a head. -->
+            The example discussed in § <xref ref="ch8-section-simple-example" text="custom">8·1</xref> clearly satisfies the definition just
+            given: for, when <m>x</m> is positive, <m>|x^n \{f(x) - S_n (x)\}| \lt n! x^{-1} \to 0</m> as <m>x \to \infty</m>.
+        </p>
+
+        <!-- Small type in the original: the next paragraph (PDF 163). -->
+        <p>
+            For the sake of simplicity, in this chapter we shall for the most part consider
+            asymptotic expansions only in connexion with real positive values of the argument.
+            The theory for complex values of the argument may be discussed by an extension of the
+            analysis.
+        </p>
+    </section>
+
+    <!-- page 152 (PDF 164) -->
+    <!-- Original: § 8·21 -->
+    <!-- Small type in the original: the whole of § 8·21 (PDF 164). -->
+    <section xml:id="ch8-section-another-example">
+        <title>Another example of an asymptotic expansion</title>
+
+        <p>
+            As a second example, consider the function <m>f(x)</m>, represented by the series
+            <md>
+                <mrow>f(x) = \sum_{k=1}^{\infty} \frac{c^k}{x + k},</mrow>
+            </md>
+            where <m>x \gt 0</m> and <m>0 \lt c \lt 1</m>.
+        </p>
+
+        <p>
+            The ratio of the <m>k</m>th term of this series to the <m>(k - 1)</m>th is less than <m>c</m>, and consequently
+            the series converges for all positive values of <m>x</m>. We shall confine our attention to positive
+            values of <m>x</m>. We have, when <m>x \gt k</m>,
+            <md>
+                <mrow>\frac{1}{x + k} = \frac{1}{x} - \frac{k}{x^2} + \frac{k^2}{x^3} - \frac{k^3}{x^4} + \frac{k^4}{x^5} - \ldots.</mrow>
+            </md>
+            If, therefore, it were allowable<!-- Original: footnote * --><fn>It is not allowable, since <m>k \gt x</m> for all terms of the series after some definite term.</fn> to expand each fraction <m>\dfrac{1}{x + k}</m> in this way, and to
+            rearrange the series for <m>f(x)</m> in descending powers of <m>x</m>, we should obtain the formal series
+            <md>
+                <mrow>\frac{A_1}{x} + \frac{A_2}{x^2} + \ldots + \frac{A_n}{x^n} + \ldots,</mrow>
+            </md>
+            where
+            <md>
+                <!-- UNREADABLE: PDF page 164, the exponent of k in A_n is damaged (zooms p164c, p164d): a heavy italic n with a stroke through it, and above it a faint n and a short vertical mark. Supplied as n-1, which the expansion above and the last term of S_n(x) below require. -->
+                <mrow>A_n = (-)^{n-1} \sum_{k=1}^{\infty} k^{n-1} c^k.</mrow>
+            </md>
+            But this procedure is not legitimate, and in fact <m>\sum\limits_{n=1}^{\infty} A_n x^{-n}</m> diverges. We can, however,
+            shew that it is an asymptotic expansion of <m>f(x)</m>.
+        </p>
+
+        <p>
+            For let
+            <md>
+                <mrow>S_n (x) = \frac{A_1}{x} + \frac{A_2}{x^2} + \ldots + \frac{A_n}{x^{n+1}}.</mrow>
+            </md>
+            Then
+            <md>
+                <!-- The lower limits of the two sums print faintly, as if k-1; read as k=1. -->
+                <mrow>S_n (x) \amp= \sum_{k=1}^{\infty} \left(\frac{c^k}{x} - \frac{k c^k}{x^2} + \frac{k^2 c^k}{x^3} + \ldots + \frac{(-)^n k^n c^k}{x^{n+1}}\right)</mrow>
+                <mrow>\amp= \sum_{k=1}^{\infty} \left\{1 - \left(-\frac{k}{x}\right)^{n+1}\right\} \frac{c^k}{x + k};</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>|f(x) - S_n (x)| = \left|\sum_{k=1}^{\infty} \left(-\frac{k}{x}\right)^{n+1} \frac{c^k}{x + k}\right| \lt x^{-n-2} \sum_{k=1}^{\infty} k^n c^k.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now <m>\sum\limits_{k=1}^{\infty} k^n c^k</m> converges for any given value of <m>n</m> and is equal to <m>C_n</m>, say; and hence
+            <!-- The absolute-value bars print faintly (zoom p164e). -->
+            <m>|f(x) - S_n (x)| \lt C_n x^{-n-2}</m>.
+        </p>
+
+        <p>
+            Consequently
+            <md>
+                <mrow>f(x) \sim \sum_{n=1}^{\infty} A_n x^{-n}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: Example (of § 8·21) -->
+        <example xml:id="ch8-example-another-example">
+            <p>
+                If <m>f(x) = \int_x^\infty e^{x^2 - t^2}\, dt</m>, where <m>x</m> is positive and the path of integration is the
+                real axis, prove that
+                <md>
+                    <mrow>f(x) \sim \frac{1}{2x} - \frac{1}{2^2 x^3} + \frac{1 \,.\, 3}{2^3 x^5} - \frac{1 \,.\, 3 \,.\, 5}{2^4 x^7} + \ldots.</mrow>
+                </md>
+            </p>
+            <p>
+                [In fact, it was shewn by Stokes in 1857 that
+                <md>
+                    <!-- The upper limit of the integral prints very faintly (zoom p164h); read as x. -->
+                    <mrow>\int_0^x e^{x^2 - t^2}\, dt \sim \pm \tfrac{1}{2} \sqrt{\pi}\, e^{x^2} - \left(\frac{1}{2x} - \frac{1}{2^2 x^3} + \frac{1 \,.\, 3}{2^3 x^5} - \frac{1 \,.\, 3 \,.\, 5}{2^4 x^7} + \ldots\right);</mrow>
+                </md>
+                the upper or lower sign is to be taken according as <m>-\frac{1}{2}\pi \lt \arg x \lt \frac{1}{2}\pi</m> or <m>\frac{1}{2}\pi \lt \arg x \lt \frac{3}{2}\pi</m>.]
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 8·3 -->
+    <section xml:id="ch8-section-multiplication">
+        <title>Multiplication of asymptotic expansions</title>
+
+        <p>
+            We shall now shew that two asymptotic expansions, valid for a common
+            range of values of <m>\arg z</m>, can be multiplied together in the same way as
+            ordinary series, the result being a new asymptotic expansion.
+        </p>
+
+        <p>
+            <!-- page 153 (PDF 165) -->
+            For let
+            <md>
+                <mrow>f(z) \amp\sim \sum_{m=0}^{\infty} A_m z^{-m},</mrow>
+                <mrow>\phi (z) \amp\sim \sum_{m=0}^{\infty} B_m z^{-m},</mrow>
+            </md>
+            and let <m>S_n (z)</m> and <m>T_n (z)</m> be the sums of their first <m>(n + 1)</m> terms; so that,
+            <m>n</m> being fixed,
+            <md>
+                <!-- A blot covers most of the first z (zoom p165a); read as z, as in the second formula. -->
+                <mrow>f(z) - S_n (z) = o (z^{-n}), \quad \phi (z) - T_n (z) = o (z^{-n}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Then, if <m>C_m = A_0 B_m + A_1 B_{m-1} + \ldots + A_m B_0</m>, it is obvious that<!-- Original: footnote * --><fn>See § <xref ref="ch2-section-order-of" text="custom">2·11</xref>; we use <m>o (z^{-n})</m> to denote <em>any</em> function <m>\psi (z)</m> such that <m>z^n \psi (z) \to 0</m> as <m>z \to \infty</m>.<!-- The infinity sign at the end prints broken, like an x (zoom p165d). --></fn>
+            <md>
+                <mrow>S_n (z) T_n (z) = \sum_{m=0}^{n} C_m z^{-m} + o (z^{-n}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            But
+            <md>
+                <mrow>f(z) \phi (z) \amp= \{S_n (z) + o (z^{-n})\} \{T_n (z) + o (z^{-n})\}</mrow>
+                <mrow>\amp= S_n (z) T_n (z) + o (z^{-n})</mrow>
+                <mrow>\amp= \sum_{m=0}^{n} C_m z^{-m} + o (z^{-n}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            This result being true for <em>any</em> fixed value of <m>n</m>, we see that
+            <md>
+                <mrow>f(z) \phi (z) \sim \sum_{m=0}^{\infty} C_m z^{-m}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 8·31 -->
+    <section xml:id="ch8-section-integration">
+        <title>Integration of asymptotic expansions</title>
+
+        <p>
+            We shall now shew that it is permissible to integrate an asymptotic
+            expansion term by term, the resulting series being the asymptotic expansion
+            of the integral of the function represented by the original series.
+        </p>
+
+        <p>
+            For let
+            <md>
+                <mrow>f(x) \sim \sum_{m=2}^{\infty} A_m x^{-m}, \text{ and let } S_n (x) = \sum_{m=2}^{n} A_m x^{-m}.</mrow>
+            </md>
+            Then, given any positive number <m>\epsilon</m>, we can find <m>x_0</m> such that
+            <md>
+                <mrow>|f(x) - S_n (x)| \lt \epsilon |x|^{-n} \text{ when } x \gt x_0,</mrow>
+            </md>
+            and therefore
+            <md>
+                <mrow>\left|\int_x^\infty f(x)\, dx - \int_x^\infty S_n (x)\, dx\right| \amp\leqslant \int_x^\infty |f(x) - S_n (x)|\, dx</mrow>
+                <mrow>\amp\lt \frac{\epsilon}{(n - 1) x^{n-1}}.</mrow>
+            </md>
+            But
+            <md>
+                <mrow>\int_x^\infty S_n (x)\, dx = \frac{A_2}{x} + \frac{A_3}{2x^2} + \ldots + \frac{A_n}{(n - 1) x^{n-1}},</mrow>
+            </md>
+            and therefore
+            <md>
+                <mrow>\int_x^\infty f(x)\, dx \sim \sum_{m=2}^{\infty} \frac{A_m}{(m - 1) x^{m-1}}.</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original: the next paragraph (PDF 165). -->
+        <p>
+            On the other hand, it is not in general permissible to differentiate an asymptotic
+            expansion; this may be seen by considering <m>e^{-x} \sin (e^x)</m>.
+        </p>
+    </section>
+
+    <!-- page 154 (PDF 166) -->
+    <!-- Original: § 8·32 -->
+    <section xml:id="ch8-section-uniqueness">
+        <title>Uniqueness of an asymptotic expansion</title>
+
+        <p>
+            A question naturally suggests itself, as to whether a given series can be
+            the asymptotic expansion of several distinct functions. The answer to this
+            is in the affirmative. To shew this, we first observe that there are functions
+            <m>L (x)</m> which are represented asymptotically by a series all of whose terms are
+            zero, i.e. functions such that <m>\lim\limits_{x \to \infty} x^n L (x) = 0</m> for every fixed value of <m>n</m>. The
+            function <m>e^{-x}</m> is such a function when <m>x</m> is positive. The asymptotic expansion<!-- Original: footnote * --><fn>It has been shewn that when the coefficients in the expansion satisfy certain inequalities,
+            there is only one <em>analytic</em> function with that asymptotic expansion. See <pubtitle>Phil. Trans.</pubtitle> 213, A,
+            pp. 279<ndash/>313.</fn>
+            of a function <m>J (x)</m> is therefore also the asymptotic expansion of
+            <md>
+                <mrow>J (x) + L (x).</mrow>
+            </md>
+        </p>
+
+        <!-- Small type in the original: the next two paragraphs (PDF 166). -->
+        <p>
+            On the other hand, a function cannot be represented by more than one distinct
+            asymptotic expansion over the whole of a given range of values of <m>z</m>; for if
+            <md>
+                <mrow>f(z) \sim \sum_{m=0}^{\infty} A_m z^{-m}, \quad f(z) \sim \sum_{m=0}^{\infty} B_m z^{-m},</mrow>
+            </md>
+            then
+            <md>
+                <mrow>\lim_{z \to \infty} z^n \left(A_0 + \frac{A_1}{z} + \ldots + \frac{A_n}{z^n} - B_0 - \frac{B_1}{z} - \ldots - \frac{B_n}{z^n}\right) = 0,</mrow>
+            </md>
+            which can only be if
+            <md>
+                <mrow>A_0 = B_0; \quad A_1 = B_1, \quad \ldots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Important examples of asymptotic expansions will be discussed later, in connexion
+            with the Gamma-function (<xref ref="ch12" text="custom">Chapter xii</xref>) and Bessel functions (<xref ref="ch17" text="custom">Chapter xvii</xref>).
+        </p>
+    </section>
+
+    <!-- Original: § 8·4 -->
+    <section xml:id="ch8-section-summing">
+        <title>Methods of <sq>summing</sq> series</title>
+
+        <p>
+            We have seen that it is possible to obtain a development of the form
+            <md>
+                <mrow>f(x) = \sum_{m=1}^{n} A_m x^{-m} + R_n (x),</mrow>
+            </md>
+            where <m>R_n (x) \to \infty</m> as <m>n \to \infty</m>, and the series <m>\sum\limits_{m=1}^{\infty} A_m x^{-m}</m> does not converge.
+        </p>
+
+        <p>
+            We now consider what meaning, if any, can be attached to the <sq>sum</sq> of
+            a non-convergent series. That is to say, given a set of numbers <m>a_1, a_2, \ldots</m>,
+            we wish to formulate definite rules by which we can obtain from them a
+            number <m>S</m> such that <m>S = \sum\limits_{n=0}^{\infty} a_n</m> if <m>\sum\limits_{n=0}^{\infty} a_n</m> converges, and such that <m>S</m> exists
+            when this series does not converge.
+        </p>
+    </section>
+
+    <!-- Original: § 8·41 -->
+    <section xml:id="ch8-section-borel">
+        <title>Borel's method of summation</title>
+
+        <p>
+            <!-- The footnote mark † is printed on the heading, after "Borel's". -->
+            We have seen<!-- Original: footnote † (on the heading) --><fn>Borel, <pubtitle>Leçons sur les Séries Divergentes</pubtitle>.</fn> (§ 7·81<!-- XREF: ch7, § 7·81 -->) that
+            <md>
+                <mrow>\sum_{n=0}^{\infty} a_n z^n = \int_0^\infty e^{-t} \phi (tz)\, dt,</mrow>
+            </md>
+            where <m>\phi (tz) = \sum\limits_{n=0}^{\infty} \dfrac{a_n t^n z^n}{n!}</m>, the equation certainly being true inside the circle
+            <!-- page 155 (PDF 167) -->
+            of convergence of <m>\sum\limits_{n=0}^{\infty} a_n z^n</m>. If the integral exists at points <m>z</m> outside this
+            circle, we define the <sq>Borel sum</sq> of <m>\sum\limits_{n=0}^{\infty} a_n z^n</m> to mean the integral.
+        </p>
+
+        <p>
+            Thus, whenever <m>R (z) \lt 1</m>, the <sq>Borel sum</sq> of the series <m>\sum\limits_{n=0}^{\infty} z^n</m> is
+            <md>
+                <mrow>\int_0^\infty e^{-t} e^{tz}\, dt = (1 - z)^{-1}.</mrow>
+            </md>
+            If the <sq>Borel sum</sq> exists we say that the series is <sq>summable <m>(B)</m>.</sq>
+        </p>
+    </section>
+
+    <!-- Original: § 8·42 -->
+    <section xml:id="ch8-section-euler">
+        <title>Euler's method of summation</title>
+
+        <p>
+            <!-- The footnote mark * is printed on the heading, after "Euler's". -->
+            A method<!-- Original: footnote * (on the heading) --><fn><pubtitle>Instit. Calc. Diff.</pubtitle> (1755). See Borel, <em>loc. cit.</em> Introduction.</fn>, practically due to Euler, is suggested by the theorem of § <xref ref="ch3-section-abel-continuity" text="custom">3·71</xref>:
+            the <sq>sum</sq> of <m>\sum\limits_{n=0}^{\infty} a_n</m> may be defined as <m>\lim\limits_{x \to 1-0} \sum\limits_{n=0}^{\infty} a_n x^n</m>, when this limit exists.
+        </p>
+
+        <p>
+            Thus the <sq>sum</sq> of the series <m>1 - 1 + 1 - 1 + \ldots</m> would be
+            <md>
+                <mrow>\lim_{x \to 1-0} (1 - x + x^2 - \ldots) = \lim_{x \to 1-0} (1 + x)^{-1} = \tfrac{1}{2}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 8·43 -->
+    <section xml:id="ch8-section-cesaro">
+        <title>Cesàro's method of summation</title>
+
+        <p>
+            <!-- The footnote mark † is printed on the heading, after "Cesàro's". -->
+            Let<!-- Original: footnote † (on the heading) --><fn><pubtitle>Bulletin des Sciences Math.</pubtitle> sér. 2, t. xiv. p. 114.</fn> <m>s_n = a_1 + a_2 + \ldots + a_n</m>; then <em>if <m>S = \lim\limits_{n \to \infty} \dfrac{1}{n} (s_1 + s_2 + \ldots + s_n)</m> exists,</em> we
+            say that <m>\sum\limits_{n=1}^{\infty} a_n</m> is <sq><em>summable <m>(C\,1)</m></em>,</sq> and that its sum <m>(C\,1)</m> is <m>S</m>. It is
+            <!-- The footnote mark ‡ is printed inside the quotation marks, after "consistency" and before the comma; PreTeXt allows no fn inside sq, so it follows the closing mark. -->
+            necessary to establish the <sq>condition of consistency,</sq><!-- Original: footnote ‡ --><fn>See the end of § <xref ref="ch8-section-summing" text="custom">8·4</xref>.</fn> namely that <m>S = \sum\limits_{n=1}^{\infty} a_n</m>
+            when this series is convergent.
+        </p>
+
+        <p>
+            To obtain the required result, let <m>\sum\limits_{m=1}^{\infty} a_m = s</m>, <m>\sum\limits_{m=1}^{n} s_m = n S_n</m>; then we have
+            to prove that <m>S_n \to s</m>.
+        </p>
+
+        <p>
+            Given <m>\epsilon</m>, we can choose <m>n</m> such that <m>\left|\sum\limits_{m=n+1}^{n+p} a_m\right| \lt \epsilon</m> for all values of <m>p</m>, and
+            so <m>|s - s_n| \leqslant \epsilon</m>.
+        </p>
+
+        <p>
+            Then, if <m>\nu \gt n</m>, we have
+            <md>
+                <mrow>S_\nu = a_1 + a_2 \left(1 - \frac{1}{\nu}\right) + \ldots + a_n \left(1 - \frac{n - 1}{\nu}\right) + a_{n+1} \left(1 - \frac{n}{\nu}\right) + \ldots + a_\nu \left(1 - \frac{\nu - 1}{\nu}\right).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since <m>1, 1 - \nu^{-1}, 1 - 2\nu^{-1}, \ldots</m> is a positive decreasing sequence, it follows
+            from Abel's inequality (§ <xref ref="ch2-section-abel-inequality" text="custom">2·301</xref>) that
+            <md>
+                <!-- The closing absolute-value bar before "<" and the bar of the fraction (n+1)/nu print too faintly to see (zoom p167d); both are supplied. -->
+                <mrow>\left|a_{n+1} \left(1 - \frac{n}{\nu}\right) + a_{n+2} \left(1 - \frac{n + 1}{\nu}\right) + \ldots + a_\nu \left(1 - \frac{\nu - 1}{\nu}\right)\right| \lt \left(1 - \frac{n}{\nu}\right) \epsilon.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- page 156 (PDF 168) -->
+            Therefore
+            <md>
+                <mrow>\left|S_\nu - \left\{a_1 + a_2 \left(1 - \frac{1}{\nu}\right) + \ldots + a_n \left(1 - \frac{n - 1}{\nu}\right)\right\}\right| \lt \left(1 - \frac{n}{\nu}\right) \epsilon.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Making <m>\nu \to \infty</m>, we see that, if <m>S</m> be any of the limit points (§ <xref ref="ch2-section-bolzano-weierstrass" text="custom">2·21</xref>) of <m>S_\nu</m>,
+            then
+            <md>
+                <mrow>\left|S - \sum_{m=1}^{n} a_m\right| \leqslant \epsilon.</mrow>
+            </md>
+            Therefore, since <m>|s - s_n| \leqslant \epsilon</m>, we have
+            <md>
+                <mrow>|S - s| \leqslant 2\epsilon.</mrow>
+            </md>
+            This inequality being true for <em>every</em> positive value of <m>\epsilon</m> we infer, as in § <xref ref="ch2-section-bolzano-weierstrass" text="custom">2·21</xref>,
+            that <m>S = s</m>; that is to say <m>S_\nu</m> has the unique limit <m>s</m>; this is the theorem which
+            had to be proved.
+        </p>
+
+        <!-- Small type in the original: Examples 1 and 2 of § 8·43 (PDF 168). -->
+        <!-- Original: Example 1 (of § 8·43) -->
+        <example xml:id="ch8-example-cesaro-1">
+            <p>
+                Frame a definition of <sq>uniform summability <m>(C\,1)</m> of a series of variable
+                terms.</sq>
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 8·43) -->
+        <example xml:id="ch8-example-cesaro-2">
+            <p>
+                <!-- The right-hand side is printed as a capital S (zoom p168h), though the sum is called s earlier in the sentence. Kept as printed. -->
+                If <m>b_{n,\nu} \geqslant b_{n+1,\nu} \geqslant 0</m> when <m>n \lt \nu</m>, and if, when <m>n</m> is <em>fixed</em>, <m>\lim\limits_{\nu \to \infty} b_{n,\nu} = 1</m>, and
+                if <m>\sum\limits_{m=1}^{\infty} a_m = s</m>, then <m>\lim\limits_{\nu \to \infty} \left\{\sum\limits_{n=1}^{\nu} a_n b_{n,\nu}\right\} = S</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 8·431 -->
+    <!-- Small type in the original: the whole of § 8·431 (PDF 168). -->
+    <section xml:id="ch8-section-cesaro-general">
+        <title>Cesàro's general method of summation</title>
+
+        <p>
+            A series <m>\sum\limits_{n=0}^{\infty} a_n</m> is said to be <sq>summable <m>(Cr)</m></sq> if <m>\lim\limits_{\nu \to \infty} \sum\limits_{n=0}^{\nu} a_n b_{n,\nu}</m> exists, where
+            <md>
+                <mrow>b_{0,\nu} = 1, \quad b_{n,\nu} = \left\{\left(1 + \frac{r}{\nu + 1 - n}\right) \left(1 + \frac{r}{\nu + 2 - n}\right) \ldots \left(1 + \frac{r}{\nu - 1}\right)\right\}^{-1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            It follows from § <xref ref="ch8-section-cesaro" text="custom">8·43</xref> example <xref ref="ch8-example-cesaro-2" text="custom">2</xref> that the <sq>condition of consistency</sq> is satisfied; in
+            fact it can be proved<!-- Original: footnote * --><fn>Bromwich, <pubtitle>Infinite Series</pubtitle>, § 122.</fn> that if a series is summable <m>(Cr')</m> it is also summable <m>(Cr)</m> when
+            <m>r \gt r'</m>; the condition of consistency is the particular case of this result when <m>r = 0</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 8·44 -->
+    <!-- Small type in the original: the whole of § 8·44 (PDF 168). -->
+    <section xml:id="ch8-section-riesz">
+        <title>The method of summation of Riesz</title>
+
+        <p>
+            <!-- The footnote mark † is printed on the heading, after "Riesz". -->
+            A more extended method<!-- Original: footnote † (on the heading) --><fn><pubtitle>Comptes Rendus</pubtitle>, cxlix. pp. 18<ndash/>21.</fn> of <sq>summing</sq> a series than the preceding is by means of
+            <md>
+                <mrow>\lim_{\nu \to \infty} \sum_{n=1}^{\nu} \left(1 - \frac{\lambda_n}{\lambda_\nu}\right)^r a_n</mrow>
+            </md>
+            in which <m>\lambda_n</m> is any real function of <m>n</m> which tends to infinity with <m>n</m>. A series for which
+            this limit exists is said to be <sq>summable <m>(Rr)</m> with sum function <m>\lambda_n</m>.</sq>
+        </p>
+    </section>
+
+    <!-- Original: § 8·5 -->
+    <section xml:id="ch8-section-hardy">
+        <title>Hardy's convergence theorem</title>
+
+        <!-- Original: unnumbered theorem (Hardy's convergence theorem), set in italics directly under the heading "8·5. Hardy's‡ convergence theorem." (small capitals), page 156 (PDF 168). The footnote mark ‡ is printed on the heading, after "Hardy's". -->
+        <theorem xml:id="ch8-theorem-hardy">
+            <statement>
+                <p>
+                    Let<!-- Original: footnote ‡ (on the heading) --><fn><pubtitle>Proc. London Math. Soc.</pubtitle> ser. 2, vol. viii. pp. 302<ndash/>304. For the proof here given, we are
+                    indebted to Mr Littlewood.</fn> <m>\sum\limits_{n=1}^{\infty} a_n</m> be a series which is summable <m>(C\,1)</m>. Then if
+                    <md>
+                        <mrow>a_n = O (1/n),</mrow>
+                    </md>
+                    the series <m>\sum\limits_{n=1}^{\infty} a_n</m> converges.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            <!-- page 157 (PDF 169) -->
+            Let <m>s_n = a_1 + a_2 + \ldots + a_n</m>; then since <m>\sum\limits_{n=1}^{\infty} a_n</m> is summable <m>(C\,1)</m>, we have
+            <md>
+                <mrow>s_1 + s_2 + \ldots + s_n = n \{s + o (1)\},</mrow>
+            </md>
+            where <m>s</m> is the sum <m>(C\,1)</m> of <m>\sum\limits_{n=1}^{\infty} a_n</m>.
+        </p>
+
+        <p>
+            Let
+            <md>
+                <mrow>s_m - s = t_m, \quad (m = 1, 2, \ldots n),</mrow>
+            </md>
+            and let
+            <md>
+                <mrow>t_1 + t_2 + \ldots + t_n = \sigma_n.</mrow>
+            </md>
+        </p>
+
+        <p>
+            With this notation, it is sufficient to shew that, if <m>|a_n| \lt K n^{-1}</m>, where <m>K</m>
+            is independent of <m>n</m>, and if <m>\sigma_n = n \,.\, o (1)</m>, then <m>t_n \to 0</m> as <m>n \to \infty</m>.
+        </p>
+
+        <p>
+            Suppose first that <m>a_1, a_2, \ldots</m> are real. Then if <m>t_n</m> does not tend to zero
+            there is some positive number <m>h</m> such that there are an unlimited number of
+            the numbers <m>t_n</m> which satisfy <em>either</em> (i) <m>t_n \gt h</m> <em>or</em> (ii) <m>t_n \lt -h</m>. We shall shew
+            that either of these hypotheses implies a contradiction. Take the former<!-- Original: footnote * --><fn>The reader will see that the latter hypothesis involves a contradiction by using arguments
+            of a precisely similar character to those which will be employed in dealing with the former
+            hypothesis.</fn>,
+            and choose <m>n</m> so that <m>t_n \gt h</m>.
+        </p>
+
+        <p>
+            Then, when <m>r = 0, 1, 2, \ldots</m>,
+            <md>
+                <mrow>|a_{n+r}| \lt K/n.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered figure with no caption, page 157 (PDF 169) -->
+        <figure xml:id="ch8-figure-hardy">
+            <caption/>
+            <image source="ch8-figure-1" width="55%">
+                <description><p>
+                    The figure of section 8·5. Axes O x (horizontal) and O y (vertical), with h marked on
+                    the y-axis. A row of six adjoining rectangles of equal width stands on the x-axis,
+                    beginning at the y-axis, their heights decreasing from left to right; the top left
+                    corners of the first, second, third and sixth are labelled P0, P1, P2 and Pk. A straight
+                    line runs down from a point on the y-axis between h and P0, across the rectangles, below
+                    their tops, and meets the x-axis under the last rectangle.
+                </p></description>
+            </image>
+        </figure>
+
+        <p>
+            Now plot the points <m>P_r</m> whose coordinates are <m>(r, t_{n+r})</m> in a Cartesian
+            diagram. Since <m>t_{n+r+1} - t_{n+r} = a_{n+r+1}</m>, the slope of the line <m>P_r P_{r+1}</m> is less
+            than <m>\theta = \operatorname{arc\,tan} (K/n)</m>.
+        </p>
+
+        <p>
+            Therefore the points <m>P_0, P_1, P_2, \ldots</m> lie above the line <m>y = h - x \tan \theta</m>.
+            Let <m>P_k</m> be the last of the points <m>P_0, P_1, \ldots</m> which lies on the left of <m>x = h \cot \theta</m>,
+            so that <m>k \leqslant h \cot \theta</m>.
+        </p>
+
+        <p>
+            Draw rectangles as shewn in the figure. The area of these rectangles
+            exceeds the area of the triangle bounded by <m>y = h - x \tan \theta</m> and the axes;
+            that is to say
+            <md>
+                <mrow>\sigma_{n+k} - \sigma_{n-1} \amp= t_n + t_{n+1} + \ldots + t_{n+k}</mrow>
+                <mrow>\amp\gt \tfrac{1}{2} h^2 \cot \theta = \tfrac{1}{2} h^2 K^{-1} n.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- page 158 (PDF 170) -->
+            But
+            <md>
+                <mrow>|\sigma_{n+k} - \sigma_{n-1}| \amp\leqslant |\sigma_{n+k}| + |\sigma_{n-1}|</mrow>
+                <mrow>\amp= (n + k) \,.\, o (1) + (n - 1) \,.\, o (1),</mrow>
+                <mrow>\amp= n \,.\, o (1),</mrow>
+            </md>
+            since <m>k \leqslant hnK^{-1}</m>, and <m>h</m>, <m>K</m> are independent of <m>n</m>.
+        </p>
+
+        <p>
+            Therefore, for a set of values of <m>n</m> tending to infinity,
+            <md>
+                <mrow>\tfrac{1}{2} h^2 K^{-1} n \lt n \,.\, o (1),</mrow>
+            </md>
+            which is impossible since <m>\frac{1}{2} h^2 K^{-1}</m> is <em>not</em> <m>o (1)</m> as <m>n \to \infty</m>.
+        </p>
+
+        <p>
+            This is the contradiction obtained on the hypothesis that <m>\overline{\lim}\, t_n \geqslant h \gt 0</m>;
+            therefore <m>\overline{\lim}\, t_n \leqslant 0</m>. Similarly, by taking the corresponding case in which
+            <m>t_n \leqslant -h</m>, we arrive at the result <m>\underline{\lim}\, t_n \geqslant 0</m>. Therefore since <m>\overline{\lim}\, t_n \geqslant \underline{\lim}\, t_n</m>,
+            we have
+            <md>
+                <mrow>\overline{\lim}\, t_n = \underline{\lim}\, t_n = 0,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>t_n \to 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            That is to say <m>s_n \to s</m>, <em>and so <m>\sum\limits_{n=1}^{\infty} a_n</m> is convergent and its sum is <m>s</m>.</em>
+        </p>
+
+        <p>
+            If <m>a_n</m> be complex, we consider <m>R (a_n)</m> and <m>I (a_n)</m> separately, and find
+            that <m>\sum\limits_{n=1}^{\infty} R (a_n)</m> and <m>\sum\limits_{n=1}^{\infty} I (a_n)</m> converge by the theorem just proved, and so
+            <m>\sum\limits_{n=1}^{\infty} a_n</m> converges.
+        </p>
+
+        <p>
+            The reader will see in <xref ref="ch9" text="custom">Chapter ix</xref> that this result is of great importance
+            in the modern theory of Fourier series.
+        </p>
+
+        <!-- Small type in the original: the Corollary and its proof (PDF 170). -->
+        <!-- Original: unnumbered "Corollary." (italic run-in head), page 158 (PDF 170) -->
+        <corollary xml:id="ch8-corollary-hardy">
+            <statement>
+                <p>
+                    If <m>a_n (\xi)</m> be a function of <m>\xi</m> such that <m>\sum\limits_{n=1}^{\infty} a_n (\xi)</m> is uniformly summable <m>(C\,1)</m>
+                    throughout a domain of values of <m>\xi</m>, and if <m>|a_n (\xi)| \lt K n^{-1}</m>, where <m>K</m> is independent of <m>\xi</m>,
+                    <m>\sum\limits_{n=1}^{\infty} a_n (\xi)</m> converges uniformly throughout the domain.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            For, retaining the notation of the preceding section, if <m>t_n (\xi)</m> does not tend to zero
+            uniformly, we can find a positive number <m>h</m> independent of <m>n</m> and <m>\xi</m> such that an infinite
+            sequence of values of <m>n</m> can be found for which <m>t_n (\xi_n) \gt h</m> or <m>t_n (\xi_n) \lt -h</m> for some point <m>\xi_n</m>
+            of the domain<!-- Original: footnote * --><fn>It is assumed that <m>a_n (\xi)</m> is real; the extension to complex variables can be made as in the
+            former theorem. If no such number <m>h</m> existed, <m>t_n (\xi)</m> would tend to zero uniformly.</fn>; the value of <m>\xi_n</m> depends on the value of <m>n</m> under consideration.
+        </p>
+
+        <p>
+            We then find, as in the original theorem,
+            <md>
+                <mrow>\tfrac{1}{2} h^2 K^{-1} n \lt n \,.\, o (1)</mrow>
+            </md>
+            for a set of values of <m>n</m> tending to infinity. The contradiction implied in the inequality
+            shews<!-- Original: footnote † --><fn>It is essential to observe that the constants involved in the inequality do not depend on <m>\xi_n</m>.
+            For if, say, <m>K</m> depended on <m>\xi_n</m>, <m>K^{-1}</m> would really be a function of <m>n</m> and might be <m>o (1)</m> <em>qua</em> function
+            of <m>n</m>, and the inequality would not imply a contradiction.</fn> that <m>h</m> does not exist, and so <m>t_n (\xi) \to 0</m> uniformly.
+        </p>
+    </section>
+
+    <!-- page 159 (PDF 171) -->
+    <!-- Original: unnumbered "References.", page 159 (PDF 171) -->
+    <!-- Small capitals in the authors' names and in the roman numerals are set in ordinary case. -->
+    <references xml:id="ch8-references">
+        <title>References</title>
+
+        <biblio type="raw" xml:id="ch8-biblio-poincare">H. Poincaré, <pubtitle>Acta Mathematica</pubtitle>, vol. viii. (1886), pp. 295<ndash/>344.</biblio>
+        <biblio type="raw" xml:id="ch8-biblio-borel">E. Borel, <pubtitle>Leçons sur les Séries Divergentes</pubtitle>.</biblio>
+        <biblio type="raw" xml:id="ch8-biblio-bromwich">T. J. I'A. Bromwich, <pubtitle>Theory of Infinite Series</pubtitle>, Ch. xi.</biblio>
+        <biblio type="raw" xml:id="ch8-biblio-barnes">E. W. Barnes, <pubtitle>Phil. Trans. of the Royal Society</pubtitle>, 206, A, pp. 249<ndash/>297.</biblio>
+        <biblio type="raw" xml:id="ch8-biblio-hardy-littlewood">G. H. Hardy and J. E. Littlewood, <pubtitle>Proc. London Math. Soc.</pubtitle> ser. 2, vol. xi. pp. 1<ndash/>16<!-- Original: footnote * after "1-16"; PreTeXt allows no fn in a biblio, so the footnote is the entry's note. -->.<note><p>This paper contains many references to recent developments of the subject.</p></note></biblio>
+        <biblio type="raw" xml:id="ch8-biblio-watson">G. N. Watson, <pubtitle>Phil. Trans. of the Royal Society</pubtitle>, 213, A, pp. 279<ndash/>313.</biblio>
+        <biblio type="raw" xml:id="ch8-biblio-chapman">S. Chapman<!-- Original: footnote † after "Chapman"; PreTeXt allows no fn in a biblio, so the footnote is the entry's note. -->, <pubtitle>Proc. London Math. Soc.</pubtitle> ser. 2, vol. ix. pp. 369<ndash/>409.<note><p>A bibliography of the literature of summable series will be found on p. 372 of this
+        memoir.</p></note></biblio>
+    </references>
+
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 159 (PDF 171) -->
+    <exercises xml:id="ch8-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch8-example-1">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\int_0^\infty \frac{e^{-xt}}{1 + t^2}\, dt \sim \frac{1}{x} - \frac{2!}{x^3} + \frac{4!}{x^5} - \ldots</mrow>
+                    </md>
+                    when <m>x</m> is real and positive.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch8-example-2">
+            <statement>
+                <p>
+                    Discuss the representation of the function
+                    <md>
+                        <mrow>f(x) = \int_{-\infty}^0 \phi (t) e^{tx}\, dt</mrow>
+                    </md>
+                    (where <m>x</m> is supposed real and positive, and <m>\phi</m> is a function subject to certain general conditions)
+                    by means of the series
+                    <md>
+                        <mrow>f(x) = \frac{\phi (0)}{x} - \frac{\phi' (0)}{x^2} + \frac{\phi'' (0)}{x^3} - \ldots.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Shew that in certain cases (e.g. <m>\phi (t) = e^{at}</m>) the series is absolutely convergent, and
+                    represents <m>f(x)</m> for large positive values of <m>x</m>; but that in certain other cases the series is
+                    the asymptotic expansion of <m>f(x)</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch8-example-3">
+            <statement>
+                <p>
+                    Shew that the divergent series
+                    <md>
+                        <mrow>\frac{1}{z} + \frac{a - 1}{z^2} + \frac{(a - 1)(a - 2)}{z^3} + \ldots</mrow>
+                    </md>
+                    is the asymptotic expansion of the function
+                    <md>
+                        <mrow>e^z z^{-a} \int_z^\infty e^{-x} x^{a-1}\, dx</mrow>
+                    </md>
+                    for large positive values of <m>z</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch8-example-4">
+            <statement>
+                <p>
+                    Shew that if, when <m>x \gt 0</m>,
+                    <md>
+                        <mrow>f(x) = \int_0^\infty \left\{\log u + \log \left(\frac{1}{1 - e^{-u}}\right)\right\} \frac{du}{u} e^{-xu},</mrow>
+                    </md>
+                    then
+                    <md>
+                        <mrow>f(x) \sim \frac{1}{2x} - \frac{B_1}{2^2 x^2} + \frac{B_2}{4^2 x^4} - \frac{B_3}{6^2 x^6} + \ldots.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Shew also that <m>f(x)</m> can be expanded into an absolutely convergent series of the form
+                    <md>
+                        <mrow>f(x) = \sum_{k=1}^{\infty} \frac{c_k}{(x + 1)(x + 2) \ldots (x + k)}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Schlömilch.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 5 -->
+        <exercise xml:id="ch8-example-5">
+            <statement>
+                <p>
+                    Shew that if the series <m>1 + 0 + 0 - 1 + 0 + 1 + 0 + 0 - 1 + \ldots</m>, in which two zeros
+                    precede each <m>-1</m> and one zero precedes each <m>+1</m>, be <sq>summed</sq> by Cesàro's method,
+                    its sum is <m>\frac{3}{5}</m>.
+                </p>
+                <p>
+                    (Euler, Borel.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 6 -->
+        <exercise xml:id="ch8-example-6">
+            <statement>
+                <p>
+                    Shew that the series <m>1 - 2! + 4! - \ldots</m> cannot be summed by Borel's method, but the
+                    series <m>1 + 0 - 2! + 0 + 4! + \ldots</m> can be so summed.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
