@@ -1,0 +1,26 @@
+entry: ch22
+decisions:
+  - pdf_page: 504
+    where: "§ 22·302 (small type), paragraph 'If m is a positive integer ...' and the two displays after it"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["a", "\\alpha"]
+    note: "The upper limit/angle is the squat, heavy small-type α; it matches the α of PDF 303 Example 6, not the a of Example 5. Changed all six occurrences (∫_0^α twice, 'function of α', 'as α increases', 'a value of α', sin α) to \\alpha."
+  - pdf_page: 510
+    where: "§ 22·351 (small type), display '= ℘(u + α; g_2, g_3)' and the sentence after it"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["a", "\\alpha"]
+    note: "Same heavy small-type α glyph as on PDF 504 and PDF 303 Example 6; changed the display and 'where α is a constant ... α is a period' to \\alpha."
+  - pdf_page: 514
+    where: "paragraph 'From the identities ..., etc., we at once get four other formulae'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints 'etc.'; the 'ete' in the text layer is the OCR damage, not the transcription."
+summary: "Both reviewer findings were right: in small type on PDF 504 and 510 the heavy α had been read as Latin a, and is now \\alpha per the conventions. The automated 'etc' check was a false alarm, since the page prints 'etc.'."
