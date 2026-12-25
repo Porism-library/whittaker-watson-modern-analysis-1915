@@ -2,7 +2,2408 @@
 <!-- Original: IX. Fourier series -->
 <chapter xml:id="ch9" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Fourier series</title>
-    <p>
-        Not yet transcribed (printed pages 160-187).
-    </p>
+    <!-- page 160 (PDF 172) -->
+    <!-- The book's decimal articles 9·1, 9·11, 9·12, 9·2, ..., 9·632, 9·7 are all sections here, numbered by PreTeXt in sequence; every reference to them is an xref carrying the printed label. -->
+    <!-- Statements the book sets in italics as theorems, lemmas and corollaries are marked up as those blocks; the argument that follows a statement, printed with no "Proof", is plain paragraphs. -->
+
+    <!-- Original: § 9·1 -->
+    <section xml:id="ch9-section-definition">
+        <title>Definition of Fourier series</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "series" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            Series<!-- Original: footnote * (on the heading) --><fn>Throughout this chapter (except in <xref ref="ch9-section-region-of-convergence" text="custom">§ 9·11</xref>) it is supposed that all the numbers involved are <em>real</em>.</fn> of the type
+            <md>
+                <mrow>\tfrac{1}{2} a_0 + (a_1 \cos x + b_1 \sin x) + (a_2 \cos 2x + b_2 \sin 2x) + \ldots</mrow>
+                <mrow>\qquad = \tfrac{1}{2} a_0 + \sum_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx),</mrow>
+            </md>
+            where <m>a_n</m>, <m>b_n</m> are independent of <m>x</m>, are of great importance in many investigations.
+            They are called <em>trigonometrical series.</em>
+        </p>
+
+        <p>
+            If a function <m>f(t)</m> exists such that <m>\int_{-\pi}^{\pi} |f(t)|\, dt</m> exists as a Riemann integral
+            or as an improper integral, and such that
+            <md>
+                <mrow>\pi a_n = \int_{-\pi}^{\pi} f(t) \cos nt\, dt, \quad \pi b_n = \int_{-\pi}^{\pi} f(t) \sin nt\, dt,</mrow>
+            </md>
+            then the trigonometrical series is called a <em>Fourier series.</em>
+        </p>
+
+        <!-- Small type in the original, from here to the end of § 9·1 -->
+        <p>
+            <!-- "equation of": the f of "of" is broken in the print (it shows as "ot"); read as "of". -->
+            Trigonometrical series first appeared in analysis in connexion with the investigations
+            of Daniel Bernoulli on vibrating strings; d'Alembert had previously solved the equation of
+            motion <m>\ddot{y} = a^2 \dfrac{d^2 y}{dx^2}</m> in the form <m>y = \frac{1}{2}\{f(x + at) + f(x - at)\}</m>, where <m>y = f(x)</m> is the initial shape
+            of the string starting from rest; and Bernoulli shewed that a formal solution is
+            <md>
+                <mrow>y = \sum_{n=1}^{\infty} b_n \sin \frac{n\pi x}{l} \cos \frac{n\pi a t}{l},</mrow>
+            </md>
+            the fixed ends of the string being <m>(0, 0)</m> and <m>(l, 0)</m>; and he asserted that this was the most
+            general solution of the problem. This appeared to d'Alembert and Euler to be impossible,
+            since such a series, having period <m>2l</m>, could not possibly represent such a function as<!-- Original: footnote † --><fn>This function gives a simple form to the initial shape of the string.</fn>
+            <m>cx(l - x)</m> when <m>t = 0</m>. A controversy arose between these mathematicians, of which an
+            account is given in Hobson's <pubtitle>Functions of a Real Variable.</pubtitle>
+        </p>
+
+        <p>
+            Fourier, in his <pubtitle>Théorie de la Chaleur</pubtitle>, investigated a number of trigonometrical series
+            and shewed that in a large number of particular cases a Fourier series <em>actually converged</em>
+            <!-- page 161 (PDF 173) -->
+            <em>to the sum <m>f(x)</m>.</em> Poisson attempted a general proof of this theorem. Two proofs were
+            given by Cauchy; these proofs are concerned with rather particular classes of functions
+            and one is invalid.
+        </p>
+
+        <p>
+            In 1829, Dirichlet gave the first rigorous proof<!-- Original: footnote * --><fn><pubtitle>Crelle's Journal</pubtitle>, Bd. iv.</fn> that, for a general class of functions,
+            the Fourier series, defined as above, does converge to the sum <m>f(x)</m>. A modification of this
+            proof was given later by Bonnet<!-- Original: footnote † --><fn><pubtitle>Mémoires des Savants étrangers</pubtitle> of the Belgian Academy, vol. xxiii. Bonnet employs the
+            second mean value theorem directly, while Dirichlet's original proof makes use of arguments
+            precisely similar to those by which that theorem is proved.</fn>.
+        </p>
+
+        <p>
+            The result of Dirichlet, stated in modern phraseology, is that if <m>f(x)</m> is defined in
+            the range <m>(-\pi, \pi)</m> and <m>\int_{-\pi}^{\pi} |f(t)|\, dt</m> exists and, further, if <m>f(x)</m> is defined by the
+            equation
+            <md>
+                <mrow>f(x + 2\pi) = f(x)</mrow>
+            </md>
+            outside the range <m>(-\pi, \pi)</m>, then, provided that<!-- Original: footnote ‡ --><fn>The numbers <m>a_n</m>, <m>b_n</m> are called the <em>Fourier constants</em> of <m>f(x)</m>. The letters <m>a_n</m>, <m>b_n</m> will
+            be employed in this sense throughout §§ <xref ref="ch9-section-definition" text="custom">9·1</xref><ndash/><xref ref="ch9-section-hurwitz-liapounoff" text="custom">9·5</xref>. It is easily seen that the integrals defining
+            <m>a_n</m>, <m>b_n</m> converge absolutely if <m>\int_{-\pi}^{\pi} |f(t)|\, dt</m> converges.</fn>
+            <md>
+                <mrow>\pi a_n = \int_{-\pi}^{\pi} f(t) \cos nt\, dt, \quad \pi b_n = \int_{-\pi}^{\pi} f(t) \sin nt\, dt,</mrow>
+            </md>
+            the series <m>\frac{1}{2} a_0 + \sum\limits_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx)</m> converges to the sum <m>\frac{1}{2}\{f(x + 0) + f(x - 0)\}</m> provided
+            that these limits exist and that <m>f(x)</m> has limited total fluctuation in an interval of
+            finite length of which <m>x</m> is an interior point.
+        </p>
+
+        <p>
+            Later, Riemann and Cantor developed the theory of trigonometrical series generally,
+            while still more recently Hurwitz, Féjer and others have investigated properties of Fourier
+            series when the series does not necessarily converge. Thus Féjer has proved the remarkable
+            theorem that a Fourier series (even if not convergent) is <sq>summable <m>(C1)</m></sq>
+            at all points at which <m>f(x \pm 0)</m> exist, and its sum <m>(C1)</m> is <m>\frac{1}{2}\{f(x + 0) + f(x - 0)\}</m>,
+            provided that <m>\int_{-\pi}^{\pi} |f(t)|\, dt</m> converges. The investigation of the convergence of Fourier
+            series which we shall give later is based on this result.
+        </p>
+
+        <p>
+            For a fuller account of investigations subsequent to Riemann, the reader is referred to
+            Hobson's <pubtitle>Functions of a Real Variable.</pubtitle>
+        </p>
+    </section>
+
+    <!-- Original: § 9·11 -->
+    <section xml:id="ch9-section-region-of-convergence">
+        <title>Nature of the region within which a trigonometrical series converges</title>
+
+        <p>
+            Consider the series
+            <md>
+                <mrow>\frac{1}{2} a_0 + \sum_{n=1}^{\infty} (a_n \cos nz + b_n \sin nz),</mrow>
+            </md>
+            where <m>z</m> may be complex. Writing <m>e^{iz} = \zeta</m>, the series becomes
+            <md>
+                <!-- The 1/2 before a_0 is broken in the print (only fragments of the figures show); it is read as 1/2, as in the series above. -->
+                <mrow>\frac{1}{2} a_0 + \sum_{n=1}^{\infty} \left\{\frac{1}{2} (a_n - i b_n) \zeta^n + \frac{1}{2} (a_n + i b_n) \zeta^{-n}\right\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This Laurent series will converge, if it converges at all, in a region in which <m>a \leqslant |\zeta| \leqslant b</m>,
+            where <m>a</m>, <m>b</m> are positive constants.
+        </p>
+
+        <p>
+            But, if <m>z = x + iy</m>, <m>|\zeta| = e^{-y}</m>, and so we get, as the region of convergence of the trigonometrical
+            series, the strip in the <m>z</m> plane defined by the inequality
+            <md>
+                <mrow>\log a \leqslant -y \leqslant \log b.</mrow>
+            </md>
+        </p>
+
+        <!-- page 162 (PDF 174) -->
+        <!-- Small type in the original, from here to the end of § 9·11 -->
+        <p>
+            The case which is of the greatest importance in practice is that in which <m>a = b = 1</m>, and
+            the strip consists of a single line, namely the real axis.
+        </p>
+
+        <!-- Original: Example 1 (§ 9·11) -->
+        <example xml:id="ch9-example-region-1">
+            <p>
+                Let
+                <md>
+                    <mrow>f(z) = \sin z - \frac{1}{2} \sin 2z + \frac{1}{3} \sin 3z - \frac{1}{4} \sin 4z + \ldots,</mrow>
+                </md>
+                where <m>z = x + iy</m>.
+            </p>
+
+            <p>
+                Writing this in the form
+                <md>
+                    <mrow>f(z) = -\frac{1}{2} i \left(e^{iz} - \frac{1}{2} e^{2iz} + \frac{1}{3} e^{3iz} - \ldots\right) + \frac{1}{2} i \left(e^{-iz} - \frac{1}{2} e^{-2iz} + \frac{1}{3} e^{-3iz} - \ldots\right)</mrow>
+                </md>
+                we notice that the first series converges<!-- Original: footnote * --><fn>The series <em>do converge</em> if <m>y = 0</m>, see § 2·31 example 2<!-- XREF: ch2, § 2·31 example 2 -->.</fn> only if <m>y \geqslant 0</m>, and the second only if <m>y \leqslant 0</m>.
+            </p>
+
+            <p>
+                Writing <m>x</m> in place of <m>z</m> (<m>x</m> being real), we see that by Abel's theorem (§ 3·71<!-- XREF: ch3, § 3·71 -->),
+                <md>
+                    <mrow>f(x) \amp= \lim_{r \to 1} \left(r \sin x - \frac{1}{2} r^2 \sin 2x + \frac{1}{3} r^3 \sin 3x - \ldots\right)</mrow>
+                    <mrow>\amp= \lim_{r \to 1} \left\{-\frac{1}{2} i \left(r e^{ix} - \frac{1}{2} r^2 e^{2ix} + \frac{1}{3} r^3 e^{3ix} - \ldots\right)\right.</mrow>
+                    <mrow>\amp\qquad\qquad \left. + \frac{1}{2} i \left(r e^{-ix} - \frac{1}{2} r^2 e^{-2ix} + \frac{1}{3} r^3 e^{-3ix} - \ldots\right)\right\}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                This is the limit of one of the values of
+                <md>
+                    <mrow>-\tfrac{1}{2} i \log (1 + r e^{ix}) + \tfrac{1}{2} i \log (1 + r e^{-ix}),</mrow>
+                </md>
+                and as <m>r \to 1</m> (if <m>-\pi \lt x \lt \pi</m>), this tends to <m>\frac{1}{2} x + k\pi</m>, where <m>k</m> is some integer.
+            </p>
+
+            <p>
+                <!-- The upper limit of the sum is printed faint and broken (it looks like a small x); it is read as the infinity sign. -->
+                Now <m>\sum\limits_{n=1}^{\infty} \dfrac{(-)^{n-1} \sin nx}{n}</m> converges uniformly (§ 3·35 example 1<!-- XREF: ch3, § 3·35 example 1 -->) and is therefore continuous
+                in the range <m>-\pi + \delta \leqslant x \leqslant \pi - \delta</m>, where <m>\delta</m> is any positive constant.
+            </p>
+
+            <p>
+                Since <m>\frac{1}{2} x</m> is continuous, <m>k</m> has the same value wherever <m>x</m> lies in the range; and putting
+                <m>x = 0</m>, we see that <m>k = 0</m>.
+            </p>
+
+            <p>
+                <em>Therefore, when <m>-\pi \lt x \lt \pi</m>,</em> <m>f(x) = \frac{1}{2} x</m>.
+            </p>
+
+            <p>
+                But, when <m>\pi \lt x \lt 3\pi</m>,
+                <md>
+                    <mrow>f(x) = f(x - 2\pi) = \tfrac{1}{2} (x - 2\pi) = \tfrac{1}{2} x - \pi,</mrow>
+                </md>
+                and generally if <m>(2n - 1) \pi \lt x \lt (2n + 1) \pi</m>,
+                <md>
+                    <mrow>f(x) = \tfrac{1}{2} x - n\pi.</mrow>
+                </md>
+            </p>
+
+            <p>
+                We have thus arrived at an example in which <m>f(x)</m> is not represented by a single
+                analytical expression.
+            </p>
+
+            <p>
+                It must be observed that this phenomenon can only occur when the strip in which the
+                Fourier series converges is a single line. For if the strip is not of zero breadth, the
+                associated Laurent series converges in an annulus of non-zero breadth and represents an
+                analytic function of <m>\zeta</m> in that annulus; and, since <m>\zeta</m> is an analytic function of <m>z</m>, the Fourier
+                series represents an analytic function of <m>z</m>; such a series is given by
+                <md>
+                    <mrow>r \sin x - \tfrac{1}{2} r^2 \sin 2x + \tfrac{1}{3} r^3 \sin 3x - \ldots,</mrow>
+                </md>
+                where <m>0 \lt r \lt 1</m>; its sum is <m>\mathrm{arc\,tan} \dfrac{r \sin x}{1 + r \cos x}</m>, the arc tan always representing an angle
+                between <m>\pm \frac{1}{2} \pi</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (§ 9·11) -->
+        <example xml:id="ch9-example-region-2">
+            <p>
+                When <m>-\pi \leqslant x \leqslant \pi</m>,
+                <md>
+                    <!-- The upper limit of the sum is printed faint and broken; it is read as the infinity sign. -->
+                    <mrow>\sum_{n=1}^{\infty} \frac{(-)^{n-1} \cos nx}{n^2} = \frac{1}{12} \pi^2 - \frac{1}{4} x^2.</mrow>
+                </md>
+            </p>
+
+            <!-- page 163 (PDF 175) -->
+            <p>
+                The series converges only when <m>x</m> is real; by § 3·34<!-- XREF: ch3, § 3·34 --> the convergence is then absolute
+                and uniform.
+            </p>
+
+            <p>
+                Since
+                <md>
+                    <mrow>\tfrac{1}{2} x = \sin x - \tfrac{1}{2} \sin 2x + \tfrac{1}{3} \sin 3x - \ldots \qquad (-\pi + \delta \leqslant x \leqslant \pi - \delta, \ \delta \gt 0),</mrow>
+                </md>
+                and this series converges uniformly, we may integrate term-by-term from <m>0</m> to <m>x</m> (§ 4·7<!-- XREF: ch4, § 4·7 -->),
+                and consequently
+                <md>
+                    <mrow>\frac{1}{4} x^2 = \sum_{n=1}^{\infty} \frac{(-)^{n-1} (1 - \cos nx)}{n^2} \qquad (-\pi + \delta \leqslant x \leqslant \pi - \delta).</mrow>
+                </md>
+            </p>
+
+            <p>
+                That is to say, when <m>-\pi + \delta \leqslant x \leqslant \pi - \delta</m>,
+                <md>
+                    <mrow>C - \frac{1}{4} x^2 = \sum_{n=1}^{\infty} \frac{(-)^{n-1} \cos nx}{n^2},</mrow>
+                </md>
+                where <m>C</m> is a constant, at present undetermined.
+            </p>
+
+            <p>
+                But since the series on the right converges uniformly throughout the range <m>-\pi \leqslant x \leqslant \pi</m>,
+                its sum is a continuous function of <m>x</m> in this extended range; and so, proceeding to the
+                limit when <m>x \to \pm \pi</m>, we see that the last equation is still true when <m>x = \pm \pi</m>.
+            </p>
+
+            <p>
+                To determine <m>C</m>, integrate each side of the equation (§ 4·7<!-- XREF: ch4, § 4·7 -->) between the limits <m>-\pi</m>, <m>\pi</m>;
+                and we get
+                <md>
+                    <mrow>2 \pi C - \frac{1}{6} \pi^3 = 0.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Consequently
+                <md>
+                    <mrow>\frac{1}{12} \pi^2 - \frac{1}{4} x^2 = \sum_{n=1}^{\infty} \frac{(-)^{n-1} \cos nx}{n^2} \qquad (-\pi \leqslant x \leqslant \pi).</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (§ 9·11) -->
+        <example xml:id="ch9-example-region-3">
+            <p>
+                By writing <m>\pi - 2x</m> for <m>x</m> in <xref ref="ch9-example-region-2" text="custom">example 2</xref>, shew that
+                <md>
+                    <!-- The sum is printed with no upper limit. -->
+                    <mrow>\sum_{n=1} \frac{\sin^2 nx}{n^2} \begin{cases} = \frac{1}{2} x (\pi - x) \amp (0 \leqslant x \leqslant \pi), \\ = \frac{1}{2} \{\pi |x| - x^2\} \amp (-\pi \leqslant x \leqslant \pi). \end{cases}</mrow>
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 9·12 -->
+    <section xml:id="ch9-section-coefficients">
+        <title>Values of the coefficients in terms of the sum of a trigonometrical series</title>
+
+        <p>
+            Let the trigonometrical series <m>\frac{1}{2} c_0 + \sum\limits_{n=1}^{\infty} (c_n \cos nx + d_n \sin nx)</m> be uniformly
+            convergent in the range <m>(-\pi, \pi)</m> and let its sum be <m>f(x)</m>. Using the obvious
+            results
+            <md>
+                <mrow>\int_{-\pi}^{\pi} \cos mx \cos nx\, dx \begin{cases} = 0 \amp (m \neq n), \\ = \pi \amp (m = n \neq 0), \end{cases}</mrow>
+                <mrow>\int_{-\pi}^{\pi} \sin mx \sin nx\, dx \begin{cases} = 0 \amp (m \neq n), \\ = \pi \amp (m = n \neq 0), \end{cases} \qquad \int_{-\pi}^{\pi} dx = 2\pi,</mrow>
+            </md>
+            we find, on multiplying the equation <m>\frac{1}{2} c_0 + \sum\limits_{n=1}^{\infty} (c_n \cos nx + d_n \sin nx) = f(x)</m>
+            by<!-- Original: footnote * --><fn>Multiplying by these factors does not destroy the uniformity of the convergence.</fn> <m>\cos nx</m> or by <m>\sin nx</m> and integrating term-by-term (§ 4·7<!-- XREF: ch4, § 4·7 -->),
+            <md>
+                <mrow>\pi c_n = \int_{-\pi}^{\pi} f(x) \cos nx\, dx, \quad \pi d_n = \int_{-\pi}^{\pi} f(x) \sin nx\, dx.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered Corollary (§ 9·12), small type -->
+        <corollary xml:id="ch9-corollary-uniform-fourier">
+            <statement>
+                <p>
+                    A trigonometrical series uniformly convergent in the range <m>(-\pi, \pi)</m> is a
+                    Fourier series.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- page 164 (PDF 176) -->
+    <!-- Original: § 9·2 (heading in small capitals) -->
+    <section xml:id="ch9-section-fejer">
+        <title>Féjer's theorem</title>
+
+        <!-- Original: unnumbered italic statement of § 9·2 -->
+        <theorem xml:id="ch9-theorem-fejer">
+            <statement>
+                <p>
+                    <!-- The footnote mark * is printed on "theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+                    The Fourier series<!-- Original: footnote * (on the heading) --><fn><pubtitle>Math. Annalen</pubtitle>, Bd. lviii. pp. 51<ndash/>69.</fn> of a function <m>f(x)</m> is summable<!-- Original: footnote † --><fn>See § 8·43<!-- XREF: ch8, § 8·43 -->.</fn> <m>(C1)</m> at all points <m>x</m>
+                    at which the limits <m>f(x + 0)</m>, <m>f(x - 0)</m> exist. And its sum <m>(C1)</m> is
+                    <md>
+                        <mrow>\tfrac{1}{2} \{f(x + 0) + f(x - 0)\}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            In accordance with <xref ref="ch9-section-definition" text="custom">§ 9·1</xref>, let <m>f(t)</m> be such that <m>\int_{-\pi}^{\pi} |f(t)|\, dt</m> converges, and
+            let
+            <md>
+                <mrow>\int_{-\pi}^{\pi} f(t) \cos nt\, dt = \pi a_n, \quad \int_{-\pi}^{\pi} f(t) \sin nt\, dt = \pi b_n.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Also, let <m>\frac{1}{2} a_0 = A_0</m>, <m>a_n \cos nx + b_n \sin nx = A_n(x)</m>, <m>\sum\limits_{n=0}^{m} A_n(x) = S_m(x)</m>.
+        </p>
+
+        <p>
+            Then we have to prove that
+            <md>
+                <mrow>\lim_{m \to \infty} \frac{1}{m} \{A_0 + S_1(x) + S_2(x) + \ldots + S_{m-1}(x)\} = \tfrac{1}{2} \{f(x + 0) + f(x - 0)\},</mrow>
+            </md>
+            if <m>f(x + 0)</m> and <m>f(x - 0)</m> exist.
+        </p>
+
+        <p>
+            It is easy to see that<!-- Original: footnote ‡ --><fn>It is obvious that, if in the second line we put <m>e^{i(x-t)} = \lambda</m>, then
+            <m>m + (m - 1)(\lambda + \lambda^{-1}) + (m - 2)(\lambda^2 + \lambda^{-2}) + \ldots + (\lambda^{m-1} + \lambda^{1-m})</m>
+            <m>= (1 - \lambda)^{-1} \{\lambda^{1-m} + \lambda^{2-m} + \ldots + \lambda^{-1} + 1 - \lambda - \lambda^2 - \ldots - \lambda^m\}</m>
+            <m>= (1 - \lambda)^{-2} \{\lambda^{1-m} - 2\lambda + \lambda^{m+1}\} = (\lambda^{\frac{1}{2}} - \lambda^{-\frac{1}{2}})^{-2} (\lambda^{\frac{1}{2} m} - \lambda^{-\frac{1}{2} m})^2</m>.<!-- The footnote prints these as three centred lines of a display. --></fn>
+            <md>
+                <mrow>A_0 + \sum_{n=1}^{m-1} S_n(x) \amp= m A_0 + (m - 1) A_1(x) + (m - 2) A_2(x) + \ldots + A_{m-1}(x)</mrow>
+                <mrow>\amp= \frac{1}{\pi} \int_{-\pi}^{\pi} \{\tfrac{1}{2} m + (m - 1) \cos (x - t) + (m - 2) \cos 2 (x - t) + \ldots</mrow>
+                <mrow>\amp\qquad\qquad + \cos (m - 1)(x - t)\} f(t)\, dt</mrow>
+                <mrow>\amp= \frac{1}{2\pi} \int_{-\pi}^{\pi} \frac{\sin^2 \frac{1}{2} m (x - t)}{\sin^2 \frac{1}{2} (x - t)} f(t)\, dt</mrow>
+                <mrow>\amp= \frac{1}{2\pi} \int_{-\pi + x}^{\pi + x} \frac{\sin^2 \frac{1}{2} m (x - t)}{\sin^2 \frac{1}{2} (x - t)} f(t)\, dt,</mrow>
+            </md>
+            if <m>f(t)</m> be defined outside the range <m>(-\pi, \pi)</m> by the equation <m>f(t + 2\pi) \equiv f(t)</m>.
+        </p>
+
+        <p>
+            Dividing the range of integration into the ranges <m>(-\pi + x, x)</m> and <m>(x, \pi + x)</m>,
+            and writing <m>t = x \pm 2\theta</m> in the respective ranges, we get
+            <md>
+                <mrow>A_0 + \sum_{n=1}^{m-1} S_n(x) = \frac{1}{\pi} \int_0^{\frac{1}{2}\pi} \frac{\sin^2 m\theta}{\sin^2 \theta} f(x + 2\theta)\, d\theta + \frac{1}{\pi} \int_0^{\frac{1}{2}\pi} \frac{\sin^2 m\theta}{\sin^2 \theta} f(x - 2\theta)\, d\theta.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Consequently it is sufficient to prove that<!-- Original: footnote § --><fn>The reason for investigating the integrals with <m>\alpha</m> as their upper limit will be apparent
+            in <xref ref="ch9-section-dirichlet" text="custom">§ 9·23</xref>.</fn>, if <m>\alpha</m> be independent of <m>m</m> and
+            <m>0 \lt \alpha \leqslant \frac{1}{2} \pi</m>, then
+            <md>
+                <mrow>\frac{1}{m} \int_0^{\alpha} \frac{\sin^2 m\theta}{\sin^2 \theta} f(x + 2\theta)\, d\theta \to \tfrac{1}{2} \pi f(x + 0), \quad \frac{1}{m} \int_0^{\alpha} \frac{\sin^2 m\theta}{\sin^2 \theta} f(x - 2\theta)\, d\theta \to \tfrac{1}{2} \pi f(x - 0)</mrow>
+            </md>
+            as <m>m \to \infty</m>.
+        </p>
+
+        <!-- page 165 (PDF 177) -->
+        <p>
+            To prove the first of these results<!-- Original: footnote * --><fn>The proof of the second is precisely similar to that of the first.</fn> we observe, on integrating the
+            equation
+            <md>
+                <mrow>\frac{1}{2} \frac{\sin^2 m\theta}{\sin^2 \theta} = \tfrac{1}{2} m + (m - 1) \cos 2\theta + \ldots + \cos 2 (m - 1) \theta,</mrow>
+            </md>
+            that
+            <md>
+                <mrow>\int_0^{\frac{1}{2}\pi} \frac{\sin^2 m\theta}{\sin^2 \theta}\, d\theta = \tfrac{1}{2} \pi m.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Also, if <m>\frac{1}{2} \pi \geqslant \alpha \geqslant \delta \gt 0</m> and <m>\delta</m> is independent of <m>m</m>,
+            <md>
+                <mrow>\frac{1}{m} \int_{\delta}^{\alpha} \frac{\sin^2 m\theta}{\sin^2 \theta}\, d\theta \leqslant \frac{1}{m} \int_{\delta}^{\alpha} \frac{d\theta}{\sin^2 \delta} \lt \tfrac{1}{2} \pi m^{-1} \cosec^2 \delta \to 0 \text{ as } m \to \infty.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now, given an arbitrary positive number <m>\epsilon</m>, we can<!-- Original: footnote † --><fn>On the assumption that <m>f(x + 0)</m> exists.</fn> choose <m>\delta \leqslant \alpha</m> such that
+            <md>
+                <mrow>|f(x + 2\theta) - f(x + 0)| \lt \epsilon</mrow>
+            </md>
+            whenever <m>0 \lt \theta \leqslant \delta</m>. This choice of <m>\delta</m> is obviously independent of <m>m</m>.
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>\frac{1}{m} \int_0^{\alpha} \frac{\sin^2 m\theta}{\sin^2 \theta} f(x + 2\theta)\, d\theta \amp= \frac{1}{m} \int_0^{\delta} \frac{\sin^2 m\theta}{\sin^2 \theta} \{f(x + 2\theta) - f(x + 0)\}\, d\theta</mrow>
+                <mrow>\amp\quad + \frac{1}{m} f(x + 0) \int_0^{\frac{1}{2}\pi} \frac{\sin^2 m\theta}{\sin^2 \theta}\, d\theta</mrow>
+                <mrow>\amp\quad + \frac{1}{m} \int_{\delta}^{\alpha} \frac{\sin^2 m\theta}{\sin^2 \theta} f(x + 2\theta)\, d\theta</mrow>
+                <mrow>\amp\quad - \frac{1}{m} f(x + 0) \int_{\delta}^{\frac{1}{2}\pi} \frac{\sin^2 m\theta}{\sin^2 \theta}\, d\theta</mrow>
+                <mrow>\amp= I_1 + I_2 + I_3 + I_4, \text{ say.}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now
+            <md>
+                <mrow>I_2 \amp= \tfrac{1}{2} \pi f(x + 0),</mrow>
+                <mrow>|I_1| \amp\leqslant \frac{1}{m} \int_0^{\delta} \frac{\sin^2 m\theta}{\sin^2 \theta} |f(x + 2\theta) - f(x + 0)|\, d\theta</mrow>
+                <mrow>\amp\lt \frac{\epsilon}{m} \int_0^{\frac{1}{2}\pi} \frac{\sin^2 m\theta}{\sin^2 \theta}\, d\theta = \tfrac{1}{2} \pi \epsilon.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Also
+            <md>
+                <mrow>|I_3| + |I_4| \amp\lt \frac{1}{m \sin^2 \delta} \int_{\delta}^{\frac{1}{2}\pi} \{|f(x + 2\theta)| + |f(x + 0)|\}\, d\theta</mrow>
+                <mrow>\amp\to 0,</mrow>
+            </md>
+            as <m>m \to \infty</m>, since the integral converges and <m>\delta</m> is independent of <m>m</m>.
+        </p>
+
+        <p>
+            Consequently, whatever positive value <m>\epsilon</m> may have,
+            <md>
+                <mrow>\varlimsup_{m \to \infty} \left| \left\{\frac{1}{m} \int_0^{\frac{1}{2}\pi} \frac{\sin^2 m\theta}{\sin^2 \theta} f(x + 2\theta)\, d\theta - \tfrac{1}{2} \pi f(x + 0)\right\} \right| \leqslant \tfrac{1}{2} \pi \epsilon;</mrow>
+            </md>
+            <!-- page 166 (PDF 178) -->
+            and consequently, by the definition of a limit,
+            <md>
+                <mrow>\lim_{m \to \infty} \frac{1}{m} \int_0^{\frac{1}{2}\pi} \frac{\sin^2 m\theta}{\sin^2 \theta} f(x + 2\theta)\, d\theta = \tfrac{1}{2} \pi f(x + 0).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Similarly, if <m>f(x - 0)</m> exists,
+            <md>
+                <mrow>\lim_{m \to \infty} \frac{1}{m} \int_0^{\frac{1}{2}\pi} \frac{\sin^2 m\theta}{\sin^2 \theta} f(x - 2\theta)\, d\theta = \tfrac{1}{2} \pi f(x - 0).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore, if <m>f(x + 0)</m>, <m>f(x - 0)</m> both exist, and if <m>\int_{-\pi}^{\pi} |f(t)|\, dt</m> converges,
+            then
+            <md>
+                <mrow>\lim_{m \to \infty} \frac{1}{m} \left\{A_0 + \sum_{n=1}^{m-1} S_n(x)\right\} = \tfrac{1}{2} \{f(x + 0) + f(x - 0)\}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered Corollary (§ 9·2), small type -->
+        <corollary xml:id="ch9-corollary-fejer-uniform">
+            <statement>
+                <p>
+                    Let <m>f(x)</m> be continuous in the range <m>a \leqslant x \leqslant b</m>. Since continuity implies
+                    uniform continuity (§ 3·61<!-- XREF: ch3, § 3·61 -->), the choice of <m>\delta</m>, corresponding to any value of <m>x</m> in this range,
+                    is independent of <m>x</m>, and the upper bound of <m>f(x + 0)</m> is independent of <m>x</m>. Therefore the
+                    upper bounds of <m>|I_1|</m>, <m>|I_3|</m> and <m>|I_4|</m> are independent of <m>x</m>, <em>and consequently</em> <m>\dfrac{1}{m} \left\{A_0 + \sum\limits_{n=1}^{m-1} S_n(x)\right\}</m>
+                    <em>tends to the limit <m>f(x)</m> uniformly throughout the interval <m>a \leqslant x \leqslant b</m>.</em>
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 9·21 -->
+    <section xml:id="ch9-section-riemann-lemma">
+        <title>Riemann's lemma</title>
+
+        <!-- Original: unnumbered italic statement of § 9·21 -->
+        <lemma xml:id="ch9-lemma-riemann">
+            <statement>
+                <p>
+                    <!-- The footnote mark * is printed on "lemma" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+                    Let<!-- Original: footnote * (on the heading) --><fn><pubtitle>Ges. Math. Werke</pubtitle>, p. 241.</fn> <m>\psi(\theta)</m> have limited total fluctuation in the range <m>(a, b)</m>. Then, as
+                    <m>\lambda \to \infty</m>, <m>\int_a^b \psi(\theta) \sin (\lambda\theta)\, d\theta</m> is <m>O(1/\lambda)</m>.
+                </p>
+            </statement>
+        </lemma>
+
+        <p>
+            For, by § 3·64 example 2<!-- XREF: ch3, § 3·64 example 2 -->, we may write
+            <md>
+                <mrow>\psi(\theta) = \phi_1(\theta) - \phi_2(\theta),</mrow>
+            </md>
+            where <m>\phi_1(\theta)</m>, <m>\phi_2(\theta)</m> are positive increasing bounded functions in the range
+            <m>(a, b)</m>.
+        </p>
+
+        <p>
+            Then, by the second mean-value theorem (§ 4·14<!-- XREF: ch4, § 4·14 -->), we can find <m>\xi</m> such that
+            <m>a \leqslant \xi \leqslant b</m> and
+            <md>
+                <mrow>\left| \int_a^b \phi_1(\theta) \sin (\lambda\theta)\, d\theta \right| \amp= \left| \phi_1(b) \int_{\xi}^b \sin (\lambda\theta)\, d\theta \right|</mrow>
+                <mrow>\amp\leqslant 2 \lambda^{-1} \phi_1(b).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <mrow>\int_a^b \phi_1(\theta) \sin (\lambda\theta)\, d\theta,</mrow>
+            </md>
+            and similarly
+            <md>
+                <mrow>\int_a^b \phi_2(\theta) \sin (\lambda\theta)\, d\theta</mrow>
+            </md>
+            is <m>O(1/\lambda)</m>, and the lemma is then evident.
+        </p>
+
+        <!-- Original: unnumbered Corollary (§ 9·21), small type -->
+        <corollary xml:id="ch9-corollary-riemann-cos">
+            <statement>
+                <p>
+                    <!-- The corollary prints a capital Psi, where the lemma has a small psi; the capital is kept, as printed (§ 9·22 also uses the capital). -->
+                    In the same circumstances <m>\int_a^b \Psi(\theta) \cos (\lambda\theta)\, d\theta</m> is <m>O(1/\lambda)</m>.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- page 167 (PDF 179) -->
+    <!-- Original: § 9·22 -->
+    <section xml:id="ch9-section-lebesgue-lemma">
+        <title>Lebesgue's lemma</title>
+
+        <!-- Original: unnumbered italic statement of § 9·22 -->
+        <lemma xml:id="ch9-lemma-lebesgue">
+            <statement>
+                <p>
+                    <!-- The footnote mark * is printed on "lemma" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+                    Let<!-- Original: footnote * (on the heading) --><fn><pubtitle>Séries Trigonométriques</pubtitle>, Chapter iii.</fn> <m>\int_a^b |\Psi(\theta)|\, d\theta</m> exist and let <m>\Psi(\theta)</m> be such that when a finite number of
+                    arbitrarily small intervals <m>\delta_1, \delta_2, \ldots \delta_r</m> are omitted from the range <m>(a, b)</m>, <m>\Psi(\theta)</m>
+                    has limited total fluctuation in each of the <m>r + 1</m> surviving portions of the range.
+                    Then, as <m>\lambda \to \infty</m>, <m>\int_a^b \Psi(\theta) \sin (\lambda\theta)\, d\theta</m> is <m>o(1)</m>.
+                </p>
+            </statement>
+        </lemma>
+
+        <!-- Small type in the original -->
+        <p>
+            A function possessing the properties attributed to <m>\Psi(\theta)</m> will be said to satisfy <em>Dirichlet's
+            conditions</em> in the range <m>(a, b)</m>. This phraseology is convenient, although Dirichlet really
+            contemplated only such functions as were continuous except at a finite number of ordinary
+            discontinuities and had only a finite number of maxima and minima<!-- Original: footnote † --><fn>These functions are such as occur in applications of Fourier series in various branches of
+            Applied Mathematics.</fn>.
+        </p>
+
+        <p>
+            Let <m>\epsilon</m> be an arbitrary positive number; take <m>\delta_1, \delta_2, \ldots \delta_n</m> so small that
+            <md>
+                <mrow>\int_{\delta_n} |\Psi(\theta)|\, d\theta \lt \epsilon \qquad (n = 1, 2, \ldots r).</mrow>
+            </md>
+        </p>
+
+        <p>
+            If <m>r_n</m> be any one of the <m>r + 1</m> surviving portions of the range, by Riemann's
+            lemma we can find a number<!-- Original: footnote ‡ --><fn><m>N</m> may be taken to be four times the fluctuation of <m>\Psi(\theta)</m> in all the ranges <m>r_1, r_2, \ldots r_{r+1}</m>.</fn> <m>N</m>, independent of <m>\lambda</m> but depending on <m>\epsilon</m>, such
+            that
+            <md>
+                <mrow>\left| \int_{r_n} \Psi(\theta) \sin (\lambda\theta)\, d\theta \right| \lt N \lambda^{-1}, \qquad (n = 1, 2, \ldots r + 1).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence
+            <md>
+                <mrow>\left| \int_a^b \Psi(\theta) \sin (\lambda\theta)\, d\theta \right| \amp= \left| \sum_{n=1}^{r+1} \int_{r_n} \Psi(\theta) \sin (\lambda\theta)\, d\theta + \sum_{n=1}^{r} \int_{\delta_n} \Psi(\theta)\, d\theta \right|</mrow>
+                <mrow>\amp\lt (r + 1) N \lambda^{-1} + r\epsilon.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore, when <m>\lambda \gt N \epsilon^{-1}</m>,
+            <md>
+                <mrow>\left| \int_a^b \Psi(\theta) \sin (\lambda\theta)\, d\theta \right| \lt (2r + 1) \epsilon,</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\lim_{\lambda \to \infty} \int_a^b \Psi(\theta) \sin (\lambda\theta)\, d\theta = 0;</mrow>
+            </md>
+            this is the result stated.
+        </p>
+    </section>
+
+    <!-- Original: § 9·23 (heading in small capitals) -->
+    <section xml:id="ch9-section-dirichlet">
+        <title>Dirichlet's statement of Fourier's theorem</title>
+
+        <!-- Original: unnumbered italic statement of § 9·23 -->
+        <theorem xml:id="ch9-theorem-dirichlet">
+            <statement>
+                <p>
+                    Let <m>f(t)</m> be a function which satisfies Dirichlet's conditions (<xref ref="ch9-section-lebesgue-lemma" text="custom">§ 9·22</xref>) in the
+                    range <m>(-\pi, \pi)</m>. Let <m>f(t)</m> be defined outside the range <m>(-\pi, \pi)</m> by the equation
+                    <m>f(t + 2\pi) = f(t)</m>. Let <m>x</m> be an interior point of an interval <m>(a, b)</m> in which <m>f(t)</m>
+                    has limited total fluctuation.
+                </p>
+
+                <p>
+                    Then if
+                    <md>
+                        <mrow>\pi a_n = \int_{-\pi}^{\pi} f(t) \cos nt\, dt, \quad \pi b_n = \int_{-\pi}^{\pi} f(t) \sin nt\, dt,</mrow>
+                    </md>
+                    the series <m>\frac{1}{2} a_0 + \sum\limits_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx)</m> is convergent and has the sum<!-- Original: footnote § --><fn>The limits <m>f(x \pm 0)</m> exist by § 3·64 example 3<!-- XREF: ch3, § 3·64 example 3 -->.</fn>
+                    <md>
+                        <mrow>\tfrac{1}{2} \{f(x + 0) + f(x - 0)\}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 168 (PDF 180) -->
+        <p>
+            First, suppose that the interval <m>(a, b)</m> may be taken to be the interval
+            <m>(-\pi + x, \pi + x)</m>. Then, by Riemann's lemma (<xref ref="ch9-section-riemann-lemma" text="custom">§ 9·21</xref>), <m>a_n \cos nx + b_n \sin nx</m>
+            is <m>O(1/n)</m> as <m>n \to \infty</m>; and, by Féjer's theorem (<xref ref="ch9-section-fejer" text="custom">§ 9·2</xref>), the series
+            <md>
+                <mrow>\tfrac{1}{2} a_0 + \sum (a_n \cos nx + b_n \sin nx)</mrow>
+            </md>
+            is summable <m>(C1)</m> and its sum <m>(C1)</m> is <m>\frac{1}{2} \{f(x + 0) + f(x - 0)\}</m>. <em>Therefore, by
+            Hardy's convergence theorem</em> (§ 8·5<!-- XREF: ch8, § 8·5 -->), <m>\frac{1}{2} a_0 + \sum\limits_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx)</m> <em>is convergent
+            and its sum is <m>\frac{1}{2} \{f(x + 0) + f(x - 0)\}</m>.</em>
+        </p>
+
+        <p>
+            Secondly, suppose that it is not legitimate to take the interval <m>(a, b)</m> to
+            be the interval <m>(-\pi + x, \pi + x)</m>, so that <m>-\pi + x \lt a \lt x \lt b \lt \pi + x</m>.
+        </p>
+
+        <p>
+            Let
+            <md>
+                <mrow>\pi a_n' = \int_a^b f(t) \cos nt\, dt, \quad \pi b_n' = \int_a^b f(t) \sin nt\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Then, by Riemann's lemma (<xref ref="ch9-section-riemann-lemma" text="custom">§ 9·21</xref>) and Féjer's theorem (<xref ref="ch9-section-fejer" text="custom">§ 9·2</xref>),
+            <md>
+                <mrow>\tfrac{1}{2} a_0' + \sum_{n=1}^{\infty} (a_n' \cos nx + b_n' \sin nx)</mrow>
+            </md>
+            is convergent and has the sum
+            <md>
+                <mrow>\lim_{m \to \infty} \left\{\frac{1}{m\pi} \int_0^{\frac{1}{2}(b - x)} \frac{\sin^2 m\theta}{\sin^2 \theta} f(x + 2\theta)\, d\theta + \frac{1}{m\pi} \int_0^{\frac{1}{2}(x - a)} \frac{\sin^2 m\theta}{\sin^2 \theta} f(x - 2\theta)\, d\theta\right\},</mrow>
+            </md>
+            and this limit is <m>\frac{1}{2} \{f(x + 0) + f(x - 0)\}</m>, by Féjer's theorem.
+        </p>
+
+        <p>
+            Now consider
+            <md>
+                <mrow>\amp\tfrac{1}{2} (a_0 - a_0') + \sum_{n=1}^{m} \{(a_n - a_n') \cos nx + (b_n - b_n') \sin nx\}</mrow>
+                <mrow>\amp= \frac{1}{\pi} \left\{\int_{-\pi + x}^{a} + \int_b^{\pi + x}\right\} . \{\tfrac{1}{2} + \cos (x - t) + \cos 2 (x - t) + \ldots + \cos m (x - t)\} f(t)\, dt</mrow>
+                <mrow>\amp= \frac{1}{2\pi} \int_{-\pi + x}^{a} \frac{\sin \frac{1}{2} (2m + 1)(x - t)}{\sin \frac{1}{2} (x - t)} f(t)\, dt + \frac{1}{2\pi} \int_b^{\pi + x} \frac{\sin \frac{1}{2} (2m + 1)(x - t)}{\sin \frac{1}{2} (x - t)} f(t)\, dt</mrow>
+                <mrow>\amp= \frac{1}{\pi} \int_{\frac{1}{2}(x - a)}^{\frac{1}{2}\pi} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x - 2\theta)\, d\theta + \frac{1}{\pi} \int_{\frac{1}{2}(b - x)}^{\frac{1}{2}\pi} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x + 2\theta)\, d\theta.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In the first integral <m>|\cosec \theta| \leqslant \cosec \frac{1}{2} (x - a)</m>, and so <m>f(x - 2\theta) \cosec \theta</m>
+            satisfies Dirichlet's conditions in the range <m>(\frac{1}{2} x - \frac{1}{2} a, \frac{1}{2} \pi)</m>; consequently, by
+            Lebesgue's lemma (<xref ref="ch9-section-lebesgue-lemma" text="custom">§ 9·22</xref>),
+            <md>
+                <mrow>\lim_{m \to \infty} \int_{\frac{1}{2}(x - a)}^{\frac{1}{2}\pi} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x - 2\theta)\, d\theta = 0.</mrow>
+            </md>
+            Similarly
+            <md>
+                <mrow>\lim_{m \to \infty} \int_{\frac{1}{2}(b - x)}^{\frac{1}{2}\pi} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x + 2\theta)\, d\theta = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>Therefore the series</em>
+            <md>
+                <mrow>\tfrac{1}{2} (a_0 - a_0') + \sum_{n=1}^{\infty} \{(a_n - a_n') \cos nx + (b_n - b_n') \sin nx\}</mrow>
+            </md>
+            <em>converges and its sum is zero</em><!-- No full stop is printed at the foot of PDF 180. -->
+        </p>
+
+        <!-- page 169 (PDF 181) -->
+        <p>
+            Since <m>\frac{1}{2} a_0' + \sum\limits_{n=1}^{\infty} \{a_n' \cos nx + b_n' \sin nx\} = \frac{1}{2} \{f(x + 0) + f(x - 0)\}</m>,
+            we get by addition
+            <md>
+                <mrow>\tfrac{1}{2} a_0 + \sum_{n=1}^{\infty} \{a_n \cos nx + b_n \sin nx\} = \tfrac{1}{2} \{f(x + 0) + f(x - 0)\};</mrow>
+            </md>
+            and this is the required result.
+        </p>
+
+        <!-- Original: unnumbered Corollary (§ 9·23), small type -->
+        <corollary xml:id="ch9-corollary-dirichlet-cos-sin">
+            <statement>
+                <p>
+                    Since <m>\frac{1}{2} a_0 + \sum\limits_{n=1}^{\infty} a_n \cos nx</m> is the Fourier series associated with the function
+                    <m>\frac{1}{2} \{f(x) + f(-x)\}</m>, the series <m>\frac{1}{2} a_0 + \sum\limits_{n=1}^{\infty} a_n \cos nx</m> converges, and so does the series <m>\sum\limits_{n=1}^{\infty} b_n \sin nx</m>
+                    provided that <m>x</m> and <m>-x</m> are interior points of intervals in which the conditions concerning
+                    limited total fluctuation are satisfied.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Small type in the original, Examples 1-4 -->
+        <!-- Original: Example 1 (§ 9·23) -->
+        <example xml:id="ch9-example-dirichlet-1">
+            <p>
+                Deduce from Féjer's theorem that, if <m>f(t)</m> satisfies Dirichlet's conditions
+                and <m>x</m> is an interior point of an interval in which <m>f(t)</m> has limited total fluctuation,
+                <md>
+                    <mrow>\lim_{m \to \infty} \int_0^{a} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x + 2\theta)\, d\theta = \tfrac{1}{2} \pi f(x + 0),</mrow>
+                </md>
+                where <m>0 \lt a \leqslant \frac{1}{2} \pi</m>.
+                <!-- a / alpha: the letter here (upper limit and "0 < a") has the same shape and weight as the Latin a of "if a > 0" in Example 3 on this page, not the squat small-type alpha, so it is read as a, though it plays the part of the alpha of § 9·2. -->
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (§ 9·23) -->
+        <example xml:id="ch9-example-dirichlet-2">
+            <p>
+                If <m>\phi(\theta)</m> satisfies suitable conditions in the range <m>(0, \pi)</m>, shew that
+                <md>
+                    <mrow>\lim_{m \to \infty} \int_0^{\pi} \frac{\sin (2m + 1) \theta}{\sin \theta} \phi(\theta)\, d\theta \amp= \lim_{m \to \infty} \int_0^{\frac{1}{2}\pi} \frac{\sin (2m + 1) \theta}{\sin \theta} \phi(\theta)\, d\theta</mrow>
+                    <mrow>\amp\qquad + \lim_{m \to \infty} \int_0^{\frac{1}{2}\pi} \frac{\sin (2m + 1) \theta}{\sin \theta} \phi(\pi - \theta)\, d\theta</mrow>
+                    <mrow>\amp= \tfrac{1}{2} \pi \{\phi(+0) + \phi(\pi - 0)\}.</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (§ 9·23) -->
+        <example xml:id="ch9-example-dirichlet-3">
+            <p>
+                Prove that, if <m>a \gt 0</m>,
+                <md>
+                    <mrow>\lim_{n \to \infty} \int_0^{\infty} \frac{\sin (2n + 1) \theta}{\sin \theta} e^{-a\theta}\, d\theta = \tfrac{1}{2} \pi \coth \tfrac{1}{2} a\pi.</mrow>
+                </md>
+            </p>
+
+            <p>
+                (Math. Trip. 1894.)
+            </p>
+
+            <p>
+                [Shew that
+                <md>
+                    <!-- The upper limit of the first integral is printed faint and broken; it is read as the infinity sign. -->
+                    <mrow>\int_0^{\infty} \frac{\sin (2n + 1) \theta}{\sin \theta} e^{-a\theta}\, d\theta \amp= \lim_{m \to \infty} \int_0^{m\pi} \frac{\sin (2n + 1) \theta}{\sin \theta} e^{-a\theta}\, d\theta</mrow>
+                    <mrow>\amp= \lim_{m \to \infty} \int_0^{\pi} \frac{\sin (2n + 1) \theta}{\sin \theta} \{e^{-a\theta} + e^{-a(\theta + \pi)} + \ldots + e^{-a(\theta + m\pi)}\}\, d\theta</mrow>
+                    <mrow>\amp= \int_0^{\pi} \frac{\sin (2n + 1) \theta}{\sin \theta} \frac{e^{-a\theta}\, d\theta}{1 - e^{-a\pi}},</mrow>
+                </md>
+                and use <xref ref="ch9-example-dirichlet-2" text="custom">example 2</xref>.]
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (§ 9·23) -->
+        <example xml:id="ch9-example-dirichlet-4">
+            <p>
+                Deduce from Lebesgue's lemma that, if <m>a_n</m> and <m>b_n</m> are Fourier constants,
+                <m>a_n, b_n \to 0</m> as <m>n \to \infty</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 9·24 -->
+    <section xml:id="ch9-section-uniformity">
+        <title>Uniformity of convergence of Fourier series</title>
+        <!-- Small type in the original, the whole of § 9·24 -->
+
+        <!-- Original: unnumbered italic statement of § 9·24 -->
+        <theorem xml:id="ch9-theorem-uniformity">
+            <statement>
+                <p>
+                    Let <m>f(t)</m> satisfy Dirichlet's conditions in the range <m>(-\pi, \pi)</m>; and let <m>a + \delta \leqslant x \leqslant b - \delta</m>
+                    where <m>\delta \gt 0</m> and <m>f(t)</m> is continuous and has limited total fluctuation in the range <m>(a, b)</m>.
+                    Then the Fourier series associated with the function <m>f(x)</m> converges uniformly to the sum <m>f(x)</m>
+                    when <m>a + \delta \leqslant x \leqslant b - \delta</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 170 (PDF 182) -->
+        <p>
+            For if
+            <md>
+                <mrow>\pi a_n' = \int_{a + \delta}^{b - \delta} f(t) \cos nt\, dt, \quad \pi b_n' = \int_{a + \delta}^{b - \delta} f(t) \sin nt\, dt,</mrow>
+            </md>
+            by <xref ref="ch9-section-fejer" text="custom">§ 9·2</xref> <xref ref="ch9-corollary-fejer-uniform" text="custom">corollary</xref>, it follows that <m>\frac{1}{2} a_0' + \sum\limits_{n=1}^{\infty} (a_n' \cos nx + b_n' \sin nx)</m> is uniformly summable;
+            and since
+            <md>
+                <mrow>|a_n' \cos nx + b_n' \sin nx| \leqslant (a_n'^2 + b_n'^2)^{\frac{1}{2}},</mrow>
+            </md>
+            which is independent of <m>x</m> and is <m>O(1/n)</m> by <xref ref="ch9-section-riemann-lemma" text="custom">§ 9·21</xref>, it follows from § 8·5 corollary<!-- XREF: ch8, § 8·5 corollary --> that
+            <md>
+                <mrow>\tfrac{1}{2} a_0' + \sum_{n=1}^{\infty} (a_n' \cos nx + b_n' \sin nx)</mrow>
+            </md>
+            converges uniformly to the sum <m>f(x)</m>.
+        </p>
+
+        <p>
+            Now, by <xref ref="ch9-section-dirichlet" text="custom">§ 9·23</xref>,
+            <md>
+                <mrow>\amp\tfrac{1}{2} (a_0 - a_0') + \sum_{n=1}^{m} \{(a_n - a_n') \cos nx + (b_n - b_n') \sin nx\}</mrow>
+                <mrow>\amp\qquad = \frac{1}{\pi} \int_{\frac{1}{2}(x - a)}^{\frac{1}{2}\pi} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x - 2\theta)\, d\theta + \frac{1}{\pi} \int_{\frac{1}{2}(b - x)}^{\frac{1}{2}\pi} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x + 2\theta)\, d\theta;</mrow>
+            </md>
+            and, as in <xref ref="ch9-section-lebesgue-lemma" text="custom">§ 9·22</xref>, given <m>\epsilon</m>, we can take the intervals <m>\gamma_1, \gamma_2, \ldots \gamma_r</m> (in which <m>f(t)</m> is not
+            bounded) so small that
+            <md>
+                <mrow>\int_{\gamma_n} |f(t)|\, dt \lt \epsilon \sin \delta \qquad (n = 1, 2, \ldots r),</mrow>
+            </md>
+            and then if <m>i_r</m> be the range <m>(\frac{1}{2} x - \frac{1}{2} a, \frac{1}{2} \pi)</m> with the intervals <m>\gamma_1, \gamma_2, \ldots \gamma_r</m> omitted, we have
+            <md>
+                <!-- Misprint kept as printed: no opening modulus bar is printed before the integral on PDF 182, only the closing bar. -->
+                <mrow>\left. \int_{i_r} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x - 2\theta)\, d\theta \right| \lt N (2m + 1)^{-1},</mrow>
+            </md>
+            where <m>N</m> is four times the fluctuation of <m>f(x - 2\theta) \cosec \theta</m> in the range <m>i_r</m>; and it follows
+            from § 3·64 example 4<!-- XREF: ch3, § 3·64 example 4 --> that
+            <md>
+                <mrow>N \leqslant N_0 \cosec \delta,</mrow>
+            </md>
+            where <m>N_0</m> depends only on the values of <m>f(t)</m> in the range <m>(-\pi, \pi)</m> with the intervals
+            <m>\gamma_1, \gamma_2, \ldots \gamma_r</m> omitted.
+        </p>
+
+        <p>
+            Therefore
+            <md>
+                <!-- Misprint kept as printed: no opening modulus bar is printed before the integral on PDF 182, only the closing bar. -->
+                <mrow>\left. \int_{\frac{1}{2}(x - a)}^{\frac{1}{2}\pi} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x - 2\theta)\, d\theta \right| \amp\lt \frac{(r + 1) N_0}{(2m + 1) \sin \delta} + r\epsilon</mrow>
+                <mrow>\amp\lt (2r + 1) \epsilon</mrow>
+            </md>
+            <!-- "2m + 1 > N_0": specks lie on and beside the sign; it is read as >. -->
+            when <m>2m + 1 \gt N_0 \cosec \delta</m>; since this choice of <m>m</m> is independent of <m>x</m>, the integral tends to
+            zero uniformly. Applying the same arguments to <m>\int_{\frac{1}{2}(b - x)}^{\frac{1}{2}\pi} \dfrac{\sin (2m + 1) \theta}{\sin \theta} f(x + 2\theta)\, d\theta</m>, we
+            see that <m>\frac{1}{2} (a_0 - a_0') + \sum\limits_{n=1}^{\infty} \{(a_n - a_n') \cos nx + (b_n - b_n') \sin nx\}</m> converges uniformly to the sum
+            zero.
+        </p>
+
+        <p>
+            Since the sum of two uniformly convergent series converges uniformly, we see that
+            <m>\frac{1}{2} a_0 + \sum\limits_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx)</m> converges uniformly to the sum <m>f(x)</m> when <m>a + \delta \leqslant x \leqslant b - \delta</m>.
+        </p>
+
+        <!-- Original: unnumbered "Note." (small capitals), small type -->
+        <note xml:id="ch9-note-uniformity">
+            <p>
+                It must be observed that no general statement can be made about uniformity
+                or absoluteness of convergence of Fourier series. Thus the series of <xref ref="ch9-section-region-of-convergence" text="custom">§ 9·11</xref> <xref ref="ch9-example-region-1" text="custom">example 1</xref>
+                converges uniformly except near <m>x = (2n + 1) \pi</m> but converges absolutely only when <m>x = n\pi</m>,
+                whereas the series of <xref ref="ch9-section-region-of-convergence" text="custom">§ 9·11</xref> <xref ref="ch9-example-region-2" text="custom">example 2</xref> converges uniformly and absolutely for all real
+                values of <m>x</m>.
+            </p>
+        </note>
+    </section>
+
+    <!-- page 171 (PDF 183) -->
+    <!-- Original: § 9·3 -->
+    <section xml:id="ch9-section-other-ranges">
+        <title>The representation of a function by Fourier series for ranges other than <m>(-\pi, \pi)</m></title>
+
+        <p>
+            Consider a function <m>f(x)</m> satisfying Dirichlet's conditions in the range
+            <m>a \leqslant x \leqslant b</m>.
+        </p>
+
+        <p>
+            Write
+            <md>
+                <mrow>x = \frac{1}{2} (a + b) - \frac{1}{2} (a - b) \pi^{-1} x', \quad f(x) = F(x').</mrow>
+            </md>
+        </p>
+
+        <p>
+            Then we have proved that
+            <md>
+                <mrow>\frac{1}{2} \{F(x' + 0) + F(x' - 0)\} = \frac{1}{2} a_0 + \sum_{n=1}^{\infty} (a_n \cos nx' + b_n \sin nx'),</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\amp\frac{1}{2} \{f(x + 0) + f(x - 0)\}</mrow>
+                <mrow>\amp\qquad = \frac{1}{2} a_0 + \sum_{n=1}^{\infty} \left\{a_n \cos \frac{n\pi (2x - a - b)}{b - a} + b_n \sin \frac{n\pi (2x - a - b)}{b - a}\right\},</mrow>
+            </md>
+            where by an obvious transformation
+            <md>
+                <mrow>\frac{1}{2} (b - a) a_n \amp= \int_a^b f(x) \cos \frac{n\pi (2x - a - b)}{b - a}\, dx,</mrow>
+                <mrow>\frac{1}{2} (b - a) b_n \amp= \int_a^b f(x) \sin \frac{n\pi (2x - a - b)}{b - a}\, dx.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 9·31 -->
+    <section xml:id="ch9-section-cosine-sine">
+        <title>The cosine series and the sine series</title>
+
+        <p>
+            Let <m>f(x)</m> be defined in the range <m>(0, l)</m> and satisfy Dirichlet's conditions
+            in that range. <em>Define</em> <m>f(x)</m> in the range <m>(0, -l)</m> by the equation
+            <md>
+                <mrow>f(-x) = f(x).</mrow>
+            </md>
+            Then
+            <md>
+                <mrow>\frac{1}{2} \{f(x + 0) + f(x - 0)\} = \frac{1}{2} a_0 + \sum_{n=1}^{\infty} \left\{a_n \cos \frac{n\pi x}{l} + b_n \sin \frac{n\pi x}{l}\right\},</mrow>
+            </md>
+            where, by <xref ref="ch9-section-other-ranges" text="custom">§ 9·3</xref>,
+            <md>
+                <!-- "dx" at the end of the first line is as printed; a reader has written "dt" over it in pencil. -->
+                <mrow>l a_n \amp= \int_{-l}^{l} f(t) \cos \frac{n\pi t}{l}\, dt = 2 \int_0^l f(t) \cos \frac{n\pi t}{l}\, dx,</mrow>
+                <mrow>l b_n \amp= \int_{-l}^{l} f(t) \sin \frac{n\pi t}{l}\, dt = 0,</mrow>
+            </md>
+            so that when <m>-l \leqslant x \leqslant l</m>,
+            <md>
+                <mrow>\frac{1}{2} \{f(x + 0) + f(x - 0)\} = \frac{1}{2} a_0 + \sum_{n=1}^{\infty} a_n \cos \frac{n\pi x}{l};</mrow>
+            </md>
+            this is called the <em>cosine series.</em>
+        </p>
+
+        <p>
+            If, however, we define <m>f(x)</m> in the range <m>(0, -l)</m> by the equation
+            <md>
+                <!-- As printed: "f(- x) = - f(- x)", where the argument needs f(-x) = -f(x). -->
+                <mrow>f(-x) = -f(-x),</mrow>
+            </md>
+            <!-- page 172 (PDF 184) -->
+            we get, when <m>-l \leqslant x \leqslant l</m>,
+            <md>
+                <mrow>\frac{1}{2} \{f(x + 0) + f(x - 0)\} = \sum_{n=1}^{\infty} b_n \sin \frac{n\pi x}{l},</mrow>
+            </md>
+            where
+            <md>
+                <mrow>l b_n = 2 \int_0^l f(t) \sin \frac{n\pi t}{l}\, dt;</mrow>
+            </md>
+            this is called the <em>sine series.</em>
+        </p>
+
+        <p>
+            Thus the series
+            <md>
+                <mrow>\frac{1}{2} a_0 + \sum_{n=1}^{\infty} a_n \cos \frac{n\pi x}{l}, \qquad \sum_{n=1}^{\infty} b_n \sin \frac{n\pi x}{l},</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\frac{1}{2} l a_n = \int_0^l f(t) \cos \frac{n\pi t}{l}\, dt, \qquad \frac{1}{2} l b_n = \int_0^l f(t) \sin \frac{n\pi t}{l}\, dt,</mrow>
+            </md>
+            <em>have the same sum when <m>0 \leqslant x \leqslant l</m></em>; but their sums are numerically equal and
+            opposite in sign when <m>0 \geqslant x \geqslant -l</m>.
+        </p>
+
+        <!-- Small type in the original, Examples 1-5 -->
+        <!-- Original: Example 1 (§ 9·31) -->
+        <example xml:id="ch9-example-cosine-sine-1">
+            <p>
+                Expand <m>\frac{1}{2} (\pi - x) \sin x</m> in a cosine series in the range <m>0 \leqslant x \leqslant \pi</m>.
+            </p>
+
+            <p>
+                [We have, by the formula just obtained,
+                <md>
+                    <mrow>\tfrac{1}{2} (\pi - x) \sin x = \tfrac{1}{2} a_0 + \sum_{n=1}^{\infty} a_n \cos nx,</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>\tfrac{1}{2} \pi a_n = \int_0^{\pi} \tfrac{1}{2} (\pi - x) \sin x \cos nx\, dx.</mrow>
+                </md>
+            </p>
+
+            <p>
+                But, integrating by parts, if <m>n \neq 1</m>,
+                <md>
+                    <mrow>\amp\int_0^{\pi} 2 (\pi - x) \sin x \cos nx\, dx</mrow>
+                    <mrow>\amp\quad = \int_0^{\pi} (\pi - x) \{\sin (n + 1) x - \sin (n - 1) x\}\, dx</mrow>
+                    <mrow>\amp\quad = \left[(x - \pi) \left\{\frac{\cos (n + 1) x}{n + 1} - \frac{\cos (n - 1) x}{n - 1}\right\}\right]_0^{\pi} - \int_0^{\pi} \left\{\frac{\cos (n + 1) x}{n + 1} - \frac{\cos (n - 1) x}{n - 1}\right\} dx</mrow>
+                    <mrow>\amp\quad = \pi \left(\frac{1}{n + 1} - \frac{1}{n - 1}\right) = \frac{-2\pi}{(n + 1)(n - 1)}.</mrow>
+                </md>
+                Whereas if <m>n = 1</m>, we get <m>\int_0^{\pi} 2 (\pi - x) \sin x \cos x\, dx = \frac{1}{2} \pi</m>.
+            </p>
+
+            <p>
+                Therefore the required series is
+                <md>
+                    <mrow>\frac{1}{2} + \frac{1}{4} \cos x - \frac{1}{1 . 3} \cos 2x - \frac{1}{2 . 4} \cos 3x - \frac{1}{3 . 5} \cos 4x - \ldots.</mrow>
+                </md>
+            </p>
+
+            <p>
+                It will be observed that it is only for values of <m>x</m> between <m>0</m> and <m>\pi</m> that the sum of this
+                series is proved to be <m>\frac{1}{2} (\pi - x) \sin x</m>; thus for instance when <m>x</m> has a value between <m>0</m> and
+                <m>-\pi</m>, the sum of the series is not <m>\frac{1}{2} (\pi - x) \sin x</m>, but <m>-\frac{1}{2} (\pi + x) \sin x</m>; when <m>x</m> has a value
+                between <m>\pi</m> and <m>2\pi</m>, the sum of the series happens to be again <m>\frac{1}{2} (\pi - x) \sin x</m>, but this is a
+                mere coincidence arising from the special function considered, and does not follow from
+                the general theorem.]
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (§ 9·31) -->
+        <example xml:id="ch9-example-cosine-sine-2">
+            <p>
+                <!-- The numerator of the fraction is darkened by a reader's pencil; the printed pi over 8 shows through and is kept. -->
+                Expand <m>\frac{\pi}{8} x (\pi - x)</m> in a sine series, valid when <m>0 \leqslant x \leqslant \pi</m>.
+            </p>
+
+            <p>
+                [The series is <m>\sin x + \dfrac{\sin 3x}{3^3} + \dfrac{\sin 5x}{5^3} + \ldots</m>.]
+            </p>
+        </example>
+
+        <!-- page 173 (PDF 185) -->
+        <!-- Original: Example 3 (§ 9·31) -->
+        <example xml:id="ch9-example-cosine-sine-3">
+            <p>
+                Shew that, when <m>0 \leqslant x \leqslant \pi</m>,
+                <md>
+                    <mrow>\frac{1}{96} \pi (\pi - 2x)(\pi^2 + 2\pi x - 2x^2) = \cos x + \frac{\cos 3x}{3^4} + \frac{\cos 5x}{5^4} + \ldots.</mrow>
+                </md>
+            </p>
+
+            <p>
+                [Denoting the left-hand side by <m>f(x)</m>, we have, on integrating by parts and observing
+                that <m>f'(0) = f'(\pi) = 0</m>,
+                <md>
+                    <mrow>\int_0^{\pi} f(x) \cos nx\, dx \amp= \frac{1}{n} \Bigl[f(x) \sin nx\Bigr]_0^{\pi} - \frac{1}{n} \int_0^{\pi} f'(x) \sin nx\, dx</mrow>
+                    <mrow>\amp= \frac{1}{n^2} \Bigl[f'(x) \cos nx\Bigr]_0^{\pi} - \frac{1}{n^2} \int_0^{\pi} f''(x) \cos nx\, dx</mrow>
+                    <mrow>\amp= -\frac{1}{n^3} \Bigl[f''(x) \sin nx\Bigr]_0^{\pi} + \frac{1}{n^3} \int_0^{\pi} f'''(x) \sin nx\, dx</mrow>
+                    <mrow>\amp= -\frac{1}{n^4} \Bigl[f'''(x) \cos nx\Bigr]_0^{\pi} = \frac{\pi}{n^4} (1 - \cos n\pi).]</mrow>
+                </md>
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (§ 9·31) -->
+        <example xml:id="ch9-example-cosine-sine-4">
+            <p>
+                Shew that for values of <m>x</m> between <m>0</m> and <m>\pi</m>, <m>e^{sx}</m> can be expanded in the
+                cosine series
+                <md>
+                    <mrow>\frac{2s}{\pi} (e^{s\pi} - 1) \left(\frac{1}{2s^2} + \frac{\cos 2x}{s^2 + 4} + \frac{\cos 4x}{s^2 + 16} + \ldots\right) - \frac{2s}{\pi} (e^{s\pi} + 1) \left(\frac{\cos x}{s^2 + 1} + \frac{\cos 3x}{s^2 + 9} + \ldots\right),</mrow>
+                </md>
+                and draw graphs of the function <m>e^{sx}</m> and of the sum of the series.
+            </p>
+        </example>
+
+        <!-- Original: Example 5 (§ 9·31) -->
+        <example xml:id="ch9-example-cosine-sine-5">
+            <p>
+                Shew that for values of <m>x</m> between <m>0</m> and <m>\pi</m>, the function <m>\frac{1}{8} \pi (\pi - 2x)</m> can
+                be expanded in the cosine series
+                <md>
+                    <mrow>\cos x + \frac{\cos 3x}{3^2} + \frac{\cos 5x}{5^2} + \ldots,</mrow>
+                </md>
+                and draw graphs of the function <m>\frac{1}{8} \pi (\pi - 2x)</m> and of the sum of the series.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 9·4 -->
+    <section xml:id="ch9-section-coefficients-nature">
+        <title>The nature of the coefficients in a Fourier series</title>
+
+        <p>
+            Suppose that (as in the numerical examples which have been discussed)
+            the interval <m>(-\pi, \pi)</m> can be divided into a finite number of ranges
+            <m>(-\pi, k_1)</m>, <m>(k_1, k_2) \ldots (k_n, \pi)</m> such that throughout each range <m>f(x)</m> and all its
+            differential coefficients are continuous and have limited total fluctuation and
+            have limits on the right and on the left (§ 3·2<!-- XREF: ch3, § 3·2 -->) at the end points of these
+            ranges.
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>\pi a_m = \int_{-\pi}^{k_1} f(t) \cos mt\, dt + \int_{k_1}^{k_2} f(t) \cos mt\, dt + \ldots + \int_{k_n}^{\pi} f(t) \cos mt\, dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Integrating by parts we get
+            <md>
+                <mrow>\pi a_m \amp= \Bigl[m^{-1} f(t) \sin mt\Bigr]_{-\pi}^{k_1} + \Bigl[m^{-1} f(t) \sin mt\Bigr]_{k_1}^{k_2} + \ldots + \Bigl[m^{-1} f(t) \sin mt\Bigr]_{k_n}^{\pi}</mrow>
+                <mrow>\amp\quad - m^{-1} \int_{-\pi}^{k_1} f'(t) \sin mt\, dt - m^{-1} \int_{k_1}^{k_2} f'(t) \sin mt\, dt - \ldots - m^{-1} \int_{k_n}^{\pi} f'(t) \sin mt\, dt,</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>a_m = \frac{A_m}{m} - \frac{b_m'}{m},</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\pi A_m = \sum_{r=1}^{n} \sin m k_r \{f(k_r - 0) - f(k_r + 0)\},</mrow>
+            </md>
+            and <m>b_m'</m> is a Fourier constant of <m>f'(x)</m>.
+        </p>
+
+        <!-- page 174 (PDF 186) -->
+        <p>
+            Similarly
+            <md>
+                <mrow>b_m = \frac{B_m}{m} + \frac{a_m'}{m},</mrow>
+            </md>
+            where
+            <md>
+                <!-- "- pi cos m{...}" is as printed; a reader has struck through the pi in pencil and written a pi after the m. -->
+                <mrow>\pi B_m = -\sum_{r=1}^{n} \cos m k_r \{f(k_r - 0) - f(k_r + 0)\} - \pi \cos m \{f(\pi - 0) - f(-\pi + 0)\},</mrow>
+            </md>
+            and <m>a_m'</m> is a Fourier constant of <m>f'(x)</m>.
+        </p>
+
+        <p>
+            Similarly, we get
+            <md>
+                <mrow>a_m' = \frac{A_m'}{m} - \frac{b_m''}{m}, \quad b_m' = \frac{B_m'}{m} + \frac{a_m''}{m},</mrow>
+            </md>
+            where <m>a_m''</m>, <m>b_m''</m> are the Fourier constants of <m>f''(x)</m> and
+            <md>
+                <mrow>\pi A_m' \amp= \sum_{r=1}^{n} \sin m k_r \{f'(k_r - 0) - f'(k_r + 0)\},</mrow>
+                <mrow>\pi B_m' \amp= -\sum_{r=1}^{n} \cos m k_r \{f'(k_r - 0) - f'(k_r + 0)\}</mrow>
+                <mrow>\amp\qquad - \cos m\pi \{f'(\pi - 0) - f'(-\pi + 0)\}.</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow>a_m = \frac{A_m}{m} - \frac{B_m'}{m^2} - \frac{a_m''}{m^2}, \quad b_m = \frac{B_m}{m} + \frac{A_m'}{m^2} - \frac{b_m''}{m^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now as <m>m \to \infty</m>, we see that
+            <md>
+                <mrow>A_m' = O(1), \quad B_m' = O(1),</mrow>
+            </md>
+            and, by <xref ref="ch9-section-riemann-lemma" text="custom">§ 9·21</xref>, it is evident that
+            <md>
+                <mrow>a_m'' = o(1), \quad b_m'' = o(1).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence if <m>A_m = 0</m>, <m>B_m = 0</m>, the Fourier series for <m>f(x)</m> converges absolutely
+            and uniformly, by § 3·34<!-- XREF: ch3, § 3·34 -->.
+        </p>
+
+        <p>
+            The necessary and sufficient conditions that <m>A_m = B_m = 0</m> for all values of
+            <m>m</m> are that
+            <md>
+                <mrow>f(k_r - 0) = f(k_r + 0), \quad f(\pi - 0) = f(-\pi + 0),</mrow>
+            </md>
+            that is to say that<!-- Original: footnote * --><fn>Of course <m>f(x)</m> is also subject to the conditions stated at the beginning of the section.</fn> <m>f(x)</m> should be continuous for <em>all</em> values of <m>x</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 9·41 -->
+    <section xml:id="ch9-section-differentiation">
+        <title>Differentiation of Fourier series</title>
+
+        <p>
+            The result of differentiating
+            <md>
+                <mrow>\frac{1}{2} a_0 + \sum_{m=1}^{\infty} (a_m \cos mx + b_m \sin mx)</mrow>
+            </md>
+            term by term is
+            <md>
+                <mrow>\sum_{m=1}^{\infty} \{m b_m \cos mx - m a_m \sin mx\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            With the notation of <xref ref="ch9-section-coefficients-nature" text="custom">§ 9·4</xref>, this is the same as
+            <md>
+                <mrow>\frac{1}{2} a_0' + \sum_{m=1}^{\infty} (a_m' \cos mx + b_m' \sin mx),</mrow>
+            </md>
+            provided that
+            <md>
+                <mrow>A_m = B_m = 0 \text{ and } \int_{-\pi}^{\pi} f'(x)\, dx = 0;</mrow>
+            </md>
+            these conditions are satisfied if <m>f(x)</m> is continuous for all values of <m>x</m>.
+        </p>
+
+        <!-- page 175 (PDF 187) -->
+        <p>
+            Consequently sufficient conditions for the legitimacy of differentiating
+            a Fourier series term by term are that <m>f(x)</m> should be continuous for <em>all</em>
+            values of <m>x</m> and <m>f'(x)</m> should have only a finite number of points of discontinuity
+            in the range <m>(-\pi, \pi)</m>, both functions having limited total fluctuation
+            throughout the range.
+        </p>
+    </section>
+
+    <!-- Original: § 9·42 -->
+    <section xml:id="ch9-section-discontinuity">
+        <title>Determination of points of discontinuity</title>
+        <!-- Small type in the original, the whole of § 9·42 -->
+
+        <p>
+            The expressions for <m>a_m</m> and <m>b_m</m> which have been found in <xref ref="ch9-section-coefficients-nature" text="custom">§ 9·4</xref> can frequently be applied
+            in practical examples to determine the points at which the sum of a given Fourier series
+            may be discontinuous. Thus, let it be required to determine the places at which the sum
+            of the series
+            <md>
+                <!-- Kept as printed: the page prints z here, though the discussion that follows uses x. -->
+                <mrow>\sin z + \tfrac{1}{3} \sin 3z + \tfrac{1}{5} \sin 5z + \ldots</mrow>
+            </md>
+            is discontinuous.
+        </p>
+
+        <p>
+            <em>Assuming</em> that the series is a Fourier series and not <em>any</em> trigonometrical series and
+            observing that <m>a_m = 0</m>, <m>b_m = (2m)^{-1} (1 - \cos m\pi)</m>, we get on considering the formula found in
+            <xref ref="ch9-section-coefficients-nature" text="custom">§ 9·4</xref>,
+            <md>
+                <mrow>A_m = 0, \quad B_m = \tfrac{1}{2} - \tfrac{1}{2} \cos m\pi, \quad a_m' = b_m' = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence if <m>k_1, k_2, \ldots</m> are the places at which the analytic character of the sum is broken,
+            we have
+            <md>
+                <mrow>0 = \pi A_m = [\sin m k_1 \{f(k_1 - 0) - f(k_1 + 0)\} + \sin m k_2 \{f(k_2 - 0) - f(k_2 + 0)\} + \ldots].</mrow>
+            </md>
+            Since this is true for all values of <m>m</m>, the numbers <m>k_1, k_2, \ldots</m> must be multiples of <m>\pi</m>; but
+            there is only one even multiple of <m>\pi</m> in the range <m>-\pi \lt x \leqslant \pi</m>, namely zero. So <m>k_1 = 0</m>,
+            and <m>k_2, k_3, \ldots</m> do not exist. Substituting <m>k_1 = 0</m> in the equation <m>B_m = \frac{1}{2} - \frac{1}{2} \cos m\pi</m>, we have
+            <md>
+                <mrow>\pi (\tfrac{1}{2} - \tfrac{1}{2} \cos m\pi) = -[\cos m\pi \{f(\pi - 0) - f(-\pi + 0)\} + f(-0) - f(+0)].</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since this is true for all values of <m>m</m>, we have
+            <md>
+                <mrow>\tfrac{1}{2} \pi = f(+0) - f(-0), \quad \tfrac{1}{2} \pi = f(\pi - 0) - f(\pi + 0).</mrow>
+            </md>
+        </p>
+
+        <p>
+            This shews that, if the series is a Fourier series, <m>f(x)</m> has discontinuities at the points
+            <m>n\pi</m> (<m>n</m> any integer), and since <m>a_m' = b_m' = 0</m>, we should expect<!-- Original: footnote * --><fn>In point of fact <m>f(x) = -\frac{1}{4} \pi \quad (-\pi \lt x \lt 0)</m>; <m>f(x) = \frac{1}{4} \pi \quad (0 \lt x \lt \pi)</m>.<!-- The footnote sets the two equations on two lines. --></fn> <m>f(x)</m> to be constant in the
+            open range <m>(-\pi, 0)</m> and to be another constant in the open range <m>(0, \pi)</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 9·5 -->
+    <section xml:id="ch9-section-hurwitz-liapounoff">
+        <title>The Hurwitz-Liapounoff theorem concerning Fourier constants</title>
+
+        <!-- Original: unnumbered italic statement of § 9·5 -->
+        <theorem xml:id="ch9-theorem-hurwitz-liapounoff">
+            <statement>
+                <p>
+                    <!-- The footnote mark † is printed on "Liapounoff" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+                    Let<!-- Original: footnote † (on the heading) --><fn><pubtitle>Math. Annalen</pubtitle>, lvii. (1903), p. 426. Liapounoff discovered the theorem in 1896.</fn> <m>f(x)</m> be bounded and satisfy Dirichlet's conditions (<xref ref="ch9-section-lebesgue-lemma" text="custom">§ 9·22</xref>), so that
+                    its Fourier constants <m>a_n</m>, <m>b_n</m> exist. Then <m>\frac{1}{2} a_0^2 + \sum\limits_{n=1}^{\infty} (a_n^2 + b_n^2)</m> converges to the
+                    sum<!-- Original: footnote ‡ --><fn>This integral converges, by § 4·12 example 1<!-- XREF: ch4, § 4·12 example 1 -->.</fn> <m>\dfrac{1}{\pi} \int_{-\pi}^{\pi} \{f(x)\}^2\, dx</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For, <m>S_n(x)</m> being defined as in <xref ref="ch9-section-fejer" text="custom">§ 9·2</xref>, if <m>x</m> is not a point of any one of
+            <m>r</m> intervals each of arbitrarily small length <m>\delta</m>, given <m>\epsilon</m> we can choose <m>m_1</m>
+            depending on <m>\delta</m> and <m>\epsilon</m> but independent of <m>x</m>, so that, when <m>m \gt m_1</m>,
+            <md>
+                <mrow>\left| \left\{f(x) - \frac{1}{m} \sum_{n=0}^{m-1} S_n(x)\right\} \right| \lt \epsilon;</mrow>
+            </md>
+            <!-- page 176 (PDF 188) -->
+            and if <m>x</m> be a point of one of these intervals, it follows from the integral
+            obtained for <m>\sum\limits_{n=0}^{m-1} S_n(x)</m> in <xref ref="ch9-section-fejer" text="custom">§ 9·2</xref> that if <m>\kappa</m> be the upper bound of <m>|f(x)|</m>, then
+            <m>\left| \sum\limits_{n=0}^{m-1} S_n(x) \right| \lt m\kappa</m>, and so
+            <!-- k / kappa: the letter has no ascender and sits within the x-height, so it is read as kappa (conventions.md, k / kappa). -->
+            <md>
+                <mrow>\left| \frac{1}{m} \sum_{n=0}^{m-1} S_n(x) - f(x) \right| \lt 2\kappa.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore, when <m>m \gt m_1</m>, we have
+            <md>
+                <mrow>\int_{-\pi}^{\pi} \left\{f(x) - \frac{1}{m} \sum_{n=0}^{m-1} S_n(x)\right\}^2 dx \lt (2\pi - r\delta) \epsilon^2 + 4\kappa^2 r\delta.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since this is true for all values<!-- Original: footnote * --><fn>To make the right-hand side of this inequality into a function of one variable <m>\epsilon</m>, we may
+            take <m>\delta = \epsilon</m>.</fn> of <m>\delta</m> and <m>\epsilon</m> no matter how small, it follows
+            that
+            <md>
+                <mrow>\lim_{m \to \infty} \int_{-\pi}^{\pi} \left\{f(x) - \frac{1}{m} \sum_{n=0}^{m-1} S_n(x)\right\}^2 dx = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But
+            <md>
+                <mrow>\int_{-\pi}^{\pi} \left\{f(x) - \frac{1}{m} \sum_{n=0}^{m-1} S_n(x)\right\}^2 dx \amp= \int_{-\pi}^{\pi} \left\{f(x) - \sum_{n=0}^{m-1} \frac{m - n}{m} A_n(x)\right\}^2 dx</mrow>
+                <mrow>\amp= \int_{-\pi}^{\pi} \{f(x)\}^2\, dx - 2 \int_{-\pi}^{\pi} f(x) \sum_{n=0}^{m-1} \frac{m - n}{m} A_n(x)\, dx</mrow>
+                <mrow>\amp\qquad + \int_{-\pi}^{\pi} \left\{\sum_{n=0}^{m-1} \left(\frac{m - n}{m}\right) A_n(x)\right\}^2 dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But since <m>\int_{-\pi}^{\pi} \genfrac{}{}{0pt}{}{\sin}{\cos} px \genfrac{}{}{0pt}{}{\sin}{\cos} qx\, dx = 0</m>, when <m>p \neq q</m>, and since
+            <md>
+                <mrow>\int_{-\pi}^{\pi} f(x) \cos nx\, dx = \pi a_n, \quad \int_{-\pi}^{\pi} f(x) \sin nx\, dx = \pi b_n,</mrow>
+            </md>
+            we have
+            <md>
+                <!-- As printed: the second line has no factor pi before the sum. -->
+                <mrow>\amp\int_{-\pi}^{\pi} \left\{f(x) - \frac{1}{m} \sum_{n=0}^{m-1} S_n(x)\right\}^2 dx</mrow>
+                <mrow>\amp\quad = \int_{-\pi}^{\pi} \{f(x)\}^2\, dx - \pi a_0^2 - 2\pi \sum_{n=1}^{m-1} \frac{m - n}{m} (a_n^2 + b_n^2) + \frac{1}{2} \pi a_0^2</mrow>
+                <mrow>\amp\qquad\qquad + \sum_{n=1}^{m-1} \left(\frac{m - n}{m}\right)^2 (a_n^2 + b_n^2)</mrow>
+                <mrow>\amp\quad = \int_{-\pi}^{\pi} \{f(x)\}^2\, dx - \frac{1}{2} \pi a_0^2 - \pi \sum_{n=1}^{m-1} (a_n^2 + b_n^2) + \frac{\pi}{m^2} \sum_{n=1}^{m-1} n^2 (a_n^2 + b_n^2)</mrow>
+                <mrow>\amp\quad = \int_{-\pi}^{\pi} \left\{f(x) - \frac{1}{2} a_0 - \sum_{n=1}^{m-1} A_n(x)\right\}^2 dx + \frac{\pi}{m^2} \sum_{n=1}^{m-1} n^2 (a_n^2 + b_n^2).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Consequently, since the left-hand side tends to zero and both of the
+            expressions in the last line are positive,
+            <md>
+                <mrow>\frac{\pi}{m^2} \sum_{n=1}^{m-1} n^2 (a_n^2 + b_n^2) \to 0,</mrow>
+            </md>
+            <!-- page 177 (PDF 189) -->
+            and therefore, considering the last but one of the above set of equal
+            expressions,
+            <md>
+                <mrow>\int_{-\pi}^{\pi} \{f(x)\}^2\, dx - \pi \left\{\frac{1}{2} a_0^2 + \sum_{n=1}^{m-1} (a_n^2 + b_n^2)\right\} \to 0.</mrow>
+            </md>
+            This is the theorem stated.
+        </p>
+
+        <!-- Original: unnumbered Corollary (§ 9·5), small type -->
+        <corollary xml:id="ch9-corollary-parseval">
+            <title>Parseval's theorem</title>
+            <statement>
+                <p>
+                    If <m>f(x)</m>, <m>F(x)</m> both satisfy the conditions laid on <m>f(x)</m>
+                    at the beginning of this section, and if <m>A_n</m>, <m>B_n</m> be the Fourier constants of <m>F(x)</m>, it follows
+                    by subtracting the pair of equations which may be combined in the one form
+                    <md>
+                        <mrow>\int_{-\pi}^{\pi} \{f(x) \pm F(x)\}^2\, dx = \pi \left[\tfrac{1}{2} (a_0 \pm A_0)^2 + \sum_{n=1}^{\infty} \{(a_n \pm A_n)^2 + (b_n \pm B_n)^2\}\right]</mrow>
+                    </md>
+                    that
+                    <md>
+                        <mrow>\int_{-\pi}^{\pi} f(x) F(x)\, dx = \pi \left\{\tfrac{1}{2} a_0 A_0 + \sum_{n=1}^{\infty} (a_n A_n + b_n B_n)\right\}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 9·6 -->
+    <section xml:id="ch9-section-riemann-theory">
+        <title>Riemann's theory of trigonometrical series</title>
+
+        <p>
+            The theory of Dirichlet concerning Fourier series is devoted to series
+            which represent given functions. Important advances in the theory were
+            made by Riemann, who considered properties of functions defined by a series
+            of the type<!-- Original: footnote * --><fn>Throughout §§ <xref ref="ch9-section-riemann-theory" text="custom">9·6</xref><ndash/><xref ref="ch9-section-proof-riemann-theorem" text="custom">9·632</xref> the letters <m>a_n</m>, <m>b_n</m> do not necessarily denote Fourier constants.</fn> <m>\frac{1}{2} a_0 + \sum\limits_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx)</m>, where it is for the most part
+            assumed that <m>\lim\limits_{n \to \infty} (a_n \cos nx + b_n \sin nx) = 0</m>. We shall give, as an illustration
+            of Riemann's theory, the propositions leading up to the theorem<!-- Original: footnote † --><fn>The proof given is due to G. Cantor, <pubtitle>Journal für Math.</pubtitle> lxxii.</fn> that if two
+            trigonometrical series converge and are equal at all points of the range
+            <m>(-\pi, \pi)</m> with the possible exception of a finite number of points, corresponding
+            coefficients in the two series are equal.
+        </p>
+    </section>
+
+    <!-- Original: § 9·61 -->
+    <section xml:id="ch9-section-associated-function">
+        <title>Riemann's associated function</title>
+
+        <p>
+            Let the sum of the series <m>\frac{1}{2} a_0 + \sum\limits_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx) = A_0 + \sum\limits_{n=1}^{\infty} A_n(x)</m>
+            at any point <m>x</m> where it converges be denoted by <m>f(x)</m>.
+        </p>
+
+        <p>
+            Let
+            <md>
+                <mrow>F(x) = \frac{1}{2} A_0 x^2 - \sum_{n=1}^{\infty} n^{-2} A_n(x).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered italic statement of § 9·61 -->
+        <theorem xml:id="ch9-theorem-associated-converges">
+            <statement>
+                <p>
+                    Then, if the series defining <m>f(x)</m> converges at all points of any finite interval,
+                    the series defining <m>F(x)</m> converges for all values of <m>x</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            To obtain this result we need the following Lemma due to Cantor:
+        </p>
+
+        <!-- Small type in the original, from Cantor's lemma to "therefore a_n → 0, b_n → 0" (PDF 190) -->
+        <!-- Original: unnumbered "Cantor's lemma", small type -->
+        <lemma xml:id="ch9-lemma-cantor">
+            <title>Cantor's lemma</title>
+            <statement>
+                <p>
+                    If<!-- Original: footnote ‡ --><fn>Riemann appears to have regarded this result as obvious. The proof here given is a
+                    modification of Cantor's proof (<pubtitle>Math. Annalen</pubtitle>, iv.).</fn> <m>\lim\limits_{n \to \infty} A_n(x) = 0</m> for all values of <m>x</m> such that <m>a \leqslant x \leqslant b</m>, then <m>a_n \to 0</m>,
+                    <m>b_n \to 0</m>.
+                    <!-- The footnote mark ‡ is printed after "Cantor's lemma" in the run-in heading; it hangs on the first word of the statement. -->
+                </p>
+            </statement>
+        </lemma>
+
+        <p>
+            For take two points <m>x</m>, <m>x + \delta</m> of the interval. Then, given <m>\epsilon</m>, we can find <m>n_0</m> such that<!-- Original: footnote § --><fn>The value of <m>n_0</m> depends on <m>x</m> and on <m>\delta</m>.</fn>,
+            when <m>n \gt n_0</m>
+            <md>
+                <mrow>|a_n \cos nx + b_n \sin nx| \lt \epsilon, \quad |a_n \cos n (x + \delta) + b_n \sin n (x + \delta)| \lt \epsilon.</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow>|\cos n\delta (a_n \cos nx + b_n \sin nx) + \sin n\delta (-a_n \sin nx + b_n \cos nx)| \lt \epsilon.</mrow>
+            </md>
+        </p>
+
+        <!-- page 178 (PDF 190) -->
+        <p>
+            <!-- The print sets these three formulas aligned one under another, with "Since", "it follows that" and "and it is obvious that" at the left margin. -->
+            <md>
+                <mrow>\text{Since} \amp\quad |\cos n\delta (a_n \cos nx + b_n \sin nx)| \lt \epsilon,</mrow>
+                <mrow>\text{it follows that} \amp\quad |\sin n\delta (-a_n \sin nx + b_n \cos nx)| \lt 2\epsilon,</mrow>
+                <mrow>\text{and it is obvious that} \amp\quad |\sin n\delta (a_n \cos nx + b_n \sin nx)| \lt 2\epsilon.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore, squaring and adding
+            <md>
+                <mrow>(a_n^2 + b_n^2)^{\frac{1}{2}} |\sin n\delta| \lt 2\epsilon \sqrt{2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now suppose that <m>a_n</m>, <m>b_n</m> have not the unique limit <m>0</m>; it will be shewn that this
+            hypothesis involves a contradiction. For, by this hypothesis, <em>some</em> positive number <m>\epsilon_0</m>
+            exists such that there is an unending increasing sequence <m>n_1, n_2, \ldots</m> of values of <m>n</m>, for
+            which
+            <md>
+                <mrow>(a_n^2 + b_n^2)^{\frac{1}{2}} \gt 4\epsilon_0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now let the range of values of <m>\delta</m> be called the interval <m>I_1</m> of length <m>L_1</m> on the real axis.
+        </p>
+
+        <p>
+            <!-- a / alpha: "a certain point α", "sin nα", "given numbers α and ε" and "(sin nα)" print the squat, heavy letter of the small type, of the weight of epsilon and unlike the a of "a_n" in the same paragraph, so they are read as alpha (conventions.md, a / alpha). -->
+            Take <m>n_1'</m> the smallest of the integers <m>n_r</m> such that <m>n_1' L_1 \gt 2\pi</m>; then <m>\sin n_1' y</m> goes through
+            all its phases in the interval <m>I_1</m>; call <m>I_2</m> that sub-interval<!-- Original: footnote * --><fn>If there is more than one such sub-interval, take that which lies on the left.</fn> of <m>I_1</m> in which <m>\sin n_1' y \gt 1/\sqrt{2}</m>;
+            its length is <m>\pi/(2n_1') = L_2</m>. Next take <m>n_2'</m> the smallest of the integers <m>n_r\ (\gt n_1')</m> such that
+            <m>n_2' L_2 \gt 2\pi</m>, so that <m>\sin n_2' y</m> goes through all its phases in the interval <m>I_2</m>; call <m>I_3</m> that sub-interval<!-- The second footnote mark * on "sub-interval" refers to the same footnote; it is not repeated. -->
+            of <m>I_2</m> in which <m>\sin n_2' y \gt 1/\sqrt{2}</m>; its length is <m>\pi/(2n_2') = L_3</m>. We thus get a
+            sequence of decreasing intervals <m>I_1, I_2, \ldots</m> each contained in all the previous ones. It is
+            obvious from the definition of an irrational number that there is a certain point <m>\alpha</m> which
+            is not outside any of these intervals, and <m>\sin n\alpha \geqslant 1/\sqrt{2}</m> when <m>n = n_1', n_2', \ldots\ (n'_{r+1} \gt n_r')</m>.
+            For these values of <m>n</m>, <m>(a_n^2 + b_n^2)^{\frac{1}{2}} \sin n\alpha \gt 2\epsilon_0 \sqrt{2}</m>. But it has been shewn that corresponding
+            to given numbers <m>\alpha</m> and <m>\epsilon</m> we can find <m>n_0</m> such that when <m>n \gt n_0</m>, <m>(a_n^2 + b_n^2)^{\frac{1}{2}} (\sin n\alpha) \lt 2\epsilon \sqrt{2}</m>;
+            since some values of <m>n_r'</m> are greater than <m>n_0</m>, the required contradiction has been obtained,
+            because we may take <m>\epsilon \lt \epsilon_0</m>; therefore <m>a_n \to 0</m>, <m>b_n \to 0</m>.
+        </p>
+
+        <p>
+            Assuming that the series defining <m>f(x)</m> converges at all points of a certain
+            interval of the real axis, we have just seen that <m>a_n \to 0</m>, <m>b_n \to 0</m>. Then, for all
+            real values of <m>x</m>, <m>|a_n \cos nx + b_n \sin nx| \leqslant (a_n^2 + b_n^2)^{\frac{1}{2}} \to 0</m>, and so, by § 3·34<!-- XREF: ch3, § 3·34 -->, the
+            series <m>\frac{1}{2} A_0 x^2 - \sum\limits_{n=1}^{\infty} n^{-2} A_n(x) = F(x)</m>, converges absolutely and uniformly for all
+            real values of <m>x</m>; therefore, (§ 3·32<!-- XREF: ch3, § 3·32 -->), <m>F(x)</m> is continuous for all real values of <m>x</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 9·62 -->
+    <section xml:id="ch9-section-riemann-first-lemma">
+        <title>Properties of Riemann's associated function; Riemann's first lemma</title>
+
+        <p>
+            It is now possible to prove Riemann's first lemma <em>that if</em>
+            <md>
+                <mrow>G(x, \alpha) = \frac{F(x + 2\alpha) + F(x - 2\alpha) - 2F(x)}{4\alpha^2},</mrow>
+            </md>
+            <em>then <m>\lim\limits_{\alpha \to 0} G(x, \alpha) = f(x)</m>, provided that <m>\sum\limits_{n=0}^{\infty} A_n(x)</m> converges for the value of <m>x</m>
+            under consideration.</em>
+        </p>
+
+        <p>
+            Since the series defining <m>F(x)</m>, <m>F(x \pm 2\alpha)</m> converge absolutely, we may
+            rearrange them; and, observing that
+            <md>
+                <mrow>\cos n (x + 2\alpha) + \cos n (x - 2\alpha) - 2 \cos nx \amp= -4 \sin^2 n\alpha \cos nx,</mrow>
+                <mrow>\sin n (x + 2\alpha) + \sin n (x - 2\alpha) - 2 \sin nx \amp= -4 \sin^2 n\alpha \sin nx,</mrow>
+            </md>
+            it is evident that
+            <md>
+                <mrow>G(x, \alpha) = A_0 + \sum_{n=1}^{\infty} \left(\frac{\sin n\alpha}{n\alpha}\right)^2 A_n(x).</mrow>
+            </md>
+        </p>
+
+        <!-- page 179 (PDF 191) -->
+        <p>
+            It will now be shewn that this series converges uniformly with regard to
+            <m>\alpha</m> for all values of <m>\alpha</m>, provided that <m>\sum\limits_{n=1}^{\infty} A_n(x)</m> converges. The result required
+            is then an immediate consequence of § 3·32<!-- XREF: ch3, § 3·32 -->: for, if <m>f_n(\alpha) = \left(\dfrac{\sin n\alpha}{n\alpha}\right)^2</m>, <m>(\alpha \neq 0)</m>,
+            and <m>f_n(0) = 1</m>, then <m>f_n(\alpha)</m> is continuous for all values of <m>\alpha</m>, and so <m>G(x, \alpha)</m> is a
+            continuous function of <m>\alpha</m>, and therefore, by § 3·2<!-- XREF: ch3, § 3·2 -->, <m>G(x, 0) = \lim\limits_{\alpha \to 0} G(x, \alpha)</m>.
+        </p>
+
+        <p>
+            To prove that the series defining <m>G(x, \alpha)</m> converges uniformly, we employ
+            the test given in § 3·35 example 2<!-- XREF: ch3, § 3·35 example 2 -->. The expression corresponding to <m>\omega_n(x)</m>
+            is <m>f_n(\alpha)</m>, and it is obvious that <m>|f_n(\alpha)| \leqslant 1</m>; it is therefore sufficient to shew
+            that <m>\sum\limits_{n=1}^{\infty} |f_{n+1}(\alpha) - f_n(\alpha)| \lt K</m>, where <m>K</m> is independent of <m>\alpha</m>.
+        </p>
+
+        <!-- Small type in the original, from "In fact" to "obtained†." -->
+        <!-- a / alpha: the variable of this small-type passage is the alpha of the surrounding text; its letters are the squat small-type alpha (conventions.md, a / alpha). -->
+        <p>
+            In fact<!-- Original: footnote * --><fn>Since <m>x^{-1} \sin x</m> decreases as <m>x</m> increases from <m>0</m> to <m>\pi</m>.</fn>, if <m>s</m> be the integer such that <m>s |\alpha| \leqslant \pi \lt (s + 1) |\alpha|</m>, when <m>\alpha \neq 0</m> we have
+            <md>
+                <mrow>\sum_{n=1}^{s-1} |f_{n+1}(\alpha) - f_n(\alpha)| = \sum_{n=1}^{s-1} (f_n(\alpha) - f_{n+1}(\alpha)) = \frac{\sin^2 \alpha}{\alpha^2} - \frac{\sin^2 s\alpha}{s^2 \alpha^2}.</mrow>
+            </md>
+            Also
+            <md>
+                <!-- As printed: the lower limit of the second sum in the second line is n = s. -->
+                <mrow>\sum_{n=s+1}^{\infty} |f_{n+1}(\alpha) - f_n(\alpha)| \amp= \sum_{n=s+1}^{\infty} \left| \left\{\frac{\sin^2 n\alpha}{\alpha^2} \left(\frac{1}{n^2} - \frac{1}{(n + 1)^2}\right)\right\} + \frac{\sin^2 n\alpha - \sin^2 (n + 1) \alpha}{(n + 1)^2 \alpha^2} \right|</mrow>
+                <mrow>\amp\leqslant \sum_{n=s+1}^{\infty} \frac{1}{\alpha^2} \left(\frac{1}{n^2} - \frac{1}{(n + 1)^2}\right) + \sum_{n=s}^{\infty} \frac{|\sin^2 n\alpha - \sin^2 (n + 1) \alpha|}{(n + 1)^2 \alpha^2}</mrow>
+                <mrow>\amp\leqslant \frac{1}{(s^2 + 1)^2 \alpha^2} + \sum_{n=s+1}^{\infty} \frac{|\sin \alpha \sin (2n + 1) \alpha|}{(n^2 + 1)^2 \alpha^2}</mrow>
+                <mrow>\amp\leqslant \frac{1}{(s^2 + 1)^2 \alpha^2} + \frac{|\sin \alpha|}{\alpha^2} \sum_{n=s+1}^{\infty} \frac{1}{(n + 1)^2}</mrow>
+                <mrow>\amp\leqslant \frac{1}{\pi^2} + \frac{|\sin \alpha|}{\alpha^2} \int_s^{\infty} \frac{dx}{(x + 1)^2}</mrow>
+                <mrow>\amp\leqslant \frac{1}{\pi^2} + \frac{1}{(s + 1) |\alpha|}.</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow>\sum_{n=1}^{\infty} |f_{n+1}(\alpha) - f_n(\alpha)| \amp\leqslant \frac{\sin^2 \alpha}{\alpha^2} - \frac{\sin^2 s\alpha}{s^2 \alpha^2} + \left(\frac{\sin^2 s\alpha}{s^2 \alpha^2} + \frac{\sin^2 (s + 1) \alpha}{(s + 1)^2 \alpha^2}\right) + \frac{1}{\pi^2} + \frac{1}{\pi}</mrow>
+                <mrow>\amp\leqslant 1 + \frac{1}{\pi} + \frac{2}{\pi^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since this expression is independent of <m>\alpha</m>, the result required has been obtained<!-- Original: footnote † --><fn>This inequality is obviously true when <m>\alpha = 0</m>.</fn>.
+        </p>
+
+        <p>
+            Hence, if <m>\sum\limits_{n=0}^{\infty} A_n(x)</m> converges, the series defining <m>G(x, \alpha)</m> converges
+            uniformly with respect to <m>\alpha</m> for all values of <m>\alpha</m>, and, as stated above,
+            <md>
+                <mrow>\lim_{\alpha \to 0} G(x, \alpha) = G(x, 0) = A_0 + \sum_{n=1}^{\infty} A_n(x) = f(x).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered Example (§ 9·62), small type -->
+        <example xml:id="ch9-example-riemann-first-lemma">
+            <p>
+                <!-- a / alpha: the letter beside beta in this small-type example is read as alpha (conventions.md, a / alpha). -->
+                <!-- Misprint kept as printed: the page shows "β α" with a gap between them and no solidus; β/α is meant, since the condition is that α/β and β/α remain finite. -->
+                If <m>H(x, \alpha, \beta) = \dfrac{F(x + \alpha + \beta) - F(x + \alpha - \beta) - F(x - \alpha + \beta) + F(x - \alpha - \beta)}{\alpha\beta}</m> shew
+                that <m>H(x, \alpha, \beta) \to f(x)</m> when <m>f(x)</m> converges if <m>\alpha, \beta \to 0</m> in such a way that <m>\alpha/\beta</m> and <m>\beta\;\alpha</m>
+                remain finite.
+            </p>
+
+            <p>
+                (Riemann.)
+            </p>
+        </example>
+    </section>
+
+    <!-- page 180 (PDF 192) -->
+    <!-- Original: § 9·621 -->
+    <section xml:id="ch9-section-riemann-second-lemma">
+        <title>Riemann's second lemma</title>
+
+        <!-- Original: unnumbered italic statement of § 9·621, run in after the heading -->
+        <lemma xml:id="ch9-lemma-riemann-second">
+            <statement>
+                <p>
+                    <!-- "§§ 9·6–9·62": a pencil mark stands after the last figure; the printed reference is 9·62. -->
+                    With the notation of §§ <xref ref="ch9-section-riemann-theory" text="custom">9·6</xref><ndash/><xref ref="ch9-section-riemann-first-lemma" text="custom">9·62</xref>, if
+                    <m>a_n, b_n \to 0</m>, then <m>\lim\limits_{\alpha \to 0} \dfrac{F(x + 2\alpha) + F(x - 2\alpha) - 2F(x)}{4\alpha} = 0</m> for all values of <m>x</m>.
+                </p>
+            </statement>
+        </lemma>
+
+        <p>
+            For <m>\frac{1}{4} \alpha^{-1} \{F(x + 2\alpha) + F(x - 2\alpha) - 2F(x)\} = A_0 \alpha + \sum\limits_{n=1}^{\infty} \dfrac{\sin^2 n\alpha}{n^2 \alpha} A_n(x)</m>; but
+            by <xref ref="ch9-section-region-of-convergence" text="custom">§ 9·11</xref> <xref ref="ch9-example-region-3" text="custom">example 3</xref>, if <m>\alpha \gt 0</m>, <m>\sum\limits_{n=1}^{\infty} \dfrac{\sin^2 n\alpha}{n^2 \alpha} = \frac{1}{2} (\pi - \alpha)</m>; and so, since
+            <md>
+                <mrow>\amp A_0(x) \alpha + \sum_{n=1}^{\infty} \frac{\sin^2 n\alpha}{n^2 \alpha} A_n(x)</mrow>
+                <mrow>\amp\quad = A_0(x) \alpha + \tfrac{1}{2} (\pi - \alpha) A_1(x) + \sum_{n=1}^{\infty} \left\{\tfrac{1}{2} (\pi - \alpha) - \sum_{m=1}^{n} \frac{\sin^2 m\alpha}{m^2 \alpha}\right\} \{A_{n+1}(x) - A_n(x)\},</mrow>
+            </md>
+            it follows from § 3·35 example 2<!-- XREF: ch3, § 3·35 example 2 -->, that this series converges uniformly with
+            regard to <m>\alpha</m> for all values of <m>\alpha \geqslant 0</m><!-- Original: footnote * --><fn>If we define <m>g_n(\alpha)</m> by the equations <m>g_n(\alpha) = \frac{1}{2} (\pi - \alpha) - \sum\limits_{m=1}^{n} \dfrac{\sin^2 m\alpha}{m^2 \alpha}</m>, <m>(\alpha \neq 0)</m>, and <m>g_n(0) = \frac{1}{2} \pi</m>,
+            then <m>g_n(\alpha)</m> is continuous when <m>\alpha \geqslant 0</m>, and <m>g_{n+1}(\alpha) \leqslant g_n(\alpha)</m>.<!-- a / alpha: the small-type letter of this footnote is read as the alpha of the text (conventions.md, a / alpha). --></fn>.
+        </p>
+
+        <p>
+            But
+            <md>
+                <mrow>\amp\lim_{\alpha \to +0} \tfrac{1}{4} \alpha^{-1} \{F(x + 2\alpha) + F(x - 2\alpha) - 2F(x)\}</mrow>
+                <mrow>\amp\quad = \lim_{\alpha \to +0} \left[A_0(x) \alpha + \tfrac{1}{2} (\pi - \alpha) A_1(x) + \sum_{n=1}^{\infty} g_n(\alpha) \{A_{n+1}(x) - A_n(x)\}\right],</mrow>
+            </md>
+            and this limit is the value of the function when <m>\alpha = 0</m>, by § 3·32<!-- XREF: ch3, § 3·32 -->; and this
+            value is zero since <m>\lim\limits_{n \to \infty} A_n(x) = 0</m>. By symmetry we see that <m>\lim\limits_{\alpha \to +0} = \lim\limits_{\alpha \to -0}</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 9·63 -->
+    <section xml:id="ch9-section-riemann-theorem">
+        <title>Riemann's theorem on trigonometrical series</title>
+
+        <!-- Original: unnumbered italic statement of § 9·63 -->
+        <theorem xml:id="ch9-theorem-riemann">
+            <statement>
+                <p>
+                    <!-- The footnote mark † is printed on "theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+                    Two<!-- Original: footnote † (on the heading) --><fn>The proof we give is due to Cantor, <pubtitle>Journal für Math.</pubtitle> lxxii.</fn> trigonometrical series which converge and are equal at all points of
+                    the range <m>(-\pi, \pi)</m>, with the exception of a finite number of points, must have
+                    corresponding coefficients equal.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Small type in the original, from "An immediate deduction" to "between −π and π." -->
+        <p>
+            An immediate deduction from this theorem is that a function of the type considered
+            in <xref ref="ch9-section-dirichlet" text="custom">§ 9·23</xref> cannot be represented by any trigonometrical series in the range <m>(-\pi, \pi)</m> other
+            than the Fourier series. This fact was first noticed by Du Bois Reymond.
+        </p>
+
+        <p>
+            <!-- a / alpha: in both expansions below the leading coefficient is the thin, taller small-type Latin a (a_0), while the coefficient beside beta_m is the squat heavy alpha (alpha_m); kept as printed (PDF 192). -->
+            We observe that it is certainly possible to have other expansions of (say) the form
+            <md>
+                <mrow>a_0 + \sum_{m=1}^{\infty} (\alpha_m \cos \tfrac{1}{2} mx + \beta_m \sin \tfrac{1}{2} mx),</mrow>
+            </md>
+            which represent <m>f(x)</m> between <m>0</m> and <m>2\pi</m>; for write <m>x = 2\xi</m>, and consider a function <m>\phi(\xi)</m>,
+            which is such that <m>\phi(\xi) = f(2\xi)</m> when <m>-\frac{1}{2} \pi \lt \xi \lt \frac{1}{2} \pi</m>, and <m>\phi(\xi) = g(\xi)</m> when <m>-\pi \lt \xi \lt -\frac{1}{2} \pi</m>,
+            and when <m>\frac{1}{2} \pi \lt \xi \lt \pi</m>, where <m>g(\xi)</m> is any function satisfying Dirichlet's conditions. Then on
+            expanding <m>\phi(\xi)</m> in a Fourier series of the form
+            <md>
+                <!-- As printed: "cos m xi" in both terms, and the sum from m = 0. -->
+                <mrow>a_0 + \sum_{m=0}^{\infty} (\alpha_m \cos m\xi + \beta_m \cos m\xi),</mrow>
+            </md>
+            this expansion represents <m>f(x)</m> when <m>-\pi \lt x \lt \pi</m>; and clearly by choosing the function <m>g(\xi)</m>
+            in different ways an unlimited number of such expansions can be obtained.
+        </p>
+
+        <p>
+            The question now at issue is, whether other series proceeding in sines and cosines of
+            <em>integral</em> multiples of <m>x</m> exist, which differ from Fourier's expansion and yet represent <m>f(x)</m>
+            between <m>-\pi</m> and <m>\pi</m>.
+        </p>
+
+        <!-- page 181 (PDF 193) -->
+        <p>
+            If possible, let there be two trigonometrical series satisfying the given
+            conditions, and let their difference be the trigonometrical series
+            <md>
+                <mrow>A_0 + \sum_{n=1}^{\infty} A_n(x) = f(x).</mrow>
+            </md>
+            Then <m>f(x) = 0</m> at all points of the range <m>(-\pi, \pi)</m> with a finite number of
+            exceptions; let <m>\xi_1</m>, <m>\xi_2</m> be a consecutive pair of these exceptional points, and
+            let <m>F(x)</m> be Riemann's associated function. We proceed to establish a
+            lemma concerning the value of <m>F(x)</m> when <m>\xi_1 \lt x \lt \xi_2</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 9·631 -->
+    <section xml:id="ch9-section-schwartz-lemma">
+        <title>Schwartz' lemma</title>
+        <!-- Small type in the original, the whole of § 9·631 -->
+
+        <!-- Original: unnumbered italic statement of § 9·631, run in after the heading -->
+        <lemma xml:id="ch9-lemma-schwartz">
+            <statement>
+                <p>
+                    <!-- The footnote mark * is printed on "lemma" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+                    In<!-- Original: footnote * (on the heading) --><fn>Quoted by G. Cantor, <pubtitle>Journal für Math.</pubtitle> lxxii.</fn> the range <m>\xi_1 \lt x \lt \xi_2</m>, <m>F(x)</m> is a linear function of <m>x</m>,
+                    if <m>f(x) = 0</m> in this range.
+                </p>
+            </statement>
+        </lemma>
+
+        <p>
+            For if <m>\theta = 1</m> or if <m>\theta = -1</m>
+            <md>
+                <mrow>\phi(x) = \theta \left[F(x) - F(\xi_1) - \frac{x - \xi_1}{\xi_2 - \xi_1} \{F(\xi_2) - F(\xi_1)\}\right] - \tfrac{1}{2} h^2 (x - \xi_1)(\xi_2 - x)</mrow>
+            </md>
+            is a continuous function of <m>x</m> in the range <m>\xi_1 \leqslant x \leqslant \xi_2</m>, and <m>\phi(\xi_1) = \phi(\xi_2) = 0</m>.
+        </p>
+
+        <p>
+            If the first term of <m>\phi(x)</m> is not zero throughout the range<!-- Original: footnote † --><fn>If it is zero throughout the range <m>F(x)</m> is a linear function of <m>x</m>.</fn> there will be some point
+            <m>x = c</m> at which it is not zero. Choose the sign of <m>\theta</m> so that the first term is positive at <m>c</m>,
+            and then choose <m>h</m> so small that <m>\phi(c)</m> is still positive.
+        </p>
+
+        <p>
+            Since <m>\phi(x)</m> is continuous it attains its upper bound (§ 3·62<!-- XREF: ch3, § 3·62 -->), and this upper bound is
+            positive since <m>\phi(c) \gt 0</m>. Let <m>\phi(x)</m> attain its upper bound at <m>c_1</m>, so that <m>c_1 \neq \xi_1</m>, <m>c_1 \neq \xi_2</m>.
+        </p>
+
+        <p>
+            Then, by Riemann's first lemma,
+            <md>
+                <!-- a / alpha: the letter in this display and the next line is the light italic a, not the squat small-type alpha, and is read as a. -->
+                <mrow>\lim_{a \to 0} \frac{\phi(c_1 + a) + \phi(c_1 - a) - 2\phi(c_1)}{a^2} = h^2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But <m>\phi(c_1 + a) \leqslant \phi(c_1)</m>, <m>\phi(c_1 - a) \leqslant \phi(c_1)</m>, so this limit must be negative or zero.
+        </p>
+
+        <p>
+            Hence, by supposing that the first term of <m>\phi(x)</m> is not everywhere zero in the range
+            <m>(\xi_1, \xi_2)</m>, we have arrived at a contradiction. Therefore it is zero; and consequently <m>F(x)</m> is
+            a linear function of <m>x</m> in the range <m>\xi_1 \lt x \lt \xi_2</m>. The lemma is therefore proved.
+        </p>
+    </section>
+
+    <!-- Original: § 9·632 -->
+    <section xml:id="ch9-section-proof-riemann-theorem">
+        <title>Proof of Riemann's Theorem</title>
+
+        <p>
+            We see that, in the circumstances under consideration, the curve <m>y = F(x)</m>
+            represents a series of segments of straight lines, the beginning and end of
+            each line corresponding to an exceptional point; and as <m>F(x)</m>, being uniformly
+            convergent, is a continuous function of <m>x</m>, these lines must be connected.
+        </p>
+
+        <p>
+            But, by Riemann's second lemma, even if <m>\xi</m> be an exceptional point,
+            <md>
+                <mrow>\lim_{\alpha \to 0} \frac{F(\xi + \alpha) + F(\xi - \alpha) - 2F(\xi)}{\alpha} = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now the fraction involved in this limit is the difference of the slopes of
+            the two segments which meet at that point whose abscissa is <m>\xi</m>; therefore the
+            two segments are continuous in direction, so the equation <m>y = F(x)</m> represents
+            <!-- page 182 (PDF 194) -->
+            a single line. If then we write <m>F(x) = cx + c'</m>, it follows that <m>c</m> and <m>c'</m> have
+            the same values for <em>all</em> values of <m>x</m>. Thus
+            <md>
+                <mrow>\tfrac{1}{2} A_0 x^2 - cx - c' = \sum_{n=1}^{\infty} n^{-2} A_n(x),</mrow>
+            </md>
+            the right-hand side of this equation being periodic, with period <m>2\pi</m>.
+        </p>
+
+        <p>
+            The left-hand side of this equation must therefore be periodic, with period
+            <m>2\pi</m>. Hence
+            <md>
+                <mrow>A_0 = 0, \quad c = 0,</mrow>
+            </md>
+            and
+            <md>
+                <mrow>-c' = \sum_{n=1}^{\infty} n^{-2} A_n(x).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now the right-hand side of this equation converges uniformly, so we can
+            multiply by <m>\cos nx</m> or by <m>\sin nx</m> and integrate.
+        </p>
+
+        <p>
+            This process gives
+            <md>
+                <mrow>\pi n^{-2} a_n \amp= -c' \int_{-\pi}^{\pi} \cos nx\, dx = 0,</mrow>
+                <mrow>\pi n^{-2} b_n \amp= -c' \int_{-\pi}^{\pi} \sin nx\, dx = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore all the coefficients vanish, and therefore the two trigonometrical
+            series whose difference is <m>A_0 + \sum\limits_{n=1}^{\infty} A_n(x)</m> have corresponding coefficients equal.
+            This is the result stated in <xref ref="ch9-section-riemann-theorem" text="custom">§ 9·63</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 9·7 -->
+    <section xml:id="ch9-section-fourier-integral">
+        <title>Fourier's representation of a function by an integral</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "integral" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            It<!-- Original: footnote * (on the heading) --><fn><pubtitle>Théorie Analytique de la Chaleur</pubtitle>, Ch. ix.</fn> follows from <xref ref="ch9-section-dirichlet" text="custom">§ 9·23</xref> <xref ref="ch9-example-dirichlet-1" text="custom">example 1</xref> that, if <m>f(x)</m> be continuous except at a
+            finite number of discontinuities and if it have limited total fluctuation
+            in the range <m>(-\infty, \infty)</m>, then, if <m>x</m> be any <em>internal</em> point of the range <m>(-\alpha, \beta)</m>,
+            <md>
+                <mrow>\lim_{m \to \infty} \int_{-\alpha}^{\beta} \frac{\sin (2m + 1)(t - x)}{(t - x)} f(t)\, dt = \lim_{\theta \to 0} \tfrac{1}{2} \pi \theta^{-1} \sin \theta \{f(x + 2\theta) + f(x - 2\theta)\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now let <m>\lambda</m> be any real number, and choose the integer <m>m</m> so that
+            <m>\lambda = 2m + 1 + 2\eta</m> where <m>0 \leqslant \eta \lt 1</m>.
+        </p>
+
+        <p>
+            Then
+            <md>
+                <mrow>\amp\int_{-\alpha}^{\beta} \{\sin \lambda (t - x) - \sin (2m + 1)(t - x)\} (t - x)^{-1} f(t)\, dt</mrow>
+                <mrow>\amp\quad = \int_{-\alpha}^{\beta} 2 \{\cos (2m + 1 + \eta)(t - x)\} . \{\sin \eta (t - x)\} (t - x)^{-1} f(t)\, dt</mrow>
+                <mrow>\amp\quad \to 0,</mrow>
+            </md>
+            as <m>m \to \infty</m> by <xref ref="ch9-section-riemann-lemma" text="custom">§ 9·21</xref>, since <m>(t - x)^{-1} f(t) \sin \eta (t - x)</m> has limited total
+            fluctuation.
+        </p>
+
+        <!-- page 183 (PDF 195) -->
+        <p>
+            Consequently, from the proof of Lebesgue's lemma (<xref ref="ch9-section-lebesgue-lemma" text="custom">§ 9·22</xref>), it is obvious
+            that if <m>\int_0^{\infty} |f(t)|\, dt</m> and <m>\int_{-\infty}^{0} |f(t)\, dt|</m> converge, then<!-- Original: footnote * --><fn><m>\int_{-\infty}^{\infty}</m> means the double limit <m>\lim\limits_{\rho \to \infty, \sigma \to \infty} \int_{-\rho}^{\sigma}</m>. If this limit exists, it is of course equal
+            to <m>\lim\limits_{\rho \to \infty} \int_{-\rho}^{\rho}</m>.</fn>
+            <md>
+                <mrow>\lim_{\lambda \to \infty} \int_{-\infty}^{\infty} \frac{\sin \lambda (t - x)}{(t - x)} f(t)\, dt = \tfrac{1}{2} \pi \{f(x + 0) + f(x - 0)\},</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\lim_{\lambda \to \infty} \int_{-\infty}^{\infty} \left\{\int_0^{\lambda} \cos u (t - x)\, du\right\} f(t)\, dt = \tfrac{1}{2} \pi \{f(x + 0) + f(x - 0)\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            To obtain Fourier's result, we must reverse the order of integration in
+            this repeated integral.
+        </p>
+
+        <p>
+            For any given value of <m>\lambda</m> and any arbitrary value of <m>\epsilon</m> there exists a
+            number <m>\beta</m> such that
+            <md>
+                <mrow>\int_{\beta}^{\infty} |f(t)|\, dt \lt \tfrac{1}{2} \epsilon/\lambda;</mrow>
+            </md>
+            writing <m>\cos u (t - x) . f(t) = \phi(t, u)</m>, we have<!-- Original: footnote † --><fn>The equation <m>\int_0^{\beta} \int_0^{\lambda} = \int_0^{\lambda} \int_0^{\beta}</m> is easily justified by § 4·3<!-- XREF: ch4, § 4·3 -->, by considering the ranges within
+            which <m>f(x)</m> is continuous.</fn>
+            <md>
+                <mrow>\amp\left| \int_0^{\infty} \left\{\int_0^{\lambda} \phi(t, u)\, du\right\} dt - \int_0^{\lambda} \left\{\int_0^{\infty} \phi(t, u)\, dt\right\} du \right|</mrow>
+                <mrow>\amp\quad = \left| \int_0^{\beta} \left\{\int_0^{\lambda} \phi(t, u)\, du\right\} dt + \int_{\beta}^{\infty} \left\{\int_0^{\lambda} \phi(t, u)\, du\right\} dt \right.</mrow>
+                <mrow>\amp\qquad\qquad \left. - \int_0^{\lambda} \left\{\int_0^{\beta} \phi(t, u)\, dt\right\} du - \int_0^{\lambda} \left\{\int_{\beta}^{\infty} \phi(t, u)\, dt\right\} du \right|</mrow>
+                <mrow>\amp\quad = \left| \int_{\beta}^{\infty} \left\{\int_0^{\lambda} \phi(t, u)\, du\right\} dt - \int_0^{\lambda} \left\{\int_{\beta}^{\infty} \phi(t, u)\, dt\right\} du \right|</mrow>
+                <mrow>\amp\quad \lt \int_{\beta}^{\infty} \left\{\int_0^{\lambda} |\phi(t, u)|\, du\right\} dt + \int_0^{\lambda} \int_{\beta}^{\infty} |\phi(t, u)|\, dt\, du</mrow>
+                <mrow>\amp\quad \lt 2\lambda \int_{\beta}^{\infty} |f(t)|\, dt \lt \epsilon.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since this is true for all values of <m>\epsilon</m>, no matter how small, we infer that
+            <m>\int_0^{\infty} \int_0^{\lambda} = \int_0^{\lambda} \int_0^{\infty}</m>; similarly <m>\int_0^{-\infty} \int_0^{\lambda} = \int_0^{\lambda} \int_0^{-\infty}</m>.
+        </p>
+
+        <!-- page 184 (PDF 196) -->
+        <p>
+            Hence
+            <md>
+                <mrow>\tfrac{1}{2} \pi \{f(x + 0) + f(x - 0)\} \amp= \lim_{\lambda \to \infty} \int_0^{\lambda} \int_{-\infty}^{\infty} \cos u (t - x) f(t)\, dt\, du</mrow>
+                <mrow>\amp= \int_0^{\infty} \int_{-\infty}^{\infty} \cos u (t - x) f(t)\, dt\, du.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This result is known as <em>Fourier's integral theorem</em><!-- Original: footnote * --><fn>For a proof of the theorem when <m>f(x)</m> is subject to less stringent restrictions, see
+            Hobson, <pubtitle>Functions of a Real Variable</pubtitle>, §§ 492<ndash/>493. The reader should observe that, although
+            <m>\lim\limits_{\lambda \to \infty} \int_{-\infty}^{\infty} \int_0^{\lambda}</m> exists, the repeated integral <m>\int_{-\infty}^{\infty} \left\{\int_0^{\infty} \sin u (t - x)\, du\right\} f(t)\, dt</m> does not.<!-- The infinity signs of this footnote are printed faint and broken (they look like small x's); they are read as infinity signs. --></fn>.
+        </p>
+
+        <!-- Original: unnumbered Example (§ 9·7), small type -->
+        <example xml:id="ch9-example-fourier-integral">
+            <p>
+                Verify Fourier's integral theorem directly (i) for the function
+                <md>
+                    <mrow>f(x) = (a^2 + x^2)^{-\frac{1}{2}},</mrow>
+                </md>
+                (ii) for the function defined by the equations
+                <md>
+                    <mrow>f(x) = 1, \quad (-1 \lt x \lt 1); \quad f(x) = 0, \quad (|x| \gt 1).</mrow>
+                </md>
+            </p>
+
+            <p>
+                (Rayleigh.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: unnumbered "References.", page 184 (PDF 196) -->
+    <references xml:id="ch9-references">
+        <title>References</title>
+        <!-- Small capitals in the authors' names are left out. -->
+        <biblio type="raw" xml:id="ch9-biblio-riemann">G. F. B. Riemann, <pubtitle>Ges. Werke</pubtitle>, pp. 213<ndash/>250.</biblio>
+        <biblio type="raw" xml:id="ch9-biblio-hobson">E. W. Hobson, <pubtitle>Functions of a Real Variable</pubtitle>, Chap. vii.</biblio>
+        <biblio type="raw" xml:id="ch9-biblio-lebesgue">H. Lebesgue, <pubtitle>Leçons sur les Séries Trigonométriques</pubtitle>. (Borel tract.)</biblio>
+        <biblio type="raw" xml:id="ch9-biblio-de-la-vallee-poussin">C. J. de la Vallée Poussin, <pubtitle>Cours d'Analyse</pubtitle>, t. ii. Chap. iv.</biblio>
+    </references>
+
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 184 (PDF 196) -->
+    <exercises xml:id="ch9-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch9-misc-example-1">
+            <statement>
+                <p>
+                    <!-- A reader has written "1/2" in pencil before "arc tan" in (d); it is not printed. -->
+                    Obtain the expansions
+                    <md>
+                        <mrow>\amp(a) \quad \frac{1 - r \cos z}{1 - 2r \cos z + r^2} = 1 + r \cos z + r^2 \cos 2z + \ldots,</mrow>
+                        <mrow>\amp(b) \quad \frac{1}{2} \log (1 - 2r \cos z + r^2) = -r \cos z - \frac{1}{2} r^2 \cos 2z - \frac{1}{3} r^3 \cos 3z - \ldots,</mrow>
+                        <mrow>\amp(c) \quad \mathrm{arc\,tan} \frac{r \sin z}{1 - r \cos z} = r \sin z + \frac{1}{2} r^2 \sin 2z + \frac{1}{3} r^3 \sin 3z + \ldots,</mrow>
+                        <mrow>\amp(d) \quad \mathrm{arc\,tan} \frac{2r \sin z}{1 - r^2} = r \sin z + \frac{1}{3} r^3 \sin 3z + \frac{1}{5} r^5 \sin 5z + \ldots,</mrow>
+                    </md>
+                    and shew that, when <m>|r| \lt 1</m>, they are convergent for all values of <m>z</m> in certain strips
+                    parallel to the real axis in the <m>z</m>-plane.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch9-misc-example-2">
+            <statement>
+                <p>
+                    Expand <m>x^3</m> and <m>x</m> in Fourier sine series valid when <m>-\pi \lt x \lt \pi</m>; and hence find
+                    the value of the series
+                    <md>
+                        <mrow>\sin x - \frac{1}{2^3} \sin 2x + \frac{1}{3^3} \sin 3x - \frac{1}{4^3} \sin 4x + \ldots,</mrow>
+                    </md>
+                    for all values of <m>x</m>.
+                </p>
+                <p>
+                    (Jesus, 1902.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch9-misc-example-3">
+            <statement>
+                <p>
+                    Shew that the function of <m>x</m> represented by <m>\sum\limits_{n=1}^{\infty} n^{-1} \sin nx \sin^2 na</m>, is constant
+                    <m>(0 \lt x \lt 2a)</m> and zero <m>(2a \lt x \lt \pi)</m>, and draw a graph of the function.
+                </p>
+                <p>
+                    (Pembroke, 1907.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch9-misc-example-4">
+            <statement>
+                <p>
+                    Find the cosine series representing <m>f(x)</m> where
+                    <md>
+                        <mrow>f(x) \amp= \sin x + \cos x \amp\amp (0 \lt x \leqslant \tfrac{1}{2} \pi)</mrow>
+                        <mrow>f(x) \amp= \sin x - \cos x \amp\amp (\tfrac{1}{2} \pi \leqslant x \lt \pi).</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Peterhouse, 1906.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 185 (PDF 197) -->
+        <!-- Original: Example 5 -->
+        <exercise xml:id="ch9-misc-example-5">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\sin \pi x + \frac{\sin 3\pi x}{3} + \frac{\sin 5\pi x}{5} + \frac{\sin 7\pi x}{7} + \ldots = \tfrac{1}{4} \pi [x],</mrow>
+                    </md>
+                    where <m>[x]</m> denotes <m>+1</m> or <m>-1</m> according as the integer next inferior to <m>x</m> is even or uneven,
+                    and is zero if <m>x</m> is an integer.
+                </p>
+                <p>
+                    (Trinity, 1895.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 6 -->
+        <exercise xml:id="ch9-misc-example-6">
+            <statement>
+                <p>
+                    Shew that the expansions
+                    <md>
+                        <mrow>\log \left| 2 \cos \frac{1}{2} x \right| = \cos x - \frac{1}{2} \cos 2x + \frac{1}{3} \cos 3x \ldots</mrow>
+                    </md>
+                    and
+                    <md>
+                        <mrow>\log \left| 2 \sin \frac{1}{2} x \right| = -\cos x - \frac{1}{2} \cos 2x - \frac{1}{3} \cos 3x \ldots</mrow>
+                    </md>
+                    are valid for all real values of <m>x</m>, except multiples of <m>\pi</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 7 -->
+        <exercise xml:id="ch9-misc-example-7">
+            <statement>
+                <p>
+                    Obtain the expansion
+                    <md>
+                        <mrow>\sum_{m=0}^{\infty} \frac{(-)^m \cos mx}{(m + 1)(m + 2)} = (\cos x + \cos 2x) \log \left(2 \cos \frac{1}{2} x\right) + \frac{1}{2} x (\sin 2x + \sin x) - \cos x,</mrow>
+                    </md>
+                    and find the range of values of <m>x</m> for which it is applicable.
+                </p>
+                <p>
+                    (Trinity, 1898.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 8 -->
+        <exercise xml:id="ch9-misc-example-8">
+            <statement>
+                <p>
+                    Prove that, if <m>0 \lt x \lt 2\pi</m>, then
+                    <md>
+                        <mrow>\frac{\sin x}{a^2 + 1^2} + \frac{2 \sin 2x}{a^2 + 2^2} + \frac{3 \sin 3x}{a^2 + 3^2} + \ldots = \frac{\pi}{2} \frac{\sinh a (\pi - x)}{\sinh a\pi}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Trinity, 1895.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 9 -->
+        <exercise xml:id="ch9-misc-example-9">
+            <statement>
+                <p>
+                    Shew that between the values <m>-\pi</m> and <m>+\pi</m> of <m>x</m> the following expansions hold:
+                    <md>
+                        <mrow>\sin mx \amp= \frac{2}{\pi} \sin m\pi \left(\frac{\sin x}{1^2 - m^2} - \frac{2 \sin 2x}{2^2 - m^2} + \frac{3 \sin 3x}{3^2 - m^2} - \ldots\right),</mrow>
+                        <mrow>\cos mx \amp= \frac{2}{\pi} \sin m\pi \left(\frac{1}{2m} + \frac{m \cos x}{1^2 - m^2} - \frac{m \cos 2x}{2^2 - m^2} + \frac{m \cos 3x}{3^2 - m^2} - \ldots\right),</mrow>
+                        <mrow>\frac{e^{mx} + e^{-mx}}{e^{m\pi} - e^{-m\pi}} \amp= \frac{2}{\pi} \left(\frac{1}{2m} - \frac{m \cos x}{1^2 + m^2} + \frac{m \cos 2x}{2^2 + m^2} - \frac{m \cos 3x}{3^2 + m^2} + \ldots\right).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 10 -->
+        <exercise xml:id="ch9-misc-example-10">
+            <statement>
+                <p>
+                    Let <m>x</m> be a real variable between <m>0</m> and <m>1</m>, and let <m>n</m> be an odd number <m>\geqslant 3</m>.
+                    Shew that
+                    <md>
+                        <mrow>(-1)^s = \frac{1}{n} + \frac{2}{\pi} \sum_{m=1}^{\infty} \frac{1}{m} \tan \frac{m\pi}{n} \cos 2m\pi x,</mrow>
+                    </md>
+                    if <m>x</m> is not a multiple of <m>\dfrac{1}{n}</m>, where <m>s</m> is the greatest integer contained in <m>nx</m>; but
+                    <md>
+                        <!-- The upper limit of the sum is printed faint and broken; it is read as the infinity sign. -->
+                        <mrow>0 = \frac{1}{n} + \frac{2}{\pi} \sum_{m=1}^{\infty} \frac{1}{m} \tan \frac{m\pi}{n} \cos 2m\pi x,</mrow>
+                    </md>
+                    if <m>x</m> is an integer multiple of <m>1/n</m>.
+                </p>
+                <p>
+                    (Berger.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 11 -->
+        <exercise xml:id="ch9-misc-example-11">
+            <statement>
+                <p>
+                    Shew that the sum of the series
+                    <md>
+                        <!-- The upper limit of the sum is printed faint and broken; it is read as the infinity sign. -->
+                        <mrow>\tfrac{1}{3} + 4\pi^{-1} \sum_{m=1}^{\infty} m^{-1} \sin \tfrac{2}{3} m\pi \cos 2m\pi x</mrow>
+                    </md>
+                    is <m>1</m> when <m>0 \lt x \lt \frac{1}{3}</m>, and when <m>\frac{2}{3} \lt x \lt 1</m>, and is <m>-1</m> when <m>\frac{1}{3} \lt x \lt \frac{2}{3}</m>.
+                </p>
+                <p>
+                    (Trinity, 1901.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 12 -->
+        <exercise xml:id="ch9-misc-example-12">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <!-- The upper limit of the sum is printed faint and broken; it is read as the infinity sign. -->
+                        <mrow>\frac{a e^{ax}}{e^a - 1} = \sum_{n=0}^{\infty} \frac{a^n V_n(x)}{n\,!},</mrow>
+                    </md>
+                    shew that, when <m>-1 \lt x \lt 1</m>,
+                    <md>
+                        <mrow>\cos 2\pi x + \frac{\cos 4\pi x}{2^{2n}} + \frac{\cos 6\pi x}{3^{2n}} + \ldots \amp= (-)^{n-1} \frac{2^{2n-1} \pi^{2n}}{2n\,!} V_{2n}(x),</mrow>
+                        <mrow>\sin 2\pi x + \frac{\sin 4\pi x}{2^{2n+1}} + \frac{\sin 6\pi x}{3^{2n+1}} + \ldots \amp= (-)^{n+1} \frac{2^{2n} \pi^{2n+1}}{\overline{2n + 1}\,!} V_{2n+1}(x).</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Math. Trip. 1896.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 186 (PDF 198) -->
+        <!-- Original: Example 13 -->
+        <exercise xml:id="ch9-misc-example-13">
+            <statement>
+                <p>
+                    If <m>m</m> is an integer, shew that, for all real values of <m>x</m>,
+                    <md>
+                        <mrow>\cos^{2m} x \amp= 2 \frac{1 . 3 . 5 \ldots (2m - 1)}{2 . 4 . 6 \ldots 2m} \left\{\frac{1}{2} + \frac{m}{m + 1} \cos 2x + \frac{m (m - 1)}{(m + 1)(m + 2)} \cos 4x\right.</mrow>
+                        <mrow>\amp\qquad\qquad \left. + \frac{m (m - 1)(m - 2)}{(m + 1)(m + 2)(m + 3)} \cos 6x + \ldots\right\},</mrow>
+                        <mrow>|\cos^{2m-1} x| \amp= \frac{4}{\pi} \frac{2 . 4 . 6 \ldots (2m - 2)}{1 . 3 . 5 \ldots (2m - 1)} \left\{\frac{1}{2} + \frac{2m - 1}{2m + 1} \cos 2x + \frac{(2m - 1)(2m - 3)}{(2m + 1)(2m + 3)} \cos 4x + \ldots\right\}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 14 -->
+        <exercise xml:id="ch9-misc-example-14">
+            <statement>
+                <p>
+                    A point moves in a straight line with a velocity which is initially <m>u</m>, and which
+                    receives constant increments, each equal to <m>u</m>, at equal intervals <m>\tau</m>. Prove that the velocity
+                    at any time <m>t</m> after the beginning of the motion is
+                    <md>
+                        <mrow>\frac{u}{2} + \frac{ut}{\tau} + \frac{u}{\pi} \sum_{m=1}^{\infty} \frac{1}{m} \sin \frac{2m\pi t}{\tau},</mrow>
+                    </md>
+                    and that the distance traversed is
+                    <md>
+                        <mrow>\frac{ut}{2\tau} (t + \tau) + \frac{u\tau}{12} - \frac{u\tau}{2\pi^2} \sum_{m=1}^{\infty} \frac{1}{m^2} \cos \frac{2m\pi t}{\tau}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Trinity, 1894.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 15 -->
+        <exercise xml:id="ch9-misc-example-15">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>f(x) \amp= \sum_{n=1}^{\infty} \frac{1}{6n - 3} \sin (6n - 3) x - 2 \sum_{n=1}^{\infty} \frac{1}{2n - 1} \sin (2n - 1) x</mrow>
+                        <mrow>\amp\qquad + \frac{3 \sqrt{3}}{\pi} \left\{\sin x - \frac{\sin 5x}{5^2} + \frac{\sin 7x}{7^2} - \frac{\sin 11x}{11^2} + \ldots\right\},</mrow>
+                    </md>
+                    shew that
+                    <md>
+                        <mrow>f(+0) = f(\pi - 0) = -\tfrac{1}{4} \pi,</mrow>
+                    </md>
+                    and
+                    <md>
+                        <mrow>f(\tfrac{1}{3} \pi + 0) - f(\tfrac{1}{3} \pi - 0) = -\tfrac{1}{2} \pi, \quad f(\tfrac{2}{3} \pi + 0) - f(\tfrac{2}{3} \pi - 0) = \tfrac{1}{2} \pi.</mrow>
+                    </md>
+                </p>
+                <p>
+                    Observing that the last series is
+                    <md>
+                        <!-- The upper limit of the sum is printed faint and broken; it is read as the infinity sign. -->
+                        <mrow>\frac{6}{\pi} \sum_{n=1}^{\infty} \frac{\sin \frac{1}{3} (2n - 1) \pi \sin (2n - 1) x}{(2n - 1)^2},</mrow>
+                    </md>
+                    draw the graph of <m>f(x)</m>.
+                </p>
+                <p>
+                    (Math. Trip. 1893.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 16 -->
+        <exercise xml:id="ch9-misc-example-16">
+            <statement>
+                <p>
+                    Shew that, when <m>0 \lt x \lt \pi</m>,
+                    <md>
+                        <mrow>f(x) \amp= \frac{2 \sqrt{3}}{3} \left(\cos x - \frac{1}{5} \cos 5x + \frac{1}{7} \cos 7x - \frac{1}{11} \cos 11x + \ldots\right)</mrow>
+                        <mrow>\amp= \sin 2x + \frac{1}{2} \sin 4x + \frac{1}{4} \sin 8x + \frac{1}{5} \sin 10x + \ldots</mrow>
+                    </md>
+                    where
+                    <md>
+                        <mrow>f(x) \amp= \tfrac{1}{3} \pi \amp\amp (0 \lt x \lt \tfrac{1}{3} \pi),</mrow>
+                        <mrow>f(x) \amp= 0 \amp\amp (\tfrac{1}{3} \pi \lt x \lt \tfrac{2}{3} \pi),</mrow>
+                        <mrow>f(x) \amp= \tfrac{1}{3} \pi \amp\amp (\tfrac{2}{3} \pi \lt x \lt \pi).</mrow>
+                    </md>
+                </p>
+                <p>
+                    Find the sum of each series when <m>x = 0</m>, <m>\frac{1}{3} \pi</m>, <m>\frac{2}{3} \pi</m>, <m>\pi</m>, and for all other values of <m>x</m>.
+                </p>
+                <p>
+                    (Trinity, 1908.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 17 -->
+        <exercise xml:id="ch9-misc-example-17">
+            <statement>
+                <p>
+                    Prove that the locus represented by
+                    <md>
+                        <mrow>\sum_{n=1}^{\infty} \frac{(-)^{n-1}}{n^2} \sin nx \sin ny = 0</mrow>
+                    </md>
+                    is two systems of lines at right angles, dividing the coordinate plane into squares of
+                    area <m>\pi^2</m>.
+                </p>
+                <p>
+                    (Math. Trip. 1895.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 18 -->
+        <exercise xml:id="ch9-misc-example-18">
+            <statement>
+                <p>
+                    Shew that the equation
+                    <md>
+                        <!-- The upper limit of the sum is printed faint and broken, and the sign of "n = 1" below it shows only as a short dash; they are read as infinity and n = 1. -->
+                        <mrow>\sum_{n=1}^{\infty} \frac{(-)^{n-1} \sin ny \cos nx}{n^3} = 0</mrow>
+                    </md>
+                    <!-- page 187 (PDF 199) -->
+                    represents the lines <m>y = \pm m\pi</m>, <m>(m = 0, 1, 2, \ldots)</m> together with a set of arcs of ellipses whose
+                    axes are <m>\pi</m> and <m>3^{-\frac{1}{2}} \pi</m>, the arcs being placed in squares of area <m>\pi^2</m>. Draw a diagram of the
+                    locus.
+                </p>
+                <p>
+                    (Trinity, 1903.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 19 -->
+        <exercise xml:id="ch9-misc-example-19">
+            <statement>
+                <p>
+                    Shew that, if the point <m>(x, y, z)</m> lies inside the octahedron bounded by the planes
+                    <m>\pm x \pm y \pm z = \pi</m>, then
+                    <md>
+                        <mrow>\sum_{n=1}^{\infty} (-)^{n-1} \frac{\sin nx \sin ny \sin nz}{n^3} = \frac{1}{2} xyz.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Math. Trip. 1904.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 20 -->
+        <exercise xml:id="ch9-misc-example-20">
+            <statement>
+                <p>
+                    Circles of radius <m>a</m> are drawn having their centres at the alternate angular points
+                    of a regular hexagon of side <m>a</m>. Shew that the equation of the trefoil formed by the outer
+                    arcs of the circles can be put in the form
+                    <md>
+                        <!-- The radical is printed short, over the 3 only. -->
+                        <mrow>\frac{\pi r}{6 \sqrt{3} a} = \frac{1}{2} + \frac{1}{2 . 4} \cos 3\theta - \frac{1}{5 . 7} \cos 6\theta + \frac{1}{8 . 10} \cos 9\theta - \ldots,</mrow>
+                    </md>
+                    the initial line being taken to pass through the centre of one of the circles.
+                </p>
+                <p>
+                    (Pembroke, 1902.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 21 -->
+        <exercise xml:id="ch9-misc-example-21">
+            <statement>
+                <p>
+                    Draw the graph represented by
+                    <md>
+                        <mrow>\frac{r}{a} = 1 + \frac{2m}{\pi} \sin \frac{\pi}{m} \left\{\frac{1}{2} + \sum_{n=1}^{\infty} \frac{(-)^n \cos nm\theta}{1 - (nm)^2}\right\},</mrow>
+                    </md>
+                    where <m>m</m> is an integer.
+                </p>
+                <p>
+                    (Jesus, 1908.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 22 -->
+        <exercise xml:id="ch9-misc-example-22">
+            <statement>
+                <p>
+                    With each vertex of a regular hexagon of side <m>2a</m> as centre the arc of a circle of
+                    radius <m>2a</m> lying within the hexagon is drawn. Shew that the equation of the figure
+                    formed by the six arcs is
+                    <md>
+                        <mrow>\frac{\pi r}{2a} = 6 - 3 \sqrt{3} + 2 \sum_{n=1}^{\infty} \frac{\{(-)^{n-1} 6 + 3 \sqrt{3}\}}{(6n - 1)(6n + 1)} \cos 6n\theta,</mrow>
+                    </md>
+                    the prime vector bisecting a petal.
+                </p>
+                <p>
+                    (Trinity, 1905.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 23 -->
+        <exercise xml:id="ch9-misc-example-23">
+            <statement>
+                <p>
+                    Shew that if <m>c \gt 0</m>,
+                    <md>
+                        <mrow>\lim_{n \to \infty} \int_0^{\infty} e^{-cx} \cot x \sin (2n + 1) x \,.\, dx = \frac{1}{2} \pi \tanh \frac{1}{2} c\pi.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Trinity, 1894.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 24 -->
+        <exercise xml:id="ch9-misc-example-24">
+            <statement>
+                <p>
+                    Shew that
+                    <md>
+                        <mrow>\lim_{n \to \infty} \int_0^{\infty} \frac{\sin (2n + 1) x}{\sin x} \frac{dx}{1 + x^2} = \frac{1}{2} \pi \coth 1.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (King's, 1901.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 25 -->
+        <exercise xml:id="ch9-misc-example-25">
+            <statement>
+                <p>
+                    Shew that when <m>-1 \lt x \lt 1</m> and <m>a</m> is real
+                    <md>
+                        <mrow>\lim_{n \to \infty} \int_0^{\infty} \frac{\sin (2n + 1) \theta \sin (1 + x) \theta}{\sin \theta} \frac{\theta}{a^2 + \theta^2}\, d\theta = -\frac{1}{2} \pi \frac{\sinh ax}{\sinh a}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Math. Trip. 1905.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 26 -->
+        <exercise xml:id="ch9-misc-example-26">
+            <statement>
+                <p>
+                    Assuming the possibility of expanding <m>f(x)</m> in a uniformly convergent series of
+                    the form <m>\sum\limits_{k} A_k \sin kx</m>, where <m>k</m> is a root of the equation <m>k \cos ak + b \sin ak = 0</m> and the
+                    summation is extended to all positive roots of this equation, determine the constants <m>A_k</m>.
+                </p>
+                <p>
+                    (Math. Trip. 1898.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 27 -->
+        <exercise xml:id="ch9-misc-example-27">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>f(x) = \frac{1}{2} a_0 + \sum_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx)</mrow>
+                    </md>
+                    is a Fourier series, shew that, if <m>f(x)</m> satisfies certain general conditions,
+                    <md>
+                        <!-- As printed: P (principal value) before the first integral only. -->
+                        <mrow>a_n = \frac{4}{\pi} P \int_0^{\infty} f(t) \cos nt \tan \frac{1}{2} t \frac{dt}{t}, \quad b_n = \frac{4}{\pi} \int_0^{\infty} f(t) \sin nt \tan \frac{1}{2} t \frac{dt}{t}.</mrow>
+                    </md>
+                </p>
+                <p>
+                    (Beau.)
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>

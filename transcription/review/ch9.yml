@@ -1,0 +1,46 @@
+entry: ch9
+decisions:
+  - pdf_page: 182
+    where: "§ 9·24, display after \"with the intervals γ1, γ2, … γr omitted, we have\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints only the closing modulus bar. The supplied opening bar is removed (\\left. ... \\right|) and a comment marks the misprint as kept."
+  - pdf_page: 182
+    where: "§ 9·24, display after \"Therefore\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Same as above: only the closing bar is printed. The supplied opening bar is removed and a comment marks the misprint as kept."
+  - pdf_page: 187
+    where: "§ 9·42, first display"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The page plainly prints sin z + ⅓ sin 3z + ⅕ sin 5z + …. The z is restored, with a comment saying it is kept as printed."
+  - pdf_page: 191
+    where: "§ 9·62, Example (Riemann), \"α/β and β α remain finite\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed: 'β α' has a gap between the letters and no solidus. The misprint is kept as printed (\\beta\\;\\alpha), with a comment saying β/α is meant."
+  - pdf_page: 192
+    where: "§ 9·63, the two expansions a0 + Σ(αm … + βm …)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\alpha_0", "a_0"]
+    note: "In both displays the leading letter is the thin, taller small-type Latin a. It is clearly unlike the heavy α_m right beside it, so it is now a_0 and α_m is unchanged."
+  - pdf_page: 197
+    where: "Miscellaneous Example 12, second display, second line"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "A vinculum sits just above the denominator 2n+1 before the '!'. It is partly faded and shows most clearly over the 1, and there is none on the 2n! line above. Now \\overline{2n + 1}\\,!, as in ch4's \\overline{n + 1}."
+summary: "All six findings are confirmed on the scan and fixed. Four restore what the page prints where the transcription had silently corrected it: z in § 9·42, two missing opening modulus bars, and a missing solidus. The other two correct a_0 for α_0 and restore a factorial vinculum."
