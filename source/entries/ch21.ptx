@@ -1647,7 +1647,7 @@
         <p>
             Let
             <!-- The lower limit of the first product reads "n - 1" (zoom p486e): a broken =; read n = 1. -->
-            <!-- In h(\tau) the sign between f(\tau) and g(\tau) does not print (zoom p486f; the line is faint). The solidus is supplied: h(\tau) = f(\tau + 1) (below) forces -f(\tau)/g(\tau). UNREADABLE: PDF page 486, the operator in h(\tau) = -f(\tau) g(\tau). -->
+            <!-- In h(\tau) the solidus between f(\tau) and g(\tau) is faint in the 150-dpi scan but clear in the full-size photograph (zoom p486g), shaped like the solidi in c = \vartheta_2^4/\vartheta_3^4 above (zooms p486h, p486i). -->
             <md>
                 <mrow>f(\tau) \amp = 16e^{\pi i\tau} \prod_{n=1}^{\infty} \left\{\frac{1 + e^{2n\pi i\tau}}{1 + e^{(2n-1)\pi i\tau}}\right\}^8 = \frac{\vartheta_2^4(0 \mid \tau)}{\vartheta_3^4(0 \mid \tau)},</mrow>
                 <mrow>g(\tau) \amp = \prod_{n=1}^{\infty} \left\{\frac{1 - e^{(2n-1)\pi i\tau}}{1 + e^{(2n-1)\pi i\tau}}\right\}^8 = \frac{\vartheta_4^4(0 \mid \tau)}{\vartheta_3^4(0 \mid \tau)},</mrow>
