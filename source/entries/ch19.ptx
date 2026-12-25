@@ -293,9 +293,10 @@
                     <mrow>G(\eta) = \int_{-\pi}^{\pi} e^{mh \cos\eta \cos\theta} \phi(\theta) \, d\theta,</mrow>
                 </md>
                 then <m>G(\eta)</m> is an even periodic integral function of <m>\eta</m> and
+                <!-- As printed: the first integral ends in d∂, where dθ is meant. -->
                 <md>
                     <mrow>\frac{d^2 G(\eta)}{d\eta^2} + (A + m^2 h^2 \cos^2\eta) G(\eta)</mrow>
-                    <mrow>= \int_{-\pi}^{\pi} \{m^2 h^2 (\sin^2\eta \cos^2\theta + \cos^2\eta) - mh \cos\eta \cos\theta + A\} e^{mh \cos\eta \cos\theta} \phi(\theta) \, d\theta</mrow>
+                    <mrow>= \int_{-\pi}^{\pi} \{m^2 h^2 (\sin^2\eta \cos^2\theta + \cos^2\eta) - mh \cos\eta \cos\theta + A\} e^{mh \cos\eta \cos\theta} \phi(\theta) \, d\partial</mrow>
                     <mrow>= -\left[\{mh \sin\theta \cos\eta \phi(\theta) + \phi'(\theta)\} e^{mh \cos\eta \cos\theta}\right]_{-\pi}^{\pi}</mrow>
                     <mrow>\qquad + \int_{-\pi}^{\pi} \{\phi''(\theta) + (A + m^2 h^2 \cos^2\theta) \phi(\theta)\} e^{mh \cos\eta \cos\theta} \, d\theta,</mrow>
                 </md>
