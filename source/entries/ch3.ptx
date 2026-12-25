@@ -2,7 +2,1634 @@
 <!-- Original: III. Continuous functions and uniform convergence -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Continuous functions and uniform convergence</title>
-    <p>
-        Not yet transcribed (printed pages 41-60).
-    </p>
+    <!-- page 41 (PDF 53) -->
+    <!-- The book's sections 3·1, 3·2, 3·21, ... are all sections here, numbered by PreTeXt in sequence; every reference to them is an xref carrying the printed label. -->
+    <!-- Words printed in small capitals for emphasis (INDEPENDENT, CONVERGE UNIFORMLY, ALL) are marked alert. -->
+
+    <!-- Original: § 3·1 -->
+    <section xml:id="ch3-section-dependence">
+        <title>The dependence of one complex number on another</title>
+
+        <p>
+            The problems with which Analysis is mainly occupied relate to the
+            <em>dependence</em> of one complex number on another. If <m>z</m> and <m>\zeta</m> are two complex
+            numbers, so connected that, if <m>z</m> is given any one of a certain set of values,
+            corresponding values of <m>\zeta</m> can be determined, e.g. if <m>\zeta</m> is the square of <m>z</m>, or if
+            <m>\zeta = 1</m> when <m>z</m> is real and <m>\zeta = 0</m> for all other values of <m>z</m>, then <m>\zeta</m> is said to be a
+            function of <m>z</m>.
+        </p>
+
+        <p>
+            This dependence must not be confused with the most important case of
+            it, which will be explained later under the title of <em>analytic functionality</em>.
+        </p>
+
+        <!-- Small type in the original, from here to the end of § 3·1 -->
+        <p>
+            If <m>\zeta</m> is a real function of a real variable <m>z</m>, then the relation between <m>\zeta</m> and <m>z</m>, which
+            may be written
+            <md>
+                <mrow>\zeta = f(z),</mrow>
+            </md>
+            can be visualised by a curve in a plane, namely the locus of a point whose coordinates
+            referred to rectangular axes in the plane are <m>(z, \zeta)</m>. No such simple and convenient
+            geometrical method can be found for visualising an equation
+            <md>
+                <mrow>\zeta = f(z),</mrow>
+            </md>
+            considered as defining the dependence of one complex number <m>\zeta = \xi + i\eta</m> on another
+            complex number <m>z = x + iy</m>. A representation strictly analogous to the one already given
+            for real variables would require four-dimensional space, since the number of variables
+            <m>\xi</m>, <m>\eta</m>, <m>x</m>, <m>y</m> is now four.
+        </p>
+
+        <p>
+            One suggestion (made by Lie and Weierstrass) is to use a doubly-manifold system of
+            lines in the quadruply-manifold totality of lines in three-dimensional space.
+        </p>
+
+        <p>
+            Another suggestion is to represent <m>\xi</m> and <m>\eta</m> separately by means of surfaces
+            <md>
+                <mrow>\xi = \xi(x, y), \quad \eta = \eta(x, y).</mrow>
+            </md>
+        </p>
+
+        <p>
+            A third suggestion, due to Heffter<!-- Original: footnote * --><fn><pubtitle>Zeitschrift für Math. u. Phys.</pubtitle> xliv. (1899), p. 235.</fn>, is to write
+            <md>
+                <mrow>\zeta = re^{i\theta},</mrow>
+            </md>
+            then draw the surface <m>r = r(x, y)</m><mdash/>which may be called the <em>modular-surface</em> of the
+            function<mdash/>and on it to express the values of <m>\theta</m> by surface-markings. It might be
+            possible to modify this suggestion in various ways by representing <m>\theta</m> by curves drawn
+            on the surface <m>r = r(x, y)</m>.
+        </p>
+    </section>
+
+    <!-- page 42 (PDF 54) -->
+    <!-- Original: § 3·2 -->
+    <section xml:id="ch3-section-continuity-real">
+        <title>Continuity of functions of real variables</title>
+
+        <p>
+            The reader will have a general idea (derived from the graphical representation
+            of functions of a real variable) as to what is meant by continuity.
+            We now have to give a precise definition which shall embody this vague
+            idea.
+        </p>
+
+        <p>
+            Let <m>f(x)</m> be a function of <m>x</m> defined when <m>a \leqslant x \leqslant b</m>.
+        </p>
+
+        <p>
+            Let <m>x_1</m> be such that <m>a \leqslant x_1 \leqslant b</m>. If there exists a number <m>l</m> such that,
+            corresponding to an arbitrary positive number <m>\epsilon</m>, we can find a positive
+            number <m>\eta</m> such that
+            <md>
+                <mrow>|f(x) - l| \lt \epsilon,</mrow>
+            </md>
+            whenever <m>|x - x_1| \lt \eta</m>, <m>x \neq x_1</m>, and <m>a \leqslant x \leqslant b</m>, then <m>l</m> is called the limit of <m>f(x)</m>
+            as <m>x \to x_1</m>.
+        </p>
+
+        <p>
+            It may happen that we can find a number <m>l_+</m> (even when <m>l</m> does not exist)
+            such that <m>|f(x) - l_+| \lt \epsilon</m> when <m>x_1 \lt x \lt x_1 + \eta</m>. We call <m>l_+</m> the limit of <m>f(x)</m>
+            when <m>x</m> approaches <m>x_1</m> from the right and denote it by <m>f(x_1 + 0)</m>; in a similar
+            manner we define <m>f(x_1 - 0)</m> if it exists.
+        </p>
+
+        <p>
+            If <m>f(x_1 + 0)</m>, <m>f(x_1)</m>, <m>f(x_1 - 0)</m> all exist and are equal, we say that <m>f(x)</m> is
+            <em>continuous</em> at <m>x_1</m>; so that if <m>f(x)</m> is continuous at <m>x_1</m>, then, given <m>\epsilon</m>, we can find
+            <m>\eta</m> such that
+            <md>
+                <mrow>|f(x) - f(x_1)| \lt \epsilon,</mrow>
+            </md>
+            whenever <m>|x - x_1| \lt \eta</m> and <m>a \leqslant x \leqslant b</m>.
+        </p>
+
+        <p>
+            If <m>l_+</m> and <m>l_-</m> exist but are unequal, <m>f(x)</m> is said to have an <em>ordinary
+            discontinuity</em><!-- Original: footnote * --><fn>If a function is said to have ordinary discontinuities at certain points of an interval it
+            is implied that it is continuous at all other points of the interval.</fn> at <m>x_1</m>; and if <m>l_+ = l_- \neq f(x_1)</m>, <m>f(x)</m> is said to have a <em>removable
+            discontinuity</em> at <m>x_1</m>.
+        </p>
+
+        <p>
+            If <m>f(x)</m> is a complex function of a real variable, and if <m>f(x) = g(x) + ih(x)</m>
+            where <m>g(x)</m> and <m>h(x)</m> are real, the continuity of <m>f(x)</m> at <m>x_1</m> implies the continuity
+            of <m>g(x)</m> and of <m>h(x)</m>. For when <m>|f(x) - f(x_1)| \lt \epsilon</m>, then <m>|g(x) - g(x_1)| \lt \epsilon</m>
+            and <m>|h(x) - h(x_1)| \lt \epsilon</m>; and the result stated is obvious.
+        </p>
+
+        <!-- Small type in the original, from here to the end of § 3·2 -->
+        <!-- Original: Example (of § 3·2) -->
+        <example xml:id="ch3-example-continuity-real-1">
+            <p>
+                From § 2·2<!-- XREF: ch2, § 2·2 --> examples 1 and 2 deduce that if <m>f(x)</m> and <m>\phi(x)</m> are continuous
+                at <m>x_1</m>, so are <m>f(x) \pm \phi(x)</m>, <m>f(x) \times \phi(x)</m> and, if <m>\phi(x_1) \neq 0</m>, <m>f(x)/\phi(x)</m>.
+            </p>
+        </example>
+
+        <p>
+            The popular idea of continuity, so far as it relates to a real variable <m>f(x)</m> depending
+            on another real variable <m>x</m>, is somewhat different from that just considered, and may
+            perhaps best be expressed by the statement <q>The function <m>f(x)</m> is said to depend continuously
+            on <m>x</m> if, as <m>x</m> passes through the series of all values intermediate between any
+            two adjacent values <m>x_1</m> and <m>x_2</m>, <m>f(x)</m> passes through the series of all values intermediate
+            between the corresponding values <m>f(x_1)</m> and <m>f(x_2)</m>.</q>
+        </p>
+
+        <p>
+            The question thus arises, how far this popular definition is equivalent to the precise
+            definition given above.
+        </p>
+
+        <p>
+            Cauchy shewed that if a real function <m>f(x)</m>, of a real variable <m>x</m>, satisfies the precise
+            definition, then it also satisfies what we have called the popular definition; this result
+            <!-- page 43 (PDF 55) -->
+            will be proved in <xref ref="ch3-section-intermediate-values" text="custom">§ 3·63</xref>. But the converse is not true, as was shewn by Darboux. This
+            fact may be illustrated by the following example<!-- Original: footnote * --><fn>Due to Mansion, <pubtitle>Mathesis</pubtitle>, ix. (1899).</fn>.
+        </p>
+
+        <p>
+            Between <m>x = -1</m> and <m>x = +1</m> (except at <m>x = 0</m>), let <m>f(x) = \sin \dfrac{\pi}{2x}</m>; and let <m>f(0) = 0</m>.
+        </p>
+
+        <p>
+            It can then be proved that <m>f(x)</m> depends continuously on <m>x</m> near <m>x = 0</m>, in the sense of
+            the popular definition, but is not continuous at <m>x = 0</m> in the sense of the precise definition.
+        </p>
+
+        <!-- Original: Example (of § 3·2, the second) -->
+        <example xml:id="ch3-example-continuity-real-2">
+            <p>
+                If <m>f(x)</m> be defined and be monotonic in the range <m>(a, b)</m>, the limits <m>f(x \pm 0)</m>
+                exist at all points in the interior of the range.
+            </p>
+            <p>
+                [If <m>f(x)</m> be an increasing function, a section of rational numbers can be found such
+                that, if <m>a</m>, <m>A</m> be any members of its <m>L</m>-class and its <m>R</m>-class, <m>a \lt f(x + h)</m> for every positive
+                value of <m>h</m> and <m>A \geqslant f(x + h)</m> for some positive value of <m>h</m>. The number defined by this
+                section is <m>f(x + 0)</m>.]
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 3·21 -->
+    <section xml:id="ch3-section-simple-curves">
+        <title>Simple curves. Continua</title>
+
+        <p>
+            Let <m>x</m> and <m>y</m> be two real functions of a real variable <m>t</m> which are continuous
+            for every value of <m>t</m> such that <m>a \leqslant t \leqslant b</m>. We denote the dependence of <m>x</m> and <m>y</m>
+            on <m>t</m> by writing
+            <md>
+                <mrow>x = x(t), \quad y = y(t). \qquad (a \leqslant t \leqslant b)</mrow>
+            </md>
+            The functions <m>x(t)</m>, <m>y(t)</m> are supposed to be such that they do not assume the
+            same pair of values for any two different values of <m>t</m> in the range <m>a \lt t \lt b</m>.
+        </p>
+
+        <p>
+            Then the set of points with coordinates <m>(x, y)</m> corresponding to these values
+            of <m>t</m> is called a <em>simple curve</em>. If
+            <md>
+                <mrow>x(a) = x(b), \quad y(a) = y(b),</mrow>
+            </md>
+            the simple curve is said to be <em>closed</em>.
+        </p>
+
+        <!-- Small type in the original -->
+        <!-- Original: Example (of § 3·21, the first) -->
+        <example xml:id="ch3-example-simple-curves-1">
+            <p>
+                The circle <m>x^2 + y^2 = 1</m> is a simple closed curve; for we may write<!-- Original: footnote † --><fn>It may be proved that the sine and cosine are continuous functions. See the <em><xref ref="appendix" text="custom">Appendix</xref></em>.</fn>
+                <md>
+                    <mrow>x = \cos t, \quad y = \sin t. \qquad (0 \leqslant t \leqslant 2\pi)</mrow>
+                </md>
+            </p>
+        </example>
+
+        <p>
+            A <em>two-dimensional continuum</em> is a set of points in a plane possessing the
+            following two properties:
+        </p>
+
+        <p>
+            (i) If <m>(x, y)</m> be the Cartesian coordinates of any point of it, a <em>positive</em>
+            number <m>\delta</m> (depending on <m>x</m> and <m>y</m>) can be found such that every point whose
+            distance from <m>(x, y)</m> is less than <m>\delta</m> belongs to the set.
+        </p>
+
+        <p>
+            (ii) Any two points of the set can be joined by a simple curve consisting
+            entirely of points of the set.
+        </p>
+
+        <!-- Small type in the original -->
+        <!-- Original: Example (of § 3·21, the second) -->
+        <example xml:id="ch3-example-simple-curves-2">
+            <p>
+                The points for which <m>x^2 + y^2 \lt 1</m> form a continuum. For if <m>P</m> be any
+                point inside the unit circle such that <m>OP = r \lt 1</m>, we may take <m>\delta = 1 - r</m>; and any two
+                points inside the circle may be joined by a straight line lying wholly inside the circle.
+            </p>
+        </example>
+
+        <p>
+            The following two theorems<!-- Original: footnote ‡ --><fn>Formal proofs will be found in Watson's <pubtitle>Complex Integration and Cauchy's Theorem</pubtitle>.
+            (Cambridge Math. Tracts, No. 15.)</fn> will be assumed in this work; simple cases
+            of them appear obvious from geometrical intuitions and, generally, theorems
+            of a similar nature will be taken for granted, as formal proofs are usually
+            extremely long and difficult.
+        </p>
+
+        <!-- page 44 (PDF 56) -->
+        <p>
+            (I) A simple closed curve divides the plane into two continua (the
+            <sq>interior</sq> and the <sq>exterior</sq>).
+        </p>
+
+        <p>
+            (II) If <m>P</m> be a point on the curve and <m>Q</m> be a point not on the curve,
+            the angle between <m>QP</m> and <m>Ox</m> increases by <m>\pm 2\pi</m> or by zero, as <m>P</m> describes
+            the curve, according as <m>Q</m> is an interior point or an exterior point. If the
+            increase is <m>+2\pi</m>, <m>P</m> is said to describe the curve <sq>counterclockwise.</sq>
+        </p>
+
+        <p>
+            A continuum formed by the interior of a simple curve is sometimes called
+            <em>an open two-dimensional region</em>, or briefly an <em>open region</em>, and the curve is
+            called its <em>boundary</em>; such a continuum with its boundary is then called <em>a
+            closed two-dimensional region</em>, or briefly a <em>closed region</em> or <em>domain</em>.
+        </p>
+
+        <p>
+            A simple curve is sometimes called <em>a closed one-dimensional region</em>; a
+            simple curve <em>with its end-points omitted</em> is then called an <em>open one-dimensional
+            region</em>.
+        </p>
+    </section>
+
+    <!-- Original: § 3·22 -->
+    <section xml:id="ch3-section-continuity-complex">
+        <title>Continuous functions of complex variables</title>
+
+        <p>
+            Let <m>f(z)</m> be a function of <m>z</m> defined at all points of a closed region (one- or
+            two-dimensional) in the Argand diagram, and let <m>z_1</m> be a point of the region.
+        </p>
+
+        <p>
+            Then <m>f(z)</m> is said to be continuous at <m>z_1</m>, if given any positive number <m>\epsilon</m>,
+            we can find a corresponding positive number <m>\eta</m> such that
+            <md>
+                <mrow>|f(z) - f(z_1)| \lt \epsilon,</mrow>
+            </md>
+            whenever <m>|z - z_1| \lt \eta</m> and <m>z</m> is a point of the region.
+        </p>
+    </section>
+
+    <!-- Original: § 3·3 -->
+    <section xml:id="ch3-section-uniform-convergence">
+        <title>Series of variable terms. Uniformity of convergence</title>
+
+        <p>
+            Consider the series
+            <md>
+                <mrow>x^2 + \frac{x^2}{1 + x^2} + \frac{x^2}{(1 + x^2)^2} + \ldots + \frac{x^2}{(1 + x^2)^n} + \ldots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            This series converges absolutely (§ 2·33<!-- XREF: ch2, § 2·33 -->) for all real values of <m>x</m>.
+        </p>
+
+        <p>
+            If <m>S_n(x)</m> be the sum of <m>n</m> terms, then
+            <md>
+                <mrow>S_n(x) = 1 + x^2 - \frac{1}{(1 + x^2)^{n-1}};</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>\lim_{n \to \infty} S_n(x) = 1 + x^2; \qquad (x \neq 0)</mrow>
+            </md>
+            but <m>S_n(0) = 0</m>, and therefore <m>\lim\limits_{n \to \infty} S_n(0) = 0</m>.
+        </p>
+
+        <p>
+            Consequently, although the series is an absolutely convergent series of
+            continuous functions of <m>x</m>, the sum is a discontinuous function of <m>x</m>. We
+            naturally enquire the reason of this rather remarkable phenomenon, which
+            was investigated in 1841<ndash/>1848 by Stokes<!-- Original: footnote * --><fn><pubtitle>Collected Papers</pubtitle>, i. p. 236.</fn>, Seidel<!-- Original: footnote † --><fn><pubtitle>München Abhandlungen</pubtitle>, v. (1848), p. 381.</fn> and Weierstrass<!-- Original: footnote ‡ --><fn><pubtitle>Ges. Math. Werke</pubtitle>, i. pp. 67, 75.</fn>, who
+            shewed that it cannot occur except in connexion with another phenomenon,
+            that of <em>non-uniform</em> convergence, which will now be explained.
+        </p>
+
+        <!-- page 45 (PDF 57) -->
+        <p>
+            Let the functions <m>u_1(z)</m>, <m>u_2(z)</m>, <m>\ldots</m> be defined at all points of a closed region
+            of the Argand diagram. Let
+            <md>
+                <mrow>S_n(z) = u_1(z) + u_2(z) + \ldots + u_n(z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The condition that the series <m>\sum\limits_{n=1}^{\infty} u_n(z)</m> should <em>converge</em> for any particular
+            value of <m>z</m> is that, given <m>\epsilon</m>, a number <m>n</m> should exist such that
+            <md>
+                <mrow>|S_{n+p}(z) - S_n(z)| \lt \epsilon</mrow>
+            </md>
+            for <em>all</em> positive values of <m>p</m>, the value of <m>n</m> of course depending on <m>\epsilon</m>.
+        </p>
+
+        <p>
+            Let <m>n</m> have the smallest integer value for which the condition is satisfied.
+            This integer will <em>in general</em> depend on the particular value of <m>z</m> which has
+            been selected for consideration. We denote this dependence by writing
+            <m>n(z)</m> in place of <m>n</m>. Now it <em>may happen</em> that we can find a number <m>N</m>,
+            <alert>independent</alert> of <m>z</m> such that
+            <md>
+                <mrow>n(z) \lt N</mrow>
+            </md>
+            for all values of <m>z</m> in the region under consideration.
+        </p>
+
+        <p>
+            If this number <m>N</m> exists, the series is said to <alert>converge uniformly</alert>
+            throughout the region.
+        </p>
+
+        <p>
+            If no such number <m>N</m> exists, the convergence is said to be non-uniform<!-- Original: footnote * --><fn>The reader who is unacquainted with the concept of uniformity of convergence will find it
+            made much clearer by consulting Bromwich, <pubtitle>Infinite Series</pubtitle>, Chap. vii., where an illuminating
+            account of Osgood's graphical investigation<!-- The page shows "invest gation": the i did not print. --> is given.</fn>.
+        </p>
+
+        <p>
+            Uniformity of convergence is thus a property depending on a whole <em>set</em> of<!-- The page shows "ot": a broken f. -->
+            values of <m>z</m>, whereas previously we have considered the convergence of a series
+            for various particular values of <m>z</m>, the convergence for each value being considered
+            <em>without reference to the other values</em>.
+        </p>
+
+        <p>
+            We define the phrase <sq>uniformity of convergence <em>near</em> a point <m>z</m></sq> to mean
+            that there is a definite positive number <m>\delta</m> such that the series converges
+            uniformly in the domain common to the circle <m>|z - z_1| \leqslant \delta</m> and the region in
+            which the series converges.
+        </p>
+    </section>
+
+    <!-- Original: § 3·31 -->
+    <section xml:id="ch3-section-condition-uniformity">
+        <title>On the condition for uniformity of convergence</title>
+
+        <p>
+            <!-- The footnote mark † is printed on the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            If<!-- Original: footnote † (on the heading) --><fn>This section shews that it is indifferent whether uniformity of convergence is defined by
+            means of the partial remainder <m>R_{n,p}(z)</m> or by <m>R_n(z)</m>. Writers differ in the definition taken
+            as fundamental.</fn> <m>R_{n,p}(z) = u_{n+1}(z) + u_{n+2}(z) + \ldots + u_{n+p}(z)</m>, we have seen that the
+            necessary and sufficient condition that <m>\sum\limits_{n=1}^{\infty} u_n(z)</m> should converge uniformly
+            in a region is that, given any positive number <m>\epsilon</m>, it should be possible to
+            choose <m>N</m> <alert>independent</alert> of <m>z</m> (but depending on <m>\epsilon</m>) such that
+            <md>
+                <!-- The closing bar shows only as a short broken stroke. -->
+                <mrow>|R_{N,p}(z)| \lt \epsilon</mrow>
+            </md>
+            for <alert>all</alert> positive integral values of <m>p</m>.
+        </p>
+
+        <!-- page 46 (PDF 58) -->
+        <p>
+            If the condition is satisfied, by § 2·22<!-- XREF: ch2, § 2·22 -->, <m>S_n(z)</m> tends to a limit, <m>S(z)</m>, say for
+            each value of <m>z</m> under consideration; and then, since <m>\epsilon</m> is <em>independent</em> of <m>p</m>,
+            <md>
+                <mrow>\left|\left\{\lim_{p \to \infty} R_{N,p}(z)\right\}\right| \leqslant \epsilon,</mrow>
+            </md>
+            and therefore, when <m>n \gt N</m>,
+            <md>
+                <mrow>S(z) - S_n(z) = \left\{\lim_{p \to \infty} R_{N,p}(z)\right\} - R_{N,n-N}(z),</mrow>
+            </md>
+            and so
+            <md>
+                <mrow>|S(z) - S_n(z)| \lt 2\epsilon.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Thus (writing <m>\frac{1}{2}\epsilon</m> for <m>\epsilon</m>) a <em>necessary</em> condition for uniformity of convergence
+            is that <m>|S(z) - S_n(z)| \lt \epsilon</m>, whenever <m>n \gt N</m> and <m>N</m> is <em>independent</em> of <m>z</m>; the
+            condition is also <em>sufficient</em>; for if it is satisfied it follows as in § 2·22<!-- XREF: ch2, § 2·22 --> (I)
+            that <m>|R_{N,p}(z)| \lt 2\epsilon</m>, which, by definition, is the condition for uniformity.
+        </p>
+
+        <!-- Small type in the original (the examples of § 3·31) -->
+        <!-- Original: Example 1 (of § 3·31) -->
+        <example xml:id="ch3-example-condition-uniformity-1">
+            <p>
+                Shew that, if <m>x</m> be real, the sum of the series
+                <md>
+                    <mrow>\frac{x}{1\,(x+1)} + \frac{x}{(x+1)(2x+1)} + \ldots + \frac{x}{\{(n-1)x+1\}\{nx+1\}} + \ldots</mrow>
+                </md>
+                is discontinuous at <m>x = 0</m> and the series is non-uniformly convergent near <m>x = 0</m>.
+            </p>
+            <p>
+                The sum of the first <m>n</m> terms is easily seen to be <m>1 - \dfrac{1}{nx+1}</m>; so when <m>x = 0</m> the
+                sum is <m>0</m>; when <m>x \neq 0</m>, the sum is <m>1</m>.
+            </p>
+            <p>
+                The value of <m>R_n(x) = S(x) - S_n(x)</m> is <m>\dfrac{1}{nx+1}</m> if <m>x \neq 0</m>; so when <m>x</m> is small, say
+                <m>x =</m> one-hundred-millionth, the remainder after a million terms is <m>\dfrac{1}{\frac{1}{100} + 1}</m> or <m>1 - \dfrac{1}{101}</m>, so
+                the first million terms of the series do not contribute one per cent. of the sum. And in
+                general, to make <m>\dfrac{1}{nx+1} \lt \epsilon</m>, it is necessary to take
+                <md>
+                    <mrow>n \gt \frac{1}{x}\left(\frac{1}{\epsilon} - 1\right).</mrow>
+                </md>
+            </p>
+            <p>
+                Corresponding to a given <m>\epsilon</m>, no number <m>N</m> exists, independent of <m>x</m>, such that <m>n \lt N</m> for
+                all values of <m>x</m> in any interval including <m>x = 0</m>; for by taking <m>x</m> sufficiently small we can
+                make <m>n</m> greater than any number <m>N</m> which is independent of <m>x</m>. There is therefore non-uniform
+                convergence near <m>x = 0</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 3·31) -->
+        <example xml:id="ch3-example-condition-uniformity-2">
+            <p>
+                Discuss the series
+                <md>
+                    <mrow>\sum_{n=1}^{\infty} \frac{x\{n(n+1)x^2 - 1\}}{\{1 + n^2x^2\}\{1 + (n+1)^2x^2\}},</mrow>
+                </md>
+                in which <m>x</m> is real.
+            </p>
+            <p>
+                The <m>n</m>th term can be written <m>\dfrac{nx}{1 + n^2x^2} - \dfrac{(n+1)x}{1 + (n+1)^2x^2}</m>, so <m>S = \dfrac{x}{1 + x^2}</m>, and
+                <md>
+                    <mrow>R_n(x) = \frac{(n+1)x}{1 + (n+1)^2x^2}.</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- "Note" is printed in small capitals. -->
+                [Note. In this example the sum of the series is not discontinuous at <m>x = 0</m>.]
+            </p>
+            <p>
+                But (taking <m>\epsilon \lt \frac{1}{2}</m>, and <m>x \neq 0</m>), <m>|R_n(x)| \lt \epsilon</m> if <m>\epsilon^{-1}(n+1)|x| \lt 1 + (n+1)^2x^2</m>; i.e. if
+                <md>
+                    <mrow>n + 1 \gt \tfrac{1}{2}\left\{\epsilon^{-1} + \sqrt{\epsilon^{-2} - 4}\right\}|x|^{-1} \quad\text{or}\quad n + 1 \lt \tfrac{1}{2}\left\{\epsilon^{-1} - \sqrt{\epsilon^{-2} - 4}\right\}|x|^{-1}.</mrow>
+                </md>
+            </p>
+            <!-- page 47 (PDF 59) -->
+            <p>
+                Now it is not the case that the second inequality is satisfied for all values of <m>n</m> <em>greater</em>
+                than a certain value and for all values of <m>x</m>; and the first inequality gives a value of
+                <m>n(x)</m> which tends to infinity as <m>x \to 0</m>; so that, corresponding to any interval containing the
+                point <m>x = 0</m>, there is no number <m>N</m> <em>independent</em> of <m>x</m>. The series, therefore, is non-uniformly
+                convergent near <m>x = 0</m>.
+            </p>
+            <p>
+                The reader will observe that <m>n(x)</m> is discontinuous at <m>x = 0</m>; for <m>n(x) \to \infty</m> as <m>x \to 0</m>,
+                but <m>n(0) = 0</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 3·32 -->
+    <section xml:id="ch3-section-discontinuity">
+        <title>Connexion of discontinuity with non-uniform convergence</title>
+
+        <p>
+            We shall now shew that <em>if a series of continuous functions of <m>z</m> is uniformly
+            convergent for all values of <m>z</m> in a given closed domain, the sum is a continuous
+            function of <m>z</m> at all points of the domain.</em>
+        </p>
+
+        <p>
+            For let the series be <m>f(z) = u_1(z) + u_2(z) + \ldots + u_n(z) + \ldots = S_n(z) + R_n(z)</m>,
+            where <m>R_n(z)</m> is the remainder after <m>n</m> terms.
+        </p>
+
+        <p>
+            Since the series is uniformly convergent, given any positive number <m>\epsilon</m>, we
+            can find a corresponding integer <m>n</m> <em>independent of <m>z</m></em>, such that <m>|R_n(z)| \lt \frac{1}{3}\epsilon</m>
+            for <em>all</em> values of <m>z</m> within the domain.
+        </p>
+
+        <p>
+            Now <m>n</m> and <m>\epsilon</m> being thus fixed, we can, on account of the continuity of
+            <m>S_n(z)</m>, find a positive number <m>\eta</m> such that
+            <md>
+                <mrow>|S_n(z) - S_n(z')| \lt \frac{1}{3}\epsilon,</mrow>
+            </md>
+            whenever <m>|z - z'| \lt \eta</m>.
+        </p>
+
+        <p>
+            We have then
+            <md>
+                <!-- As printed: "=" in the first line (an inequality, ⩽, is what the argument gives), and the bars as shown. -->
+                <mrow>|f(z) - f(z')| \amp= |\{S_n(z) - S_n(z')\}| + |R_n(z) - R_n(z')|</mrow>
+                <mrow>\amp\lt |S_n(z) - S_n(z')| + |R_n(z)| + |R_n(z')|</mrow>
+                <mrow>\amp\lt \epsilon,</mrow>
+            </md>
+            which is the condition for continuity at <m>z</m>.
+        </p>
+
+        <!-- Small type in the original (the examples of § 3·32) -->
+        <!-- Original: Example 1 (of § 3·32) -->
+        <example xml:id="ch3-example-discontinuity-1">
+            <p>
+                Shew that near <m>x = 0</m> the series
+                <md>
+                    <mrow>u_1(x) + u_2(x) + u_3(x) + \ldots,</mrow>
+                </md>
+                where
+                <md>
+                    <mrow>u_1(x) = x, \quad u_n(x) = x^{\frac{1}{2n-1}} - x^{\frac{1}{2n-3}},</mrow>
+                </md>
+                and real values of <m>x</m> are concerned, is discontinuous and non-uniformly convergent.
+            </p>
+            <p>
+                In this example it is convenient to take a slightly different form of the test; we shall
+                shew that, given an arbitrarily small number <m>\epsilon</m>, it is possible to choose values of <m>x</m>, as
+                small as we please, depending on <m>n</m> in such a way that <m>|R_n(x)|</m> is <em>not</em> less than <m>\epsilon</m> for any
+                value of <m>n</m>, no matter how large. The reader will easily see that the existence of such
+                values of <m>x</m> is inconsistent with the condition for uniformity of convergence.
+            </p>
+            <p>
+                The value of <m>S_n(x)</m> is <m>x^{\frac{1}{2n-1}}</m>; as <m>n</m> tends to infinity, <m>S_n(x)</m> tends to <m>1</m>, <m>0</m>, or <m>-1</m>, according
+                as <m>x</m> is positive, zero, or negative. The series is therefore absolutely convergent for all
+                values of <m>x</m>, and has a discontinuity at <m>x = 0</m>.
+            </p>
+            <!-- page 48 (PDF 60) -->
+            <p>
+                In this series <m>R_n(x) = 1 - x^{\frac{1}{2n-1}}</m>, <m>(x \gt 0)</m>; however great <m>n</m> may be, by taking<!-- Original: footnote * --><fn>This value of <m>x</m> satisfies the condition <m>|x| \lt \delta</m> whenever <m>2n - 1 \gt \log \delta^{-1}</m>.</fn> <m>x = e^{-(2n-1)}</m>
+                we can cause this remainder to take the value <m>1 - e^{-1}</m>, which is not arbitrarily small. The
+                series is therefore non-uniformly convergent near <m>x = 0</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 3·32) -->
+        <example xml:id="ch3-example-discontinuity-2">
+            <p>
+                Shew that near <m>z = 0</m> the series
+                <md>
+                    <mrow>\sum_{n=1}^{\infty} \frac{-2z(1+z)^{n-1}}{\{1 + (1+z)^{n-1}\}\{1 + (1+z)^n\}}</mrow>
+                </md>
+                is non-uniformly convergent and its sum is discontinuous.
+            </p>
+            <p>
+                The <m>n</m>th term can be written
+                <md>
+                    <mrow>\frac{1 - (1+z)^n}{1 + (1+z)^n} - \frac{1 - (1+z)^{n-1}}{1 + (1+z)^{n-1}},</mrow>
+                </md>
+                so the sum of the first <m>n</m> terms is <m>\dfrac{1 - (1+z)^n}{1 + (1+z)^n}</m>. Thus, considering real values of <m>z</m> greater
+                than <m>-1</m>, it is seen that the sum to infinity is <m>1</m>, <m>0</m>, or <m>-1</m>, according as <m>z</m> is negative, zero,
+                or positive. There is thus a discontinuity at <m>z = 0</m>. This discontinuity is explained by the
+                fact that the series is non-uniformly convergent near <m>z = 0</m>; for the remainder after <m>n</m> terms
+                in the series when <m>z</m> is positive is
+                <md>
+                    <mrow>\frac{-2}{1 + (1+z)^n},</mrow>
+                </md>
+                and, however great <m>n</m> may be, by taking <m>z = \dfrac{1}{n}</m>, this can be made numerically greater
+                than <m>\dfrac{2}{1+e}</m>, which is not arbitrarily small. The series is therefore non-uniformly convergent
+                near <m>z = 0</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 3·33 -->
+    <section xml:id="ch3-section-absolute-uniform">
+        <title>The distinction between absolute and uniform convergence</title>
+
+        <p>
+            The <em>uniform</em> convergence of a series in a domain does not necessitate
+            its <em>absolute</em> convergence at any points of the domain, nor conversely. Thus
+            the series <m>\sum \dfrac{z^2}{(1 + z^2)^n}</m> converges <em>absolutely</em>, but (near <m>z = 0</m>) not <em>uniformly</em>;
+            while in the case of the series
+            <md>
+                <mrow>\sum_{n=1}^{\infty} \frac{(-)^{n-1}}{z^2 + n},</mrow>
+            </md>
+            the series of moduli is
+            <md>
+                <mrow>\sum_{n=1}^{\infty} \frac{1}{|n + z^2|},</mrow>
+            </md>
+            which is divergent, so the series is only <em>conditionally convergent</em>; but for all
+            real values of <m>z</m>, the terms of the series are alternately positive and negative
+            and numerically decreasing, so the sum of the series lies between the sum of
+            its first <m>n</m> terms and of its first <m>(n+1)</m> terms, and so the remainder after
+            <m>n</m> terms is numerically less than the <m>n</m>th term. Thus we only need take a
+            finite number (independent of <m>z</m>) of terms in order to ensure that for all real
+            values of <m>z</m> the remainder is less than any assigned number <m>\epsilon</m>, and so the
+            series is <em>uniformly</em> convergent.
+        </p>
+
+        <p>
+            <em>Absolutely convergent</em> series behave like series with a finite number of
+            terms in that we can multiply them together and transpose their terms.
+        </p>
+
+        <!-- page 49 (PDF 61) -->
+        <p>
+            <em>Uniformly convergent</em> series behave like series with a finite number of
+            terms in that they are continuous if each term in the series is continuous
+            and (as we shall see) the series can then be integrated term by term.
+        </p>
+    </section>
+
+    <!-- Original: § 3·34 -->
+    <section xml:id="ch3-section-weierstrass-test">
+        <title>A condition, due to Weierstrass, for uniform convergence</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "Weierstrass" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            A sufficient<!-- Original: footnote * (on the heading) --><fn><pubtitle>Abhandlungen aus der Funktionenlehre</pubtitle>, p. 70. The test given by this condition is usually
+            described (e.g. by Osgood, <pubtitle>Annals of Mathematics</pubtitle>, Vol. iii. p. 130) as the <m>M</m>-test.</fn>, though not <em>necessary</em>, condition for the uniform convergence
+            of a series may be enunciated as follows:<mdash/>
+        </p>
+
+        <p>
+            If, for all values of <m>z</m> within a domain, the moduli of the terms of a series
+            <md>
+                <mrow>S = u_1(z) + u_2(z) + u_3(z) + \ldots</mrow>
+            </md>
+            are respectively less than the corresponding terms in a convergent series
+            of positive terms
+            <md>
+                <mrow>T = M_1 + M_2 + M_3 + \ldots,</mrow>
+            </md>
+            where <m>M_n</m> is <alert>independent of</alert> <m>z</m>, then the series <m>S</m> is uniformly convergent in
+            this region. This follows from the fact that, the series <m>T</m> being convergent,
+            it is always possible to choose <m>n</m> so that the remainder after the first <m>n</m> terms
+            of <m>T</m>, and therefore the modulus of the remainder after the first <m>n</m> terms
+            of <m>S</m>, is less than an assigned positive number <m>\epsilon</m>; and since the value of <m>n</m>
+            thus found is independent of <m>z</m>, it follows (<xref ref="ch3-section-condition-uniformity" text="custom">§ 3·31</xref>) that the series <m>S</m> is uniformly
+            convergent; by § 2·34<!-- XREF: ch2, § 2·34 -->, the series <m>S</m> also converges absolutely.
+        </p>
+
+        <!-- Small type in the original -->
+        <!-- Original: Example (of § 3·34) -->
+        <example xml:id="ch3-example-weierstrass-test">
+            <p>
+                The series
+                <md>
+                    <mrow>\cos z + \frac{1}{2^2}\cos^2 z + \frac{1}{3^2}\cos^3 z + \ldots</mrow>
+                </md>
+                is uniformly convergent for all real values of <m>z</m>, because the moduli of its terms are not
+                greater than the corresponding terms of the convergent series
+                <md>
+                    <mrow>1 + \frac{1}{2^2} + \frac{1}{3^2} + \ldots,</mrow>
+                </md>
+                whose terms are positive constants.
+            </p>
+        </example>
+    </section>
+
+    <!-- Small type in the original (the whole of § 3·341) -->
+    <!-- Original: § 3·341 -->
+    <section xml:id="ch3-section-infinite-products">
+        <title>Uniformity of convergence of infinite products</title>
+
+        <p>
+            <!-- The footnote mark † is printed on the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            A convergent product<!-- Original: footnote † (on the heading) --><fn>The definition is, effectively, that given by Osgood, <pubtitle>Funktionentheorie</pubtitle>, p. 462. The
+            condition here given for uniformity of convergence is also established in that work.</fn> <m>\prod\limits_{n=1}^{\infty} \{1 + u_n(z)\}</m> is said to converge uniformly in a domain of values
+            of <m>z</m> if, given <m>\epsilon</m>, we can find <m>m</m> <em>independent</em> of <m>z</m> such that
+            <md>
+                <!-- The closing modulus bar did not print; it is supplied, as the opening bar requires it. -->
+                <mrow>\left|\prod_{n=1}^{m+p} \{1 + u_n(z)\} - \prod_{n=1}^{m} \{1 + u_n(z)\}\right| \lt \epsilon</mrow>
+            </md>
+            for all positive integral values of <m>p</m>.
+        </p>
+
+        <p>
+            The only condition for uniformity of convergence which will be used in this work
+            is that the product converges uniformly if <m>|u_n(z)| \lt M_n</m> where <m>M_n</m> is independent of <m>z</m> and
+            <m>\sum\limits_{n=1}^{\infty} M_n</m> converges.
+        </p>
+
+        <!-- page 50 (PDF 62) -->
+        <p>
+            To prove the validity of the condition we observe that <m>\prod\limits_{n=1}^{\infty} (1 + M_n)</m> converges (§ 2·7<!-- XREF: ch2, § 2·7 -->),
+            and so we can choose <m>m</m> such that
+            <md>
+                <mrow>\prod_{n=1}^{m+p} \{1 + M_n\} - \prod_{n=1}^{m} \{1 + M_n\} \lt \epsilon;</mrow>
+            </md>
+            and then we have
+            <md>
+                <mrow>\left|\prod_{n=1}^{m+p} \{1 + u_n(z)\} - \prod_{n=1}^{m} \{1 + u_n(z)\}\right| \amp= \left|\prod_{n=1}^{m} \{1 + u_n(z)\} \left[\prod_{n=m+1}^{m+p} \{1 + u_n(z)\} - 1\right]\right|</mrow>
+                <mrow>\amp\leqslant \prod_{n=1}^{m} (1 + M_n) \left[\prod_{n=m+1}^{m+p} \{1 + M_n\} - 1\right]</mrow>
+                <mrow>\amp\lt \epsilon,</mrow>
+            </md>
+            and the choice of <m>m</m> is independent of <m>z</m>.
+        </p>
+    </section>
+
+    <!-- Small type in the original (the whole of § 3·35) -->
+    <!-- Original: § 3·35 -->
+    <section xml:id="ch3-section-hardy-tests">
+        <title>Hardy's tests for uniform convergence</title>
+
+        <p>
+            <!-- The footnote mark * is printed on the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            The reader<!-- Original: footnote * (on the heading) --><fn><pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. iv. (1907), pp. 247<ndash/>265. These results, which are
+            generalisations of Abel's theorem (<xref ref="ch3-section-abel-continuity" text="custom">§ 3·71</xref>, below), though well known, do not appear to have been
+            published before 1907. From their resemblance to the tests of Dirichlet and Abel for convergence,
+            Bromwich proposes to call them Dirichlet's and Abel's tests respectively.</fn> will see, from § 2·31<!-- XREF: ch2, § 2·31 -->, that if, in a given domain, <m>\left|\sum\limits_{n=1}^{p} a_n(z)\right| \leqslant k</m> where <m>a_n(z)</m> is
+            real and <m>k</m> is finite and independent of <m>p</m> and <m>z</m>, and if <m>f_n(z) \geqslant f_{n+1}(z)</m> and <m>f_n(z) \to 0</m>
+            <em>uniformly</em> as <m>n \to \infty</m>, then <m>\sum\limits_{n=1}^{\infty} a_n(z) f_n(z)</m> converges uniformly.
+        </p>
+
+        <p>
+            Also that if
+            <md>
+                <mrow>k \geqslant u_n(z) \geqslant u_{n+1}(z) \geqslant 0,</mrow>
+            </md>
+            where <m>k</m> is <em>independent</em> of <m>z</m> and <m>\sum\limits_{n=1}^{\infty} a_n(z)</m> converges uniformly, then <m>\sum\limits_{n=1}^{\infty} a_n(z) u_n(z)</m> converges
+            uniformly. [To prove the latter, observe that <m>m</m> can be found such that
+            <md>
+                <mrow>a_{m+1}(z), \quad a_{m+1}(z) + a_{m+2}(z), \quad \ldots, \quad a_{m+1}(z) + a_{m+2}(z) + \ldots + a_{m+p}(z)</mrow>
+            </md>
+            are numerically less than <m>\epsilon/k</m>; and therefore (§ 2·301<!-- XREF: ch2, § 2·301 -->)
+            <md>
+                <mrow>\left|\sum_{n=m+1}^{m+p} a_n(z) u_n(z)\right| \lt \epsilon u_{m+1}(z)/k \lt \epsilon,</mrow>
+            </md>
+            and the choice of <m>\epsilon</m> and <m>m</m> is <em>independent</em> of <m>z</m>.]
+        </p>
+
+        <!-- Original: Example 1 (of § 3·35) -->
+        <example xml:id="ch3-example-hardy-tests-1">
+            <p>
+                Shew that, if <m>\delta \gt 0</m>, the series
+                <md>
+                    <mrow>\sum_{n=1}^{\infty} \frac{\cos n\theta}{n}, \quad \sum_{n=1}^{\infty} \frac{\sin n\theta}{n}</mrow>
+                </md>
+                converge uniformly in the range
+                <md>
+                    <mrow>\delta \leqslant \theta \leqslant 2\pi - \delta.</mrow>
+                </md>
+            </p>
+            <p>
+                Obtain the corresponding result for the series
+                <md>
+                    <mrow>\sum_{n=1}^{\infty} \frac{(-)^n \cos n\theta}{n}, \quad \sum_{n=1}^{\infty} \frac{(-)^n \sin n\theta}{n},</mrow>
+                </md>
+                by writing <m>\theta + \pi</m> for <m>\theta</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 3·35), printed "Example. 2." -->
+        <example xml:id="ch3-example-hardy-tests-2">
+            <p>
+                If, when <m>a \leqslant x \leqslant b</m>, <m>|\omega_n(x)| \lt k_1</m> and <m>\sum\limits_{n=1}^{\infty} |\omega_{n+1}(x) - \omega_n(x)| \lt k_2</m>, where
+                <m>k_1</m>, <m>k_2</m> are independent of <m>n</m> and <m>x</m>, and if <m>\sum\limits_{n=1}^{\infty} a_n</m> is a convergent series independent of <m>x</m>,
+                then <m>\sum\limits_{n=1}^{\infty} a_n \omega_n(x)</m> converges uniformly when <m>a \leqslant x \leqslant b</m>. (Hardy.)
+            </p>
+            <!-- page 51 (PDF 63) -->
+            <p>
+                [For we can choose <m>m</m>, independent of <m>x</m>, such that <m>\left|\sum\limits_{n=m+1}^{m+p} a_n\right| \lt \epsilon</m>, and then, by § 2·301<!-- XREF: ch2, § 2·301 -->
+                corollary, we have <m>\left|\sum\limits_{n=m+1}^{m+p} a_n \omega_n(x)\right| \lt (k_1 + k_2)\,\epsilon</m>.]
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 3·4 -->
+    <section xml:id="ch3-section-double-series">
+        <title>Discussion of a particular double series</title>
+
+        <!-- a / alpha: the letter in "let α be positive", "if α > 2", |mω_1 + nω_2|^α and the exponents ½α is the heavier α of the book; in the exponents of the first series and of the inequality with C (this page) the letter is a light Latin a at 600 dpi. Each is transcribed by its shape (see the notes). -->
+        <p>
+            Let <m>\omega_1</m> and <m>\omega_2</m> be any constants whose ratio is not purely real; and let
+            <m>\alpha</m> be positive.
+        </p>
+
+        <p>
+            The series <m>\sum\limits_{m,n} \dfrac{1}{(z + 2m\omega_1 + 2n\omega_2)^a}</m>, in which the summation extends over
+            all positive and negative integral and zero values of <m>m</m> and <m>n</m>, is of great
+            importance in the theory of Elliptic Functions. At each of the points
+            <m>z = -2m\omega_1 - 2n\omega_2</m> the series does not exist. It can be shewn that the series
+            converges absolutely for all other values of <m>z</m> if <m>\alpha \gt 2</m>, and the convergence is
+            uniform for those values of <m>z</m> such that <m>|z + 2m\omega_1 + 2n\omega_2| \geqslant \delta</m> for all integral
+            values of <m>m</m> and <m>n</m>, where <m>\delta</m> is an arbitrary positive number.
+        </p>
+
+        <p>
+            Let <m>\sum{}'</m> denote a summation for all integral values of <m>m</m> and <m>n</m>, the term for
+            which <m>m = n = 0</m> being omitted.
+        </p>
+
+        <p>
+            Now, if <m>m</m> and <m>n</m> are not both zero, and if <m>|z + 2m\omega_1 + 2n\omega_2| \geqslant \delta \gt 0</m> for
+            all integral values of <m>m</m> and <m>n</m>, then we can find a positive number <m>C</m>, depending
+            on <m>\delta</m> but not on <m>z</m>, such that
+            <md>
+                <mrow>\left|\frac{1}{(z + 2m\omega_1 + 2n\omega_2)^a}\right| \lt C \left|\frac{1}{(2m\omega_1 + 2n\omega_2)^a}\right|.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Consequently, by <xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref>, the given series is absolutely and uniformly<!-- Original: footnote * --><fn>The reader will easily define uniformity of convergence of double series (see <xref ref="ch3-section-concept-uniformity" text="custom">§ 3·5</xref>).</fn>
+            convergent in the domain considered if
+            <md>
+                <mrow>\sum{}' \frac{1}{|m\omega_1 + n\omega_2|^{\alpha}}</mrow>
+            </md>
+            converges.
+        </p>
+
+        <p>
+            To discuss the convergence of the latter series, let
+            <md>
+                <mrow>\omega_1 = \alpha_1 + i\beta_1, \quad \omega_2 = \alpha_2 + i\beta_2,</mrow>
+            </md>
+            where <m>\alpha_1</m>, <m>\alpha_2</m>, <m>\beta_1</m>, <m>\beta_2</m> are real. Since <m>\omega_2/\omega_1</m> is not real, <m>\alpha_1\beta_2 - \alpha_2\beta_1 \neq 0</m>. Then
+            the series is
+            <md>
+                <mrow>\sum{}' \frac{1}{\{(\alpha_1 m + \alpha_2 n)^2 + (\beta_1 m + \beta_2 n)^2\}^{\frac{1}{2}\alpha}}.</mrow>
+            </md>
+            This converges (§ 2·5<!-- XREF: ch2, § 2·5 --> corollary) if the series
+            <md>
+                <mrow>S = \sum{}' \frac{1}{(m^2 + n^2)^{\frac{1}{2}\alpha}}</mrow>
+            </md>
+            converges; for the quotient of corresponding terms is
+            <md>
+                <mrow>\left\{\frac{(\alpha_1 + \alpha_2\mu)^2 + (\beta_1 + \beta_2\mu)^2}{1 + \mu^2}\right\}^{\frac{1}{2}\alpha},</mrow>
+            </md>
+            <!-- page 52 (PDF 64) -->
+            where <m>\mu = n/m</m>. This expression, <em>qua</em> function of a continuous real variable <m>\mu</m>,
+            can be proved to have a positive minimum<!-- Original: footnote * --><fn>The reader will find no difficulty in verifying this statement; the minimum value in
+            question is given by
+            <!-- The footnote prints this formula as a display; a footnote holds no display, so it is set inline. --><m>K^{2/\alpha} = \frac{1}{2}\left[\alpha_1^2 + \alpha_2^2 + \beta_1^2 + \beta_2^2 - \{(\alpha_1 - \beta_2)^2 + (\alpha_2 + \beta_1)^2\}^{\frac{1}{2}} \{(\alpha_1 + \beta_2)^2 + (\alpha_2 - \beta_1)^2\}^{\frac{1}{2}}\right]</m>.</fn> (not zero) since <m>\alpha_1\beta_2 - \alpha_2\beta_1 \neq 0</m>;
+            and so the quotient is always greater than a <em>positive</em> number <m>K</m> (independent
+            of <m>\mu</m>).
+        </p>
+
+        <p>
+            We have therefore only to study the convergence of the series <m>S</m>. Let
+            <md>
+                <mrow>S_{p,q} \amp= \sum_{m=-p}^{p} \sideset{}{'}\sum_{n=-q}^{q} \frac{1}{(m^2 + n^2)^{\frac{1}{2}\alpha}},</mrow>
+                <mrow>\amp\leqslant 4 \sum_{m=0}^{\infty} \sideset{}{'}\sum_{n=0}^{\infty} \frac{1}{(m^2 + n^2)^{\frac{1}{2}\alpha}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Separating <m>S_{p,q}</m> into the terms for which <m>m = n</m>, <m>m \gt n</m>, and <m>m \lt n</m>, respectively,
+            we have
+            <md>
+                <mrow>\tfrac{1}{4} S_{p,q} = \sum_{m=1}^{p} \frac{1}{(2m^2)^{\frac{1}{2}\alpha}} + \sum_{m=1}^{p} \sum_{n=0}^{m-1} \frac{1}{(m^2 + n^2)^{\frac{1}{2}\alpha}} + \sum_{n=1}^{q} \sum_{m=0}^{n-1} \frac{1}{(m^2 + n^2)^{\frac{1}{2}\alpha}}.</mrow>
+            </md>
+            But
+            <md>
+                <mrow>\sum_{n=0}^{m-1} \frac{1}{(m^2 + n^2)^{\frac{1}{2}\alpha}} \lt \frac{m}{(m^2)^{\frac{1}{2}\alpha}} = \frac{1}{m^{\alpha-1}}.</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow>\tfrac{1}{4} S \leqslant \sum_{m=1}^{\infty} \frac{1}{2^{\frac{1}{2}\alpha} m^{\alpha}} + \sum_{m=1}^{\infty} \frac{1}{m^{\alpha-1}} + \sum_{n=1}^{\infty} \frac{1}{n^{\alpha-1}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But these last series are known to be convergent if <m>\alpha - 1 \gt 1</m>. So the series <m>S</m>
+            is convergent if <m>\alpha \gt 2</m>. The original series is therefore absolutely and uniformly
+            convergent, when <m>\alpha \gt 2</m>, for the specified range of values of <m>z</m>.
+        </p>
+
+        <!-- Small type in the original -->
+        <!-- Original: Example (of § 3·4) -->
+        <example xml:id="ch3-example-double-series">
+            <p>
+                Prove that the series
+                <md>
+                    <mrow>\sum \frac{1}{(m_1^2 + m_2^2 + \ldots + m_r^2)^{\mu}},</mrow>
+                </md>
+                in which the summation extends over all positive and negative integral values and zero
+                values of <m>m_1</m>, <m>m_2</m>, <m>\ldots</m> <m>m_r</m>, except the set of simultaneous zero values, is absolutely convergent
+                if <m>\mu \gt \frac{1}{2}r</m>. (Eisenstein, <pubtitle>Crelle</pubtitle>, xxxv.)
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 3·5 -->
+    <section xml:id="ch3-section-concept-uniformity">
+        <title>The concept of uniformity</title>
+
+        <p>
+            There are processes other than that of summing a series in which the idea
+            of uniformity is of importance.
+        </p>
+
+        <p>
+            Let <m>\epsilon</m> be an arbitrary positive number; and let <m>f(z, \zeta)</m> be a function of
+            two variables <m>z</m> and <m>\zeta</m>, which, for each point <m>z</m> of a closed region, satisfies the
+            inequality <m>|f(z, \zeta)| \lt \epsilon</m> when <m>\zeta</m> is given any one of a certain set of values
+            which will be denoted by <m>(\zeta_z)</m>; the particular set of values of course depends
+            on the particular value of <m>z</m> under consideration. If a set <m>(\zeta)_0</m> can be found
+            such that every member of the set <m>(\zeta)_0</m> is a member of <em>all</em> the sets <m>(\zeta_z)</m>, the
+            function <m>f(z, \zeta)</m> is said to satisfy the inequality <em>uniformly</em> for all points <m>z</m> of
+            <!-- page 53 (PDF 65) -->
+            the region. And if a function <m>\phi(z)</m> possesses some property, for every positive
+            value of <m>\epsilon</m>, in virtue of the inequality <m>|f(z, \zeta)| \lt \epsilon</m>, <m>\phi(z)</m> is then said to <em>possess
+            the property uniformly</em>.
+        </p>
+
+        <!-- Small type in the original, from here to the end of § 3·5 -->
+        <p>
+            In addition to the uniformity of convergence of series and products, we shall have
+            to consider uniformity of convergence of integrals and also uniformity of continuity; thus
+            a series is uniformly convergent when <m>|R_n(z)| \lt \epsilon</m>, <m>\zeta \; (= n)</m> assuming integer values
+            independent of <m>z</m> only.
+        </p>
+
+        <p>
+            <!-- The subscript of eta and zeta in this paragraph and the next is the small-type italic z (it depends on the point z). -->
+            Further, a function <m>f(z)</m> is continuous in a closed region if, given <m>\epsilon</m>, we can find a
+            positive number <m>\eta_z</m> such that <m>|f(z + \zeta_z) - f(z)| \lt \epsilon</m> whenever
+            <md>
+                <mrow>0 \lt |\zeta_z| \lt \eta_z</mrow>
+            </md>
+            and <m>z + \zeta</m> is a point of the region.
+        </p>
+
+        <p>
+            The function will be <em>uniformly</em> continuous if we can find a positive number <m>\eta</m> <em>independent</em>
+            of <m>z</m>, such that <m>\eta \lt \eta_z</m> and <m>|f(z + \zeta) - f(z)| \lt \epsilon</m> whenever
+            <md>
+                <mrow>0 \lt |\zeta| \lt \eta</mrow>
+            </md>
+            and <m>z + \zeta</m> is a point of the region, (in this case the set <m>(\zeta)_0</m> is the set of points whose
+            moduli are less than <m>\eta</m>).
+        </p>
+
+        <p>
+            We shall find later (<xref ref="ch3-section-uniform-continuity" text="custom">§ 3·61</xref>) that continuity involves uniformity of continuity; this is
+            in marked contradistinction to the fact that convergence does not involve uniformity
+            of convergence.
+        </p>
+    </section>
+
+    <!-- Original: § 3·6 -->
+    <section xml:id="ch3-section-heine-borel">
+        <title>The modified Heine-Borel theorem</title>
+
+        <p>
+            The following theorem is of great importance in connexion with properties
+            of uniformity; we give a proof for a one-dimensional closed region<!-- Original: footnote * --><fn>A formal proof of the theorem for a two-dimensional region will be found in Watson's
+            <pubtitle>Complex Integration and Cauchy's Theorem</pubtitle> (Camb. Math. Tracts, No. 15).</fn>.
+        </p>
+
+        <!-- Original: the theorem of § 3·6, set in italics without a heading -->
+        <theorem xml:id="ch3-theorem-heine-borel">
+            <statement>
+                <p>
+                    Given (i) a straight line <m>CD</m> and (ii) a law by which, corresponding to
+                    each point<!-- Original: footnote † --><fn>Examples of such laws associating intervals with points will be found in §§ <xref ref="ch3-section-uniform-continuity" text="custom">3·61</xref>, 5·13<!-- XREF: ch5, § 5·13 -->.</fn> <m>P</m> of <m>CD</m>, we can associate a closed interval <m>I(P)</m> of <m>CD</m>, <m>P</m> being
+                    an interior<!-- Original: footnote ‡ --><fn>Except when <m>P</m> is at <m>C</m> or <m>D</m>, when it is an end point.</fn> point of <m>I(P)</m>.
+                </p>
+                <p>
+                    Then the line <m>CD</m> can be divided into a <em>finite</em> number of closed intervals
+                    <m>J_1</m>, <m>J_2</m>, <m>\ldots</m> <m>J_k</m>, such that each interval <m>J_r</m> contains at least one point (not an end
+                    point) <m>P_r</m>, such that no point of <m>J_r</m> lies outside the interval <m>I(P_r)</m> associated
+                    (by means of the given law) with that point <m>P_r</m><!-- Original: footnote § --><fn>This statement of the Heine-Borel theorem is given in Hobson's <pubtitle>Functions of a Real
+                    Variable</pubtitle>, p. 87, where it is pointed out that the theorem is practically given in Goursat's proof
+                    of Cauchy's theorem (<pubtitle>Trans. American Math. Soc.</pubtitle> Vol. i. p. 15); the ordinary form of the
+                    Heine-Borel theorem with historical references will also be found in the treatise cited.</fn>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            A closed interval of the nature just described will be called a <em>suitable</em>
+            interval, and will be said to satisfy condition <m>(A)</m>.
+        </p>
+
+        <p>
+            If <m>CD</m> satisfies condition <m>(A)</m>, what is required is proved. If not, bisect <m>CD</m>;
+            if either or both of the intervals into which <m>CD</m> is divided is not suitable,
+            bisect it or them<!-- Original: footnote || --><fn>A suitable interval is not to be bisected; for one of the parts into which it is divided
+            might not be suitable.</fn>.
+        </p>
+
+        <!-- page 54 (PDF 66) -->
+        <p>
+            This process of bisecting intervals which are not suitable either will
+            terminate or it will not. If it does terminate, the theorem is proved, for <m>CD</m>
+            will have been divided into suitable intervals.
+        </p>
+
+        <p>
+            Suppose that the process does not terminate; and let an interval, which
+            <em>can</em> be divided into suitable intervals by the process of bisection just described,
+            be said to satisfy condition <m>(B)</m>.
+        </p>
+
+        <p>
+            Then, by hypothesis, <m>CD</m> does not satisfy condition <m>(B)</m>; therefore at least
+            one of the bisected portions of <m>CD</m> does not satisfy condition <m>(B)</m>. Take that
+            one which does not (if neither satisfies condition <m>(B)</m> take the left-hand one);
+            bisect it and select that bisected part which does not satisfy condition <m>(B)</m>.
+            This process of bisection and selection gives an unending sequence of intervals
+            <m>s_0</m>, <m>s_1</m>, <m>s_2</m>, <m>\ldots</m> such that:
+            <ol marker="(i)">
+                <li xml:id="ch3-heine-borel-condition-i">The length of <m>s_n</m> is <m>2^{-n}CD</m>.</li>
+                <li xml:id="ch3-heine-borel-condition-ii">No point of <m>s_{n+1}</m> is outside <m>s_n</m>.</li>
+                <li xml:id="ch3-heine-borel-condition-iii">The interval <m>s_n</m> does not satisfy condition <m>(A)</m>.</li>
+            </ol>
+        </p>
+
+        <p>
+            Let the distances of the end points of <m>s_n</m> from <m>C</m> be <m>x_n</m>, <m>y_n</m>; then
+            <m>x_n \leqslant x_{n+1} \lt y_{n+1} \leqslant y_n</m>. Therefore, by § 2·2<!-- XREF: ch2, § 2·2 -->, <m>x_n</m> and <m>y_n</m> have limits; and, by the
+            condition <xref ref="ch3-heine-borel-condition-i" text="custom">(i)</xref> above, these limits are the same, say <m>\xi</m>; let <m>Q</m> be the point whose
+            distance from <m>C</m> is <m>\xi</m>. But, by hypothesis, there is a number <m>\delta_Q</m> such that
+            every point of <m>CD</m>, whose distance from <m>Q</m> is less than <m>\delta_Q</m>, is a point of the
+            associated interval <m>I(Q)</m>. Choose <m>n</m> so large that <m>2^{-n}CD \lt \delta_Q</m>; then <m>Q</m> is an
+            internal point or end point of <m>s_n</m> and the distance of every point of <m>s_n</m> from
+            <m>Q</m> is less than <m>\delta_Q</m>. And therefore the interval <m>s_n</m> satisfies condition <m>(A)</m>, which
+            is contrary to condition <xref ref="ch3-heine-borel-condition-iii" text="custom">(iii)</xref> above. The hypothesis that the process of
+            bisecting intervals does not terminate therefore involves a contradiction;
+            therefore the process does terminate and the theorem is proved.
+        </p>
+
+        <!-- Small type in the original -->
+        <p>
+            In the two-dimensional form of the theorem<!-- Original: footnote * --><fn>The reader will see that a proof may be constructed on similar lines by drawing a square
+            circumscribing the region and carrying out a process of dividing squares into four equal
+            squares.</fn>, the interval <m>CD</m> is replaced by a closed
+            two-dimensional region, the interval <m>I(P)</m> by a circle<!-- Original: footnote † --><fn>Or the portion of the circle which lies inside the region.</fn> with centre <m>P</m>, and the interval
+            <m>J(P_n)</m> by a square with sides parallel to the axes.
+        </p>
+    </section>
+
+    <!-- Original: § 3·61 -->
+    <section xml:id="ch3-section-uniform-continuity">
+        <title>Uniformity of continuity</title>
+
+        <p>
+            From the theorem just proved, it follows without difficulty that if a
+            function <m>f(x)</m> of a real variable <m>x</m> is continuous when <m>a \leqslant x \leqslant b</m>, then <m>f(x)</m>
+            is <em>uniformly</em> continuous<!-- Original: footnote ‡ --><fn>This result is due to Heine; see <pubtitle>Crelle</pubtitle>, lxxi. p. 361, and lxxiv. p. 188.</fn> throughout the range <m>a \leqslant x \leqslant b</m>.
+        </p>
+
+        <p>
+            For let <m>\epsilon</m> be an arbitrary positive number; then, in virtue of the continuity
+            of <m>f(x)</m>, corresponding to any value of <m>x</m>, we can find a positive
+            number <m>\delta_x</m>, depending on <m>x</m>, such that
+            <md>
+                <mrow>|f(x') - f(x)| \lt \tfrac{1}{4}\epsilon</mrow>
+            </md>
+            for all values of <m>x'</m> such that <m>|x' - x| \lt \delta_x</m>.
+        </p>
+
+        <!-- page 55 (PDF 67) -->
+        <p>
+            Then by <xref ref="ch3-section-heine-borel" text="custom">§ 3·6</xref> we can divide the range <m>(a, b)</m> into a <em>finite</em> number of closed
+            intervals with the property that in each interval there is a number <m>x_1</m> such
+            that <m>|f(x') - f(x_1)| \lt \frac{1}{4}\epsilon</m>, whenever <m>x'</m> lies in the interval in which <m>x_1</m> lies.
+        </p>
+
+        <p>
+            Let <m>\delta_0</m> be the length of the smallest of these intervals; and let <m>\xi</m>, <m>\xi'</m> be
+            <em>any</em> two numbers in the closed range <m>(a, b)</m> such that <m>|\xi - \xi'| \lt \delta_0</m>. Then
+            <m>\xi</m>, <m>\xi'</m> lie in the same or in adjacent intervals; if they lie in adjacent intervals
+            let <m>\xi_0</m> be the common end point. Then we can find numbers <m>x_1</m>, <m>x_2</m>, one in
+            each interval, such that
+            <md>
+                <mrow>|f(\xi) - f(x_1)| \lt \tfrac{1}{4}\epsilon, \qquad |f(\xi_0) - f(x_1)| \lt \tfrac{1}{4}\epsilon,</mrow>
+                <mrow>|f(\xi') - f(x_2)| \lt \tfrac{1}{4}\epsilon, \qquad |f(\xi_0) - f(x_2)| \lt \tfrac{1}{4}\epsilon,</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>|f(\xi) - f(\xi')| \amp= |\{f(\xi) - f(x_1)\} - \{f(\xi_0) - f(x_1)\}</mrow>
+                <mrow>\amp\qquad - \{f(\xi') - f(x_2)\} + \{f(\xi_0) - f(x_2)\}|</mrow>
+                <mrow>\amp\lt \epsilon.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If <m>\xi</m>, <m>\xi'</m> lie in the same interval, we can prove similarly that
+            <md>
+                <mrow>|f(\xi) - f(\xi')| \lt \tfrac{1}{2}\epsilon.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In either case we have shewn that, for <em>any</em> number <m>\xi</m> in the range,
+            we have
+            <md>
+                <mrow>|f(\xi) - f(\xi + \zeta)| \lt \epsilon</mrow>
+            </md>
+            whenever <m>\xi + \zeta</m> is in the range and <m>-\delta_0 \lt \zeta \lt \delta_0</m>, where <m>\delta_0</m> is <em>independent</em> of <m>\xi</m>.
+            The <em>uniformity</em> of the continuity is therefore established.
+        </p>
+
+        <!-- Small type in the original, from here to the end of § 3·61 -->
+        <!-- Original: Corollary (i) (of § 3·61) -->
+        <corollary xml:id="ch3-corollary-uniform-continuity-1">
+            <statement>
+                <p>
+                    From the two-dimensional form of the theorem of <xref ref="ch3-section-heine-borel" text="custom">§ 3·6</xref> we can prove
+                    that a function of a complex variable, continuous at all points of a closed region of the
+                    Argand diagram, is uniformly continuous throughout that region.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary (ii) (of § 3·61) -->
+        <corollary xml:id="ch3-corollary-uniform-continuity-2">
+            <statement>
+                <p>
+                    A function <m>f(x)</m> which is continuous throughout the range <m>a \leqslant x \leqslant b</m> is
+                    <em>bounded</em> in the range; that is to say we can find a number <m>\kappa</m> independent of <m>x</m> such that
+                    <m>|f(x)| \lt \kappa</m> for all points <m>x</m> in the range.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            [Let <m>n</m> be the number of parts into which the range is divided.
+        </p>
+
+        <p>
+            Let <m>a</m>, <m>\xi_1</m>, <m>\xi_2</m>, <m>\ldots</m> <m>\xi_{n-1}</m>, <m>b</m> be their end points; then if <m>x</m> be any point of the <m>r</m>th interval
+            we can find numbers <m>x_1</m>, <m>x_2</m>, <m>\ldots</m> <m>x_n</m> such that
+            <md>
+                <mrow>|f(a) - f(x_1)| \lt \tfrac{1}{4}\epsilon, \quad |f(x_1) - f(\xi_1)| \lt \tfrac{1}{4}\epsilon, \quad |f(\xi_1) - f(x_2)| \lt \tfrac{1}{4}\epsilon, \quad |f(x_2) - f(\xi_2)| \lt \tfrac{1}{4}\epsilon, \ldots</mrow>
+                <mrow>\ldots |f(x_{r-1}) - f(x)| \lt \tfrac{1}{4}\epsilon.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Therefore <m>|f(a) - f(x)| \lt \frac{1}{2}r\epsilon</m>, and so
+            <md>
+                <mrow>|f(x)| \lt |f(a)| + \tfrac{1}{2}n\epsilon,</mrow>
+            </md>
+            which is the required result, since the right-hand side is independent of <m>x</m>.]
+        </p>
+
+        <p>
+            The corresponding theorem for functions of complex variables is left to the reader.
+        </p>
+    </section>
+
+    <!-- Original: § 3·62 -->
+    <section xml:id="ch3-section-upper-bound">
+        <title>A real function, of a real variable, continuous in a closed interval, attains its upper bound</title>
+
+        <p>
+            Let <m>f(x)</m> be a real continuous function of <m>x</m> when <m>a \leqslant x \leqslant b</m>. Form a
+            section in which the <m>R</m>-class consists of those numbers <m>r</m> such that <m>r \gt f(x)</m>
+            <!-- page 56 (PDF 68) -->
+            for all values of <m>x</m> in the range <m>(a, b)</m>, and the <m>L</m>-class of all other numbers.
+            This section defines a number <m>\alpha</m> such that <m>f(x) \leqslant \alpha</m>, but, if <m>\delta</m> be <em>any</em> positive
+            number, values of <m>x</m> in the range exist such that <m>f(x) \gt \alpha - \delta</m>. Then <m>\alpha</m> is
+            called the <em>upper bound</em> of <m>f(x)</m>; and the theorem states that a number <m>x'</m>
+            in the range can be found such that <m>f(x') = \alpha</m>.
+        </p>
+
+        <p>
+            For, no matter how small <m>\delta</m> may be, we can find values of <m>x</m> for which
+            <m>|f(x) - \alpha|^{-1} \gt \delta^{-1}</m>; therefore <m>|\{f(x) - \alpha\}|^{-1}</m> is not bounded in the range;
+            therefore (<xref ref="ch3-section-uniform-continuity" text="custom">§ 3·61</xref> <xref ref="ch3-corollary-uniform-continuity-2" text="custom">cor. (ii)</xref>) it is not continuous at some point or points of the
+            range; but since <m>|f(x) - \alpha|</m> is continuous at all points of the range, its reciprocal
+            is continuous at all points of the range (<xref ref="ch3-section-continuity-real" text="custom">§ 3·2</xref>, <xref ref="ch3-example-continuity-real-1" text="custom">example</xref>) except
+            those points at which <m>f(x) = \alpha</m>; therefore <m>f(x) = \alpha</m> at some point of the
+            range; the theorem is therefore proved.
+        </p>
+
+        <!-- Original: Corollary (i) (of § 3·62) -->
+        <corollary xml:id="ch3-corollary-upper-bound-1">
+            <statement>
+                <p>
+                    The lower bound of a continuous function may be defined
+                    in a similar manner; and a continuous function attains its lower bound.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary (ii) (of § 3·62) -->
+        <corollary xml:id="ch3-corollary-upper-bound-2">
+            <statement>
+                <p>
+                    <!-- As printed: no full stop at the end. -->
+                    If <m>f(z)</m> be a function of a complex variable continuous in
+                    a closed region, <m>|f(z)|</m> attains its upper bound
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 3·63 -->
+    <section xml:id="ch3-section-intermediate-values">
+        <title>A real function, of a real variable, continuous in a closed interval, attains all values between its upper and lower bounds</title>
+
+        <p>
+            Let <m>M</m>, <m>m</m> be the upper and lower bounds of <m>f(x)</m>; then we can find numbers
+            <m>\overline{x}</m>, <m>\underline{x}</m>, by <xref ref="ch3-section-upper-bound" text="custom">§ 3·62</xref>, such that <m>f(\overline{x}) = M</m>, <m>f(\underline{x}) = m</m>; let <m>\mu</m> be any number such that
+            <m>m \lt \mu \lt M</m>. Given any positive number <m>\epsilon</m>, we can (by <xref ref="ch3-section-uniform-continuity" text="custom">§ 3·61</xref>) divide the range
+            <m>(\overline{x}, \underline{x})</m> into a <em>finite</em> number, <m>r</m>, of closed intervals such that
+            <md>
+                <mrow>|f(x_1^{(r)}) - f(x_2^{(r)})| \lt \epsilon,</mrow>
+            </md>
+            where <m>x_1^{(r)}</m>, <m>x_2^{(r)}</m> are any points of the <m>r</m>th interval; take <m>x_1^{(r)}</m>, <m>x_2^{(r)}</m> to be
+            the end points of the interval; then there is at least one of the intervals
+            for which <m>f(x_1^{(r)}) - \mu</m>, <m>f(x_2^{(r)}) - \mu</m> have opposite signs; and since
+            <md>
+                <mrow>|\{f(x_1^{(r)}) - \mu\} - \{f(x_2^{(r)}) - \mu\}| \lt \epsilon,</mrow>
+            </md>
+            it follows that
+            <md>
+                <mrow>|f(x_1^{(r)}) - \mu| \lt \epsilon.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Since we can find a number <m>x_1^{(r)}</m> to satisfy this inequality for all values
+            of <m>\epsilon</m>, no matter how small, the lower bound of the function <m>|f(x) - \mu|</m> is
+            zero; since this is a continuous function of <m>x</m>, it follows from <xref ref="ch3-section-upper-bound" text="custom">§ 3·62</xref> <xref ref="ch3-corollary-upper-bound-1" text="custom">cor. (i)</xref>
+            that <m>f(x) - \mu</m> vanishes for some value of <m>x</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 3·64 -->
+    <section xml:id="ch3-section-fluctuation">
+        <title>The fluctuation of a function of a real variable</title>
+
+        <p>
+            <!-- The footnote mark * is printed on the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            Let<!-- Original: footnote * (on the heading) --><fn>The terminology of this section is partly that of Hobson, <pubtitle>Functions of a Real Variable</pubtitle> and
+            partly that of Young, <pubtitle>Sets of Points</pubtitle>.</fn> <m>f(x)</m> be a real bounded function, defined when <m>a \leqslant x \leqslant b</m>. Let
+            <md>
+                <mrow>a \leqslant x_1 \leqslant x_2 \leqslant \ldots \leqslant x_n \leqslant b.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Then <m>|f(a) - f(x_1)| + |f(x_1) - f(x_2)| + \ldots + |f(x_n) - f(b)|</m> is called the
+            <em>fluctuation</em> of <m>f(x)</m> in the range <m>(a, b)</m> for the set of subdivisions <m>x_1</m>, <m>x_2</m>, <m>\ldots</m> <m>x_n</m>.
+            <!-- page 57 (PDF 69) -->
+            If the fluctuation have an upper bound <m>F_a^b</m>, independent of <m>n</m>, for all choices of
+            <m>x_1</m>, <m>x_2</m>, <m>\ldots</m> <m>x_n</m>, then <m>f(x)</m> is said to have <em>limited</em> total <em>fluctuation</em> in the range
+            <m>(a, b)</m>. <m>F_a^b</m> is called the <em>total fluctuation</em> in the range.
+        </p>
+
+        <!-- Small type in the original (the examples of § 3·64) -->
+        <!-- Original: Example 1 (of § 3·64) -->
+        <example xml:id="ch3-example-fluctuation-1">
+            <p>
+                If <m>f(x)</m> be monotonic in the range <m>(a, b)</m>, its total fluctuation in the range
+                is <m>|f(a) - f(b)|</m>.
+            </p>
+        </example>
+
+        <!-- Original: Example 2 (of § 3·64) -->
+        <example xml:id="ch3-example-fluctuation-2">
+            <p>
+                A function with limited total fluctuation can be expressed as the difference
+                of two positive increasing monotonic functions.
+            </p>
+            <p>
+                [These functions may be taken to be <m>\frac{1}{2}\{F_a^x + f(x)\}</m>, <m>\frac{1}{2}\{F_a^x - f(x)\}</m>.]
+            </p>
+        </example>
+
+        <!-- Original: Example 3 (of § 3·64) -->
+        <example xml:id="ch3-example-fluctuation-3">
+            <p>
+                If <m>f(x)</m> have limited total fluctuation in the range <m>(a, b)</m>, then the limits
+                <m>f(x \pm 0)</m> exist at all points in the interior of the range. [See <xref ref="ch3-section-continuity-real" text="custom">§ 3·2</xref> <xref ref="ch3-example-continuity-real-2" text="custom">example</xref>.]
+            </p>
+        </example>
+
+        <!-- Original: Example 4 (of § 3·64) -->
+        <example xml:id="ch3-example-fluctuation-4">
+            <p>
+                If <m>f(x)</m>, <m>g(x)</m> have limited total fluctuation in the range <m>(a, b)</m> so has
+                <m>f(x)g(x)</m>.
+            </p>
+            <p>
+                [For
+                <md>
+                    <mrow>|f(x')g(x') - f(x)g(x)| \leqslant |f(x')|\,.\,|g(x') - g(x)| + |g(x)|\,.\,|f(x') - f(x)|,</mrow>
+                </md>
+                and so the total fluctuation of <m>f(x)g(x)</m> cannot exceed <m>g\,.\,F_a^b + f\,.\,G_a^b</m>, where <m>f</m>, <m>g</m> are the
+                upper bounds of <m>|f(x)|</m>, <m>|g(x)|</m>.]
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: § 3·7 -->
+    <section xml:id="ch3-section-power-series">
+        <title>Uniformity of convergence of power series</title>
+
+        <p>
+            Let the power series
+            <md>
+                <mrow>a_0 + a_1 z + \ldots + a_n z^n + \ldots</mrow>
+            </md>
+            converge absolutely when <m>z = z_0</m>.
+        </p>
+
+        <p>
+            Then, if <m>|z| \leqslant |z_0|</m>,
+            <md>
+                <mrow>|a_n z^n| \leqslant |a_n z_0^n|.</mrow>
+            </md>
+            But since <m>\sum\limits_{n=0}^{\infty} |a_n z_0^n|</m> converges, and is a series of positive terms independent
+            of <m>z</m>, it follows, by <xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref>, that <m>\sum\limits_{n=0}^{\infty} a_n z^n</m> converges uniformly with regard to
+            the variable <m>z</m> when <m>|z| \leqslant |z_0|</m>.
+        </p>
+
+        <p>
+            Hence, by <xref ref="ch3-section-discontinuity" text="custom">§ 3·32</xref>, a power series is a continuous function of the variable
+            throughout the closed region formed by the interior and boundary of any
+            circle concentric with the circle of convergence and of smaller radius (§ 2·6<!-- XREF: ch2, § 2·6 -->).
+        </p>
+    </section>
+
+    <!-- Original: § 3·71 -->
+    <section xml:id="ch3-section-abel-continuity">
+        <title>Abel's theorem on continuity up to the circle of convergence</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "Abel's theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            Let<!-- Original: footnote * (on the heading) --><fn><pubtitle>Crelle's Journal</pubtitle>, i. (1826), pp. 311<ndash/>339, Theorem iv. Abel's proof employs directly the
+            arguments by which the theorems of <xref ref="ch3-section-discontinuity" text="custom">§ 3·32</xref> and <xref ref="ch3-section-hardy-tests" text="custom">§ 3·35</xref> are proved. In the case when <m>\sum a_n</m><!-- As printed: no modulus bars, though the sum is set with wide spaces on either side of a_n, where bars may have failed to print (the sense, through § 3·7, wants Σ|a_n|). See the notes. -->
+            converges, the theorem is obvious from <xref ref="ch3-section-power-series" text="custom">§ 3·7</xref>.</fn> <m>\sum\limits_{n=0}^{\infty} a_n z^n</m> be a power series, whose radius of convergence is unity, such
+            that <m>\sum\limits_{n=0}^{\infty} a_n</m> converges; and let <m>0 \leqslant x \leqslant 1</m>; then Abel's theorem asserts that
+            <md>
+                <mrow>\lim_{x \to 1} \left(\sum_{n=0}^{\infty} a_n x^n\right) = \sum_{n=0}^{\infty} a_n.</mrow>
+            </md>
+        </p>
+
+        <p>
+            For, with the notation of <xref ref="ch3-section-hardy-tests" text="custom">§ 3·35</xref>, the function <m>x^n</m> satisfies the conditions
+            laid on <m>u_n(x)</m>, when <m>0 \leqslant x \leqslant 1</m>; consequently <m>f(x) = \sum\limits_{n=0}^{\infty} a_n x^n</m> converges <em>uniformly</em>
+            <!-- page 58 (PDF 70) -->
+            throughout the range <m>0 \leqslant x \leqslant 1</m>; it is therefore, by <xref ref="ch3-section-discontinuity" text="custom">§ 3·32</xref>, a continuous
+            function of <m>x</m> throughout the range, and so <m>\lim\limits_{x \to 1-0} f(x) = f(1)</m>, which is the
+            theorem stated.
+        </p>
+    </section>
+
+    <!-- Original: § 3·72 -->
+    <section xml:id="ch3-section-abel-multiplication">
+        <title>Abel's theorem on multiplication of series</title>
+
+        <p>
+            <!-- The footnote mark * is printed on "Abel's theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
+            This is<!-- Original: footnote * (on the heading) --><fn><pubtitle>Crelle's Journal</pubtitle>, i. (1826), pp. 311<ndash/>339, Theorem vi. This is Abel's original proof. In
+            some text-books a more elaborate proof, by the use of Cesàro's sums (§ 8·43<!-- XREF: ch8, § 8·43 -->), is given.</fn> a modification of the theorem of § 2·53<!-- XREF: ch2, § 2·53 --> for absolutely convergent
+            series.
+        </p>
+
+        <!-- Original: the theorem of § 3·72, set in italics without a heading -->
+        <theorem xml:id="ch3-theorem-abel-multiplication">
+            <statement>
+                <p>
+                    Let
+                    <md>
+                        <mrow>c_n = a_0 b_n + a_1 b_{n-1} + \ldots + a_n b_0.</mrow>
+                    </md>
+                    Then the convergence of <m>\sum\limits_{n=0}^{\infty} a_n</m>, <m>\sum\limits_{n=0}^{\infty} b_n</m> and <m>\sum\limits_{n=0}^{\infty} c_n</m> is a sufficient condition that
+                    <md>
+                        <mrow>\left(\sum_{n=0}^{\infty} a_n\right) \left(\sum_{n=0}^{\infty} b_n\right) = \sum_{n=0}^{\infty} c_n.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For, let
+            <md>
+                <mrow>A(x) = \sum_{n=0}^{\infty} a_n x^n, \quad B(x) = \sum_{n=0}^{\infty} b_n x^n, \quad C(x) = \sum_{n=0}^{\infty} c_n x^n.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Then the series for <m>A(x)</m>, <m>B(x)</m>, <m>C(x)</m> are absolutely convergent when
+            <m>|x| \lt 1</m>, (§ 2·6<!-- XREF: ch2, § 2·6 -->); and consequently, by § 2·53<!-- XREF: ch2, § 2·53 -->,
+            <md>
+                <mrow>A(x)\, B(x) = C(x)</mrow>
+            </md>
+            when <m>0 \lt x \lt 1</m>; therefore, by § 2·2<!-- XREF: ch2, § 2·2 --> example 2,
+            <md>
+                <mrow>\left\{\lim_{x \to 1-0} A(x)\right\} \left\{\lim_{x \to 1-0} B(x)\right\} = \left\{\lim_{x \to 1-0} C(x)\right\}</mrow>
+            </md>
+            provided that these three limits exist; but, by <xref ref="ch3-section-abel-continuity" text="custom">§ 3·71</xref>, these three limits are
+            <m>\sum\limits_{n=0}^{\infty} a_n</m>, <m>\sum\limits_{n=0}^{\infty} b_n</m>, <m>\sum\limits_{n=0}^{\infty} c_n</m>; and the theorem is proved.
+        </p>
+    </section>
+
+    <!-- Original: § 3·73 -->
+    <section xml:id="ch3-section-vanishing-power-series">
+        <title>Power series which vanish identically</title>
+
+        <!-- Original: the theorem of § 3·73, set in italics without a heading -->
+        <theorem xml:id="ch3-theorem-vanishing-power-series">
+            <statement>
+                <p>
+                    If a convergent power series vanishes for all values of <m>z</m> such that <m>|z| \leqslant r_1</m>,
+                    where <m>r_1 \gt 0</m>, then all the coefficients in the power series vanish.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For, if not, let <m>a_m</m> be the first coefficient which does not vanish.
+        </p>
+
+        <p>
+            Then <m>a_m + a_{m+1} z + a_{m+2} z^2 + \ldots</m> vanishes for all values of <m>z</m> (zero excepted)
+            and converges absolutely when <m>|z| \leqslant r \lt r_1</m>; hence, if <m>s = a_{m+1} + a_{m+2} z + \ldots</m>, we
+            have
+            <md>
+                <mrow>|s| \leqslant \sum_{n=1}^{\infty} |a_{m+n}|\, r^{n-1},</mrow>
+            </md>
+            and so we can find<!-- Original: footnote † --><fn>It is sufficient to take <m>\delta</m> to be the smaller of the numbers <m>r</m> and <m>\frac{1}{2}|a_m| \div \sum\limits_{n=1}^{\infty} |a_{m+n}|\, r^{n-1}</m>.</fn> <em>a positive number</em> <m>\delta \leqslant r</m> such that, whenever <m>|z| \leqslant \delta</m>,
+            <md>
+                <mrow>|a_{m+1} z + a_{m+2} z^2 + \ldots| \leqslant \frac{1}{2}|a_m|;</mrow>
+            </md>
+            and then <m>|a_m + s| \geqslant |a_m| - |s| \gt \dfrac{1}{2}|a_m|</m>, and so <m>|a_m + s| \neq 0</m> when <m>|z| \lt \delta</m>.
+            <!-- page 59 (PDF 71) -->
+            We have therefore arrived at a contradiction by supposing that some
+            coefficient does not vanish. Therefore all the coefficients vanish.
+        </p>
+
+        <!-- Original: Corollary 1 (of § 3·73) -->
+        <corollary xml:id="ch3-corollary-vanishing-1">
+            <statement>
+                <p>
+                    We may <sq>equate corresponding coefficients</sq> in two power
+                    series whose sums are equal throughout the region <m>|z| \lt \delta</m>, where <m>\delta \gt 0</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 2 (of § 3·73) -->
+        <corollary xml:id="ch3-corollary-vanishing-2">
+            <statement>
+                <p>
+                    We may also equate coefficients in two power series which
+                    are proved equal only when <m>z</m> is real.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: unnumbered "References.", page 59 (PDF 71) -->
+    <references xml:id="ch3-references">
+        <title>References</title>
+        <!-- Small capitals in the authors' names are not kept. -->
+        <biblio type="raw" xml:id="ch3-biblio-bromwich">T. J. I'A. Bromwich, <pubtitle>Theory of Infinite Series</pubtitle>, Ch. vii.</biblio>
+        <biblio type="raw" xml:id="ch3-biblio-goursat">E. Goursat, <pubtitle>Cours d'Analyse</pubtitle>, Chs. i, xiv.</biblio>
+        <biblio type="raw" xml:id="ch3-biblio-de-la-vallee-poussin">C. J. de la Vallée Poussin, <pubtitle>Cours d'Analyse Infinitésimale</pubtitle>, Introduction and Ch. viii.</biblio>
+        <biblio type="raw" xml:id="ch3-biblio-hardy">G. H. Hardy, <pubtitle>A course of Pure Mathematics</pubtitle>, Ch. v.</biblio>
+        <biblio type="raw" xml:id="ch3-biblio-osgood">W. F. Osgood, <pubtitle>Lehrbuch der Funktionentheorie</pubtitle>, Chs. ii, iii.</biblio>
+        <biblio type="raw" xml:id="ch3-biblio-watson">G. N. Watson, <pubtitle>Complex Integration and Cauchy's Theorem</pubtitle> (Camb. Math. Tracts, No. 15), Chs. i, ii.</biblio>
+    </references>
+
+    <!-- Original: unnumbered "Miscellaneous Examples.", page 59 (PDF 71) -->
+    <exercises xml:id="ch3-examples">
+        <title>Miscellaneous Examples</title>
+
+        <!-- Original: Example 1 -->
+        <exercise xml:id="ch3-example-1">
+            <statement>
+                <p>
+                    Shew that the series
+                    <md>
+                        <mrow>\sum_{n=1}^{\infty} \frac{z^{n-1}}{(1 - z^n)(1 - z^{n+1})}</mrow>
+                    </md>
+                    is equal to <m>\dfrac{1}{(1-z)^2}</m> when <m>|z| \lt 1</m> and is equal to <m>\dfrac{1}{z(1-z)^2}</m> when <m>|z| \gt 1</m>.
+                </p>
+                <p>
+                    Is this fact connected with the theory of uniform convergence?
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 2 -->
+        <exercise xml:id="ch3-example-2">
+            <statement>
+                <p>
+                    Shew that the series
+                    <md>
+                        <mrow>2 \sin \frac{1}{3z} + 4 \sin \frac{1}{9z} + \ldots + 2^n \sin \frac{1}{3^n z} + \ldots</mrow>
+                    </md>
+                    converges absolutely for all values of <m>z</m> (<m>z = 0</m> excepted), but does not converge uniformly
+                    near <m>z = 0</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 3 -->
+        <exercise xml:id="ch3-example-3">
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>u_n(x) = -2(n-1)^2 x e^{-(n-1)^2 x^2} + 2n^2 x e^{-n^2 x^2},</mrow>
+                    </md>
+                    shew that <m>\sum\limits_{n=1}^{\infty} u_n(x)</m> does not converge uniformly near <m>x = 0</m>. (Math. Trip., 1907.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 4 -->
+        <exercise xml:id="ch3-example-4">
+            <statement>
+                <p>
+                    Shew that the series <m>\dfrac{1}{\sqrt{1}} - \dfrac{1}{\sqrt{2}} + \dfrac{1}{\sqrt{3}} - \ldots</m> is convergent, but that its square (formed
+                    by Abel's rule)
+                    <md>
+                        <mrow>\frac{1}{1} - \frac{2}{\sqrt{2}} + \left(\frac{2}{\sqrt{3}} + \frac{1}{2}\right) - \left(\frac{2}{\sqrt{4}} + \frac{2}{\sqrt{6}}\right) - \ldots</mrow>
+                    </md>
+                    is divergent.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 5 -->
+        <exercise xml:id="ch3-example-5">
+            <statement>
+                <p>
+                    If the convergent series <m>s = \dfrac{1}{1^r} - \dfrac{1}{2^r} + \dfrac{1}{3^r} - \dfrac{1}{4^r} + \ldots</m> <m>(r \gt 0)</m> be multiplied by itself
+                    the terms of the product being arranged as in Abel's result, shew that the resulting series
+                    diverges if <m>r \leqslant \frac{1}{2}</m> but converges to the sum <m>s^2</m> if <m>r \gt \frac{1}{2}</m>. (Cauchy and Cajori.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 60 (PDF 72) -->
+        <!-- Original: Example 6 -->
+        <exercise xml:id="ch3-example-6">
+            <statement>
+                <p>
+                    If the two conditionally convergent series
+                    <md>
+                        <mrow>\sum_{n=1}^{\infty} \frac{(-)^{n+1}}{n^r} \quad\text{and}\quad \sum_{n=1}^{\infty} \frac{(-)^{n+1}}{n^s},</mrow>
+                    </md>
+                    where <m>r</m> and <m>s</m> lie between <m>0</m> and <m>1</m>, be multiplied together, and the product arranged as in
+                    Abel's result, shew that the necessary and sufficient condition for the convergence of the
+                    resulting series is <m>r + s \gt 1</m>. (Cajori.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 7 -->
+        <exercise xml:id="ch3-example-7">
+            <statement>
+                <p>
+                    Shew that if the series
+                    <md>
+                        <mrow>1 - \tfrac{1}{3} + \tfrac{1}{5} - \tfrac{1}{7} + \ldots</mrow>
+                    </md>
+                    be multiplied by itself any number of times, the terms of the product being arranged as
+                    in Abel's result, the resulting series converges. (Cajori.)
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 8 -->
+        <exercise xml:id="ch3-example-8">
+            <statement>
+                <p>
+                    Shew that the <m>q</m>th power of the series
+                    <md>
+                        <mrow>a_1 \sin \theta + a_2 \sin 2\theta + \ldots + a_n \sin n\theta + \ldots</mrow>
+                    </md>
+                    is convergent whenever <m>q(1 - r) \lt 1</m>, <m>r</m> being the greatest number satisfying the relation
+                    <md>
+                        <mrow>a_n \leqslant n^{-r}</mrow>
+                    </md>
+                    for all values of <m>n</m>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Example 9 -->
+        <exercise xml:id="ch3-example-9">
+            <statement>
+                <!-- a / alpha: in cos(nθ + α) the letter is the squat, heavy small-type α; in "a cosec ½θ" and "a = lim u_n" it is the larger, thinner italic a (conventions.md, a / alpha). -->
+                <p>
+                    Shew that if <m>\theta</m> is not equal to <m>0</m> or a multiple of <m>2\pi</m>, and if <m>u_0</m>, <m>u_1</m>, <m>u_2</m>, <m>\ldots</m> be a
+                    sequence such that <m>u_n \to 0</m> steadily, then the series <m>\sum u_n \cos(n\theta + \alpha)</m> is convergent.
+                </p>
+                <p>
+                    Shew also that, if the limit of <m>u_n</m> is not zero, but <m>u_n</m> is still monotonic, the sum
+                    of the series is oscillatory if <m>\dfrac{\theta}{\pi}</m> is rational, but that, if <m>\dfrac{\theta}{\pi}</m> is irrational, the sum may
+                    have any value between certain bounds whose difference is <m>a \operatorname{cosec} \frac{1}{2}\theta</m>, where <m>a = \lim\limits_{n \to \infty} u_n</m>.
+                </p>
+                <p>
+                    (Math. Trip., 1896.)
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
