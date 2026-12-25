@@ -1,0 +1,10 @@
+entry: list-of-authors
+decisions:
+  - pdf_page: 555
+    where: "printed p. 543, right-hand column, entry for Mathieu"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed at 300 dpi (the most the scan tool gives) next to Müller and Murphy in the same column, the last letter of the name is a worn, low-contrast glyph that is at least as consistent with u as with n; the OCR (which also reads 'Miiller', 'Lefiler' on this page) is not evidence of a misprint. Mathieu is the mathematician's real name, so the transcription's 'Mathieu' stands; no change made."
+summary: "One finding, a supposed misprint 'Mathien' on p. 543; the scan does not show a clear n, so the transcription's 'Mathieu' is kept and the file is unchanged."

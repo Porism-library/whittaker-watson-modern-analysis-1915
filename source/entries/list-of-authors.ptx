@@ -1,7 +1,435 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="list-of-authors" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>List of authors quoted</title>
+    <!-- page 541 (PDF 553) -->
+    <!-- The print sets the list in two columns, one entry to a line with run-over lines
+         indented, and a blank line between the initial letters. Each letter's group is a
+         list without markers here. The page numbers are kept as printed text, not links
+         (see notes.md). Italic initials (the rarely used ones, as the head-note says) are em. -->
     <p>
-        Not yet transcribed (printed pages 541-544).
+        [<em>The numbers refer to the pages.  Initials which are rarely used are given in italics</em>]
+    </p>
+    <p>
+        <ul marker="">
+            <li>Abel, N. H., 16, 17, 50, 57, 58, 205, 223, 224, 347, 412, 422, 435, 489, 498, 505, 518</li>
+            <li>Adamoff, A., 345, 348</li>
+            <li>Adams, J. C., 126, 229, 325, 399</li>
+            <li>Airey, J. R., 371</li>
+            <li>Aldis, W. S., 371</li>
+            <li>Alexeiewsky, W. P., 258</li>
+            <li>Amigues, É. <em>P. M.</em>, 122</li>
+            <li>Anding, E., 371</li>
+            <li>Appell, P. <em>É.</em>, 274, 292, 294, 330, 393, 411</li>
+            <li>Argand, J. R., 9</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Barnes, E. W., 128, 159, 230, 258, 273, 280, 283, 290, 293, 320, 324, 332, 340, 341, 345, 362</li>
+            <li>Basset, A. B., 366, 377</li>
+            <li>Bateman, H., 224, 346, 392, 395</li>
+            <li>Bauer, G., 327, 394</li>
+            <li>Beau, O., 187</li>
+            <li>Berger, A., 185</li>
+            <li>Bernoulli, Daniel (1700<ndash/>1782), 160, 350</li>
+            <li>Bernoulli, Jakob (1654<ndash/>1705), 126, 422, 455</li>
+            <li>Bernoulli, Johann (1667<ndash/>1748), 535</li>
+            <li>Bertrand, J. L. F., 71</li>
+            <li>Bessel, F. W., 198, 335, 336, 350, 351, 355, 360</li>
+            <li>Besso, D., 346</li>
+            <li>Biermann, W. <em>G. A.</em>, 447</li>
+            <li>Binet, J. P. M., 242, 243, 244, 245, 247, 255, 256, 257, 308</li>
+            <li>Björling, E. G., 538</li>
+            <li>Blades, E., 396</li>
+            <li>Bobek, K., 526</li>
+            <!-- The print has "M ," with no full stop after the initial: kept so. -->
+            <li>Bôcher, M, 81, 197, 206, 215, 223, 224, 225, 354</li>
+            <!-- A speck above the comma after "B." is not transcribed. -->
+            <li>Bolzano, B., 13</li>
+            <li>Bonnet, <em>P.</em> Ossian, 66, 161</li>
+            <li>Borchardt, C. W., 105, 448, 456</li>
+            <li>Borel, É., 53, 108, 140, 141, 144, 154, 155, 159</li>
+            <li>Bouquet, J. C., 448, 455, 480</li>
+            <li>Bourget, J., 372, 389</li>
+            <li>Bourguet, L., 240, 254, 255, 258</li>
+            <li>Bridgeman, P. W., 374</li>
+            <li>Brioschi, F., 528</li>
+            <li>Briot, J. <em>A. A.</em>, 448, 455, 480</li>
+            <!-- Right-hand column. "I'A." is printed with a small capital A. -->
+            <li>Bromwich, T. J. I'A., 10, 25, 26, 33, 38, 45, 50, 59, 75, 80, 144, 156, 159, 236, 284, 530</li>
+            <li>Brouncker, William (Viscount), 16</li>
+            <li>Burgess, J., 336</li>
+            <li>Burkhardt, H. <em>F. K. L.</em>, 317, 392</li>
+            <li>Burmann, Heinrich, 129</li>
+            <li>Burnside, William, 450</li>
+            <li>Burnside, W. S., 206, 355, 446</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Cajori, F., 59, 60</li>
+            <li>Callandreau, O., 358</li>
+            <li>Cantor, Georg <em>F. L. P.</em>, 4, 161, 177, 180, 181</li>
+            <li>Carda, K., 126</li>
+            <li>Catalan, E. C., 326, 327</li>
+            <li>Cauchy, (Baron) A. L., 13, 16, 21, 27, 29, 40, 42, 59, 71, 77, 83, 85, 86, 91, 93, 96, 99, 105, 119, 122, 123, 161, 257, 455, 531</li>
+            <li>Cayley, A., 192, 292, 427, 432, 448, 480, 489, 491, 501, 521, 523, 526</li>
+            <li>Cesàro, E., 38, 39, 58, 155, 156</li>
+            <li>Chapman, S., viii, 159</li>
+            <li>Charpit, P., 384</li>
+            <li>Chartier, J., 72, 77</li>
+            <li>Chree, C., 374</li>
+            <li>Christoffel, E. B., 327</li>
+            <li>Chrystal, G., 23</li>
+            <li>Clausen, T., 292</li>
+            <li>Clebsch, <em>R. F.</em> A., 448</li>
+            <li>Corey, S. A., 108</li>
+            <li>Craig, T., 202</li>
+            <li>Cunningham, E., 204, 347</li>
+            <li>Curzon, H. E. J., 204, 345</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>D'Alembert, J. le Rond, 20, 22, 160</li>
+            <li>Daniels, A. L., 448</li>
+            <li>Dantscher, V. von, 4, 10</li>
+            <li>Darboux, <em>J.</em> G., 43, 61, 96, 125</li>
+            <li>De Brun, F. <em>D.</em>, 450</li>
+            <li>Debye, P., 362</li>
+            <li>Dedekind, <em>J. W.</em> Richard, 4, 10</li>
+            <li>De la Vallée Poussin, Ch. J., 39, 59, 72, 73, 80, 81, 108, 184</li>
+            <li>De Morgan, A., 23, 537</li>
+            <!-- page 542 (PDF 554) -->
+            <li>Descartes, R. du P., 4</li>
+            <li>Dini, U., 374</li>
+            <li>Dinnik, A., 371</li>
+            <li>Dirichlet, P. G. Lejeune, 17, 50, 71, 76, 77, 80, 81, 161, 167, 177, 241, 242, 252, 273, 308, 309</li>
+            <li>Dixon, A. C., 295, 526</li>
+            <li>Dolbnia, J. P. (Dolbnja, Iwan), 454</li>
+            <li>Dougall, J., 295</li>
+            <li>Du Bois Reymond, P. <em>D. G.</em>, 66, 81</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Eisenstein, F. G. <em>M.</em>, 52, 427</li>
+            <li>Emde, F., 336, 371</li>
+            <li>Encke, J. F., 336</li>
+            <li>Enneper, A., 448, 521</li>
+            <li>Euclid, 540</li>
+            <li>Euler, L., 16, 69, 119, 127, 128, 151, 155, 159, 160, 229, 230, 231, 235, 247, 254, 255, 256, 259, 260, 265, 266, 335, 350, 455, 480, 488, 505, 535</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Faber, G., 530</li>
+            <li>Fagnano, (Il Marchese) Giulio Carlo de Toschi di, 422</li>
+            <li>Féaux, B., 243</li>
+            <li>Féjer, L., 161, 164</li>
+            <li>Ferrers, N. M., 317, 318, 324</li>
+            <li>Filon, L. N. G., 392</li>
+            <li>Floquet, <em>A. M.</em> G., 405, 406, 419</li>
+            <li>Ford, L. R., 448</li>
+            <li>Forsyth, A. R., 188, 195, 197, 198, 202, 279, 381, 383, 384, 393, 429, 448, 512, 524, 527, 528</li>
+            <li>Fourier, <em>J. B.</em> Joseph (Baron), 160, 182, 205, 374, 392, 456</li>
+            <li>Fréchet, M., 224</li>
+            <li>Fredholm, <em>E.</em> I., 206, 207, 209, 224</li>
+            <li>Freeman, A., 392, 456</li>
+            <li>Frend, W., 4</li>
+            <li>Fricke, <em>K. E.</em> R., 474, 480, 501</li>
+            <li>Frobenius, F. G., 191, 195, 202, 313, 317, 414, 439, 451</li>
+            <li>Fuchs, <em>I.</em> L., 191, 202, 405</li>
+            <li>Fürstenau, E., viii</li>
+            <li>Fuss, P. H., 231</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Gambioli, D., 148</li>
+            <li>Gauss, Carl F. (Johann Friedrich Karl), 7, 9, 16, 234, 240, 241, 242, 275, 277, 288, 290, 291, 302, 313, 422, 455, 505, 517, 526</li>
+            <li>Gegenbauer, L., 323, 329, 354, 378</li>
+            <li>Glaisher, James, 336</li>
+            <!-- The mark after "500" looks like a full stop (a comma with its tail worn away?); read as a comma. -->
+            <li>Glaisher, J. W. L., 484, 487, 489, 491, 500, 502, 509, 516, 520, 523</li>
+            <li>Gmeiner, J. A., 14</li>
+            <li>Goldbach, C., 231</li>
+            <li>Goursat, Édouard <em>J. B.</em>, 53, 59, 61, 80, 85, 108, 121, 144</li>
+            <!-- Right-hand column. -->
+            <li>Grace, J. H., 123</li>
+            <li>Gray, A., 367, 371</li>
+            <li>Green, George, 387</li>
+            <li>Gregory, James, 16</li>
+            <li>Gudermann, C., 484, 487, 524</li>
+            <li>Guichard, C., 148</li>
+            <li>Gutzmer, <em>C. F.</em> A., 109</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Hadamard, J., 108, 206</li>
+            <li>Halm, J. <em>K. E.</em>, 204</li>
+            <li>Halphen, G. H., 480, 528</li>
+            <li>Hamburger, M., 405</li>
+            <li>Hamilton, Sir William Rowan, 8</li>
+            <li>Hancock, H., 474, 480, 485</li>
+            <li>Hankel, H., 10, 238, 261, 359, 362, 363, 364, 367, 371</li>
+            <li>Hansen, P. A., 370</li>
+            <li>Hardy, G. H., 10, 17, 38, 50, 59, 69, 81, 156, 159, 266, 291, 508, 530, 531</li>
+            <li>Hargreave, C. J., 375</li>
+            <li>Hargreaves, R., 303</li>
+            <li>Harkness, J., 480</li>
+            <li>Heffter, L. <em>W.</em> J., 41</li>
+            <li>Heine, <em>H.</em> E., 53, 54, 302, 313, 315, 320, 323, 324, 361, 371, 455</li>
+            <li>Hermite, C., 198, 263, 264, 265, 294, 295, 327, 344, 410, 450, 451, 480, 528</li>
+            <li>Heun, K., 325</li>
+            <li>Heymann, <em>K.</em> W., 292</li>
+            <li>Heywood, H. B., 224</li>
+            <li>Hicks, W. M., 394</li>
+            <li>Hilbert, D., 207, 221, 224</li>
+            <li>Hill, G. W., 36, 40, 399, 406, 407, 408, 409, 410, 417, 419</li>
+            <li>Hill, M. J. M., 97, 291</li>
+            <li>Hobson, E. W., 3, 10, 53, 56, 67, 75, 80, 160, 161, 184, 286, 317, 319, 320, 324, 328, 358, 374, 375, 530, 536, 540</li>
+            <li>Hočevar, F., 335</li>
+            <li>Hodgkinson, J., 306</li>
+            <li>Hölder, O., 66, 230</li>
+            <li>Hurwitz, Adolf, 161, 175, 259, 262, 263, 533</li>
+            <li>Hurwitz, Wallie Abraham, 76</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Ince, E. Lindsay, 417, 419, 420</li>
+            <li>Isherwood, J. G., 371</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Jackson, F. H., 455</li>
+            <li>Jacobi, Karl (Carl) G. J., 39, 108, 109, 124, 308, 362, 422, 455, 456, 457, 460, 461, 462, 463, 467, 468, 471, 472, 473, 480, 481, 482, 484, 487, 489, 491, 498, 501, 502, 503, 505, 507, 509, 510, 512, 513, 515, 516, 521, 522, 528</li>
+            <li>Jacobsthal, W., 332, 345</li>
+            <li>Jahnke, <em>P. R.</em> E., 336, 371</li>
+            <li>Jamet, <em>E.</em> V., 528</li>
+            <li>Jeffery, G. B., 396</li>
+            <!-- page 543 (PDF 555) -->
+            <li>Jensen, J. L. W. V., 264, 273</li>
+            <li>Ježek, O., 147</li>
+            <li>Jordan, <em>M. E.</em> C., 17, 115, 121, 480</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Kalähne, A., 371</li>
+            <li>Kapteyn, W., 146, 367</li>
+            <li xml:id="list-of-authors-kelvin">Kelvin (Sir William Thomson), Lord, 371, 387, 392, 394</li>
+            <li>Kiepert, L., 453</li>
+            <li>Klein, <em>C.</em> Felix, 197, 198, 202, 203, 277, 474, 480, 501</li>
+            <li>Kluyver, J. C., 142</li>
+            <li>Kneser, <em>J. C. C.</em> A., 217</li>
+            <li>Koch, <em>N. F.</em> H. von, 36, 37, 412, 416</li>
+            <li>Kronecker, L., 123, 456, 461, 518</li>
+            <li>Kummer, E. E., 244, 256, 279, 290, 292, 332</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Lagrange, J. L., 96, 132, 133</li>
+            <li>Laguerre, É. <em>N.</em>, 335</li>
+            <li>Lalesco (Lalescu), T., 224</li>
+            <li>Lamb, H., 62, 394</li>
+            <li>Lamé, G., 198, 394, 398, 410</li>
+            <li>Landau, E. <em>G. H.</em>, 11, 270, 273, 335</li>
+            <li>Landen, J., 469, 500, 501</li>
+            <li>Landsberg, G., 124, 468</li>
+            <li>Laplace, P. S. (Le marquis de), 205, 306, 308, 379</li>
+            <li>Laurent, <em>Paul Mathieu</em> Hermann, 123, 315</li>
+            <li>Laurent, Pierre Alphonse, 99</li>
+            <li>Léauté, H., 330</li>
+            <li>Lebesgue, H., 63, 167, 184</li>
+            <li>Legendre, A. M., 122, 198, 229, 234, 235, 247, 254, 296, 297, 298, 299, 310, 320, 324, 329, 335, 422, 488, 492, 505, 508, 511, 513, 514, 515, 516, 517, 518, 520, 521</li>
+            <li>Leibniz (Leibnitz), G. W., 67, 532</li>
+            <li>Lerch, M., 81, 108, 110, 148, 265, 273, 274</li>
+            <li>Le Vavasseur, R., 292</li>
+            <li>Levi-Cività, T., 144</li>
+            <li>Liapounoff, A., 175</li>
+            <li>Lie, <em>M.</em> Sophus, 41</li>
+            <li>Lindelöf, Ernst L., 108, 121, 253, 273, 277</li>
+            <li>Lindemann, C. L. F., 204, 410, 417, 419</li>
+            <li>Lindstedt, A., 419</li>
+            <li>Liouville, J., 105, 205, 215, 424, 448, 455</li>
+            <li>Lipschitz, R. <em>O. S.</em>, 371</li>
+            <li>Littlewood, J. E., 156, 159</li>
+            <li>Lommel, E. <em>C. J.</em>, 351, 358, 370, 371, 373, 374, 376</li>
+            <li>London, F., 26</li>
+            <li>Love, A. E. H., 392</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>McClintock, E., 133</li>
+            <li>Macdonald, H. M., 121, 329, 375, 376, 378</li>
+            <li>Maclaurin, Colin, 71, 77, 94, 127, 128, 151, 422</li>
+            <li>Maclaurin, R. C., 399, 419</li>
+            <!-- Right-hand column. -->
+            <li>Malmstén, C. J., 243</li>
+            <li>Mangeot, S., 147</li>
+            <li>Manning, H. P., 25</li>
+            <li>Mansion, P., 43</li>
+            <li>Mascheroni, L., 229</li>
+            <li>Maseres, Francis (Baron), 4</li>
+            <li>Mathews, G. B., 367, 371, 529</li>
+            <li>Mathieu, É. <em>L.</em>, 198, 397, 398, 404, 419, 420</li>
+            <li>Maxwell, J. Clerk, 397</li>
+            <li>Mehler, F. G., 308, 309, 361, 376</li>
+            <li>Meissel, <em>D. F.</em> E., 370</li>
+            <li>Mellin, <em>R.</em> Hj., 280, 290</li>
+            <li>Merz, J. T., 529</li>
+            <li>Meyer, F. G., 80</li>
+            <li>Mildner, R., 148</li>
+            <li>Milne, A., 225, 345, 348</li>
+            <li>Minding, E. F. A., 119</li>
+            <li>Mittag-Leffler, <em>M.</em> G., 134</li>
+            <li>Molk, <em>C. F.</em> J., 448, 457, 480, 521, 530</li>
+            <li>Moore, E. H., 230</li>
+            <li>Morley, F., 295, 480</li>
+            <li>Müller, <em>H.</em> F., 448, 521</li>
+            <li>Murphy, R., 218, 305, 306</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Netto, E., 64</li>
+            <li>Neumann, Franz Ernst, 314</li>
+            <li>Neumann, Karl (Carl) Gottfried, 215, 316, 323, 351, 365, 367, 368, 369, 371, 373, 377, 378</li>
+            <li>Newman, F. W., 230</li>
+            <li>Newton, Sir Isaac, 532, 534</li>
+            <li>Nicholson, J. W., 362, 371, 374, 376</li>
+            <li>Nielsen, N., 142, 253, 371, 374, 377</li>
+            <li>Niven, Sir William D., 394</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Olbricht, R., 318, 324, 328, 371</li>
+            <li>Oldenburg, H., 532</li>
+            <li>Osgood, W. F., 45, 49, 59, 72, 87</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Painlevé, P., 452</li>
+            <li>Panton, A. W., 206, 355, 446</li>
+            <!-- The full stop after the italic J is printed raised, like a centred dot. -->
+            <li>Papperitz, <em>J.</em> E., 200, 201, 290</li>
+            <li>Parseval, M. A., 177</li>
+            <li>Peano, G., vii</li>
+            <li>Pearson, Karl, 347</li>
+            <li>Peirce, B. O., 371</li>
+            <li>Picard, <em>C.</em> É., 405</li>
+            <li>Pierpont, J., 75</li>
+            <li>Pincherle, S., 109, 142, 149, 329</li>
+            <li>Plana, G. A. A., 146</li>
+            <li>Pochhammer, L., 250, 286, 293</li>
+            <li>Pockels, F. <em>C. A.</em>, 392</li>
+            <li>Poincaré, <em>J.</em> Henri, 36, 151, 159</li>
+            <li>Poisson, S. D., 161, 362, 389, 468</li>
+            <li>Porter, M. B., 354</li>
+            <li>Pringsheim, A., 17, 26, 27, 28, 33, 38, 243, 253, 530</li>
+            <li>Prym, F. <em>E.</em>, 335</li>
+        </ul>
+    </p>
+    <!-- page 544 (PDF 556) -->
+    <p>
+        <ul marker="">
+            <li>Raabe, J. L., 126, 255</li>
+            <li>Ramanujan, S., 528</li>
+            <li>Ravut, L., 87</li>
+            <li>Rayleigh (J. W. Strutt), Lord, 184, 389, 392</li>
+            <li>Reiff, R. A., 16</li>
+            <li>Richelot, F. J., 526</li>
+            <li>Riemann, <em>G. F.</em> Bernhard, 26, 38, 63, 80, 84, 85, 161, 166, 177, 178, 179, 180, 181, 184, 200, 201, 202, 203, 259, 260, 263, 266, 267, 268, 273, 288, 290</li>
+            <li>Riesz, M., 156</li>
+            <li>Rodrigues, O., 297</li>
+            <li>Routh, E. J., 326</li>
+            <li>Russell, Hon. Bertrand A. W., 5, 10, 529</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Saalschütz, L., 237, 238, 295</li>
+            <li>Salmon, G., 448</li>
+            <li>Savidge, H. G., 371</li>
+            <li>Schafheitlin, P., 363</li>
+            <li>Scheibner, W., 108, 109</li>
+            <li>Schendel, L., 330</li>
+            <li>Schering, E. <em>C.</em> J., 505</li>
+            <li>Schläfli, L., 297, 324, 327, 328, 351, 356, 357, 366</li>
+            <li>Schlesinger, L., 202</li>
+            <li>Schlömilch, O. <em>X.</em>, 142, 144, 159, 223, 236, 253, 258, 335, 346, 349, 369, 370, 531, 532</li>
+            <li>Schmidt, <em>O. J.</em> E., 217, 221, 224</li>
+            <li>Schönholzer, J. J., 372</li>
+            <li>Schumacher, H. C., 505</li>
+            <li>Schwarz, <em>K.</em> H. A., 181, 427, 448, 529</li>
+            <li>Seidel, <em>P.</em> L., 44</li>
+            <li>Seiffert, <em>L. G.</em> A., 520</li>
+            <li>Silva, J. A. Martins da, 325</li>
+            <li>Simon, H., 38</li>
+            <li>Smith, B. A., 371</li>
+            <li>Smith, H. J. S., 461, 480, 524</li>
+            <li>Soldner, J. von, 335, 336</li>
+            <li>Sommerfeld, A. <em>J. W.</em>, 371</li>
+            <li>Sonine (Sonin, Ssónin), N. J., 346, 357, 375, 376</li>
+            <!-- Right-hand column. -->
+            <li>Stickelberger, L., 439, 451</li>
+            <li>Stieltjes, T. J., 255, 335, 410, 413, 417, 419</li>
+            <li>Stirling, James, 94, 151, 245, 247</li>
+            <li>Stokes, Sir George G., 44, 73, 77, 81, 152, 198, 371</li>
+            <li>Stolz, O., 10, 14, 27</li>
+            <li>Störmer, <em>F.</em> C. <em>M.</em>, 122</li>
+            <li>Sylvester, J. J., 393, 412, 529</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Tait, P. G., 387, 392</li>
+            <li>Tannery, J., 448, 457, 480, 521, 530, 533</li>
+            <li>Taylor, Brook, 93</li>
+            <li>Teixeira, F. G., 131, 132, 146</li>
+            <li>Thomé, L. W., 191, 202, 316</li>
+            <li>Thomson, Sir William, <em>see</em> <xref ref="list-of-authors-kelvin" text="custom">Kelvin</xref></li>
+            <li>Todhunter, I., 198, 324</li>
+            <li>Transon, A. É. L., viii</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Verhulst, P. F., 521</li>
+            <li>Volterra, V., 207, 212, 215, 224</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Wallis, John, 11, 275, 532, 534</li>
+            <li>Watson, G. N., 43, 53, 59, 77, 108, 159, 292, 345, 347, 419, 455</li>
+            <li>Weber, H., 198, 225, 336, 341, 345, 375, 480</li>
+            <li>Weierstrass, Karl (Carl) <em>T. W.</em>, 4, 13, 34, 41, 44, 49, 99, 108, 110, 137, 230, 427, 447, 448, 479, 480, 512, 529</li>
+            <li>Wessel, Caspar, 9</li>
+            <li>Whitehead, A. N., 10, 529</li>
+            <li>Whittaker, E. T., 225, 331, 333, 334, 341, 345, 347, 381, 392, 400, 404, 417, 419, 448, 495</li>
+            <li>Wilson, R. W., 371</li>
+            <li>Wolstenholme, J., 123</li>
+            <li>Wronski, J. Hoëné, viii, 147</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Young, A. W., 399, 419</li>
+            <li>Young, W. H., 56</li>
+        </ul>
+    </p>
+    <p>
+        <ul marker="">
+            <li>Zach, (Freiherr) F. <em>X.</em> von, 335</li>
+        </ul>
     </p>
 </appendix>
