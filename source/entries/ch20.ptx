@@ -40,7 +40,7 @@
             [Note. What is now known as an <em>elliptic integral</em><!-- Original: footnote * --><fn>A brief discussion of elliptic integrals will be found in <xref ref="ch22-section-elliptic-integrals" text="custom">§§ 22·7</xref><ndash/><xref ref="ch22-section-dynamical-application" text="custom">22·741</xref>.</fn> occurs in the researches of Jakob
             Bernoulli on the Elastica. Maclaurin, Fagnano, Legendre, and others considered such
             integrals in connexion with the problem of rectifying an arc of an ellipse; the idea of
-            <sq>inverting</sq> an elliptic integral (§ 21·7<!-- XREF: ch21, § 21·7 -->) to obtain an elliptic function is due to Abel,
+            <sq>inverting</sq> an elliptic integral (<xref ref="ch21-section-inversion" text="custom">§ 21·7</xref>) to obtain an elliptic function is due to Abel,
             Jacobi and Gauss.]
         </p>
 
@@ -639,7 +639,7 @@
                 <mrow>\left(\frac{dy}{dz}\right)^2 = 4y^3 - g_2 y - g_3,</mrow>
             </md>
             <em>if numbers <m>\omega_1</m>, <m>\omega_2</m> can be determined</em><!-- Original: footnote * --><fn>The difficult problem of determining <m>\omega_1</m> and <m>\omega_2</m> when <m>g_2</m> and <m>g_3</m> are given is solved in
-            § 21·73<!-- XREF: ch21, § 21·73 -->.</fn> <em>such that</em>
+            <xref ref="ch21-section-weierstrass-inversion" text="custom">§ 21·73</xref>.</fn> <em>such that</em>
             <md>
                 <mrow>g_2 = 60 \sum_{m,n}{}^{\prime} \Omega_{m,n}^{-4}, \quad g_3 = 140 \sum_{m,n}{}^{\prime} \Omega_{m,n}^{-6},</mrow>
             </md>
@@ -1630,7 +1630,7 @@
 
         <p>
             The four Sigma-functions are analogous to the four Theta-functions discussed
-            in Chapter <xref ref="ch21" text="custom">xxi</xref> (see § 21·9<!-- XREF: ch21, § 21·9 -->).
+            in Chapter <xref ref="ch21" text="custom">xxi</xref> (see <xref ref="ch21-section-notations" text="custom">§ 21·9</xref>).
         </p>
 
         <!-- Small type in the original (the Examples of § 20·421). The dots in the margin before Examples 1, 2 and 3 (zoom p453ex) are specks, not the book's marks, and are not transcribed. -->
@@ -2060,7 +2060,7 @@
 
         <p>
             Let <m>z = \int_{x_0}^{x} \{f(t)\}^{-\frac{1}{2}}\, dt</m>, where <m>x_0</m> is any root of the equation <m>f(x) = 0</m>; then,
-            if the function <m>\wp(z)</m> be constructed<!-- Original: footnote † --><fn>See § 21·73<!-- XREF: ch21, § 21·73 -->.</fn> with the invariants <m>g_2</m> and <m>g_3</m>, <em>it is possible
+            if the function <m>\wp(z)</m> be constructed<!-- Original: footnote † --><fn>See <xref ref="ch21-section-weierstrass-inversion" text="custom">§ 21·73</xref>.</fn> with the invariants <m>g_2</m> and <m>g_3</m>, <em>it is possible
             to express <m>x</m> as a rational function of <m>\wp(z;\, g_2,\, g_3)</m></em>.
         </p>
 

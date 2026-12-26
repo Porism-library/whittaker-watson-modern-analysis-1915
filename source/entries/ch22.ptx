@@ -37,7 +37,7 @@
 
         <p>
             From the theoretical aspect, it is most simple to regard the Jacobian
-            functions as quotients of Theta-functions (§ 21·61<!-- XREF: ch21, § 21·61 -->). But as many of their
+            functions as quotients of Theta-functions (<xref ref="ch21-section-sn" text="custom">§ 21·61</xref>). But as many of their
             fundamental properties can be obtained by quite elementary methods,
             without appealing to the theory of Theta-functions, we shall discuss the
             functions without making use of Chapter <xref ref="ch21" text="custom">xxi</xref> except when it is desirable
@@ -50,7 +50,7 @@
         <title>The Jacobian elliptic functions, <m>\sn u</m>, <m>\cn u</m>, <m>\dn u</m></title>
 
         <p>
-            It was shewn in § 21·61<!-- XREF: ch21, § 21·61 --> that if
+            It was shewn in <xref ref="ch21-section-sn" text="custom">§ 21·61</xref> that if
             <md>
                 <mrow>y = \frac{\vartheta_3 \, \vartheta_1 (u/\vartheta_3^2)}{\vartheta_2 \, \vartheta_4 (u/\vartheta_3^2)},</mrow>
             </md>
@@ -61,7 +61,7 @@
             <!-- page 485 (PDF 497) -->
             where <m>k^{\frac{1}{2}} = \vartheta_2(0 \mid \tau)/\vartheta_3(0 \mid \tau)</m>. Conversely, if the constant <m>k</m> (called the
             <em>modulus</em><!-- Original: footnote * --><fn>If <m>0 \lt k \lt 1</m>, and <m>\theta</m> is the acute angle such that <m>\sin\theta = k</m>, <m>\theta</m> is called the <em>modular angle</em>.</fn>) be given, then, unless <m>k^2 \geqslant 1</m> or <m>k^2 \leqslant 0</m>, a value of <m>\tau</m> can be found
-            (§§ 21·7<ndash/>21·712<!-- XREF: ch21, §§ 21·7-21·712 -->) for which <m>\vartheta_2^4(0 \mid \tau)/\vartheta_3^4(0 \mid \tau) = k^2</m>, so that the solution
+            (<xref ref="ch21-section-inversion" text="custom">§§ 21·7</xref><ndash/><xref ref="ch21-section-values-on-contour" text="custom">21·712</xref>) for which <m>\vartheta_2^4(0 \mid \tau)/\vartheta_3^4(0 \mid \tau) = k^2</m>, so that the solution
             of the differential equation
             <md>
                 <mrow>\left(\frac{dy}{du}\right)^2 = (1 - y^2)(1 - k^2 y^2)</mrow>
@@ -79,7 +79,7 @@
             <md>
                 <mrow>u = \int_0^y (1 - t^2)^{-\frac{1}{2}} (1 - k^2 t^2)^{-\frac{1}{2}} \, dt,</mrow>
             </md>
-            and, by the methods of § 21·73<!-- XREF: ch21, § 21·73 -->, it may be shewn that, if <m>y</m> and <m>u</m> are connected
+            and, by the methods of <xref ref="ch21-section-weierstrass-inversion" text="custom">§ 21·73</xref>, it may be shewn that, if <m>y</m> and <m>u</m> are connected
             by this integral formula, <m>y</m> may be expressed in terms of <m>u</m> as the
             quotient of two Theta-functions, in the form already given.
         </p>
@@ -118,12 +118,12 @@
                 <mrow xml:id="ch22-eq-B">\cn(u, k) \amp = \frac{\vartheta_4 \, \vartheta_2 (u/\vartheta_3^2)}{\vartheta_2 \, \vartheta_4 (u/\vartheta_3^2)}, \tag{B}</mrow>
                 <mrow xml:id="ch22-eq-C">\dn(u, k) \amp = \frac{\vartheta_4 \, \vartheta_3 (u/\vartheta_3^2)}{\vartheta_3 \, \vartheta_4 (u/\vartheta_3^2)}. \tag{C}</mrow>
             </md>
-            Then, from the relation of § 21·6<!-- XREF: ch21, § 21·6 -->, we have
+            Then, from the relation of <xref ref="ch21-section-quotients" text="custom">§ 21·6</xref>, we have
             <md>
                 <mrow xml:id="ch22-eq-I">\frac{d}{du} \sn u = \cn u \dn u, \tag{I}</mrow>
             </md>
             <!-- page 486 (PDF 498) -->
-            and from the relations of § 21·2<!-- XREF: ch21, § 21·2 -->, we have
+            and from the relations of <xref ref="ch21-section-squares" text="custom">§ 21·2</xref>, we have
             <md>
                 <mrow xml:id="ch22-eq-II">\sn^2 u + \cn^2 u \amp = 1, \tag{II}</mrow>
                 <mrow xml:id="ch22-eq-III">k^2 \sn^2 u + \dn^2 u \amp = 1, \tag{III}</mrow>
@@ -639,7 +639,7 @@
         <!-- Small type in the original -->
         <p>
             [It will be seen in § <xref ref="ch22-section-equivalence-k" text="custom">22·302</xref> that this definition of <m>K</m> is equivalent to the definition as
-            <m>\frac{1}{2}\pi\vartheta_3^2</m> in § 21·61<!-- XREF: ch21, § 21·61 -->.]
+            <m>\frac{1}{2}\pi\vartheta_3^2</m> in <xref ref="ch21-section-sn" text="custom">§ 21·61</xref>.]
         </p>
 
         <!-- page 492 (PDF 504) -->
@@ -702,7 +702,7 @@
 
         <!-- The whole of § 22·302 is in small type in the original. -->
         <p>
-            Taking <m>u = \frac{1}{2}\pi\vartheta_3^2</m> in § 21·61<!-- XREF: ch21, § 21·61 -->, we see at once that <m>\sn(\frac{1}{2}\pi\vartheta_3^2) = 1</m> and so <m>\cn(\frac{1}{2}\pi\vartheta_3^2) = 0</m>.
+            Taking <m>u = \frac{1}{2}\pi\vartheta_3^2</m> in <xref ref="ch21-section-sn" text="custom">§ 21·61</xref>, we see at once that <m>\sn(\frac{1}{2}\pi\vartheta_3^2) = 1</m> and so <m>\cn(\frac{1}{2}\pi\vartheta_3^2) = 0</m>.
             Consequently, <m>1 - \sn u</m> has a <em>double</em> zero at <m>\frac{1}{2}\pi\vartheta_3^2</m>. Therefore, since the number of poles
             of <m>\sn u</m> in the cell with corners <m>0</m>, <m>2\pi\vartheta_3^2</m>, <m>\pi(\tau + 1)\vartheta_3^2</m>, <m>\pi(\tau - 1)\vartheta_3^2</m> is two, it follows from
             <xref ref="ch20-section-order" text="custom">§ 20·13</xref> that the <em>only</em> zeros of <m>1 - \sn u</m> are at the points <m>u = \frac{1}{2}\pi(4m + 1 + 2n\tau)\vartheta_3^2</m>, where
@@ -880,12 +880,12 @@
 
         <!-- Small type in the original -->
         <p>
-            To shew that this definition of <m>K'</m> is equivalent to the definition of § 21·61<!-- XREF: ch21, § 21·61 -->, we observe
+            To shew that this definition of <m>K'</m> is equivalent to the definition of <xref ref="ch21-section-sn" text="custom">§ 21·61</xref>, we observe
             that if <m>\tau\tau' = -1</m>, <m>K</m> is the <em>one-valued</em> function of <m>k^2</m>, in the cut plane, defined by the equations
             <md>
                 <mrow>K = \tfrac{1}{2}\pi\vartheta_3^2(0 \mid \tau), \quad k^2 = \vartheta_2^4(0 \mid \tau) \div \vartheta_3^4(0 \mid \tau),</mrow>
             </md>
-            while, with the definition of § 21·51<!-- XREF: ch21, § 21·51 -->,
+            while, with the definition of <xref ref="ch21-section-imaginary-transformation" text="custom">§ 21·51</xref>,
             <md>
                 <mrow>K' = \tfrac{1}{2}\pi\vartheta_3^2(0 \mid \tau'), \quad k'^2 = \vartheta_2^4(0 \mid \tau') \div \vartheta_3^4(0 \mid \tau'),</mrow>
             </md>
@@ -1237,7 +1237,7 @@
         <p>
             <!-- The footnote mark † is printed on the heading ("Jacobi's imaginary transformation†"). -->
             The result<!-- Original: footnote † --><fn><pubtitle>Fundamenta Nova</pubtitle>, pp. 34, 35. Abel (<pubtitle>Crelle</pubtitle>, ii. p. 104) derives the double periodicity of
-            elliptic functions from this result. Cf. Jacobi, <pubtitle>Werke</pubtitle>, i. p. 402.</fn> of § 21·51<!-- XREF: ch21, § 21·51 -->, which gave a transformation from Theta-functions
+            elliptic functions from this result. Cf. Jacobi, <pubtitle>Werke</pubtitle>, i. p. 402.</fn> of <xref ref="ch21-section-imaginary-transformation" text="custom">§ 21·51</xref>, which gave a transformation from Theta-functions
             with parameter <m>\tau</m> to Theta-functions with parameter <m>\tau' = -1/\tau</m>, naturally
             produces a transformation of Jacobian elliptic functions; this transformation
             is expressed by the equations
@@ -1322,7 +1322,7 @@
 
         <p>
             The results just obtained may be proved very simply by the aid of
-            Theta-functions. Thus, from § 21·61<!-- XREF: ch21, § 21·61 -->,
+            Theta-functions. Thus, from <xref ref="ch21-section-sn" text="custom">§ 21·61</xref>,
             <md>
                 <mrow>\sn(iu, k) = \frac{\vartheta_3(0 \mid \tau) \vartheta_1(iz \mid \tau)}{\vartheta_2(0 \mid \tau) \vartheta_4(iz \mid \tau)},</mrow>
             </md>
@@ -1330,7 +1330,7 @@
             <md>
                 <mrow>z = u/\vartheta_3^2(0 \mid \tau),</mrow>
             </md>
-            and so, by § 21·51<!-- XREF: ch21, § 21·51 -->,
+            and so, by <xref ref="ch21-section-imaginary-transformation" text="custom">§ 21·51</xref>,
             <md>
                 <mrow>\sn(iu, k) \amp = \frac{\vartheta_3(0 \mid \tau')}{\vartheta_4(0 \mid \tau')} \,.\, \frac{-i\vartheta_1(iz\tau' \mid \tau')}{\vartheta_2(iz\tau' \mid \tau')}</mrow>
                 <mrow>\amp = -i \operatorname{sc}(v, k'),</mrow>
@@ -1427,7 +1427,7 @@
         </p>
 
         <p>
-            To obtain this result, we make use of the equation of § 21·52<!-- XREF: ch21, § 21·52 -->, namely
+            To obtain this result, we make use of the equation of <xref ref="ch21-section-landen" text="custom">§ 21·52</xref>, namely
             <md>
                 <mrow>\frac{\vartheta_3(z \mid \tau) \vartheta_4(z \mid \tau)}{\vartheta_4(2z \mid 2\tau)} = \frac{\vartheta_2(z \mid \tau) \vartheta_1(z \mid \tau)}{\vartheta_1(2z \mid 2\tau)} = \frac{\vartheta_3(0 \mid \tau) \vartheta_4(0 \mid \tau)}{\vartheta_4(0 \mid 2\tau)}.</mrow>
             </md>
@@ -1548,7 +1548,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading ("elliptic functions*"). -->
-            The products<!-- Original: footnote * --><fn><pubtitle>Fundamenta Nova</pubtitle>, pp. 84<ndash/>115.</fn> for the Theta-functions, obtained in § 21·3<!-- XREF: ch21, § 21·3 -->, at once yield
+            The products<!-- Original: footnote * --><fn><pubtitle>Fundamenta Nova</pubtitle>, pp. 84<ndash/>115.</fn> for the Theta-functions, obtained in <xref ref="ch21-section-products" text="custom">§ 21·3</xref>, at once yield
             products for the Jacobian elliptic functions; writing <m>u = 2Kx/\pi</m>, we obviously
             have, from § <xref ref="ch22-section-jacobian-functions" text="custom">22·11</xref>, formulae <xref ref="ch22-eq-A" text="custom">(A)</xref>, <xref ref="ch22-eq-B" text="custom">(B)</xref> and <xref ref="ch22-eq-C" text="custom">(C)</xref>,
             <md>
@@ -1885,7 +1885,7 @@
             with the elementary functions of analysis; it has already been seen (<xref ref="ch20-section-integration-quartic" text="custom">§ 20·6</xref>)
             that this process can be carried out in the special case of <m>\int w^{-1} \, dx</m>, since
             the Weierstrassian elliptic functions can easily be expressed in terms of
-            Theta-functions and their derivates (§ 21·73<!-- XREF: ch21, § 21·73 -->).
+            Theta-functions and their derivates (<xref ref="ch21-section-weierstrass-inversion" text="custom">§ 21·73</xref>).
         </p>
 
         <!-- Small type in the original -->
@@ -2375,7 +2375,7 @@
 
         <p>
             <!-- The footnote mark ‡ is printed on the heading ("Jacobi's imaginary transformation‡"). -->
-            From<!-- Original: footnote ‡ --><fn><pubtitle>Fundamenta Nova</pubtitle>, p. 161.</fn> § 21·51<!-- XREF: ch21, § 21·51 --> it is fairly evident that there must be a transformation of
+            From<!-- Original: footnote ‡ --><fn><pubtitle>Fundamenta Nova</pubtitle>, p. 161.</fn> <xref ref="ch21-section-imaginary-transformation" text="custom">§ 21·51</xref> it is fairly evident that there must be a transformation of
             Jacobi's type for the function <m>\mathrm{Z}(u)</m>. To obtain it, we translate the formula
             <md>
                 <mrow>\vartheta_2(ix \mid \tau) = (-i\tau)^{\frac{1}{2}} \exp(-i\tau' x^2/\pi) \,.\, \vartheta_4(ix\tau' \mid \tau')</mrow>

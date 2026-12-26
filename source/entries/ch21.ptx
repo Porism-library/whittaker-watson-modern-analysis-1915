@@ -88,10 +88,10 @@
         </p>
 
         <p>
-            Now d'Alembert's ratio (§ 2·36<!-- XREF: ch2, § 2·36 -->) for the series <m>\sum_{n=-\infty}^{\infty} |q|^{n^2} e^{2nA}</m> is <m>|q|^{2n+1} e^{2A}</m>,
+            Now d'Alembert's ratio (<xref ref="ch2-section-dalembert-test" text="custom">§ 2·36</xref>) for the series <m>\sum_{n=-\infty}^{\infty} |q|^{n^2} e^{2nA}</m> is <m>|q|^{2n+1} e^{2A}</m>,
             which tends to zero as <m>n \to \infty</m>. The series for <m>\vartheta(z, q)</m> is therefore a series
-            of analytic functions, uniformly convergent (§ 3·34<!-- XREF: ch3, § 3·34 -->) in any bounded domain
-            of values of <m>z</m>, and so it is an integral function (§§ 5·3<!-- XREF: ch5, § 5·3 -->, 5·64<!-- XREF: ch5, § 5·64 -->).
+            of analytic functions, uniformly convergent (<xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref>) in any bounded domain
+            of values of <m>z</m>, and so it is an integral function (<xref ref="ch5-section-uniform-series" text="custom">§§ 5·3</xref>, <xref ref="ch5-section-no-essential" text="custom">5·64</xref>).
         </p>
 
         <p>
@@ -285,14 +285,14 @@
 
         <p>
             Since <m>\vartheta(z)</m> is analytic throughout the finite part of the <m>z</m>-plane, it follows,
-            from § 6·31<!-- XREF: ch6, § 6·31 -->, that the number of its zeros inside <m>C</m> is
+            from <xref ref="ch6-section-number-of-roots" text="custom">§ 6·31</xref>, that the number of its zeros inside <m>C</m> is
             <md>
                 <mrow>\frac{1}{2\pi i} \int_C \frac{\vartheta'(z)}{\vartheta(z)} \, dz.</mrow>
             </md>
         </p>
 
         <p>
-            Treating the contour after the manner of § 20·12<!-- XREF: ch20, § 20·12 -->, we see that
+            Treating the contour after the manner of <xref ref="ch20-section-simple-properties" text="custom">§ 20·12</xref>, we see that
             <md>
                 <mrow>\amp \frac{1}{2\pi i} \int_C \frac{\vartheta'(z)}{\vartheta(z)} \, dz</mrow>
                 <mrow>\amp \qquad = \frac{1}{2\pi i} \int_t^{t+\pi} \left\{\frac{\vartheta'(z)}{\vartheta(z)} - \frac{\vartheta'(z + \pi\tau)}{\vartheta(z + \pi\tau)}\right\} dz - \frac{1}{2\pi i} \int_t^{t+\pi\tau} \left\{\frac{\vartheta'(z)}{\vartheta(z)} - \frac{\vartheta'(z + \pi)}{\vartheta(z + \pi)}\right\} dz</mrow>
@@ -341,7 +341,7 @@
                 <mrow>\frac{a\vartheta_1^2(z) + b\vartheta_4^2(z)}{\vartheta_2^2(z)}, \quad \frac{a'\vartheta_1^2(z) + b'\vartheta_4^2(z)}{\vartheta_3^2(z)}</mrow>
             </md>
             is a <em>doubly-periodic function</em> (with periods <m>\pi</m>, <m>\pi\tau</m>) having at most only a
-            <em>simple</em> pole in each cell. By § 20·13<!-- XREF: ch20, § 20·13 -->, such a function is merely a constant;
+            <em>simple</em> pole in each cell. By <xref ref="ch20-section-order" text="custom">§ 20·13</xref>, such a function is merely a constant;
             and obviously we can adjust <m>a</m>, <m>b</m>, <m>a'</m>, <m>b'</m> so as to make the constants, in each
             of the cases under consideration, equal to unity.
         </p>
@@ -428,7 +428,7 @@
             </md>
             <em>has no poles at the zeros of</em> <m>\vartheta_3(z - y)</m>; it then has, at most, a single simple
             pole in any cell, namely the zero of <m>\vartheta_3(z + y)</m> in that cell, and consequently
-            (§ 20·13<!-- XREF: ch20, § 20·13 -->) it is a constant, i.e. independent of <m>z</m>; and, as only the ratio <m>a : b</m> is
+            (<xref ref="ch20-section-order" text="custom">§ 20·13</xref>) it is a constant, i.e. independent of <m>z</m>; and, as only the ratio <m>a : b</m> is
             so far fixed, we may choose <m>a</m> and <m>b</m> so that the constant is unity.
         </p>
 
@@ -541,7 +541,7 @@
         </p>
 
         <p>
-            By § 20·13<!-- XREF: ch20, § 20·13 -->, this quotient is merely a constant, i.e. independent of <m>z</m>; and considerations
+            By <xref ref="ch20-section-order" text="custom">§ 20·13</xref>, this quotient is merely a constant, i.e. independent of <m>z</m>; and considerations
             of symmetry shew that it is also independent of <m>w</m>, <m>x</m> and <m>y</m>.
         </p>
 
@@ -651,7 +651,7 @@
                 <mrow>f(z) = \prod_{n=1}^{\infty} (1 - q^{2n-1} e^{2iz}) \prod_{n=1}^{\infty} (1 - q^{2n-1} e^{-2iz});</mrow>
             </md>
             each of the two products converges absolutely and uniformly in any bounded
-            domain of values of <m>z</m>, by § 3·341<!-- XREF: ch3, § 3·341 -->, on account of the absolute convergence of
+            domain of values of <m>z</m>, by <xref ref="ch3-section-infinite-products" text="custom">§ 3·341</xref>, on account of the absolute convergence of
             <m>\sum_{n=1}^{\infty} q^{2n-1}</m>; hence <m>f(z)</m> is analytic throughout the finite part of the <m>z</m>-plane,
             and so it is an integral function.
         </p>
@@ -679,7 +679,7 @@
         <p>
             <em>That is to say</em> <m>f(z)</m> <em>and</em> <m>\vartheta_4(z)</m> <em>have the same periodicity factors</em> (§ <xref ref="ch21-section-four-types" text="custom">21·11</xref>
             example <xref ref="ch21-example-four-types-3" text="custom">3</xref>). Therefore <m>\vartheta_4(z)/f(z)</m> is a doubly-periodic function with no
-            zeros or poles, and so (§ 20·12<!-- XREF: ch20, § 20·12 -->) it is a constant <m>G</m>, say; consequently
+            zeros or poles, and so (<xref ref="ch20-section-simple-properties" text="custom">§ 20·12</xref>) it is a constant <m>G</m>, say; consequently
             <md>
                 <mrow>\vartheta_4(z) = G \prod_{n=1}^{\infty} (1 - 2q^{2n-1} \cos 2z + q^{4n-2}).</mrow>
             </md>
@@ -736,7 +736,7 @@
             We may regard <m>\vartheta_3(z \mid \tau)</m> as a function of two independent variables <m>z</m>
             and <m>\tau</m>; and it is permissible to differentiate the series for <m>\vartheta_3(z \mid \tau)</m> any
             number of times with regard to <m>z</m> or <m>\tau</m>, on account of the uniformity of
-            convergence of the resulting series (§ 4·7<!-- XREF: ch4, § 4·7 --> corollary); in particular
+            convergence of the resulting series (<xref ref="ch4-section-infinite-series" text="custom">§ 4·7</xref> corollary); in particular
             <md>
                 <mrow>\frac{\partial^2 \vartheta_3(z \mid \tau)}{\partial z^2} \amp = -4 \sum_{n=-\infty}^{\infty} n^2 \exp(n^2 \pi i\tau + 2niz)</mrow>
                 <mrow>\amp = -\frac{4}{\pi i} \frac{\partial \vartheta_3(z \mid \tau)}{\partial \tau}.</mrow>
@@ -950,7 +950,7 @@
         <title>Connexion of the Sigma-function with the Theta-functions</title>
 
         <p>
-            It has been seen (§ 20·421<!-- XREF: ch20, § 20·421 --> example 3<!-- XREF: ch20, § 20·421, Example 3 -->) that the function <m>\sigma(z \mid \omega_1, \omega_2)</m>, formed with
+            It has been seen (<xref ref="ch20-section-sigma-quasi-periodicity" text="custom">§ 20·421</xref> example 3<!-- XREF: ch20, § 20·421, Example 3 -->) that the function <m>\sigma(z \mid \omega_1, \omega_2)</m>, formed with
             the periods <m>2\omega_1</m>, <m>2\omega_2</m>, is expressible in the form
             <md>
                 <mrow>\sigma(z) = \frac{2\omega_1}{\pi} \exp\left(\frac{\eta_1 z^2}{2\omega_1}\right) \sin\left(\frac{\pi z}{2\omega_1}\right) \prod_{n=1}^{\infty} \left\{\left(1 - 2q^{2n} \cos \frac{\pi z}{\omega_1} + q^{4n}\right) (1 - q^{2n})^{-2}\right\},</mrow>
@@ -1014,10 +1014,10 @@
 
         <p>
             It has just been seen that Theta-functions are substantially equivalent
-            to Sigma-functions, and so, corresponding to the formulae of §§ 20·5<!-- XREF: ch20, § 20·5 --><ndash/>20·53<!-- XREF: ch20, § 20·53 -->,
+            to Sigma-functions, and so, corresponding to the formulae of <xref ref="ch20-section-formulae" text="custom">§§ 20·5</xref><ndash/><xref ref="ch20-section-sigma-quotient" text="custom">20·53</xref>,
             there will exist expressions for elliptic functions in terms of Theta-functions.
             <!-- page 467 (PDF 479) -->
-            From the theoretical point of view, the formulae of §§ 20·5<!-- XREF: ch20, § 20·5 --><ndash/>20·53<!-- XREF: ch20, § 20·53 --> are the
+            From the theoretical point of view, the formulae of <xref ref="ch20-section-formulae" text="custom">§§ 20·5</xref><ndash/><xref ref="ch20-section-sigma-quotient" text="custom">20·53</xref> are the
             more important on account of their symmetry in the periods, but in practice
             the Theta-function formulae have two advantages, (i) that Theta-functions
             are more readily computed than Sigma-functions, (ii) that the Theta-functions
@@ -1032,11 +1032,11 @@
             <md>
                 <mrow>\sum_{r=1}^{n} (\alpha_r - \beta_r) = 0,</mrow>
             </md>
-            as in § 20·53<!-- XREF: ch20, § 20·53 -->.
+            as in <xref ref="ch20-section-sigma-quotient" text="custom">§ 20·53</xref>.
         </p>
 
         <p>
-            Then, by the methods of § 20·53<!-- XREF: ch20, § 20·53 -->, the reader will at once verify that
+            Then, by the methods of <xref ref="ch20-section-sigma-quotient" text="custom">§ 20·53</xref>, the reader will at once verify that
             <md>
                 <mrow>f(z) = A_3 \prod_{r=1}^{n} \left\{\vartheta_1\left(\frac{\pi z - \pi\alpha_r}{2\omega_1} \middle| \frac{\omega_2}{\omega_1}\right) \div \vartheta_1\left(\frac{\pi z - \pi\beta_r}{2\omega_1} \middle| \frac{\omega_2}{\omega_1}\right)\right\},</mrow>
             </md>
@@ -1044,7 +1044,7 @@
             <md>
                 <mrow>\sum_{m=1}^{m_r} A_{r,m} (z - \beta_r)^{-m}</mrow>
             </md>
-            be the principal part of <m>f(z)</m> at its pole <m>\beta_r</m>, then, by the methods of § 20·52<!-- XREF: ch20, § 20·52 -->,
+            be the principal part of <m>f(z)</m> at its pole <m>\beta_r</m>, then, by the methods of <xref ref="ch20-section-zeta-combination" text="custom">§ 20·52</xref>,
             <md>
                 <mrow>f(z) = A_2 + \sum_{r=1}^{n} \left\{\sum_{m=1}^{m_r} \frac{(-)^{m-1} A_{r,m}}{(m - 1)!} \frac{d^m}{dz^m} \log \vartheta_1\left(\frac{\pi z - \pi\beta_r}{2\omega_1} \middle| \frac{\omega_2}{\omega_1}\right)\right\},</mrow>
             </md>
@@ -1054,7 +1054,7 @@
         <p>
             This formula is important in connexion with the integration of elliptic
             functions. An example of an application of the formula to a dynamical
-            problem will be found in § 22·741<!-- XREF: ch22, § 22·741 -->.
+            problem will be found in <xref ref="ch22-section-dynamical-application" text="custom">§ 22·741</xref>.
         </p>
 
         <!-- Small type in the original (the example of § 21·5) -->
@@ -1100,7 +1100,7 @@
             These transformations were first obtained by Jacobi<!-- Original: footnote * --><fn><pubtitle>Ges. Werke</pubtitle>, i. p. 264. A particular case of Jacobi's results had been previously given by
             Poisson, <pubtitle>Journal de l'École polytechnique</pubtitle>, cahier xix.</fn>, who obtained them
             from the theory of elliptic functions. A direct proof of the transformations
-            is due to Landsberg, who used the methods of contour integration<!-- Original: footnote † --><fn>This method is indicated in example 17<!-- XREF: ch6, Example 17 (Miscellaneous Examples) --> of Chapter <xref ref="ch6" text="custom">vi</xref>, p. 124<!-- XREF: ch6, Miscellaneous Example 17, page 124 (PDF 136) -->. See Landsberg, <pubtitle>Crelle</pubtitle>, cxi.</fn>. The
+            is due to Landsberg, who used the methods of contour integration<!-- Original: footnote † --><fn>This method is indicated in <xref ref="ch6-example-17" text="custom">example 17</xref> of Chapter <xref ref="ch6" text="custom">vi</xref>, <xref ref="ch6-example-17" text="custom">p. 124</xref>. See Landsberg, <pubtitle>Crelle</pubtitle>, cxi.</fn>. The
             investigation of Jacobi's formulae, which we shall now give, is based on
             Liouville's theorem; the precise formula which we shall establish is
             <md>
@@ -1140,7 +1140,7 @@
 
         <p>
             Consequently <m>\psi(z)</m> is a doubly-periodic function with no zeros or poles;
-            and so (§ 20·12<!-- XREF: ch20, § 20·12 -->) <m>\psi(z)</m> must be a constant, <m>A</m> (independent of <m>z</m>).
+            and so (<xref ref="ch20-section-simple-properties" text="custom">§ 20·12</xref>) <m>\psi(z)</m> must be a constant, <m>A</m> (independent of <m>z</m>).
         </p>
 
         <p>
@@ -1236,8 +1236,8 @@
         <title>Landen's type of transformation</title>
 
         <p>
-            A transformation of elliptic integrals (§ 22·7<!-- XREF: ch22, § 22·7 -->), which is of historical
-            interest, is due to Landen (§ 22·42<!-- XREF: ch22, § 22·42 -->); this transformation follows at once
+            A transformation of elliptic integrals (<xref ref="ch22-section-elliptic-integrals" text="custom">§ 22·7</xref>), which is of historical
+            interest, is due to Landen (<xref ref="ch22-section-landen" text="custom">§ 22·42</xref>); this transformation follows at once
             from a transformation connecting Theta-functions with parameters <m>\tau</m> and <m>2\tau</m>,
             namely
             <md>
@@ -1257,7 +1257,7 @@
             <!-- page 470 (PDF 482) -->
             has no zeros or poles. Moreover, associated with the periods <m>\pi</m> and <m>\pi\tau</m>, it
             has multipliers <m>1</m> and <m>(q^{-1} e^{-2iz}) (-q^{-1} e^{-2iz}) \div (-q^{-2} e^{-4iz}) = 1</m>; it is therefore
-            a doubly-periodic function, and is consequently (§ 20·12<!-- XREF: ch20, § 20·12 -->) a constant. The
+            a doubly-periodic function, and is consequently (<xref ref="ch20-section-simple-properties" text="custom">§ 20·12</xref>) a constant. The
             value of this constant may be obtained by putting <m>z = 0</m>, and we then have
             the result stated.
         </p>
@@ -1317,7 +1317,7 @@
         </p>
 
         <p>
-            Therefore (§ 20·12<!-- XREF: ch20, § 20·12 -->), <m>\phi(z)</m> is a constant; and making <m>z \to 0</m>, we see that
+            Therefore (<xref ref="ch20-section-simple-properties" text="custom">§ 20·12</xref>), <m>\phi(z)</m> is a constant; and making <m>z \to 0</m>, we see that
             the value of this constant is <m>\{\vartheta_1' \vartheta_4\} \div \{\vartheta_2 \vartheta_3\} = \vartheta_4^2</m>.
         </p>
 
@@ -1422,7 +1422,7 @@
 
         <p>
             It is now evident that <m>\operatorname{sn}(u, k)</m> is an elliptic function of the second
-            of the types described in § 20·13<!-- XREF: ch20, § 20·13 -->; when <m>q \to 0</m> (so that <m>k \to 0</m>), it is easy to see
+            of the types described in <xref ref="ch20-section-order" text="custom">§ 20·13</xref>; when <m>q \to 0</m> (so that <m>k \to 0</m>), it is easy to see
             that <m>\operatorname{sn}(u, k) \to \sin u</m>.
         </p>
 
@@ -1609,7 +1609,7 @@
 
         <p>
             Now, as <m>q</m> increases from <m>0</m> to <m>1</m>, the product on the right is continuous
-            and steadily decreases from <m>1</m> to <m>0</m>; and so (§ 3·63<!-- XREF: ch3, § 3·63 -->) it passes through the
+            and steadily decreases from <m>1</m> to <m>0</m>; and so (<xref ref="ch3-section-intermediate-values" text="custom">§ 3·63</xref>) it passes through the
             value <m>1 - c</m> once and only once. Consequently a solution of the equation
             in <m>\tau</m> exists and the problem of inversion may be regarded as solved.
         </p>
@@ -1629,7 +1629,7 @@
 
         <p>
             It is, however, more in accordance with the spirit of this work to prove by Cauchy's
-            method (§ 6·31<!-- XREF: ch6, § 6·31 -->) that the equation <m>c = \vartheta_2^4(0 \mid \tau)/\vartheta_3^4(0 \mid \tau)</m> has one root lying in a certain
+            method (<xref ref="ch6-section-number-of-roots" text="custom">§ 6·31</xref>) that the equation <m>c = \vartheta_2^4(0 \mid \tau)/\vartheta_3^4(0 \mid \tau)</m> has one root lying in a certain
             domain of the <m>\tau</m>-plane and that (subject to certain limitations) this root is an analytic
             function of <m>c</m>, when <m>c</m> is regarded as variable. It has been seen that the existence of this
             root yields the solution of the inversion problem, so that the existence of the Jacobian
@@ -1678,7 +1678,7 @@
         <title>The principal solution of <m>f(\tau) - c = 0</m></title>
 
         <p>
-            It has been seen in § 6·31<!-- XREF: ch6, § 6·31 --> that, if <m>f(\tau)</m> is analytic inside and on any contour, <m>2\pi i</m> times
+            It has been seen in <xref ref="ch6-section-number-of-roots" text="custom">§ 6·31</xref> that, if <m>f(\tau)</m> is analytic inside and on any contour, <m>2\pi i</m> times
             the number of roots of the equation <m>f(\tau) - c = 0</m> inside the contour is equal to
             <md>
                 <mrow>\int \frac{1}{f(\tau) - c} \frac{df(\tau)}{d\tau} \, d\tau,</mrow>
@@ -1831,7 +1831,7 @@
             <md>
                 <mrow>\tau(c) = \frac{1}{2\pi i} \int \frac{\tau}{f(\tau) - c} \frac{df(\tau)}{d\tau} \, d\tau,</mrow>
             </md>
-            as may be seen from § 6·3<!-- XREF: ch6, § 6·3 -->, by using the method of § 5·22<!-- XREF: ch5, § 5·22 -->.
+            as may be seen from <xref ref="ch6-section-cauchy-integral" text="custom">§ 6·3</xref>, by using the method of <xref ref="ch5-section-derivates" text="custom">§ 5·22</xref>.
         </p>
 
         <p>
@@ -1848,7 +1848,7 @@
             Since <m>K = \frac{1}{2}\pi\vartheta_3^2(0, q)</m> we see from § <xref ref="ch21-section-values-on-contour" text="custom">21·712</xref> that <m>K</m> is a one-valued analytic function of
             <m>c\ (= k^2)</m> when a cut from <m>1</m> to <m>+\infty</m> is made in the <m>c</m>-plane; but since <m>K' = -i\tau K</m>, we see
             that <m>K'</m> is not a one-valued function of <m>c</m> unless an additional cut is made from <m>0</m> to <m>-\infty</m>;
-            it will appear later (§ 22·32<!-- XREF: ch22, § 22·32 -->) that the cut from <m>1</m> to <m>+\infty</m> which was necessary so far as
+            it will appear later (<xref ref="ch22-section-constant-k-prime" text="custom">§ 22·32</xref>) that the cut from <m>1</m> to <m>+\infty</m> which was necessary so far as
             <m>K</m> is concerned is <em>not</em> necessary as regards <m>K'</m>.
         </p>
     </section>
@@ -1973,7 +1973,7 @@
             calculating Theta-functions generally, even when <m>|q|</m> is as large as <m>0{\cdot}9</m>. But
             it usually happens in practice that the modulus <m>k</m> is given and the calculation
             <!-- page 479 (PDF 491) -->
-            of <m>K</m>, <m>K'</m> and <m>q</m> is necessary. It will be seen later (§§ 22·301<!-- XREF: ch22, § 22·301 -->, 22·32<!-- XREF: ch22, § 22·32 -->) that
+            of <m>K</m>, <m>K'</m> and <m>q</m> is necessary. It will be seen later (<xref ref="ch22-section-k-in-terms-of-k" text="custom">§§ 22·301</xref>, <xref ref="ch22-section-constant-k-prime" text="custom">22·32</xref>) that
             <m>K</m>, <m>K'</m> are expressible in terms of hypergeometric functions, by the equations
             <md>
                 <mrow>K = \frac{1}{2}\pi F\left(\frac{1}{2}, \frac{1}{2};\ 1;\ k^2\right), \quad K' = \frac{1}{2}\pi F\left(\frac{1}{2}, \frac{1}{2};\ 1;\ k'^2\right);</mrow>
@@ -2130,7 +2130,7 @@
 
         <p>
             Jordan's notation exhibits the analogy between the Theta-functions and the three
-            Sigma-functions defined in § 20·421<!-- XREF: ch20, § 20·421 -->. The reader will easily obtain relations, similar
+            Sigma-functions defined in <xref ref="ch20-section-sigma-quasi-periodicity" text="custom">§ 20·421</xref>. The reader will easily obtain relations, similar
             to that of § <xref ref="ch21-section-sigma" text="custom">21·43</xref>, connecting <m>\theta_r(z)</m> with <m>\sigma_r(2\omega_1 z)</m> when <m>r = 1, 2, 3</m>.
         </p>
     </section>
