@@ -10,7 +10,7 @@
     </credit>
     <credit>
         <role>This edition</role>
-        <entity>Made by Porism, a volunteer project that turns classic mathematics into free, accessible editions. It was transcribed from <url href="https://archive.org/details/courseofmodernan00whituoft">a scan</url> at the Internet Archive. AI tools did much of the transcribing and checking. The edition aims to keep the original's words and mathematics, including its errors, but its layout, numbering and figures may differ. The <url href="https://porism-library.github.io/porism-catalog/books/whittaker-watson-modern-analysis-1915/">Porism catalog</url> says how each part was checked. Mistakes may remain; please <url href="https://github.com/porism-library/whittaker-watson-modern-analysis-1915/issues/new?template=report.yml">report</url> any you find. This copy was made on <today/>.</entity>
+        <entity>Made by Porism, a volunteer project that turns classic mathematics into free, accessible editions. It was transcribed from <url href="https://archive.org/details/courseofmodernan00whituoft">a scan</url> at the Internet Archive. AI tools did much of the transcribing and checking. The edition aims to keep the original's words and mathematics, including its errors, but its layout, numbering and figures may differ. The <url href="https://porism-library.org/books/whittaker-watson-modern-analysis-1915/">Porism catalog</url> says how each part was checked. Mistakes may remain; please <url href="https://github.com/porism-library/whittaker-watson-modern-analysis-1915/issues/new?template=report.yml">report</url> any you find. This copy was made on <today/>.</entity>
     </credit>
     <credit>
         <role>Copyright</role>
@@ -24,5 +24,5 @@
         <role>No warranty</role>
         <entity>This edition is provided as is, without warranties of any kind. The original's authors and publisher, and the library that scanned it, have not reviewed or endorsed it.</entity>
     </credit>
-    <website><url href="https://porism-library.github.io/whittaker-watson-modern-analysis-1915/" visual="porism-library.github.io/whittaker-watson-modern-analysis-1915/">porism-library.github.io/whittaker-watson-modern-analysis-1915/</url></website>
+    <website><url href="https://porism-library.org/whittaker-watson-modern-analysis-1915/" visual="porism-library.org/whittaker-watson-modern-analysis-1915/">porism-library.org/whittaker-watson-modern-analysis-1915/</url></website>
 </bibinfo>
