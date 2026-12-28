@@ -608,17 +608,15 @@
 
         <p>
             Now, if <m>\varpi(x) = \sum\limits_{n=1}^{\infty} e^{-n^2 \pi x}</m>, since, by <xref ref="ch6-example-17" text="custom">example 17</xref> of Chapter <init>VI</init> (p. 124),
-            <m>1 + 2\varpi(x) = x^{-\frac{1}{2}} \{1 + 2\varpi(1/x)\}</m>, we have <m>\lim\limits_{x \to 0} x^{\frac{1}{2}} \varpi(x) = 1</m>; and hence
-            <!-- A reader has pencilled "/2" after the printed 1 (making 1/2); the pencil mark is not transcribed. -->
+            <m>1 + 2\varpi(x) = x^{-\frac{1}{2}} \{1 + 2\varpi(1/x)\}</m>, we have <m>\lim\limits_{x \to 0} x^{\frac{1}{2}} \varpi(x) = \frac{1}{2}</m><fn xml:id="ch13-corrected-1">The original prints <m>1</m>, an apparent misprint.</fn>; and hence
             <m>\displaystyle\int_0^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, dx</m> converges when <m>\sigma \gt 1</m>.
         </p>
 
         <p>
-            <em>Consequently, if <m>\sigma \gt 2</m>,</em>
+            <em>Consequently, if <m>\sigma \gt 2</m>,</em><fn xml:id="ch13-corrected-2">The original prints <m>ds</m> in the first integral, an apparent misprint.</fn>
             <md>
-                <mrow>\zeta(s) \Gamma\left(\frac{1}{2} s\right) \pi^{-\frac{1}{2}s} = \lim_{N \to \infty} \left[\int_0^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, ds - \int_0^{\infty} \sum_{n=N+1}^{\infty} e^{-n^2 \pi x} x^{\frac{1}{2}s - 1}\, dx\right].</mrow>
+                <mrow>\zeta(s) \Gamma\left(\frac{1}{2} s\right) \pi^{-\frac{1}{2}s} = \lim_{N \to \infty} \left[\int_0^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, dx - \int_0^{\infty} \sum_{n=N+1}^{\infty} e^{-n^2 \pi x} x^{\frac{1}{2}s - 1}\, dx\right].</mrow>
             </md>
-            <!-- "ds" (not dx) in the first integral, as printed. -->
         </p>
 
         <p>
@@ -632,9 +630,9 @@
         </p>
 
         <p>
-            Hence, when <m>\sigma \gt 2</m>,
+            Hence, when <m>\sigma \gt 2</m>,<fn xml:id="ch13-corrected-3">The original prints <m>ds</m> in the first line, an apparent misprint.</fn>
             <md>
-                <mrow>\zeta(s) \Gamma\left(\frac{1}{2} s\right) \pi^{-\frac{1}{2}s} \amp = \int_0^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, ds</mrow>
+                <mrow>\zeta(s) \Gamma\left(\frac{1}{2} s\right) \pi^{-\frac{1}{2}s} \amp = \int_0^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, dx</mrow>
                 <mrow>\amp = \int_0^1 \left\{-\frac{1}{2} + \frac{1}{2} x^{-\frac{1}{2}} + x^{-\frac{1}{2}} \varpi(1/x)\right\} x^{\frac{1}{2}s - 1}\, dx + \int_1^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, dx</mrow>
                 <mrow>\amp = -\frac{1}{s} + \frac{1}{s - 1} + \int_{\infty}^1 x^{\frac{1}{2}} \varpi(x) x^{-\frac{1}{2}s + 1} \left(-\frac{1}{x^2}\right) dx + \int_1^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, dx.</mrow>
             </md>
@@ -651,9 +649,9 @@
 
         <p>
             Now the integral on the right represents an analytic function of <m>s</m> for <em>all</em>
-            values of <m>s</m>, by <xref ref="ch5-section-infinite-integrals" text="custom">§ 5·32</xref>, since on the path of integration
+            values of <m>s</m>, by <xref ref="ch5-section-infinite-integrals" text="custom">§ 5·32</xref>, since on the path of integration<fn xml:id="ch13-corrected-4">The original prints <m>m</m>, an apparent misprint.</fn>
             <md>
-                <mrow>\varpi(x) \lt e^{-\pi x} \sum_{n=0}^{\infty} e^{-m\pi x} \lt e^{-\pi x} (1 - e^{-\pi})^{-1}.</mrow>
+                <mrow>\varpi(x) \lt e^{-\pi x} \sum_{n=0}^{\infty} e^{-n\pi x} \lt e^{-\pi x} (1 - e^{-\pi})^{-1}.</mrow>
             </md>
         </p>
 
@@ -890,9 +888,9 @@
         </p>
 
         <p>
-            If <m>|z| \lt a</m>, the double series is absolutely convergent since
+            If <m>|z| \lt a</m>, the double series is absolutely convergent since<fn xml:id="ch13-corrected-5">The original prints <m>+</m> in the last sign, an apparent misprint.</fn>
             <md>
-                <mrow>\sum_{n=1}^{\infty} \left[\frac{a |z|}{n(a + n)} - \log\left(1 - \frac{|z|}{a + n}\right) + \frac{|z|}{a + n}\right]</mrow>
+                <mrow>\sum_{n=1}^{\infty} \left[\frac{a |z|}{n(a + n)} - \log\left(1 - \frac{|z|}{a + n}\right) - \frac{|z|}{a + n}\right]</mrow>
             </md>
             converges.
         </p>
@@ -1075,11 +1073,10 @@
         <exercise xml:id="ch13-example-1">
             <statement>
                 <p>
-                    Shew that
+                    Shew that<fn xml:id="ch13-corrected-6">The original prints no <m>s</m>, an apparent misprint. Compare the formula in § 13·2.</fn>
                     <md>
-                        <mrow>(2^s - 1) \zeta(s) = \frac{2^{s-1} s}{s - 1} + 2 \int_0^{\infty} (\tfrac{1}{4} + y^2)^{-\frac{1}{2}s} \sin(\operatorname{arc\,tan} 2y) \frac{dy}{e^{2\pi y} - 1}.</mrow>
+                        <mrow>(2^s - 1) \zeta(s) = \frac{2^{s-1} s}{s - 1} + 2 \int_0^{\infty} (\tfrac{1}{4} + y^2)^{-\frac{1}{2}s} \sin(s \operatorname{arc\,tan} 2y) \frac{dy}{e^{2\pi y} - 1}.</mrow>
                     </md>
-                    <!-- As printed: "sin (arc tan 2y)", with no s before arc tan (compare Hermite's formula, § 13·2). -->
                     (Jensen.)
                 </p>
             </statement>
@@ -1089,11 +1086,10 @@
         <exercise xml:id="ch13-example-2">
             <statement>
                 <p>
-                    Shew that
+                    Shew that<fn xml:id="ch13-corrected-7">The original prints no <m>s</m>, an apparent misprint. Compare the formula in § 13·2.</fn>
                     <md>
-                        <mrow>\zeta(s) = \frac{2^{s-1}}{s - 1} - 2^s \int_0^{\infty} (1 + y^2)^{-\frac{1}{2}s} \sin(\operatorname{arc\,tan} y) \frac{dy}{e^{\pi y} + 1}.</mrow>
+                        <mrow>\zeta(s) = \frac{2^{s-1}}{s - 1} - 2^s \int_0^{\infty} (1 + y^2)^{-\frac{1}{2}s} \sin(s \operatorname{arc\,tan} y) \frac{dy}{e^{\pi y} + 1}.</mrow>
                     </md>
-                    <!-- As printed: "sin (arc tan y)", with no s before arc tan. -->
                     (Jensen.)
                 </p>
             </statement>

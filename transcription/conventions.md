@@ -28,3 +28,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **Subject headings in the chapter References**: the italic subheadings that group the entries ("On irrational numbers.") cannot be headings inside a PreTeXt `references`, which holds only `biblio`. Write each as `<biblio type="raw" xml:id="chN-biblio-heading-…"><em>…</em></biblio>` in its printed place, with one comment at the top of the list. Small capitals in author names are left out. (see PDF 22)
 - **Diagrams with no number or caption**: a `figure` with an empty `caption`, and a comment saying the print has no number (the contours of Chapters XII and XV). (see PDF 313)
 - **Roman numerals in small capitals**: the volume, series, part and chapter numbers of citations, and the numbers in "Chapter XIII", are printed in small capitals. Write them in capitals inside `<init>` (`<pubtitle>Crelle</pubtitle>, <init>LVI</init>.`), which prints as small capitals. Item numbers such as "(ii)" and the preliminary page numbers in the index (viii) are lower case and stay plain text. (see PDF 71, 75, 259, 395)
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

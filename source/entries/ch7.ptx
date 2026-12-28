@@ -864,11 +864,10 @@
                 </md>
             </p>
             <p>
-                Therefore
+                Therefore<fn xml:id="ch7-corrected-1">The original prints <m>\pi^4 z^2 - \frac{1}{4} x^4</m> in the first factor of the denominator, an apparent misprint.</fn>
                 <md>
-                    <!-- As printed: the first factor of the denominator of the integrand is "pi^4 z^2 - 1/4 x^4" (zoom p148c), where the function on p. 135 has pi^4 z^4 + 1/4 x^4; and the sum has (-1)^r where p. 135 has (-)^r. -->
                     <mrow>\amp 4 \sum_{r=1}^{\infty} \frac{(-1)^r r}{e^{r\pi} - e^{-r\pi}} \frac{1}{(r\pi)^4 + \frac{1}{4} x^4} + \frac{2}{\pi x^4} - \frac{2}{\pi x^2 (\cosh x - \cos x)}</mrow>
-                    <mrow>\amp\qquad = \frac{1}{2\pi i} \lim_{n \to \infty} \int_C \frac{\pi z\, dz}{(\pi^4 z^2 - \frac{1}{4} x^4) (e^{\pi z} - e^{-\pi z}) \sin \pi z},</mrow>
+                    <mrow>\amp\qquad = \frac{1}{2\pi i} \lim_{n \to \infty} \int_C \frac{\pi z\, dz}{(\pi^4 z^4 + \frac{1}{4} x^4) (e^{\pi z} - e^{-\pi z}) \sin \pi z},</mrow>
                 </md>
                 where <m>C</m> is the circle whose radius is <m>n + \dfrac{1}{2}</m>, (<m>n</m> an integer), and whose centre is the origin.
                 But, at points on <m>C</m>, this integrand is <m>O(| z |^{-3})</m>; the limit of the integral round <m>C</m> is therefore
@@ -1039,9 +1038,8 @@
         </p>
 
         <p>
-            <!-- As printed: the opening bar of |a_n| is not printed, at the end of the line above or the start of this one (zooms p150e, p150f). -->
             If the number of zeros and poles is unlimited, it is necessary that
-            <m>a_n | \to \infty</m>, as <m>n \to \infty</m>; for if not, the points <m>a_n</m> would have a limit point<!-- Original: footnote † --><fn>From the two-dimensional analogue of § <xref ref="ch2-section-bolzano-weierstrass" text="custom">2·21</xref>.</fn>,
+            <m>| a_n | \to \infty</m>, as <m>n \to \infty</m>; for if not, the points <m>a_n</m> would have a limit point<!-- Original: footnote † --><fn>From the two-dimensional analogue of § <xref ref="ch2-section-bolzano-weierstrass" text="custom">2·21</xref>.</fn>,
             which would be an essential singularity of <m>f(z)</m>.
         </p>
 
@@ -1424,8 +1422,7 @@
             Now if <m>t = u + iv</m> and if <m>t</m> be confined to the strip <m>-\pi \lt v \lt \pi</m>, <m>t</m> is a one-valued function of <m>\xi</m> and <m>F(\xi)</m> is an analytic function of <m>\xi</m>; and <m>\xi</m> is restricted
             <!-- page 143 (PDF 155) -->
             so that <m>-\pi \lt \arg (1 - \xi) \lt \pi</m>. Also the interior of the circle
-            <!-- As printed: the closing bar of |xi| is not printed (zoom p155a). -->
-            <m>| \xi = 1</m> corresponds
+            <m>| \xi | = 1</m><fn xml:id="ch7-corrected-2">The original prints no closing bar, an apparent typo.</fn> corresponds
             to the interior of the curve traced out by the point <m>t = -\log \left(2 \cos \frac{1}{2} \theta\right) + \frac{1}{2} i\theta</m>,
             (writing <m>\xi = \exp \{i (\theta + \pi)\}</m>); and inside this curve
             <md>
@@ -1435,7 +1432,7 @@
         </p>
 
         <p>
-            It follows that, when <m>| \xi | \leqslant 1</m>, <m>| F(\xi) | \lt Me^{r | t |} \lt M_1 | e^{rt} |</m>, where <m>M_1</m> is independent of <m>t</m>; and so <m>F(\xi) \lt M_1 | (1 - \xi)^{-r} |</m>.
+            It follows that, when <m>| \xi | \leqslant 1</m>, <m>| F(\xi) | \lt Me^{r | t |} \lt M_1 | e^{rt} |</m>, where <m>M_1</m> is independent of <m>t</m>; and so <m>| F(\xi) | \lt M_1 | (1 - \xi)^{-r} |</m><fn xml:id="ch7-corrected-3">The original prints <m>F(\xi)</m>, an apparent misprint.</fn>.
         </p>
 
         <p>
@@ -1463,10 +1460,10 @@
                 <mrow>\amp= \ldots\ldots\ldots</mrow>
                 <mrow>\amp= b_0 + \frac{b_1}{z + 1} + \frac{b_2}{(z + 1) (z + 2)} + \ldots + \frac{b_n}{(z + 1) (z + 2) \ldots (z + n)} + R_n,</mrow>
             </md>
-            where
+            where<fn xml:id="ch7-corrected-4">The original prints <m>F^n</m>, an apparent misprint.</fn>
             <md>
                 <mrow>b_n \amp= \lim_{\epsilon \to 0} \left[-(1 - \xi)^{z+n} F^{(n)}(\xi)\right]_0^{1-\epsilon}</mrow>
-                <mrow>\amp= F^n(0),</mrow>
+                <mrow>\amp= F^{(n)}(0),</mrow>
             </md>
             if the real part of <m>z + n - r - n \gt 0</m>, i.e. if <m>R(z) \gt r</m>; further
             <md>

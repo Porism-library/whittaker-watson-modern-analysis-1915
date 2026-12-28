@@ -1211,7 +1211,7 @@
         </p>
 
         <p>
-            Hence if <m>\lambda^2 = e_1 - e_2</m> and <m>k^2 = (e_3 - e_2)/(e_1 - e_2)</m>, <m>y</m> satisfies the equation<!-- Original: footnote * --><fn>The values of <m>g_2</m> and <m>g_3</m> are, as usual, <m>-\frac{1}{4}\Sigma e_2 e_3</m> and <m>\frac{1}{4} e_1 e_2 e_3</m>.<!-- The coefficients are printed 1/4 (zoom p510i at 975 dpi), not 4; kept as printed. --></fn>
+            Hence if <m>\lambda^2 = e_1 - e_2</m> and <m>k^2 = (e_3 - e_2)/(e_1 - e_2)</m>, <m>y</m> satisfies the equation<!-- Original: footnote * --><fn>The values of <m>g_2</m> and <m>g_3</m> are, as usual, <m>-4\Sigma e_2 e_3</m> and <m>4 e_1 e_2 e_3</m>.</fn><fn xml:id="ch22-corrected-1">The original prints <m>\frac{1}{4}</m> twice, an apparent misprint.</fn>
             <md>
                 <mrow>\left(\frac{dy}{du}\right)^2 = 4y^3 - g_2 y - g_3,</mrow>
             </md>
@@ -2231,9 +2231,8 @@
         </p>
 
         <p>
-            <!-- "(2n + 1) iK" is printed without a prime (zoom p522c at 800 dpi); kept as printed. -->
             Further, since <m>\dn^2 u</m> is an even function with double poles at the points
-            <m>2mK + (2n + 1) iK</m>, the residue at each pole being zero, it is easy to see that
+            <m>2mK + (2n + 1) iK'</m><fn xml:id="ch22-corrected-2">The original prints <m>iK</m>, an apparent misprint.</fn>, the residue at each pole being zero, it is easy to see that
             <m>E(u)</m> is an odd one-valued<!-- Original: footnote † --><fn>Since the residues of <m>\dn^2 u</m> are zero, the integral defining <m>E(u)</m> is independent of the path
             chosen (<xref ref="ch6-section-residues" text="custom">§ 6·1</xref>).</fn> function of <m>u</m> with simple poles at the poles
             of <m>\dn u</m>.
@@ -3744,9 +3743,8 @@
             <statement>
                 <p>
                     Shew that
-                    <!-- The exponent of (1 + k') reads 1/4 on the page (zooms p537f, p537i at 1200 dpi: the denominator is angular, like the 4 of the upper limit 1/4 K, unlike the 2 of k'^{3/2}). At k' = 1 the integral is tan(pi/8) = 2^{1/2} - 1, which needs 1/2; kept as printed. -->
                     <md>
-                        <mrow>\int_0^{\frac{1}{4}K} \frac{1 - k^2 \sn^4 u}{\cn^2 u \dn^2 u} \, du = \{(1 + k')^{\frac{1}{4}} - 1\}/k'^{\frac{3}{2}}.</mrow>
+                        <mrow>\int_0^{\frac{1}{4}K} \frac{1 - k^2 \sn^4 u}{\cn^2 u \dn^2 u} \, du = \{(1 + k')^{\frac{1}{2}} - 1\}/k'^{\frac{3}{2}}.</mrow>
                     </md>
                     (Math. Trip. 1906.)
                 </p>

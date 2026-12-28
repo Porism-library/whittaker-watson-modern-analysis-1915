@@ -156,10 +156,9 @@
             <md>
                 <mrow>\frac{A_1}{x} + \frac{A_2}{x^2} + \ldots + \frac{A_n}{x^n} + \ldots,</mrow>
             </md>
-            where
+            where<fn xml:id="ch8-corrected-1">The original prints <m>k^{n}</m>, an apparent misprint.</fn>
             <md>
-                <!-- Misprint in the original, kept as printed: k^n, where the expansion above requires k^{n-1}. In the scanned copy a reader struck through the printed n and wrote n-1 above it by hand (full-size photograph, zooms p164f, p164h). -->
-                <mrow>A_n = (-)^{n-1} \sum_{k=1}^{\infty} k^{n} c^k.</mrow>
+                <mrow>A_n = (-)^{n-1} \sum_{k=1}^{\infty} k^{n-1} c^k.</mrow>
             </md>
             But this procedure is not legitimate, and in fact <m>\sum\limits_{n=1}^{\infty} A_n x^{-n}</m> diverges. We can, however,
             shew that it is an asymptotic expansion of <m>f(x)</m>.
@@ -486,9 +485,8 @@
         <!-- Original: Example 2 (of § 8·43) -->
         <example xml:id="ch8-example-cesaro-2">
             <p>
-                <!-- The right-hand side is printed as a capital S (zoom p168h), though the sum is called s earlier in the sentence. Kept as printed. -->
                 If <m>b_{n,\nu} \geqslant b_{n+1,\nu} \geqslant 0</m> when <m>n \lt \nu</m>, and if, when <m>n</m> is <em>fixed</em>, <m>\lim\limits_{\nu \to \infty} b_{n,\nu} = 1</m>, and
-                if <m>\sum\limits_{m=1}^{\infty} a_m = s</m>, then <m>\lim\limits_{\nu \to \infty} \left\{\sum\limits_{n=1}^{\nu} a_n b_{n,\nu}\right\} = S</m>.
+                if <m>\sum\limits_{m=1}^{\infty} a_m = s</m>, then <m>\lim\limits_{\nu \to \infty} \left\{\sum\limits_{n=1}^{\nu} a_n b_{n,\nu}\right\} = s</m><fn xml:id="ch8-corrected-2">The original prints <m>S</m>, an apparent misprint.</fn>.
             </p>
         </example>
     </section>

@@ -25,4 +25,68 @@ decisions:
     severity: minor
     verdict: rejected
     note: "The transcription already ends the second line with '\\frac{z^m}{a^m}.', the full stop present."
+  - pdf_page: 279
+    where: 'p. 267, the first integral'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left[\int_0^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, ds - \int'
+    corrected: '\left[\int_0^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, dx - \int'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 279
+    where: 'p. 267, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\amp = \int_0^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, ds</mrow>'
+    corrected: '\amp = \int_0^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, dx</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 279
+    where: 'p. 267'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{n=0}^{\infty} e^{-m\pi x} \lt'
+    corrected: '\sum_{n=0}^{\infty} e^{-n\pi x} \lt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 279
+    where: 'p. 267'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x^{\frac{1}{2}} \varpi(x) = 1</m>'
+    corrected: 'x^{\frac{1}{2}} \varpi(x) = \frac{1}{2}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 282
+    where: 'p. 270, the last sign'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- \log\left(1 - \frac{|z|}{a + n}\right) + \frac{|z|}{a + n}\right]'
+    corrected: '- \log\left(1 - \frac{|z|}{a + n}\right) - \frac{|z|}{a + n}\right]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 285
+    where: 'p. 273'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sin(\operatorname{arc\,tan} 2y)'
+    corrected: '\sin(s \operatorname{arc\,tan} 2y)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 285
+    where: 'p. 273'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sin(\operatorname{arc\,tan} y) \frac'
+    corrected: '\sin(s \operatorname{arc\,tan} y) \frac'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Chapter XII references became xrefs, since that chapter is transcribed, and a missing paragraph break on PDF 278 was restored. The reported comma on PDF 275 (a speck) and the missing full stop on PDF 282 (already present) were rejected."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

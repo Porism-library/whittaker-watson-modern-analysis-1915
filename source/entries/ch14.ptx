@@ -380,7 +380,7 @@
             <md>
                 <mrow>(-z)^s \operatorname{cosec} s\pi \amp = O \left[\exp\left\{\left(N + \frac{1}{2}\right) \cos\theta \log|z| - \left(N + \frac{1}{2}\right) \sin\theta \arg(-z)\right.\right.</mrow>
                 <mrow>\amp \qquad\qquad\qquad\qquad \left.\left. - \left(N + \frac{1}{2}\right) \pi |\sin\theta|\right\}\right]</mrow>
-                <mrow>\amp = O \left[\exp\left\{\left(N + \frac{1}{2}\right) \cos\theta \log|z| - \left(N + \frac{1}{2}\right) \delta |\sin\theta\right\}\right]</mrow><!-- Misprint kept as printed: PDF 293 shows "delta | sin theta }]" with no closing bar after sin theta (the line above has |sin theta|). -->
+                <mrow>\amp = O \left[\exp\left\{\left(N + \frac{1}{2}\right) \cos\theta \log|z| - \left(N + \frac{1}{2}\right) \delta |\sin\theta|\right\}\right]</mrow>
                 <mrow>\amp = \begin{cases} O \left[\exp\left\{2^{-\frac{1}{2}} \left(N + \frac{1}{2}\right) \log|z|\right\}\right] \amp 0 \leqslant |\theta| \leqslant \frac{1}{4}\pi, \\ O \left[\exp\left\{-2^{-\frac{1}{2}} \delta \left(N + \frac{1}{2}\right)\right\}\right] \amp \frac{1}{4}\pi \leqslant |\theta| \leqslant \frac{1}{2}\pi. \end{cases}</mrow>
             </md>
         </p>
@@ -728,9 +728,8 @@
         <p>
             It follows that the condition to be satisfied reduces to <m>\displaystyle\int_C \frac{dV}{dt}\, dt = 0</m>, where
             <md>
-                <mrow>V = (t - a)^{\alpha' + \beta + \gamma} (t - b)^{\alpha + \beta + \gamma} (t - c)^{\alpha + \beta + \gamma'} (t - z)^{-(1 + \alpha + \beta + \gamma)}.</mrow>
+                <mrow>V = (t - a)^{\alpha' + \beta + \gamma} (t - b)^{\alpha + \beta' + \gamma} (t - c)^{\alpha + \beta + \gamma'} (t - z)^{-(1 + \alpha + \beta + \gamma)}.</mrow>
             </md>
-            <!-- Misprint kept as printed: in the exponent of (t - b) PDF 298 shows "alpha + beta  + gamma", with a gap after beta and no prime; the line "V = ... U" below and the integrand require alpha + beta' + gamma. -->
         </p>
 
         <p>
@@ -961,11 +960,10 @@
 
         <p>
             Considerations of symmetry shew that the right-hand side of this
-            equation can be replaced by
+            equation can be replaced by<fn xml:id="ch14-corrected-1">The original prints <m>a</m>, an apparent misprint.</fn>
             <md>
-                <mrow>\frac{(a + \beta + \gamma)}{z - c} P_{\beta'-1, \gamma+1}.</mrow>
+                <mrow>\frac{(\alpha + \beta + \gamma)}{z - c} P_{\beta'-1, \gamma+1}.</mrow>
             </md>
-            <!-- As printed: "(a + beta + gamma)" with a Latin a (upright stem, zoomed at 700 dpi, PDF 301), where the line above has alpha. -->
         </p>
 
         <p>
@@ -1002,12 +1000,11 @@
         </p>
 
         <p>
-            Next, writing <m>(t - z) = (t - a) - (z - a)</m> we readily find the relation
+            Next, writing <m>(t - z) = (t - a) - (z - a)</m> we readily find the relation<fn xml:id="ch14-corrected-2">The original prints <m>(z - a)</m> and <m>(z - b)</m> in the integrand, an apparent misprint.</fn>
             <md>
                 <mrow>P = \frac{1}{z - b} P_{\beta+1, \gamma'-1} - (z - a)^{\alpha+1} (z - b)^{\beta} (z - c)^{\gamma} \amp</mrow>
-                <mrow>\amp \times \int_C (t - a)^{\beta + \gamma + \alpha' - 1} (z - a)^{\gamma + \alpha + \beta' - 1} (z - b)^{\alpha + \beta + \gamma' - 1} (t - z)^{-\alpha - \beta - \gamma - 1}\, dt,</mrow>
+                <mrow>\amp \times \int_C (t - a)^{\beta + \gamma + \alpha' - 1} (t - b)^{\gamma + \alpha + \beta' - 1} (t - c)^{\alpha + \beta + \gamma' - 1} (t - z)^{-\alpha - \beta - \gamma - 1}\, dt,</mrow>
             </md>
-            <!-- As printed: "(z - a)" and "(z - b)" in the second and third factors of the integrand (zoomed, PDF 301). -->
             which gives the equations
             <md>
                 <mrow>(z - a)^{-1} \{P - (z - b)^{-1} P_{\beta+1, \gamma'-1}\} \amp = (z - b)^{-1} \{P - (z - c)^{-1} P_{\gamma+1, \alpha'-1}\}</mrow>
@@ -1323,11 +1320,10 @@
         <exercise xml:id="ch14-example-17">
             <statement>
                 <p>
-                    If the function <m>F(\alpha, \beta, \beta', \gamma; x, y)</m> be defined by the equation
+                    If the function <m>F(\alpha, \beta, \beta', \gamma; x, y)</m> be defined by the equation<fn xml:id="ch14-corrected-3">The original prints <m>-\beta'</m> on the line, an apparent misprint.</fn>
                     <md>
-                        <mrow>F(\alpha, \beta, \beta', \gamma; x, y) = \frac{\Gamma(\gamma)}{\Gamma(\alpha) \Gamma(\gamma - \alpha)} \int_0^1 u^{\alpha-1} (1 - u)^{\gamma-\alpha-1} (1 - ux)^{-\beta} (1 - uy) - \beta'\, du,</mrow>
+                        <mrow>F(\alpha, \beta, \beta', \gamma; x, y) = \frac{\Gamma(\gamma)}{\Gamma(\alpha) \Gamma(\gamma - \alpha)} \int_0^1 u^{\alpha-1} (1 - u)^{\gamma-\alpha-1} (1 - ux)^{-\beta} (1 - uy)^{-\beta'}\, du,</mrow>
                     </md>
-                    <!-- As printed: "(1 - uy) - beta' du", the "- beta'" set on the line, not as an exponent (zoomed, PDF 304). -->
                     then shew that between <m>F</m> and any three of its eight contiguous functions
                     <md>
                         <mrow>F(\alpha \pm 1),\quad F(\beta \pm 1),\quad F(\beta' \pm 1),\quad F(\gamma \pm 1),</mrow>

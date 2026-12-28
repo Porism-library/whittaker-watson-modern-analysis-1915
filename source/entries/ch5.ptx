@@ -35,11 +35,10 @@
             <md>
                 <mrow>e^z = f(z).</mrow>
             </md>
-            Then, if <m>z</m> be a fixed point and if <m>z'</m> be any other point, we have
+            Then, if <m>z</m> be a fixed point and if <m>z'</m> be any other point, we have<fn xml:id="ch5-corrected-1">The original prints <m>z - z'</m> twice in the second line, an apparent misprint. The line above has <m>z' - z</m>.</fn>
             <md>
-                <!-- As printed: the numerators of the series are z - z' and (z - z')^2, with the prime on the second z. -->
                 <mrow>\frac{f(z') - f(z)}{z' - z} \amp= \frac{e^{z'} - e^z}{z' - z} = e^z \cdot \frac{e^{(z' - z)} - 1}{z' - z}</mrow>
-                <mrow>\amp= e^z \left\{1 + \frac{z - z'}{2!} + \frac{(z - z')^2}{3!} + \ldots\right\};</mrow>
+                <mrow>\amp= e^z \left\{1 + \frac{z' - z}{2!} + \frac{(z' - z)^2}{3!} + \ldots\right\};</mrow>
             </md>
             and since the last series in brackets is uniformly convergent for all values of
             <m>z</m>, it follows (<xref ref="ch3-section-power-series" text="custom">§ 3·7</xref>) that, as <m>z' \to z</m>, the quotient
@@ -415,7 +414,7 @@
         <p>
             <!-- Small type in the original. -->
             An extension of Cauchy's theorem <m>\displaystyle\int f(z)\, dz = 0</m>, to curves lying on a cone whose vertex
-            is at the origin, has been made by Raout (<pubtitle>Nouv. Annales de Math.</pubtitle> (3) <init>XVI</init>. (1897),
+            is at the origin, has been made by Ravut (<fn xml:id="ch5-corrected-2">The original prints <q>Raout</q>. The author's own list of errata corrects it.</fn><pubtitle>Nouv. Annales de Math.</pubtitle> (3) <init>XVI</init>. (1897),
             pp. 365<ndash/>7). Osgood (<pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 1896) has shewn that the property <m>\displaystyle\int f(z)\, dz = 0</m>
             may be taken as the property defining an analytic function, the other properties being
             deducible from it.
@@ -509,10 +508,9 @@
 
         <p>
             <!-- page 89 (PDF 101) -->
-            Thus
+            Thus<fn xml:id="ch5-corrected-3">The original prints <m>\epsilon</m>, an apparent misprint.</fn>
             <md>
-                <!-- As printed: epsilon dz in the middle member (zoom p101a), where the argument has v dz. -->
-                <mrow>\left| \int_C \frac{f(z)\, dz}{z - a} - 2\pi i f(a) \right| = \left| \int_\gamma \epsilon\, dz \right| \leqslant 2\pi r \epsilon.</mrow>
+                <mrow>\left| \int_C \frac{f(z)\, dz}{z - a} - 2\pi i f(a) \right| = \left| \int_\gamma v\, dz \right| \leqslant 2\pi r \epsilon.</mrow>
             </md>
         </p>
 
@@ -572,9 +570,8 @@
         </p>
 
         <p>
-            <!-- As printed: "upper bound" (zoom p101b). -->
             Now, on <m>C</m>, <m>f(z)</m> is continuous and therefore bounded, and so is <m>(z - a)^{-2}</m>;
-            while we can take <m>| h |</m> less than the upper bound of <m>\frac{1}{2} | z - a |</m>.
+            while we can take <m>| h |</m> less than the lower bound of <m>\frac{1}{2} | z - a |</m><fn xml:id="ch5-corrected-4">The original prints <q>upper</q>, an apparent typo.</fn>.
             <!-- page 90 (PDF 102) -->
             Therefore <m>\left| \dfrac{f(z)}{(z - a)^2 (z - a - h)} \right|</m> is bounded; let its upper bound be <m>K</m>.
             Then, if <m>l</m> be the length of <m>C</m>,
@@ -1036,10 +1033,9 @@
 
         <p>
             Since <m>(1 - t)^{n-p} f^{(n)} (a + th)</m> is a continuous function it passes through all
-            values between <m>U</m> and <m>L</m>, and hence we can find <m>\theta</m> such that <m>0 \leqslant \theta \leqslant 1</m>, and
+            values between <m>U</m> and <m>L</m>, and hence we can find <m>\theta</m> such that <m>0 \leqslant \theta \leqslant 1</m>, and<fn xml:id="ch5-corrected-5">The original prints <m>r-1</m> in the exponent, an apparent misprint.</fn>
             <md>
-                <!-- As printed: the exponent of (1 - t) reads r - 1 (zoom p108d, 590 dpi); the argument requires n - 1. It may be a damaged n. -->
-                <mrow>\int_0^1 (1 - t)^{r-1} f^{(n)} (a + th)\, dt = p^{-1} (1 - \theta)^{n-p} f^{(n)} (a + \theta h).</mrow>
+                <mrow>\int_0^1 (1 - t)^{n-1} f^{(n)} (a + th)\, dt = p^{-1} (1 - \theta)^{n-p} f^{(n)} (a + \theta h).</mrow>
             </md>
         </p>
 
@@ -1550,11 +1546,10 @@
         </p>
 
         <p>
-            <!-- As printed: "powers of a" (zoom p114b), where z - a is meant. -->
             If the essential singularity, <m>a</m>, is isolated (i.e. if a region, of which <m>a</m> is an
             interior point, can be found containing no singularities other than <m>a</m>), then a
-            Laurent expansion can be found, in ascending and descending powers of <m>a</m>
-            valid when <m>\Delta \gt | z - a | \gt \delta</m>, where <m>\Delta</m> depends on the other singularities of the
+            Laurent expansion can be found, in ascending and descending powers of <m>z - a</m>
+            valid<fn xml:id="ch5-corrected-6">The original prints <m>a</m>, an apparent misprint.</fn> when <m>\Delta \gt | z - a | \gt \delta</m>, where <m>\Delta</m> depends on the other singularities of the
             function, and <m>\delta</m> is arbitrarily small. Hence the <sq>principal part</sq> of a function
             near an isolated essential singularity consists of an infinite series.
         </p>

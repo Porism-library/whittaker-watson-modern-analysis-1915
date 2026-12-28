@@ -207,8 +207,8 @@
             <md>
                 <mrow>\frac{1}{2\pi i} \int_C f(z)\, dz = \frac{1}{2\pi i} \left\{\int_t^{t+2\omega_1} + \int_{t+2\omega_1}^{t+2\omega_1+2\omega_2} + \int_{t+2\omega_1+2\omega_2}^{t+2\omega_2} + \int_{t+2\omega_2}^{t}\right\} f(z)\, dz.</mrow>
             </md>
-            In the second and third integrals write <m>z + 2\omega_1</m>, <m>z + 2\omega_2</m> respectively for<!-- As printed, "for f(z)" (zooms p436for, p436for3); the sense asks for "for z". A faint speck stands at the end of the line after "for". -->
-            <m>f(z)</m>, and the right-hand side becomes
+            In the second and third integrals write <m>z + 2\omega_1</m>, <m>z + 2\omega_2</m> respectively for
+            <m>z</m>, and the right-hand side becomes<fn xml:id="ch20-corrected-1">The original prints <m>f(z)</m>, an apparent misprint.</fn>
             <md>
                 <mrow>\frac{1}{2\pi i} \int_t^{t+2\omega_1} \{f(z) - f(z + 2\omega_2)\}\, dz - \frac{1}{2\pi i} \int_t^{t+2\omega_2} \{f(z) - f(z + 2\omega_1)\}\, dz,</mrow>
             </md>
@@ -446,10 +446,9 @@
             But the set of points <m>-\Omega_{m,n}</m> is the same as the set <m>\Omega_{m,n}</m> and so the
             terms of <m>\wp'(-z)</m> are just the same as those of <m>-\wp'(z)</m>, but in a different
             order. But, the series for <m>\wp'(z)</m> being absolutely convergent (<xref ref="ch3-section-double-series" text="custom">§ 3·4</xref>), the
-            derangement of the terms does not affect its sum, and therefore
-            <!-- As printed, the right-hand side has no prime: "- ℘(z)" (zoom p440odd); the sense asks for -℘′(z). -->
+            derangement of the terms does not affect its sum, and therefore<fn xml:id="ch20-corrected-2">The original prints <m>\wp(z)</m>, an apparent misprint.</fn>
             <md>
-                <mrow>\wp'(-z) = -\wp(z).</mrow>
+                <mrow>\wp'(-z) = -\wp'(z).</mrow>
             </md>
         </p>
 
@@ -2832,7 +2831,7 @@
                     <md>
                         <mrow>z_1 + z_2 + \ldots + z_{2n} = n (a_1 + a_2),</mrow>
                     </md>
-                    shew that the determinant whose <m>n</m>th row is
+                    shew that the determinant whose <m>i</m>th row is<fn xml:id="ch20-corrected-3">The original prints <m>n</m>, an apparent misprint.</fn>
                     <md>
                         <mrow>1,\ \lambda(z_i),\ \lambda^2(z_i),\ \ldots\ \lambda^n(z_i),\ \lambda_1(z_i),\ \lambda(z_i)\lambda_1(z_i),\ \lambda^2(z_i)\lambda_1(z_i),\ \ldots\ \lambda^{n-2}(z_i)\lambda_1(z_i)</mrow>
                     </md>

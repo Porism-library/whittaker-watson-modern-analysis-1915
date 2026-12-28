@@ -23,4 +23,23 @@ decisions:
     cause: glyph
     glyphs: ["\\alpha", "a"]
     note: "Settled from the full-size photograph. Close up (p93fs10, p93fs1), the letter in the display 'cos (ax)' is the larger, thinner Latin italic a: round closed bowl, upright right-hand stem with a foot. It has the same shape as the a of Example 3 'x sin (x³ − ax)' (p93fs13, p93fs4) and is not like the heavy squat small-type α of 'If α be real' (p93fs14, p93fs2) or Example 4 'of values of α' (p93fs5). So the page prints α in the text and a in the display, a printer's inconsistency for the same parameter. The display now reads a, kept as printed with a comment; the text keeps α. This rests on the printed shapes, not on the mathematics, which is the same either way. The entry comment calling the display letter unclear is corrected."
+  - pdf_page: 82
+    where: 'p. 70'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\displaystyle S_n = \int_a^{a+n} f(x)</m>'
+    corrected: '<m>\displaystyle S_n = \int_a^{a+n} f(x)\, dx</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 88
+    where: 'p. 76'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_0^1 x_1^{\lambda - 1} (1 - x_1)^{\nu - 1}\, dx</mrow>'
+    corrected: '\int_0^1 x_1^{\lambda - 1} (1 - x_1)^{\nu - 1}\, dx_1</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "All three findings are settled. On PDF 74 the transcription had added bars to a display that prints plain S_n, s_n (fixed). The a/α doubt on PDF 84–85 is rejected: the zooms show the heavy α. On PDF 93 the full-size photograph shows that Miscellaneous Example 2 prints Latin a in its display but α in the text; the display is now kept as printed, with a comment (fixed)."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

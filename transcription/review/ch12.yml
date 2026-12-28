@@ -48,4 +48,59 @@ decisions:
     severity: meaning
     verdict: question
     note: "Pairing with β suggests α, and the condition and exponents are in the heavier type. But at the largest zoom the glyph in 'a > 0' shows a closed bowl with a right-hand stem, not the open α with crossed tails of PDF 212. The arguments of ψ(½+½a) and Γ(½a) are clearly Latin a, and the identity needs one letter throughout. Left as Latin a, which has a comment. A person must decide whether the whole example is α (condition, exponents, and the ψ and Γ arguments), or whether it is a with mixed founts as transcribed."
+  - pdf_page: 247
+    where: 'p. 235'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\log \Gamma(z+1) = \log z + \Gamma(z)</m>'
+    corrected: '\log \Gamma(z+1) = \log z + \log \Gamma(z)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 249
+    where: 'p. 237'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'have, when <m>z \lt -1</m>'
+    corrected: 'have, when <m>x \lt -1</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 250
+    where: 'p. 238'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\cos\theta + i \sin\theta} \delta e^{i\theta)} i\, d\theta'
+    corrected: '(\cos\theta + i \sin\theta)} \delta e^{i\theta} i\, d\theta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 257
+    where: 'p. 245, the exponent of the last denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{(-)^n}{z^{n-1}} \int_0^t'
+    corrected: '\frac{(-)^n}{z^{2n-1}} \int_0^t'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 258
+    where: 'p. 246'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{r=1}^{n} \frac{(-)^{r-1} B_r}{2r(2r-1)}\right\} \biggr| \lt'
+    corrected: '\sum_{r=1}^{n} \frac{(-)^{r-1} B_r}{2r(2r-1) z^{2r-1}}\right\} \biggr| \lt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 265
+    where: 'p. 253, the coefficient'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>-\tfrac{4}{5} (a^2 + b^2) \pi abc,'
+    corrected: '<mrow>\tfrac{4}{15} (a^2 + b^2) \pi abc,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three findings fixed: a comment for the opening modulus bar that did not print on PDF 255, printed text with an XREF comment for the placeholder Chapter xiii, and the missing point in 'Math. Trip 1897'. Two findings about bars that did not print are rejected because the transcription already comments on them. The a/α readings in Miscellaneous Examples 16, 29 and 30 are left as questions: the scan does not settle them."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
