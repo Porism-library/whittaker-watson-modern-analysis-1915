@@ -20,7 +20,7 @@
         </p>
 
         <p>
-            The Theta-functions were first systematically studied by Jacobi<!-- Original: footnote * --><fn><pubtitle>Fundamenta Nova Theoriae Functionum Ellipticarum</pubtitle>, and <pubtitle>Ges. Werke</pubtitle>, i. pp. 497<ndash/>538.</fn>, who
+            The Theta-functions were first systematically studied by Jacobi<!-- Original: footnote * --><fn><pubtitle>Fundamenta Nova Theoriae Functionum Ellipticarum</pubtitle>, and <pubtitle>Ges. Werke</pubtitle>, <init>I</init>. pp. 497<ndash/>538.</fn>, who
             obtained their properties by purely algebraical methods; and his analysis
             was so complete that practically all the results contained in this chapter
             (with the exception of the discussion of the problem of inversion in §§ <xref ref="ch21-section-inversion" text="custom">21·7</xref>
@@ -35,13 +35,13 @@
         <!-- Small type in the original (the Note, PDF 467-468) -->
         <p>
             [Note. The first function of the Theta-function type to appear in Analysis was the
-            <em>Partition function</em><!-- Original: footnote † --><fn>The Partition function and associated functions have been studied by Gauss (<pubtitle>Werke</pubtitle>, ii.
-            pp. 16<ndash/>21 and iii. pp. 433<ndash/>480) and Cauchy (<pubtitle>Comptes Rendus</pubtitle>, x. p. 179). For a discussion of
+            <em>Partition function</em><!-- Original: footnote † --><fn>The Partition function and associated functions have been studied by Gauss (<pubtitle>Werke</pubtitle>, <init>II</init>.
+            pp. 16<ndash/>21 and <init>III</init>. pp. 433<ndash/>480) and Cauchy (<pubtitle>Comptes Rendus</pubtitle>, <init>X</init>. p. 179). For a discussion of
             properties of various functions involving what are known as <em>Basic numbers</em> (which are closely
-            connected with Partition functions) see Jackson, <pubtitle>Proc. Royal Soc.</pubtitle> lxxiv., <pubtitle>Proc. London Math.
-            Soc.</pubtitle> (1) xxviii. and (2) i., ii.; and Watson, <pubtitle>Camb. Phil. Trans.</pubtitle> xxi. A fundamental formula in
-            the theory of Basic numbers was given by Heine, <pubtitle>Kugelfunktionen</pubtitle>, i. p. 107.</fn> <m>\prod_{n=1}^{\infty} (1 - x^n z)^{-1}</m> of Euler, <pubtitle>Introductio in Analysin Infinitorum</pubtitle>, 1748,
-            i. § 304; by means of the results given in § <xref ref="ch21-section-products" text="custom">21·3</xref>, it is easy to express Theta-functions in
+            connected with Partition functions) see Jackson, <pubtitle>Proc. Royal Soc.</pubtitle> <init>LXXIV</init>., <pubtitle>Proc. London Math.
+            Soc.</pubtitle> (1) <init>XXVIII</init>. and (2) <init>I</init>., <init>II</init>.; and Watson, <pubtitle>Camb. Phil. Trans.</pubtitle> <init>XXI</init>. A fundamental formula in
+            the theory of Basic numbers was given by Heine, <pubtitle>Kugelfunktionen</pubtitle>, <init>I</init>. p. 107.</fn> <m>\prod_{n=1}^{\infty} (1 - x^n z)^{-1}</m> of Euler, <pubtitle>Introductio in Analysin Infinitorum</pubtitle>, 1748,
+            <init>I</init>. § 304; by means of the results given in § <xref ref="ch21-section-products" text="custom">21·3</xref>, it is easy to express Theta-functions in
             terms of Partition functions. Euler also obtained properties of products of the type
             <md>
                 <mrow>\prod_{n=1}^{\infty} (1 \pm x^n), \quad \prod_{n=1}^{\infty} (1 \pm x^{2n}), \quad \prod_{n=1}^{\infty} (1 \pm x^{2n-1}).</mrow>
@@ -59,9 +59,9 @@
         <p>
             The theory of Theta-functions was developed from the theory of elliptic functions
             by Jacobi in his <pubtitle>Fundamenta Nova Theoriae Functionum Ellipticarum</pubtitle> (1829), reprinted
-            in his <pubtitle>Ges. Werke</pubtitle>, i. pp. 49<ndash/>239; the notation there employed is explained in § <xref ref="ch21-section-earlier-notation" text="custom">21·62</xref>.<!-- A speck follows the full stop on the page; not a mark. -->
+            in his <pubtitle>Ges. Werke</pubtitle>, <init>I</init>. pp. 49<ndash/>239; the notation there employed is explained in § <xref ref="ch21-section-earlier-notation" text="custom">21·62</xref>.<!-- A speck follows the full stop on the page; not a mark. -->
             In his subsequent lectures, he introduced the functions discussed in this chapter; an
-            account of these lectures (1838) is given by Borchardt in Jacobi's <pubtitle>Ges. Werke</pubtitle>, i. pp. 497<ndash/>538.
+            account of these lectures (1838) is given by Borchardt in Jacobi's <pubtitle>Ges. Werke</pubtitle>, <init>I</init>. pp. 497<ndash/>538.
             The most important results contained in them seem to have been discovered in 1835,
             cf. Kronecker, <pubtitle>Sitzungsberichte der K. Preussischen Akad. zu Berlin</pubtitle> (1891), pp. 653<ndash/>659.]
         </p>
@@ -469,7 +469,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading. -->
-            The addition-formulae just obtained<!-- Original: footnote * --><fn><pubtitle>Ges. Werke</pubtitle>, i. p. 505.</fn> are particular cases of a set of identities first given
+            The addition-formulae just obtained<!-- Original: footnote * --><fn><pubtitle>Ges. Werke</pubtitle>, <init>I</init>. p. 505.</fn> are particular cases of a set of identities first given
             by Jacobi, who obtained them by purely algebraical methods; each identity involves as
             many as four independent variables, <m>w</m>, <m>x</m>, <m>y</m>, <m>z</m>.
         </p>
@@ -489,12 +489,12 @@
             The reader will easily verify that the connexion between <m>w</m>, <m>x</m>, <m>y</m>, <m>z</m> and <m>w'</m>, <m>x'</m>, <m>y'</m>, <m>z'</m> is a
             reciprocal one<!-- Original: footnote * --><fn>In Jacobi's work the signs of <m>w</m>, <m>x'</m>, <m>y'</m>, <m>z'</m> are changed throughout so that the complete
             symmetry of the relations is destroyed; the symmetrical forms just given are due to H. J. S.
-            Smith, <pubtitle>Proc. London Math. Soc.</pubtitle> i. (1865).<!-- "w" is printed without a prime here (zoom p473d), beside x', y', z'; kept as printed. --></fn>.
+            Smith, <pubtitle>Proc. London Math. Soc.</pubtitle> <init>I</init>. (1865).<!-- "w" is printed without a prime here (zoom p473d), beside x', y', z'; kept as printed. --></fn>.
         </p>
 
         <p>
             For brevity<!-- Original: footnote † --><fn>The idea of this abridged notation is to be traced in H. J. S. Smith's memoir. It seems,
-            however, not to have been used before Kronecker, <pubtitle>Crelle</pubtitle>, cii. (1887).</fn>, write <m>[r]</m> for <m>\vartheta_r(w) \vartheta_r(x) \vartheta_r(y) \vartheta_r(z)</m> and <m>[r]'</m> for <m>\vartheta_r(w') \vartheta_r(x') \vartheta_r(y') \vartheta_r(z')</m>.
+            however, not to have been used before Kronecker, <pubtitle>Crelle</pubtitle>, <init>CII</init>. (1887).</fn>, write <m>[r]</m> for <m>\vartheta_r(w) \vartheta_r(x) \vartheta_r(y) \vartheta_r(z)</m> and <m>[r]'</m> for <m>\vartheta_r(w') \vartheta_r(x') \vartheta_r(y') \vartheta_r(z')</m>.
         </p>
 
         <p>
@@ -766,7 +766,7 @@
                 <mrow>\vartheta_1'(0) = \vartheta_2(0) \vartheta_3(0) \vartheta_4(0)</mrow>
             </md>
             will now be established<!-- Original: footnote † --><fn>Several proofs of this important proposition have been given, but none are simple.
-            Jacobi's original proof (<pubtitle>Ges. Werke</pubtitle>, i. pp. 515<ndash/>517), though somewhat more difficult than the
+            Jacobi's original proof (<pubtitle>Ges. Werke</pubtitle>, <init>I</init>. pp. 515<ndash/>517), though somewhat more difficult than the
             proof given here, is well worth study.</fn>. It is first necessary to obtain some formulae for
             differential coefficients of all the Theta-functions.
         </p>
@@ -1097,10 +1097,10 @@
         </p>
 
         <p>
-            These transformations were first obtained by Jacobi<!-- Original: footnote * --><fn><pubtitle>Ges. Werke</pubtitle>, i. p. 264. A particular case of Jacobi's results had been previously given by
-            Poisson, <pubtitle>Journal de l'École polytechnique</pubtitle>, cahier xix.</fn>, who obtained them
+            These transformations were first obtained by Jacobi<!-- Original: footnote * --><fn><pubtitle>Ges. Werke</pubtitle>, <init>I</init>. p. 264. A particular case of Jacobi's results had been previously given by
+            Poisson, <pubtitle>Journal de l'École polytechnique</pubtitle>, cahier <init>XIX</init>.</fn>, who obtained them
             from the theory of elliptic functions. A direct proof of the transformations
-            is due to Landsberg, who used the methods of contour integration<!-- Original: footnote † --><fn>This method is indicated in <xref ref="ch6-example-17" text="custom">example 17</xref> of Chapter <xref ref="ch6" text="custom">vi</xref>, <xref ref="ch6-example-17" text="custom">p. 124</xref>. See Landsberg, <pubtitle>Crelle</pubtitle>, cxi.</fn>. The
+            is due to Landsberg, who used the methods of contour integration<!-- Original: footnote † --><fn>This method is indicated in <xref ref="ch6-example-17" text="custom">example 17</xref> of Chapter <xref ref="ch6" text="custom"><init>VI</init></xref>, <xref ref="ch6-example-17" text="custom">p. 124</xref>. See Landsberg, <pubtitle>Crelle</pubtitle>, <init>CXI</init>.</fn>. The
             investigation of Jacobi's formulae, which we shall now give, is based on
             Liouville's theorem; the precise formula which we shall establish is
             <md>
@@ -1560,7 +1560,7 @@
             value of <m>q</m>; and, to prove the existence of an analytic function <m>\operatorname{sn}(u, k)</m>
             which satisfies this equation, we have to shew that a number <m>\tau</m> exists<!-- Original: footnote * --><fn>The existence of a number <m>\tau</m>, for which <m>I(\tau) \gt 0</m>, involves the existence of a number <m>q</m> such
             that <m>|q| \lt 1</m>. An alternative procedure would be to discuss the differential equation directly,
-            after the manner of Chapter <xref ref="ch10" text="custom">x</xref>.</fn> such
+            after the manner of Chapter <xref ref="ch10" text="custom"><init>X</init></xref>.</fn> such
             that
             <md>
                 <mrow>k^2 = \vartheta_2^4(0 \mid \tau)/\vartheta_3^4(0 \mid \tau).</mrow>
@@ -1624,7 +1624,7 @@
             may be proved, by somewhat lengthy algebraical investigations involving a discussion of
             the behaviour of <m>\int_0^y (1 - t^2)^{-\frac{1}{2}} (1 - k^2 t^2)^{-\frac{1}{2}} \, dt</m>, when <m>y</m> lies on a <sq>Riemann surface,</sq> that the
             problem of inversion possesses a solution. For an exhaustive discussion of this aspect of
-            the problem, the reader is referred to Hancock, <pubtitle>Elliptic Functions</pubtitle>, Vol. i.
+            the problem, the reader is referred to Hancock, <pubtitle>Elliptic Functions</pubtitle>, Vol. <init>I</init>.
         </p>
 
         <p>
@@ -2028,7 +2028,7 @@
                 <mrow>q = \epsilon + 2q^4 \epsilon - q^9 + 2q^{16} \epsilon - q^{25} + \ldots;</mrow>
             </md>
             the reader will easily verify by continually substituting <m>\epsilon + 2q^4 \epsilon - q^9 + \ldots</m>
-            for <m>q</m> wherever <m>q</m> occurs on the right that the first few terms<!-- Original: footnote ‡ --><fn>This expansion was given by Weierstrass, <pubtitle>Werke</pubtitle>, ii. p. 276.</fn> are given by
+            for <m>q</m> wherever <m>q</m> occurs on the right that the first few terms<!-- Original: footnote ‡ --><fn>This expansion was given by Weierstrass, <pubtitle>Werke</pubtitle>, <init>II</init>. p. 276.</fn> are given by
             <md>
                 <mrow>q = \epsilon + 2\epsilon^5 + 15\epsilon^9 + 150\epsilon^{13} + O(\epsilon^{17}).</mrow>
             </md>
@@ -2139,9 +2139,9 @@
     <!-- Small capitals in the authors' names are not kept. -->
     <references xml:id="ch21-references">
         <title>References</title>
-        <biblio type="raw" xml:id="ch21-biblio-euler">L. Euler, <pubtitle>Opera Omnia</pubtitle>, ser. 1, Vol. xx.</biblio>
+        <biblio type="raw" xml:id="ch21-biblio-euler">L. Euler, <pubtitle>Opera Omnia</pubtitle>, ser. 1, Vol. <init>XX</init>.</biblio>
         <!-- The print has a footnote mark * after "Fundamenta Nova", with the footnote "Reprinted in his Ges. Math. Werke, i. pp. 49-239." at the foot of the page. A biblio may hold no fn, so the footnote is the entry's note. -->
-        <biblio type="raw" xml:id="ch21-biblio-jacobi">C. G. J. Jacobi, <pubtitle>Fundamenta Nova</pubtitle>; <pubtitle>Ges. Math. Werke</pubtitle>, i. pp. 497<ndash/>538.<note><p>Reprinted in his <pubtitle>Ges. Math. Werke</pubtitle>, i. pp. 49<ndash/>239.</p></note></biblio>
+        <biblio type="raw" xml:id="ch21-biblio-jacobi">C. G. J. Jacobi, <pubtitle>Fundamenta Nova</pubtitle>; <pubtitle>Ges. Math. Werke</pubtitle>, <init>I</init>. pp. 497<ndash/>538.<note><p>Reprinted in his <pubtitle>Ges. Math. Werke</pubtitle>, <init>I</init>. pp. 49<ndash/>239.</p></note></biblio>
         <biblio type="raw" xml:id="ch21-biblio-hermite">C. Hermite, <pubtitle>Oeuvres Mathématiques.</pubtitle></biblio>
         <biblio type="raw" xml:id="ch21-biblio-klein">F. Klein, <pubtitle>Vorlesungen über die Theorie der elliptischen Modulfunktionen</pubtitle> (Ausgearbeitet und vervollständigt von R. Fricke). (Leipzig, 1890.)</biblio>
         <biblio type="raw" xml:id="ch21-biblio-weber">H. Weber, <pubtitle>Elliptische Funktionen und algebraische Zahlen.</pubtitle> (Brunswick, 1891.)</biblio>

@@ -56,7 +56,7 @@
             <!-- small type ends -->
             <!-- page 398 (PDF 410) -->
             <p>
-                The differential equation was discussed by Mathieu<!-- Original: footnote * --><fn><pubtitle>Liouville's Journal</pubtitle>, sér. 2, t. xiii. p. 137.</fn> in 1868 in connexion
+                The differential equation was discussed by Mathieu<!-- Original: footnote * --><fn><pubtitle>Liouville's Journal</pubtitle>, sér. 2, t. <init>XIII</init>. p. 137.</fn> in 1868 in connexion
                 with the problem of vibrations of an elliptic membrane in the following
                 manner:
             </p>
@@ -155,8 +155,8 @@
                 Other problems of Mathematical Physics which involve Mathieu functions in their
                 solution are (i) Tidal waves in a cylindrical vessel with an elliptic boundary, (ii) Certain
                 forms of steady vortex motion in an elliptic cylinder, (iii) The decay of magnetic force in
-                a metal cylinder<!-- Original: footnote ‡ --><fn>R. C. Maclaurin, <pubtitle>Trans. Camb. Phil. Soc.</pubtitle> xvii. p. 41.</fn>. The equation also occurs in a problem of Rigid Dynamics which
-                is of general interest<!-- Original: footnote § --><fn>A. W. Young, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> xxxii. p. 81.</fn>.
+                a metal cylinder<!-- Original: footnote ‡ --><fn>R. C. Maclaurin, <pubtitle>Trans. Camb. Phil. Soc.</pubtitle> <init>XVII</init>. p. 41.</fn>. The equation also occurs in a problem of Rigid Dynamics which
+                is of general interest<!-- Original: footnote § --><fn>A. W. Young, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> <init>XXXII</init>. p. 81.</fn>.
             </p>
         </subsection>
 
@@ -165,8 +165,8 @@
             <title>Hill's equation</title>
             <p>
                 A differential equation, similar to Mathieu's but of a more general nature,
-                arises in G. W. Hill's<!-- Original: footnote || --><fn><pubtitle>Acta Mathematica</pubtitle>, viii. (1886). Hill's memoir was originally published in 1877 at Cambridge, U.S.A.</fn> method of determining the motion of the Lunar
-                Perigee, and in Adams'<!-- Original: footnote ¶ --><fn><pubtitle>Monthly Notices R. A. S.</pubtitle> xxxviii. p. 43.</fn> determination of the motion of the Lunar Node.
+                arises in G. W. Hill's<!-- Original: footnote || --><fn><pubtitle>Acta Mathematica</pubtitle>, <init>VIII</init>. (1886). Hill's memoir was originally published in 1877 at Cambridge, U.S.A.</fn> method of determining the motion of the Lunar
+                Perigee, and in Adams'<!-- Original: footnote ¶ --><fn><pubtitle>Monthly Notices R. A. S.</pubtitle> <init>XXXVIII</init>. p. 43.</fn> determination of the motion of the Lunar Node.
                 Hill's equation is
                 <md>
                     <mrow>\frac{d^2 u}{dz^2} + \left(\theta_0 + 2 \sum_{n=1}^{\infty} \theta_n \cos 2nz\right) u = 0.</mrow>
@@ -237,7 +237,7 @@
             <theorem xml:id="ch19-theorem-integral-equation">
                 <statement>
                     <p>
-                        It will now be shewn<!-- Original: footnote * (on the heading) --><fn>This integral equation and the expansions of <xref ref="ch19-sec-19-3" text="custom">§ 19·3</xref> were published by Whittaker, <pubtitle>Proc. Int. Congress of Math.</pubtitle> 1912. The integral equation was known to him as early as 1904, see <pubtitle>Trans. Camb. Phil. Soc.</pubtitle> xxi. p. 193.</fn> that, if <m>G(\eta)</m> is any even Mathieu function, then
+                        It will now be shewn<!-- Original: footnote * (on the heading) --><fn>This integral equation and the expansions of <xref ref="ch19-sec-19-3" text="custom">§ 19·3</xref> were published by Whittaker, <pubtitle>Proc. Int. Congress of Math.</pubtitle> 1912. The integral equation was known to him as early as 1904, see <pubtitle>Trans. Camb. Phil. Soc.</pubtitle> <init>XXI</init>. p. 193.</fn> that, if <m>G(\eta)</m> is any even Mathieu function, then
                         <m>G(\eta)</m> satisfies the homogeneous integral equation
                         <md>
                             <mrow>G(\eta) = \lambda \int_{-\pi}^{\pi} e^{k \cos\eta \cos\theta} G(\theta) \, d\theta,</mrow>
@@ -557,7 +557,7 @@
                 the general solution of particular equations of this type has long been
                 perceived by astronomers, by inference from the circumstances in which the
                 equations arise. These inferences have been confirmed by the following
-                analytical investigation which was published in 1883 by Floquet<!-- Original: footnote * --><fn><pubtitle>Ann. de l'École Normale</pubtitle> (2), xiii. p. 47. Floquet's analysis is a natural sequel to Picard's theory of differential equations with doubly-periodic (<xref ref="ch20-section-doubly-periodic" text="custom">§ 20·1</xref>) coefficients, and to the theory of the fundamental equation due to Fuchs and Hamburger.</fn>.
+                analytical investigation which was published in 1883 by Floquet<!-- Original: footnote * --><fn><pubtitle>Ann. de l'École Normale</pubtitle> (2), <init>XIII</init>. p. 47. Floquet's analysis is a natural sequel to Picard's theory of differential equations with doubly-periodic (<xref ref="ch20-section-doubly-periodic" text="custom">§ 20·1</xref>) coefficients, and to the theory of the fundamental equation due to Fuchs and Hamburger.</fn>.
             </p>
             <p>
                 Let <m>g(z)</m>, <m>h(z)</m> be a fundamental system of solutions of Mathieu's equation
@@ -874,7 +874,7 @@
             <p>
                 Up to the present, Mathieu's equation has been treated as a linear
                 differential equation with periodic coefficients. Some extremely interesting
-                properties of the equation have been obtained by Lindemann<!-- Original: footnote * --><fn><pubtitle>Math. Ann.</pubtitle> xxii. (1883), p. 117.</fn> by the
+                properties of the equation have been obtained by Lindemann<!-- Original: footnote * --><fn><pubtitle>Math. Ann.</pubtitle> <init>XXII</init>. (1883), p. 117.</fn> by the
                 substitution <m>\zeta = \cos^2 z</m>, which transforms the equation into an equation with
                 rational coefficients, namely
                 <md>
@@ -884,14 +884,14 @@
             <!-- small type -->
             <p>
                 This equation, though it somewhat resembles the hypergeometric equation, is of higher
-                type than the equations dealt with in Chapters <xref ref="ch14" text="custom">xiv</xref> and <xref ref="ch16" text="custom">xvi</xref>, inasmuch as it has two
+                type than the equations dealt with in Chapters <xref ref="ch14" text="custom"><init>XIV</init></xref> and <xref ref="ch16" text="custom"><init>XVI</init></xref>, inasmuch as it has two
                 regular singularities at 0 and 1 and an irregular singularity at <m>\infty</m>; whereas the three
                 singularities of the hypergeometric equation are all regular, while the equation for <m>W_{k,m}(z)</m>
                 has one irregular singularity and only one regular singularity.
             </p>
             <p>
                 We shall now give a short account of Lindemann's analysis, with some
-                modifications due to Stieltjes<!-- Original: footnote † --><fn><pubtitle>Astr. Nach.</pubtitle> cix. (1884). The analysis is very similar to that employed by Hermite (<pubtitle>Oeuvres</pubtitle>, iii. p. 118) in connexion with Lamé's equation.</fn>.
+                modifications due to Stieltjes<!-- Original: footnote † --><fn><pubtitle>Astr. Nach.</pubtitle> <init>CIX</init>. (1884). The analysis is very similar to that employed by Hermite (<pubtitle>Oeuvres</pubtitle>, <init>III</init>. p. 118) in connexion with Lamé's equation.</fn>.
             </p>
         </introduction>
 
@@ -962,7 +962,7 @@
                     <mrow>\frac{d^2 u}{d\zeta^2} + P(\zeta) \frac{du}{d\zeta} + Q(\zeta) u = 0,</mrow>
                 </md>
                 their squares (and consequently any linear combination of their squares)
-                satisfy the equation<!-- Original: footnote * --><fn>Appell, <pubtitle>Comptes Rendus</pubtitle>, xci.</fn>
+                satisfy the equation<!-- Original: footnote * --><fn>Appell, <pubtitle>Comptes Rendus</pubtitle>, <init>XCI</init>.</fn>
                 <md>
                     <mrow>\frac{d^3 y}{d\zeta^3} + 3P(\zeta) \frac{d^2 y}{d\zeta^2} + [P'(\zeta) + 4Q(\zeta) + 2\{P(\zeta)\}^2] \frac{dy}{d\zeta}</mrow>
                     <mrow>\qquad + 2[Q'(\zeta) + 2P(\zeta) Q(\zeta)] y = 0;</mrow>
@@ -1004,7 +1004,7 @@
                 </md>
             </p>
             <p>
-                The continued fraction on the right can be written<!-- Original: footnote * --><fn>Sylvester, <pubtitle>Phil. Mag.</pubtitle> (4), Vol. v. (1853), p. 446.</fn>
+                The continued fraction on the right can be written<!-- Original: footnote * --><fn>Sylvester, <pubtitle>Phil. Mag.</pubtitle> (4), Vol. <init>V</init>. (1853), p. 446.</fn>
                 <md>
                     <mrow>u_n K(n, n + m)/K(n + 1, n + m),</mrow>
                 </md>
@@ -1048,7 +1048,7 @@
                 <md>
                     <mrow>\frac{d^2 u}{d\zeta^2} + P(\zeta) \frac{du}{d\zeta} + Q(\zeta) u = 0,</mrow>
                 </md>
-                then<!-- Original: footnote † --><fn>Abel, <pubtitle>Crelle</pubtitle>, ii. p. 22. Dashes denote differentiations with regard to <m>\zeta</m>.</fn>
+                then<!-- Original: footnote † --><fn>Abel, <pubtitle>Crelle</pubtitle>, <init>II</init>. p. 22. Dashes denote differentiations with regard to <m>\zeta</m>.</fn>
                 <md>
                     <mrow>w_2 w_1' - w_1 w_2' = C \exp\left\{-\int_0^{\zeta} P(\zeta) \, d\zeta\right\},</mrow>
                 </md>
@@ -1141,7 +1141,7 @@
                 in the form of a Fourier series converging over the whole <m>z</m>-plane, where
                 <m>\psi(a, q)</m> is a function of the parameters <m>a</m> and <m>q</m>. The equation <m>\psi(a, q) = 0</m>
                 then determines a relation between <m>a</m> and <m>q</m> which gives rise to a Mathieu
-                function. The reader who is acquainted with the method of Frobenius<!-- Original: footnote * --><fn><pubtitle>Crelle</pubtitle>, lxxvi. pp. 214<ndash/>224.</fn> as
+                function. The reader who is acquainted with the method of Frobenius<!-- Original: footnote * --><fn><pubtitle>Crelle</pubtitle>, <init>LXXVI</init>. pp. 214<ndash/>224.</fn> as
                 applied to the solution of linear differential equations in power series will
                 recognise the resemblance of the following analysis to his work.
             </p>
@@ -1390,7 +1390,7 @@
         <title>The method of change of parameter</title>
         <!-- The footnote mark † is printed on the heading; the note is hung on the first words of the section. -->
         <p>
-            The methods<!-- Original: footnote † (on the heading) --><fn>Whittaker, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> xxxii.</fn> of Hill and of Lindemann-Stieltjes are effective in determining <m>\mu</m>, but
+            The methods<!-- Original: footnote † (on the heading) --><fn>Whittaker, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> <init>XXXII</init>.</fn> of Hill and of Lindemann-Stieltjes are effective in determining <m>\mu</m>, but
             only after elaborate analysis. Such analysis is inevitable, as <m>\mu</m> is by no means a simple
             function of <m>q</m>; this may be seen by giving <m>q</m> an assigned real value and making <m>a</m> vary
             from <m>-\infty</m> to <m>+\infty</m>; then <m>\mu</m> alternates between real and complex values, the changes taking
@@ -1401,7 +1401,7 @@
         <p>
             It is, however, possible to express <m>\mu</m> and <m>a</m> in terms of <m>q</m> and of a new parameter <m>\sigma</m>,
             and the results are very well adapted for purposes of numerical computation when <m>|q|</m>
-            is small<!-- Original: footnote ‡ --><fn>They have been applied to Hill's problem by Ince, <pubtitle>Monthly Notices of the R. A. S.</pubtitle> lxxv.</fn>.
+            is small<!-- Original: footnote ‡ --><fn>They have been applied to Hill's problem by Ince, <pubtitle>Monthly Notices of the R. A. S.</pubtitle> <init>LXXV</init>.</fn>.
         </p>
         <p>
             The introduction of the parameter <m>\sigma</m> is suggested by the series for <m>\mathit{ce}_1(z, q)</m> and <m>\mathit{se}_1(z, q)</m>
@@ -1522,18 +1522,18 @@
     <!-- Authors' names are in small capitals in the original. -->
     <references xml:id="ch19-references">
         <title>References</title>
-        <biblio type="raw" xml:id="ch19-biblio-mathieu">E. L. Mathieu, <pubtitle>Liouville's Journal</pubtitle> (2), xiii. (1868), pp. 137<ndash/>203.</biblio>
-        <biblio type="raw" xml:id="ch19-biblio-hill">G. W. Hill, <pubtitle>Acta Mathematica</pubtitle>, viii. (1886), pp. 1<ndash/>36.</biblio>
-        <biblio type="raw" xml:id="ch19-biblio-floquet">G. Floquet, <pubtitle>Ann. de l'École Normale</pubtitle> (2), xii. (1883), pp. 47<ndash/>88.</biblio>
-        <biblio type="raw" xml:id="ch19-biblio-lindemann">C. L. F. Lindemann, <pubtitle>Math. Ann.</pubtitle>, xxii. pp. 117<ndash/>123.</biblio>
-        <biblio type="raw" xml:id="ch19-biblio-stieltjes">T. J. Stieltjes, <pubtitle>Astronomische Nach.</pubtitle>, cix.</biblio>
-        <biblio type="raw" xml:id="ch19-biblio-lindstedt">A. Lindstedt, <pubtitle>Astronomische Nach.</pubtitle>, ciii, civ, cv.</biblio>
-        <biblio type="raw" xml:id="ch19-biblio-maclaurin">R. C. Maclaurin, <pubtitle>Trans. Camb. Phil. Soc.</pubtitle>, xvii. pp. 41<ndash/>108.</biblio>
-        <biblio type="raw" xml:id="ch19-biblio-whittaker-congress">E. T. Whittaker, <pubtitle>Proc. International Congress of Mathematicians, Cambridge</pubtitle>, 1912, i. pp. 366<ndash/>371.</biblio>
-        <biblio type="raw" xml:id="ch19-biblio-whittaker-edinburgh">E. T. Whittaker, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle>, xxxii.</biblio>
-        <biblio type="raw" xml:id="ch19-biblio-watson">G. N. Watson, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle>, xxxiii.</biblio>
-        <biblio type="raw" xml:id="ch19-biblio-young">A. W. Young, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle>, xxxii.</biblio>
-        <biblio type="raw" xml:id="ch19-biblio-ince">E. Lindsay Ince, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle>, xxxiii.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-mathieu">E. L. Mathieu, <pubtitle>Liouville's Journal</pubtitle> (2), <init>XIII</init>. (1868), pp. 137<ndash/>203.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-hill">G. W. Hill, <pubtitle>Acta Mathematica</pubtitle>, <init>VIII</init>. (1886), pp. 1<ndash/>36.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-floquet">G. Floquet, <pubtitle>Ann. de l'École Normale</pubtitle> (2), <init>XII</init>. (1883), pp. 47<ndash/>88.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-lindemann">C. L. F. Lindemann, <pubtitle>Math. Ann.</pubtitle>, <init>XXII</init>. pp. 117<ndash/>123.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-stieltjes">T. J. Stieltjes, <pubtitle>Astronomische Nach.</pubtitle>, <init>CIX</init>.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-lindstedt">A. Lindstedt, <pubtitle>Astronomische Nach.</pubtitle>, <init>CIII</init>, <init>CIV</init>, <init>CV</init>.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-maclaurin">R. C. Maclaurin, <pubtitle>Trans. Camb. Phil. Soc.</pubtitle>, <init>XVII</init>. pp. 41<ndash/>108.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-whittaker-congress">E. T. Whittaker, <pubtitle>Proc. International Congress of Mathematicians, Cambridge</pubtitle>, 1912, <init>I</init>. pp. 366<ndash/>371.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-whittaker-edinburgh">E. T. Whittaker, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle>, <init>XXXII</init>.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-watson">G. N. Watson, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle>, <init>XXXIII</init>.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-young">A. W. Young, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle>, <init>XXXII</init>.</biblio>
+        <biblio type="raw" xml:id="ch19-biblio-ince">E. Lindsay Ince, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle>, <init>XXXIII</init>.</biblio>
     </references>
 
     <!-- Original: Miscellaneous Examples -->
@@ -1634,7 +1634,7 @@
                     </md>
                 </p>
                 <p>
-                    Shew that a second solution<!-- Original: footnote * --><fn>This solution is called <m>\mathit{in}_0(z, q)</m>; the second solutions of the equations satisfied by Mathieu functions have been investigated by Ince, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> xxxiii. See also <xref ref="ch19-sec-19-2" text="custom">§ 19·2</xref>.</fn> of the equation for <m>\mathit{ce}_0(z, q)</m> is
+                    Shew that a second solution<!-- Original: footnote * --><fn>This solution is called <m>\mathit{in}_0(z, q)</m>; the second solutions of the equations satisfied by Mathieu functions have been investigated by Ince, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> <init>XXXIII</init>. See also <xref ref="ch19-sec-19-2" text="custom">§ 19·2</xref>.</fn> of the equation for <m>\mathit{ce}_0(z, q)</m> is
                     <md>
                         <mrow>z \mathit{ce}_0(z, q) - 4q \sin 2z - 3q^2 \sin 4z - \ldots.</mrow>
                     </md>
@@ -1680,7 +1680,7 @@
         <exercise xml:id="ch19-misc-10">
             <statement>
                 <p>
-                    Obtain the parabolic cylinder functions of Chapter <xref ref="ch16" text="custom">xvi</xref> as confluent forms of the
+                    Obtain the parabolic cylinder functions of Chapter <xref ref="ch16" text="custom"><init>XVI</init></xref> as confluent forms of the
                     Mathieu functions, by making the eccentricity of the fundamental ellipse tend to unity.
                 </p>
             </statement>

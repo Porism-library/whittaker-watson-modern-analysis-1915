@@ -12,7 +12,7 @@
 
         <p>
             In the course of proving general theorems concerning elliptic functions
-            at the beginning of Chapter <xref ref="ch20" text="custom">xx</xref>, it was shewn that two classes of elliptic
+            at the beginning of Chapter <xref ref="ch20" text="custom"><init>XX</init></xref>, it was shewn that two classes of elliptic
             functions were simpler than any others so far as their singularities were
             concerned, namely the elliptic functions of order 2. The first class consists
             of those with a single double pole (with zero residue) in each cell, the second
@@ -22,7 +22,7 @@
 
         <p>
             An example of the first class, namely <m>\wp(z)</m>, was discussed at length in
-            Chapter <xref ref="ch20" text="custom">xx</xref>; in the present chapter we shall discuss various examples of
+            Chapter <xref ref="ch20" text="custom"><init>XX</init></xref>; in the present chapter we shall discuss various examples of
             the second class, known as <em>Jacobian elliptic functions</em><!-- Original: footnote * --><fn>These functions were introduced by Jacobi, but many of their properties were obtained
             independently by Abel, who used a different notation. See the note on <xref ref="ch22-abel-note" text="custom">p. 505</xref>.</fn>.
         </p>
@@ -40,7 +40,7 @@
             functions as quotients of Theta-functions (<xref ref="ch21-section-sn" text="custom">§ 21·61</xref>). But as many of their
             fundamental properties can be obtained by quite elementary methods,
             without appealing to the theory of Theta-functions, we shall discuss the
-            functions without making use of Chapter <xref ref="ch21" text="custom">xxi</xref> except when it is desirable
+            functions without making use of Chapter <xref ref="ch21" text="custom"><init>XXI</init></xref> except when it is desirable
             to do so for the sake of brevity or simplicity.
         </p>
     </section>
@@ -109,7 +109,7 @@
         <p>
             [Unless the theory of the Theta-functions is assumed, it is exceedingly difficult to shew
             that the integral formula defines <m>y</m> as a function of <m>u</m> which is analytic except at simple
-            poles. Cf. Hancock, <pubtitle>Elliptic Functions</pubtitle>, Vol. i.]
+            poles. Cf. Hancock, <pubtitle>Elliptic Functions</pubtitle>, Vol. <init>I</init>.]
         </p>
 
         <p>
@@ -239,7 +239,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading ("Glaisher's notation*"). -->
-            A short and convenient notation<!-- Original: footnote * --><fn><pubtitle>Messenger of Mathematics</pubtitle>, xi. p. 86.</fn> has been invented by Glaisher to express
+            A short and convenient notation<!-- Original: footnote * --><fn><pubtitle>Messenger of Mathematics</pubtitle>, <init>XI</init>. p. 86.</fn> has been invented by Glaisher to express
             reciprocals and quotients of the Jacobian elliptic functions; the reciprocals
             are denoted by reversing the order of the letters which express the function,
             thus
@@ -257,7 +257,7 @@
         <!-- Small type in the original (the note and the example) -->
         <p>
             [Note. Jacobi's notation for the functions <m>\sn u</m>, <m>\cn u</m>, <m>\dn u</m> was <m>\operatorname{sinam} u</m>, <m>\operatorname{cosam} u</m>,
-            <m>\Delta\operatorname{am} u</m>, the abbreviations now in use being due to Gudermann<!-- Original: footnote † --><fn><pubtitle>Crelle</pubtitle>, xviii. pp. 12, 20.</fn>, who also wrote <m>\operatorname{tn} u</m>,
+            <m>\Delta\operatorname{am} u</m>, the abbreviations now in use being due to Gudermann<!-- Original: footnote † --><fn><pubtitle>Crelle</pubtitle>, <init>XVIII</init>. pp. 12, 20.</fn>, who also wrote <m>\operatorname{tn} u</m>,
             as an abbreviation for <m>\operatorname{tanam} u</m>, in place of what is now written <m>\operatorname{sc} u</m>.
         </p>
 
@@ -297,7 +297,7 @@
         <!-- page 488 (PDF 500) -->
         <p>
             [There are numerous methods of establishing the result; the one given is
-            essentially due to Euler<!-- Original: footnote * --><fn><pubtitle>Acta Petropolitana</pubtitle>, vi. (1761), pp. 37<ndash/>57. Euler had obtained some special cases of
+            essentially due to Euler<!-- Original: footnote * --><fn><pubtitle>Acta Petropolitana</pubtitle>, <init>VI</init>. (1761), pp. 37<ndash/>57. Euler had obtained some special cases of
             result a few years earlier.</fn>, who was the first to obtain (in 1756, 1757) the
             integral of
             <md>
@@ -308,7 +308,7 @@
         </p>
 
         <p>
-            Three<!-- Original: footnote † --><fn>Another method is given by Legendre, <pubtitle>Fonctions Elliptiques</pubtitle>, i. p. 20.</fn> other methods are given as examples, at the end of this section.]
+            Three<!-- Original: footnote † --><fn>Another method is given by Legendre, <pubtitle>Fonctions Elliptiques</pubtitle>, <init>I</init>. p. 20.</fn> other methods are given as examples, at the end of this section.]
         </p>
 
         <p>
@@ -396,7 +396,7 @@
         </p>
 
         <p>
-            Using an obvious notation<!-- Original: footnote * --><fn>This notation is due to Glaisher, <pubtitle>Messenger</pubtitle>, x. pp. 92, 124.</fn>, we may write
+            Using an obvious notation<!-- Original: footnote * --><fn>This notation is due to Glaisher, <pubtitle>Messenger</pubtitle>, <init>X</init>. pp. 92, 124.</fn>, we may write
             <md>
                 <mrow>\sn(u + v) = \frac{s_1 c_2 d_2 + s_2 c_1 d_1}{1 - k^2 s_1^2 s_2^2}.</mrow>
             </md>
@@ -443,7 +443,7 @@
                     <mrow>\vartheta_1(y + z) \vartheta_4(y - z) \vartheta_2 \vartheta_3 \amp = \vartheta_1(y) \vartheta_4(y) \vartheta_2(z) \vartheta_3(z) + \vartheta_2(y) \vartheta_3(y) \vartheta_1(z) \vartheta_4(z),</mrow>
                     <mrow>\vartheta_4(y + z) \vartheta_4(y - z) \vartheta_4^2 \amp = \vartheta_4^2(y) \vartheta_4^2(z) - \vartheta_1^2(y) \vartheta_1^2(z),</mrow>
                 </md>
-                given in Chapter <xref ref="ch21" text="custom">xxi</xref>, Miscellaneous Examples 1 and 3<!-- XREF: ch21, Miscellaneous Examples 1 and 3 --> (pp. 480, 481<!-- XREF: ch21, Miscellaneous Examples, pages 480-481 (PDF 492-493), Examples 1 and 3 -->). (Jacobi.)
+                given in Chapter <xref ref="ch21" text="custom"><init>XXI</init></xref>, Miscellaneous Examples 1 and 3<!-- XREF: ch21, Miscellaneous Examples 1 and 3 --> (pp. 480, 481<!-- XREF: ch21, Miscellaneous Examples, pages 480-481 (PDF 492-493), Examples 1 and 3 -->). (Jacobi.)
             </p>
         </example>
 
@@ -589,7 +589,7 @@
         <!-- Original: Example 5 (of § 22·21) -->
         <example xml:id="ch22-example-addition-cn-dn-5">
             <p>
-                Using Glaisher's abridged notation (<pubtitle>Messenger</pubtitle>, x. p. 105), namely
+                Using Glaisher's abridged notation (<pubtitle>Messenger</pubtitle>, <init>X</init>. p. 105), namely
                 <md>
                     <mrow>s, c, d = \sn u, \cn u, \dn u, \quad \text{and} \quad S, C, D = \sn 2u, \cn 2u, \dn 2u,</mrow>
                 </md>
@@ -1236,8 +1236,8 @@
 
         <p>
             <!-- The footnote mark † is printed on the heading ("Jacobi's imaginary transformation†"). -->
-            The result<!-- Original: footnote † --><fn><pubtitle>Fundamenta Nova</pubtitle>, pp. 34, 35. Abel (<pubtitle>Crelle</pubtitle>, ii. p. 104) derives the double periodicity of
-            elliptic functions from this result. Cf. Jacobi, <pubtitle>Werke</pubtitle>, i. p. 402.</fn> of <xref ref="ch21-section-imaginary-transformation" text="custom">§ 21·51</xref>, which gave a transformation from Theta-functions
+            The result<!-- Original: footnote † --><fn><pubtitle>Fundamenta Nova</pubtitle>, pp. 34, 35. Abel (<pubtitle>Crelle</pubtitle>, <init>II</init>. p. 104) derives the double periodicity of
+            elliptic functions from this result. Cf. Jacobi, <pubtitle>Werke</pubtitle>, <init>I</init>. p. 402.</fn> of <xref ref="ch21-section-imaginary-transformation" text="custom">§ 21·51</xref>, which gave a transformation from Theta-functions
             with parameter <m>\tau</m> to Theta-functions with parameter <m>\tau' = -1/\tau</m>, naturally
             produces a transformation of Jacobian elliptic functions; this transformation
             is expressed by the equations
@@ -1400,7 +1400,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading ("Landen's transformation*"). -->
-            We shall now obtain the formula<!-- Original: footnote * --><fn><pubtitle>Phil. Trans.</pubtitle> lxv. (1775), p. 285.</fn>
+            We shall now obtain the formula<!-- Original: footnote * --><fn><pubtitle>Phil. Trans.</pubtitle> <init>LXV</init>. (1775), p. 285.</fn>
             <md>
                 <mrow>\int_0^{\phi_1} (1 - k_1^2 \sin^2\theta_1)^{-\frac{1}{2}} \, d\theta_1 = (1 + k') \int_0^{\phi} (1 - k^2 \sin^2\theta)^{-\frac{1}{2}} \, d\theta,</mrow>
             </md>
@@ -1662,7 +1662,7 @@
                 <md>
                     <mrow>\int_0^K \log \sn u \, du = -\tfrac{1}{4}\pi K' - \tfrac{1}{2} K \log k.</mrow>
                 </md>
-                (Glaisher, <pubtitle>Proc. Royal Soc.</pubtitle> xxix.)
+                (Glaisher, <pubtitle>Proc. Royal Soc.</pubtitle> <init>XXIX</init>.)
             </p>
         </example>
     </section>
@@ -1674,7 +1674,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading ("elliptic functions*"). -->
-            If<!-- Original: footnote * --><fn>These results are substantially due to Jacobi, <pubtitle>Werke</pubtitle>, i. p. 157.</fn> <m>u \equiv 2Kx/\pi</m>, <m>\sn u</m> is an odd periodic function of <m>x</m> (with period <m>2\pi</m>), which
+            If<!-- Original: footnote * --><fn>These results are substantially due to Jacobi, <pubtitle>Werke</pubtitle>, <init>I</init>. p. 157.</fn> <m>u \equiv 2Kx/\pi</m>, <m>\sn u</m> is an odd periodic function of <m>x</m> (with period <m>2\pi</m>), which
             obviously satisfies Dirichlet's conditions (<xref ref="ch9-section-lebesgue-lemma" text="custom">§ 9·22</xref>) for real values of <m>x</m>; and
             therefore (<xref ref="ch9-section-cosine-sine" text="custom">§ 9·31</xref>) we may expand <m>\sn u</m> as a Fourier sine-series in sines of
             multiples of <m>x</m>, thus
@@ -1854,8 +1854,8 @@
 
         <p>
             The first mathematician to deal with elliptic <em>functions</em> as opposed to elliptic <em>integrals</em>
-            was Gauss (see § <xref ref="ch22-section-lemniscate" text="custom">22·8</xref>), but the first results published were by Abel<!-- Original: footnote † --><fn><pubtitle>Crelle</pubtitle>, ii. pp. 101<ndash/>196.</fn> and Jacobi<!-- Original: footnote ‡ --><fn>Jacobi announced his discovery in two letters (dated June 13, 1827 and August 2, 1827)
-            to Schumacher, who published extracts from them in <pubtitle>Astronomische Nach.</pubtitle> vi. (No. 123) in
+            was Gauss (see § <xref ref="ch22-section-lemniscate" text="custom">22·8</xref>), but the first results published were by Abel<!-- Original: footnote † --><fn><pubtitle>Crelle</pubtitle>, <init>II</init>. pp. 101<ndash/>196.</fn> and Jacobi<!-- Original: footnote ‡ --><fn>Jacobi announced his discovery in two letters (dated June 13, 1827 and August 2, 1827)
+            to Schumacher, who published extracts from them in <pubtitle>Astronomische Nach.</pubtitle> <init>VI</init>. (No. 123) in
             September 1827<mdash/>the month in which Abel's memoir appeared.</fn>.
         </p>
 
@@ -2070,7 +2070,7 @@
         </p>
 
         <p>
-            These integrals were called by Legendre<!-- Original: footnote † --><fn><pubtitle>Exercices de Calcul Intégral</pubtitle>, i. p. 19.</fn> <em>elliptic integrals of the first,
+            These integrals were called by Legendre<!-- Original: footnote † --><fn><pubtitle>Exercices de Calcul Intégral</pubtitle>, <init>I</init>. p. 19.</fn> <em>elliptic integrals of the first,
             second and third kinds</em>, respectively.
         </p>
 
@@ -2156,7 +2156,7 @@
                 and obtain eleven similar formulae for the second differential coefficients of <m>\cn^n u</m>,
                 <m>\dn^n u</m>, <m>\ldots</m> <m>\operatorname{nd}^n u</m>. What is the connexion between these formulae and the reduction
                 formula for <m>\int t^n \{(A_1 t^2 + B_1)(A_2 t^2 + B_2)\}^{-\frac{1}{2}} \, dt</m>?
-                (Jacobi; and Glaisher, <pubtitle>Messenger</pubtitle>, xi.)
+                (Jacobi; and Glaisher, <pubtitle>Messenger</pubtitle>, <init>XI</init>.)
             </p>
         </example>
 
@@ -2199,7 +2199,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading ("The function* E(u)"). -->
-            To reduce<!-- Original: footnote * --><fn>This notation was introduced by Jacobi, <pubtitle>Crelle</pubtitle>, iv. p. 373. In the <pubtitle>Fundamenta Nova</pubtitle>, he
+            To reduce<!-- Original: footnote * --><fn>This notation was introduced by Jacobi, <pubtitle>Crelle</pubtitle>, <init>IV</init>. p. 373. In the <pubtitle>Fundamenta Nova</pubtitle>, he
             writes <m>E(\operatorname{am} u)</m> where we write <m>E(u)</m>.</fn> an integral of the type
             <md>
                 <mrow>\int t^2 \{(A_1 t^2 + B_1)(A_2 t^2 + B_2)\}^{-\frac{1}{2}} \, dt,</mrow>
@@ -2283,7 +2283,7 @@
         <p>
             It is usual (cf. § <xref ref="ch22-section-constant-k" text="custom">22·3</xref>) to call <m>K</m> and <m>E</m> the <em>complete</em> elliptic integrals of the
             first and second kinds. Tables of them <em>qua</em> functions of the modular angle
-            are given by Legendre, <pubtitle>Fonctions Elliptiques</pubtitle>, t. ii.
+            are given by Legendre, <pubtitle>Fonctions Elliptiques</pubtitle>, t. <init>II</init>.
         </p>
 
         <!-- Small type in the original (the examples) -->
@@ -2365,7 +2365,7 @@
             <em>addition-theorems</em> in the strict sense<!-- Original: footnote † --><fn>A theorem due to Weierstrass states that an analytic function, <m>f(z)</m>, possessing an addition-theorem
             in the strict sense must be either (i) an algebraic function of <m>z</m>, or (ii) an algebraic function of <m>\exp(\pi iz/\omega)</m>,
             or (iii) an algebraic function of <m>\wp(z \mid \omega_1, \omega_2)</m>; where <m>\omega</m>, <m>\omega_1</m>, <m>\omega_2</m> are suitably chosen constants.
-            See Forsyth, <pubtitle>Theory of Functions</pubtitle>, Chap. xiii.<!-- The three cases (i), (ii), (iii) are set on lines of their own in the footnote; PreTeXt allows no list in a footnote. --></fn>.]
+            See Forsyth, <pubtitle>Theory of Functions</pubtitle>, Chap. <init>XIII</init>.<!-- The three cases (i), (ii), (iii) are set on lines of their own in the footnote; PreTeXt allows no list in a footnote. --></fn>.]
         </p>
     </section>
 
@@ -2444,7 +2444,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading ("Legendre's relation*"). -->
-            From<!-- Original: footnote * --><fn><pubtitle>Exercices de Calcul Intégral</pubtitle>, i. (1811).</fn> the transformations of <m>E(u)</m> and <m>\mathrm{Z}(u)</m> just obtained, it is possible
+            From<!-- Original: footnote * --><fn><pubtitle>Exercices de Calcul Intégral</pubtitle>, <init>I</init>. (1811).</fn> the transformations of <m>E(u)</m> and <m>\mathrm{Z}(u)</m> just obtained, it is possible
             to derive a remarkable relation connecting the two kinds of complete elliptic
             integrals, namely
             <md>
@@ -2611,7 +2611,7 @@
         <p>
             It is not possible to determine <m>\lim\limits_{k \to 0} K'</m> in the same way because
             <m>(1 - k'^2 \sin^2\phi)^{-\frac{1}{2}}</m> is discontinuous at <m>\phi = 0</m>, <m>k = 0</m>; but it follows from
-            example 21 of Chapter <xref ref="ch14" text="custom">xiv</xref><!-- XREF: ch14, Miscellaneous Example 21 --> (<xref ref="ch14-example-21" text="custom">p. 293</xref>) that, when <m>|\arg k| \lt \pi</m>,
+            example 21 of Chapter <xref ref="ch14" text="custom"><init>XIV</init></xref><!-- XREF: ch14, Miscellaneous Example 21 --> (<xref ref="ch14-example-21" text="custom">p. 293</xref>) that, when <m>|\arg k| \lt \pi</m>,
             <md>
                 <mrow>\lim_{k \to 0} \{K' - \log(4/k)\} = 0.</mrow>
             </md>
@@ -2669,7 +2669,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading ("third kind*"). -->
-            To<!-- Original: footnote * --><fn>Legendre, <pubtitle>Exercices de Calcul Intégral</pubtitle>, i. p. 17; <pubtitle>Fonctions Elliptiques</pubtitle>, i. pp. 14<ndash/>18, 74, 75;
+            To<!-- Original: footnote * --><fn>Legendre, <pubtitle>Exercices de Calcul Intégral</pubtitle>, <init>I</init>. p. 17; <pubtitle>Fonctions Elliptiques</pubtitle>, <init>I</init>. pp. 14<ndash/>18, 74, 75;
             Jacobi, <pubtitle>Fundamenta Nova</pubtitle>, pp. 137<ndash/>172; we employ Jacobi's notation, not Legendre's.</fn> evaluate an integral of the type
             <md>
                 <mrow>\int (1 + Nt^2)^{-1} \{(A_1 t^2 + B_1)(A_2 t^2 + B_2)\}^{-\frac{1}{2}} \, dt</mrow>
@@ -2711,7 +2711,7 @@
         <example xml:id="ch22-example-third-kind-1">
             <p>
                 Obtain the addition-formula<!-- Original: footnote * --><fn>No fewer than 96 forms have been obtained for the expression on the right. See Glaisher,
-                <pubtitle>Messenger</pubtitle>, x. p. 124.</fn>
+                <pubtitle>Messenger</pubtitle>, <init>X</init>. p. 124.</fn>
                 <md>
                     <mrow>\Pi(u, a) + \Pi(v, a) - \Pi(u + v; a) \amp = \tfrac{1}{2} \log \frac{\Theta(u + v + a) \Theta(u - a) \Theta(v - a)}{\Theta(u + v - a) \Theta(u + a) \Theta(v + a)}</mrow>
                     <mrow>\amp = \tfrac{1}{2} \log \frac{1 - k^2 \sn a \sn u \sn v \sn(u + v - a)}{1 + k^2 \sn a \sn u \sn v \sn(u + v + a)}.</mrow>
@@ -2833,7 +2833,7 @@
         </p>
 
         <p>
-            These <em>lemniscate functions</em>, which were the first functions<!-- Original: footnote ‡ --><fn>Gauss, <pubtitle>Werke</pubtitle>, iii. p. 404. The idea of investigating the functions occurred to Gauss on
+            These <em>lemniscate functions</em>, which were the first functions<!-- Original: footnote ‡ --><fn>Gauss, <pubtitle>Werke</pubtitle>, <init>III</init>. p. 404. The idea of investigating the functions occurred to Gauss on
             January 8, 1797.</fn> defined by the
             inversion of an integral, can easily be expressed in terms of elliptic functions
             with modulus <m>1/\sqrt{2}</m>; for, from the formula (§ <xref ref="ch22-section-glaisher-notation" text="custom">22·122</xref> <xref ref="ch22-example-glaisher-notation" text="custom">example</xref>)
@@ -2870,7 +2870,7 @@
                 <mrow>K_0 \amp = 2^{\frac{1}{2}} \int_0^1 (1 - t^4)^{-\frac{1}{2}} \, dt = 2^{-\frac{3}{2}} \int_0^1 u^{-\frac{3}{4}} (1 - u)^{-\frac{1}{2}} \, du</mrow>
                 <mrow>\amp = 2^{-\frac{3}{2}} \Gamma(\tfrac{1}{4}) \Gamma(\tfrac{1}{2})/\Gamma(\tfrac{3}{4}) = \tfrac{1}{4}\pi^{-\frac{1}{2}} \{\Gamma(\tfrac{1}{4})\}^2,</mrow>
             </md>
-            a result first obtained by Legendre<!-- Original: footnote § --><fn><pubtitle>Exercices de Calcul Intégral</pubtitle>, i. p. 209. The value of <m>K_0</m> is <m>1{\cdot}85407468\ldots</m>, while
+            a result first obtained by Legendre<!-- Original: footnote § --><fn><pubtitle>Exercices de Calcul Intégral</pubtitle>, <init>I</init>. p. 209. The value of <m>K_0</m> is <m>1{\cdot}85407468\ldots</m>, while
             <m>\varpi = 2{\cdot}62205756\ldots</m>.</fn>.
         </p>
 
@@ -2884,7 +2884,7 @@
         <example xml:id="ch22-example-lemniscate-1">
             <p>
                 Express <m>K_0</m> in terms of Gamma-functions by using Kummer's formula
-                (see Chapter <xref ref="ch14" text="custom">xiv</xref>, <xref ref="ch14-example-12" text="custom">example 12</xref>, <xref ref="ch14-example-12" text="custom">p. 292</xref>).
+                (see Chapter <xref ref="ch14" text="custom"><init>XIV</init></xref>, <xref ref="ch14-example-12" text="custom">example 12</xref>, <xref ref="ch14-example-12" text="custom">p. 292</xref>).
             </p>
         </example>
 
@@ -2932,7 +2932,7 @@
         <!-- The whole of § 22·81 is in small type in the original. -->
         <p>
             It has been seen that, when <m>k = 1/\sqrt{2}</m>, <m>K</m> can be evaluated in terms of Gamma-functions,
-            and <m>K = K'</m>; this is a special case of a general theorem<!-- Original: footnote * --><fn>Abel, <pubtitle>Oeuvres</pubtitle>, i. p. 377.</fn> that, whenever
+            and <m>K = K'</m>; this is a special case of a general theorem<!-- Original: footnote * --><fn>Abel, <pubtitle>Oeuvres</pubtitle>, <init>I</init>. p. 377.</fn> that, whenever
             <md>
                 <mrow>\frac{K'}{K} = \frac{a + b\sqrt{n}}{c + d\sqrt{n}},</mrow>
             </md>
@@ -2982,7 +2982,7 @@
         </p>
 
         <p>
-            The case of <m>k = \sin \frac{1}{12}\pi</m> was discussed by Legendre<!-- Original: footnote ‡ --><fn><pubtitle>Exercices de Calcul Intégral</pubtitle>, i. pp. 59, 210; <pubtitle>Fonctions Elliptiques</pubtitle>, i. pp. 59, 60.</fn>; he obtained the remarkable
+            The case of <m>k = \sin \frac{1}{12}\pi</m> was discussed by Legendre<!-- Original: footnote ‡ --><fn><pubtitle>Exercices de Calcul Intégral</pubtitle>, <init>I</init>. pp. 59, 210; <pubtitle>Fonctions Elliptiques</pubtitle>, <init>I</init>. pp. 59, 60.</fn>; he obtained the remarkable
             result that, with this value of <m>k</m>,
             <md>
                 <mrow>K' = K\sqrt{3}.</mrow>
@@ -3085,7 +3085,7 @@
                 <md>
                     <mrow>2^{\frac{1}{4}} e^{-\frac{1}{24}\pi} = \prod_{n=0}^{\infty} (1 + e^{-(2n+1)\pi}), \quad 3^{\frac{1}{4}} e^{-\frac{1}{18}\pi\sqrt{3}} = \prod_{n=1}^{\infty} (1 - e^{-2n\pi/\sqrt{3}}).</mrow>
                 </md>
-                (Glaisher, <pubtitle>Messenger</pubtitle>, v.)
+                (Glaisher, <pubtitle>Messenger</pubtitle>, <init>V</init>.)
             </p>
         </example>
 
@@ -3494,7 +3494,7 @@
                         <mrow>\amp \qquad + k^2 \Sigma \{d_1 s_2 s_3 c_2 c_3 (-1 + 2k^2 s_2^2 s_3^2 + 2s_1^2 - k^2 \Sigma s_2^2 s_3^2)\},</mrow>
                         <mrow>D \amp = 1 - 2k^2 \Sigma s_2^2 s_3^2 + 4(k^2 + k^4) s_1^2 s_2^2 s_3^2 - 2k^4 s_1^2 s_2^2 s_3^2 \Sigma s_1^2 + k^4 \Sigma s_2^4 s_3^4,</mrow>
                     </md>
-                    and the summations refer to the suffices 1, 2, 3. (Glaisher, <pubtitle>Messenger</pubtitle>, xi.)
+                    and the summations refer to the suffices 1, 2, 3. (Glaisher, <pubtitle>Messenger</pubtitle>, <init>XI</init>.)
                 </p>
             </statement>
         </exercise>
@@ -3514,7 +3514,7 @@
                         <mrow>C' \amp = d_1 d_2 d_3 (1 - k^2 s_1^2 s_2^2 s_3^2) - k^2 c_1 c_2 c_3 \Sigma s_2 s_3 c_1 d_1,</mrow>
                         <mrow>D' \amp = 1 - k^2 \Sigma s_2^2 s_3^2 + (k^2 + k^4) s_1^2 s_2^2 s_3^2 - k^2 s_1 s_2 s_3 \Sigma s_1 c_2 c_3 d_2 d_3.</mrow>
                     </md>
-                    (Cayley, <pubtitle>Crelle</pubtitle>, xli.)
+                    (Cayley, <pubtitle>Crelle</pubtitle>, <init>XLI</init>.)
                 </p>
             </statement>
         </exercise>
@@ -3539,7 +3539,7 @@
                     <md>
                         <mrow>(s_2 - s_1)(c_3 d_4 - c_4 d_3) + (s_4 - s_3)(c_1 d_2 - c_2 d_1) = 0,</mrow>
                     </md>
-                    which may be proved by the method of example <xref ref="ch22-example-12" text="custom">12</xref>. (Cayley, <pubtitle>Messenger</pubtitle>, xiv.)
+                    which may be proved by the method of example <xref ref="ch22-example-12" text="custom">12</xref>. (Cayley, <pubtitle>Messenger</pubtitle>, <init>XIV</init>.)
                 </p>
             </statement>
         </exercise>
@@ -3562,7 +3562,7 @@
                         <mrow>s_4 c_1 d_2 + s_3 c_2 d_1 + s_2 c_3 d_4 + s_1 c_4 d_3 \amp = 0,</mrow>
                         <mrow>s_4 c_2 d_1 + s_3 c_1 d_2 + s_2 c_4 d_3 + s_1 c_3 d_4 \amp = 0.</mrow>
                     </md>
-                    (Forsyth, <pubtitle>Messenger</pubtitle>, xiv.)
+                    (Forsyth, <pubtitle>Messenger</pubtitle>, <init>XIV</init>.)
                 </p>
             </statement>
         </exercise>
@@ -3579,7 +3579,7 @@
                     <md>
                         <mrow>k'^2 - k^2 k'^2 s_1 s_2 s_3 s_4 + k^2 c_1 c_2 c_3 c_4 - d_1 d_2 d_3 d_4 = 0.</mrow>
                     </md>
-                    (Gudermann, <pubtitle>Crelle</pubtitle>, xviii.)
+                    (Gudermann, <pubtitle>Crelle</pubtitle>, <init>XVIII</init>.)
                 </p>
             </statement>
         </exercise>
@@ -3598,7 +3598,7 @@
                         <mrow>k'^2 (s_1 s_2 - s_3 s_4) + d_1 d_2 c_3 c_4 - c_1 c_2 d_3 d_4 \amp = 0,</mrow>
                         <mrow>s_1 s_2 d_3 d_4 - d_1 d_2 s_3 s_4 + c_3 c_4 - c_1 c_2 \amp = 0.</mrow>
                     </md>
-                    (H. J. S. Smith, <pubtitle>Proc. London Math. Soc.</pubtitle> (1), x.)
+                    (H. J. S. Smith, <pubtitle>Proc. London Math. Soc.</pubtitle> (1), <init>X</init>.)
                 </p>
             </statement>
         </exercise>
@@ -3846,10 +3846,10 @@
                 </p>
 
                 <p>
-                    [See Richelot, <pubtitle>Crelle</pubtitle>, ix. and Cayley, <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> iv. A uniformising variable
+                    [See Richelot, <pubtitle>Crelle</pubtitle>, <init>IX</init>. and Cayley, <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> <init>IV</init>. A uniformising variable
                     for the general cubic in the canonical form <m>X^3 + Y^3 + Z^3 + 6mXYZ = 0</m> has been obtained
                     by Bobek, <pubtitle>Einleitung in die Theorie der elliptischen Funktionen</pubtitle> (Leipzig, 1884), p. 251.
-                    Dixon (<pubtitle>Quarterly Journal</pubtitle>, xxiv.) has developed the theory of elliptic functions by taking
+                    Dixon (<pubtitle>Quarterly Journal</pubtitle>, <init>XXIV</init>.) has developed the theory of elliptic functions by taking
                     the equivalent curve <m>x^3 + y^3 - 3axy = 1</m> as fundamental, instead of the curve
                     <md>
                         <mrow>y^2 = (1 - x^2)(1 - k^2 x^2).]</mrow>
@@ -3939,7 +3939,7 @@
                         <mrow>\int_0^{\frac{1}{2}\pi} (a_1^2 \cos^2\theta + b_1^2 \sin^2\theta)^{-\frac{1}{2}} \, d\theta = \int_0^{\frac{1}{2}\pi} (a^2 \cos^2\theta + b^2 \sin^2\theta)^{-\frac{1}{2}} \, d\theta,</mrow>
                     </md>
                     where <m>a_1</m>, <m>b_1</m> are the arithmetic and geometric means between <m>a</m> and <m>b</m>.
-                    (Gauss, <pubtitle>Werke</pubtitle>, iii. p. 352; Math. Trip. 1895.)
+                    (Gauss, <pubtitle>Werke</pubtitle>, <init>III</init>. p. 352; Math. Trip. 1895.)
                 </p>
             </statement>
         </exercise>
@@ -4089,7 +4089,7 @@
                         <mrow>\frac{k^2 s_1 s_2 s_3 s_4 + c_1 c_2 c_3 c_4}{c_1 c_2 c_3 c_4 + k'^2 s_1 s_2 s_3 s_4} \sum_{r=1}^{4} d_r/(s_r c_r),</mrow>
                         <mrow>-k^2 \{(s_1 s_2 s_3 s_4)^{-1} + (c_1 c_2 c_3 c_4)^{-1} + k^4 (d_1 d_2 d_3 d_4)^{-1}\}^{-1} \sum_{r=1}^{4} 1/(s_r c_r d_r).</mrow>
                     </md>
-                    (Forsyth, <pubtitle>Messenger</pubtitle>, xv.)
+                    (Forsyth, <pubtitle>Messenger</pubtitle>, <init>XV</init>.)
                 </p>
             </statement>
         </exercise>
@@ -4130,7 +4130,7 @@
                     <md>
                         <mrow>a\left(\frac{\pi}{\sqrt{3}}\right)^{\frac{1}{2}} \left\{\left(1 + \frac{1}{\sqrt{3}}\right) \frac{\Gamma(\frac{1}{3})}{\Gamma(\frac{5}{6})} + \frac{2\Gamma(\frac{5}{6})}{\Gamma(\frac{1}{3})}\right\}.</mrow>
                     </md>
-                    (Ramanujan, <pubtitle>Quarterly Journal</pubtitle>, xlv.)
+                    (Ramanujan, <pubtitle>Quarterly Journal</pubtitle>, <init>XLV</init>.)
                 </p>
             </statement>
         </exercise>
@@ -4139,7 +4139,7 @@
         <exercise xml:id="ch22-example-59">
             <statement>
                 <p>
-                    Deduce from example 19 of Chapter <xref ref="ch21" text="custom">xxi</xref><!-- XREF: ch21, Miscellaneous Example 19 --> that
+                    Deduce from example 19 of Chapter <xref ref="ch21" text="custom"><init>XXI</init></xref><!-- XREF: ch21, Miscellaneous Example 19 --> that
                     <md>
                         <mrow>k^2 \cn^3 2u = \frac{-k'^2 + \dn^3 u \dn 3u}{1 + k^2 \sn^3 u \sn 3u}, \quad \dn^3 2u = \frac{k'^2 + k^2 \cn^3 u \cn 3u}{1 + k^2 \sn^3 u \sn 3u}.</mrow>
                     </md>
@@ -4161,17 +4161,17 @@
                         <mrow>u = \{\sn \tfrac{1}{2}(C - z) \cn \tfrac{1}{2}(C - z) \dn \tfrac{1}{2}(C - z)\}^{-\frac{1}{2}} \{A + B \sn^2 \tfrac{1}{2}(C - z)\},</mrow>
                     </md>
                     where <m>A</m> and <m>B</m> are arbitrary constants and <m>C = 2K + iK'</m>.
-                    (Jamet, <pubtitle>Comptes Rendus</pubtitle>, cxi.)
+                    (Jamet, <pubtitle>Comptes Rendus</pubtitle>, <init>CXI</init>.)
                 </p>
 
                 <p>
-                    [See also Brioschi, <pubtitle>Comptes Rendus</pubtitle>, lxxxvi. If <m>v</m> be written for <m>z - 2K - iK'</m> the
+                    [See also Brioschi, <pubtitle>Comptes Rendus</pubtitle>, <init>LXXXVI</init>. If <m>v</m> be written for <m>z - 2K - iK'</m> the
                     equation becomes
                     <md>
                         <mrow>\frac{1}{u} \frac{d^2 u}{dv^2} = \tfrac{3}{4} \wp(v),</mrow>
                     </md>
                     of which the corresponding solution, <m>u = \{\wp'(\frac{1}{2}v)\}^{-\frac{1}{2}} \{A_1 \wp(\frac{1}{2}v) + B_1\}</m>, was given in 1880
-                    by Halphen, <pubtitle>Mémoires par divers savants</pubtitle>, xxviii. (i), p. 105.
+                    by Halphen, <pubtitle>Mémoires par divers savants</pubtitle>, <init>XXVIII</init>. (i), p. 105.
                 </p>
 
                 <p>
@@ -4182,9 +4182,9 @@
                     (which assumes the form given on p. 199<!-- XREF: ch10, page 199 (PDF 211), Lamé's equation in the form given there -->, when <m>\wp(v)</m> is taken as a new independent
                     variable); this equation was solved in 1877, for integral values of <m>n</m>, by Hermite (who
                     used Jacobian elliptic functions), <pubtitle>Sur quelques applications des fonctions elliptiques</pubtitle>
-                    (<pubtitle>Comptes Rendus</pubtitle>, lxxxv., published separately, 1885). The corresponding solutions of
+                    (<pubtitle>Comptes Rendus</pubtitle>, <init>LXXXV</init>., published separately, 1885). The corresponding solutions of
                     the equation with Weierstrassian functions are given by Halphen, <pubtitle>Fonctions elliptiques</pubtitle>,
-                    ii., and also by Forsyth, <pubtitle>Differential Equations</pubtitle>, iv.]
+                    <init>II</init>., and also by Forsyth, <pubtitle>Differential Equations</pubtitle>, <init>IV</init>.]
                 </p>
             </statement>
         </exercise>

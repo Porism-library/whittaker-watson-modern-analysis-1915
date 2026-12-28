@@ -362,7 +362,7 @@
 
         <p>
             <!-- The footnote mark * is printed on "lemma" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            The results<!-- Original: footnote * (on the heading) --><fn>Jordan, <pubtitle>Cours d'Analyse</pubtitle>, t. ii. § 270.</fn> of § <xref ref="ch6-section-sines-cosines" text="custom">6·221</xref> are true if <m>Q(z)</m> be subject to the less stringent
+            The results<!-- Original: footnote * (on the heading) --><fn>Jordan, <pubtitle>Cours d'Analyse</pubtitle>, t. <init>II</init>. § 270.</fn> of § <xref ref="ch6-section-sines-cosines" text="custom">6·221</xref> are true if <m>Q(z)</m> be subject to the less stringent
             condition <m>Q(z) \to 0</m> uniformly when <m>0 \leqslant \arg z \leqslant \pi</m> as <m>| z | \to \infty</m> in place of the
             condition <m>zQ(z) \to 0</m> uniformly.
         </p>
@@ -916,7 +916,7 @@
         <title>Connexion between the zeros of a function and the zeros of its derivate</title>
 
         <p>
-            Macdonald<!-- Original: footnote * --><fn><pubtitle>Proc. London Math. Soc.</pubtitle> xxix. (1898).</fn> has shewn that
+            Macdonald<!-- Original: footnote * --><fn><pubtitle>Proc. London Math. Soc.</pubtitle> <init>XXIX</init>. (1898).</fn> has shewn that
         </p>
 
         <!-- Original: unnumbered theorem (Macdonald's), set in italics inside the sentence "Macdonald has shewn that ...", page 121 (PDF 133) -->
@@ -989,9 +989,9 @@
     <references xml:id="ch6-references">
         <title>References</title>
 
-        <biblio type="raw" xml:id="ch6-biblio-jordan">M. C. Jordan, <pubtitle>Cours d'Analyse</pubtitle>, t. ii. Chap. vi.</biblio>
-        <biblio type="raw" xml:id="ch6-biblio-goursat">E. Goursat, <pubtitle>Cours d'Analyse</pubtitle>, Chap. xiv.</biblio>
-        <biblio type="raw" xml:id="ch6-biblio-lindelof">E. Lindelöf, <pubtitle>Le Calcul des Résidus</pubtitle>, Chap. ii.</biblio>
+        <biblio type="raw" xml:id="ch6-biblio-jordan">M. C. Jordan, <pubtitle>Cours d'Analyse</pubtitle>, t. <init>II</init>. Chap. <init>VI</init>.</biblio>
+        <biblio type="raw" xml:id="ch6-biblio-goursat">E. Goursat, <pubtitle>Cours d'Analyse</pubtitle>, Chap. <init>XIV</init>.</biblio>
+        <biblio type="raw" xml:id="ch6-biblio-lindelof">E. Lindelöf, <pubtitle>Le Calcul des Résidus</pubtitle>, Chap. <init>II</init>.</biblio>
     </references>
 
     <!-- page 122 (PDF 134) -->
@@ -1161,7 +1161,7 @@
                     of <m>AB</m> and whose radius is <m>\frac{1}{2} AB \cot \dfrac{\pi}{n}</m>.
                 </p>
                 <p>
-                    (Grace, <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> xi.)
+                    (Grace, <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> <init>XI</init>.)
                 </p>
             </statement>
         </exercise>
@@ -1278,7 +1278,7 @@
                     </md>
                 </p>
                 <p>
-                    [This result is due to Jacobi, <pubtitle>Ges. Werke</pubtitle>, ii. p. 188.]
+                    [This result is due to Jacobi, <pubtitle>Ges. Werke</pubtitle>, <init>II</init>. p. 188.]
                 </p>
             </statement>
         </exercise>
@@ -1294,7 +1294,7 @@
                     </md>
                 </p>
                 <p>
-                    (Jacobi; and Landsberg, <pubtitle>Crelle</pubtitle>, cxi.)
+                    (Jacobi; and Landsberg, <pubtitle>Crelle</pubtitle>, <init>CXI</init>.)
                 </p>
             </statement>
         </exercise>

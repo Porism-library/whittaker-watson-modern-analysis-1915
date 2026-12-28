@@ -301,7 +301,7 @@
 
         <p>
             Functions belonging to these respective classes will be discussed in this
-            chapter and in Chapter <xref ref="ch22" text="custom">xxii</xref> under the names of Weierstrassian and
+            chapter and in Chapter <xref ref="ch22" text="custom"><init>XXII</init></xref> under the names of Weierstrassian and
             Jacobian elliptic functions respectively; and it will be shewn that any
             elliptic function is expressible in terms of functions of either of these
             types.
@@ -399,9 +399,9 @@
         </p>
 
         <p>
-            The introduction of this function <m>\wp(z)</m> is due to Weierstrass<!-- Original: footnote † --><fn><pubtitle>Werke</pubtitle>, ii. pp. 245<ndash/>255. The subject-matter of the greater part of this chapter is due to
+            The introduction of this function <m>\wp(z)</m> is due to Weierstrass<!-- Original: footnote † --><fn><pubtitle>Werke</pubtitle>, <init>II</init>. pp. 245<ndash/>255. The subject-matter of the greater part of this chapter is due to
             Weierstrass, and is contained in his lectures, of which an account has been published by Schwarz.
-            See also Cayley, <pubtitle>Liouville</pubtitle>, x. (1845), and Eisenstein, <pubtitle>Crelle</pubtitle>, xxxv. (1847).</fn>; we now
+            See also Cayley, <pubtitle>Liouville</pubtitle>, <init>X</init>. (1845), and Eisenstein, <pubtitle>Crelle</pubtitle>, <init>XXXV</init>. (1847).</fn>; we now
             proceed to discuss properties of <m>\wp(z)</m>, and in the course of the investigation
             it will appear that <m>\wp(z)</m> is an elliptic function with periods <m>2\omega_1</m>, <m>2\omega_2</m>.
         </p>
@@ -410,7 +410,7 @@
         <p>
             For purposes of numerical computation the series for <m>\wp(z)</m> is useless on account of the
             slowness of its convergence. Elliptic functions free from this defect will be obtained in
-            Chapter <xref ref="ch21" text="custom">xxi</xref>.
+            Chapter <xref ref="ch21" text="custom"><init>XXI</init></xref>.
         </p>
 
         <!-- Original: Example (of § 20·2) -->
@@ -853,7 +853,7 @@
 
             <p>
                 It should be noted that the left-hand side of the equation is half the Schwarzian
-                derivative<!-- Original: footnote † --><fn>Cayley, <pubtitle>Camb. Phil. Trans.</pubtitle> xiii. p. 5.</fn> of <m>z</m> with respect to <m>y</m>; and so <m>z</m> is the quotient of two solutions of the
+                derivative<!-- Original: footnote † --><fn>Cayley, <pubtitle>Camb. Phil. Trans.</pubtitle> <init>XIII</init>. p. 5.</fn> of <m>z</m> with respect to <m>y</m>; and so <m>z</m> is the quotient of two solutions of the
                 equation
                 <md>
                     <mrow>\frac{d^2 v}{dy^2} + \left\{\frac{3}{16} \sum_{r=1}^{3} (y - e_r)^{-2} - \frac{3}{8} y \prod_{r=1}^{3} (y - e_r)^{-1}\right\} v = 0.]</mrow>
@@ -1079,7 +1079,7 @@
         <title>Abel's method of proving the addition-theorem for <m>\wp(z)</m></title>
 
         <p>
-            The following outline of a method<!-- Original: footnote *, printed on "Abel's" in the heading --><fn>See Abel, <pubtitle>Oeuvres</pubtitle>, i. pp. 145<ndash/>211.</fn> of establishing the addition-theorem for <m>\wp(z)</m> is
+            The following outline of a method<!-- Original: footnote *, printed on "Abel's" in the heading --><fn>See Abel, <pubtitle>Oeuvres</pubtitle>, <init>I</init>. pp. 145<ndash/>211.</fn> of establishing the addition-theorem for <m>\wp(z)</m> is
             instructive, though a completely rigorous proof would be long and tedious.
         </p>
 
@@ -1377,7 +1377,7 @@
 
         <p>
             We shall next introduce the function<!-- Original: footnote *, printed on "function" in the heading --><fn>This function should not, of course, be confused with the Zeta-function of Riemann,
-            discussed in Chapter <xref ref="ch13" text="custom">xiii</xref>.</fn> <m>\zeta(z)</m> defined by the equation
+            discussed in Chapter <xref ref="ch13" text="custom"><init>XIII</init></xref>.</fn> <m>\zeta(z)</m> defined by the equation
             <md>
                 <mrow>\frac{d\zeta(z)}{dz} = -\wp(z),</mrow>
             </md>
@@ -1474,7 +1474,7 @@
                 <md>
                     <mrow>\{\zeta(x) + \zeta(y) + \zeta(z)\}^2 + \zeta'(x) + \zeta'(y) + \zeta'(z) = 0.</mrow>
                 </md>
-                (Frobenius u. Stickelberger, <pubtitle>Crelle</pubtitle>, lxxxviii.)
+                (Frobenius u. Stickelberger, <pubtitle>Crelle</pubtitle>, <init>LXXXVIII</init>.)
             </p>
 
             <p>
@@ -1630,7 +1630,7 @@
 
         <p>
             The four Sigma-functions are analogous to the four Theta-functions discussed
-            in Chapter <xref ref="ch21" text="custom">xxi</xref> (see <xref ref="ch21-section-notations" text="custom">§ 21·9</xref>).
+            in Chapter <xref ref="ch21" text="custom"><init>XXI</init></xref> (see <xref ref="ch21-section-notations" text="custom">§ 21·9</xref>).
         </p>
 
         <!-- Small type in the original (the Examples of § 20·421). The dots in the margin before Examples 1, 2 and 3 (zoom p453ex) are specks, not the book's marks, and are not transcribed. -->
@@ -2051,7 +2051,7 @@
         <!-- page 446 (PDF 458) -->
         <p>
             Let <m>a_0 x^4 + 4a_1 x^3 + 6a_2 x^2 + 4a_3 x + a_4 \equiv f(x)</m> be any quartic polynomial
-            which has no repeated factors; and let its invariants<!-- Original: footnote * --><fn>Burnside and Panton, <pubtitle>Theory of Equations</pubtitle>, ii. p. 113.</fn> be
+            which has no repeated factors; and let its invariants<!-- Original: footnote * --><fn>Burnside and Panton, <pubtitle>Theory of Equations</pubtitle>, <init>II</init>. p. 113.</fn> be
             <md>
                 <mrow>g_2 \amp \equiv a_0 a_4 - 4a_1 a_3 + 3a_2^2,</mrow>
                 <mrow>g_3 \amp \equiv a_0 a_2 a_4 + 2a_1 a_2 a_3 - a_2^3 - a_0 a_3^2 - a_1^2 a_4.</mrow>
@@ -2190,7 +2190,7 @@
 
         <p>
             The theorem<!-- Original: footnote *, printed on "uniformisation" in the heading --><fn>This term employs the word <em>uniform</em> in the sense <em>one-valued</em>. To prevent confusion with
-            the idea of uniformity as explained in Chapter <xref ref="ch3" text="custom">iii</xref>, throughout the present work we have used the
+            the idea of uniformity as explained in Chapter <xref ref="ch3" text="custom"><init>III</init></xref>, throughout the present work we have used the
             phrase <sq>one-valued function</sq> as being preferable to <sq>uniform function.</sq></fn> of § <xref ref="ch20-section-integration-quartic" text="custom">20·6</xref> may be stated somewhat differently thus:
         </p>
 
@@ -2237,15 +2237,15 @@
 
         <p>
             Curves whose deficiency is zero are called <em>unicursal curves</em>. If <m>f(x, y) = 0</m> is the equation
-            of a unicursal curve, it is well known<!-- Original: footnote † --><fn>See Salmon, <pubtitle>Higher Plane Curves</pubtitle>, Chapter ii.</fn> that <m>x</m> and <m>y</m> can be expressed as <em>rational functions
+            of a unicursal curve, it is well known<!-- Original: footnote † --><fn>See Salmon, <pubtitle>Higher Plane Curves</pubtitle>, Chapter <init>II</init>.</fn> that <m>x</m> and <m>y</m> can be expressed as <em>rational functions
             of a parameter</em>. Since rational functions are one-valued, this parameter is a <em>uniformising
             variable</em> for the curve in question.
         </p>
 
         <p>
             Next consider curves of genus unity; let <m>f(x, y) = 0</m> be such a curve; then it has
-            been shewn by Clebsch<!-- Original: footnote ‡ --><fn><pubtitle>Crelle</pubtitle>, lxiv. pp. 210<ndash/>270. A proof of the result of Clebsch is given by Forsyth, <pubtitle>Theory of
-            Functions</pubtitle>, pp. 536<ndash/>538. See also Cayley, <pubtitle>Proc. London Math. Soc.</pubtitle> iv. pp. 347<ndash/>352.</fn> that <m>x</m> and <m>y</m> can be expressed as rational functions of <m>\xi</m> and <m>\eta</m>
+            been shewn by Clebsch<!-- Original: footnote ‡ --><fn><pubtitle>Crelle</pubtitle>, <init>LXIV</init>. pp. 210<ndash/>270. A proof of the result of Clebsch is given by Forsyth, <pubtitle>Theory of
+            Functions</pubtitle>, pp. 536<ndash/>538. See also Cayley, <pubtitle>Proc. London Math. Soc.</pubtitle> <init>IV</init>. pp. 347<ndash/>352.</fn> that <m>x</m> and <m>y</m> can be expressed as rational functions of <m>\xi</m> and <m>\eta</m>
             where <m>\eta^2</m> is a polynomial in <m>\xi</m> of degree three or four. Then, by § <xref ref="ch20-section-integration-quartic" text="custom">20·6</xref>, <m>\xi</m> and <m>\eta</m> can be
             expressed as rational functions of <m>\wp(z)</m> and <m>\wp'(z)</m> (these functions being formed with
             suitable invariants), and so <m>x</m> and <m>y</m> can be expressed as one-valued (elliptic) functions of <m>z</m>,
@@ -2256,7 +2256,7 @@
             When the genus of the algebraic curve <m>f(x, y) = 0</m> is greater than unity, the uniformisation
             can be effected by means of what are known as <em>automorphic functions</em>. Two classes
             of such functions of genus greater than unity have been constructed, the first by Weber
-            (<pubtitle>Göttinger Nach.</pubtitle>, 1886), the other by Whittaker (<pubtitle>Phil. Trans.</pubtitle> cxcii. pp. 1<ndash/>32, 1898).
+            (<pubtitle>Göttinger Nach.</pubtitle>, 1886), the other by Whittaker (<pubtitle>Phil. Trans.</pubtitle> <init>CXCII</init>. pp. 1<ndash/>32, 1898).
             The analogue of the period-parallelogram is known as the <sq>fundamental polygon.</sq> In the
             case of Weber's functions this polygon is <sq>multiply-connected,</sq> i.e. it consists of a region
             containing islands which have to be regarded as not belonging to it; whereas in the case
@@ -2272,11 +2272,11 @@
     <references xml:id="ch20-references">
         <title>References</title>
         <!-- The dash in "245 255" did not print (zoom p460ref1); supplied. -->
-        <biblio type="raw" xml:id="ch20-biblio-weierstrass">K. Weierstrass, <pubtitle>Werke</pubtitle>, Bd. i. pp. 1<ndash/>49, Bd. ii. pp. 245<ndash/>255, 257<ndash/>309.</biblio>
+        <biblio type="raw" xml:id="ch20-biblio-weierstrass">K. Weierstrass, <pubtitle>Werke</pubtitle>, Bd. <init>I</init>. pp. 1<ndash/>49, Bd. <init>II</init>. pp. 245<ndash/>255, 257<ndash/>309.</biblio>
         <biblio type="raw" xml:id="ch20-biblio-briot-bouquet">C. Briot et J. C. Bouquet, <pubtitle>Théorie des fonctions elliptiques.</pubtitle></biblio>
         <biblio type="raw" xml:id="ch20-biblio-schwarz">H. A. Schwarz, <pubtitle>Formeln und Lehrsätze zum Gebrauche der elliptischen Funktionen, Nach Vorlesungen und Aufzeichnungen des Herrn Prof. K. Weierstrass.</pubtitle></biblio>
-        <biblio type="raw" xml:id="ch20-biblio-daniels">A. L. Daniels, <sq>Notes on Weierstrass' methods,</sq> <pubtitle>American Journal</pubtitle>, vi. pp. 177<ndash/>182, 253<ndash/>269; vii. pp. 82<ndash/>99.</biblio>
-        <biblio type="raw" xml:id="ch20-biblio-liouville">J. Liouville (Lectures published by C. W. Borchardt), <pubtitle>Crelle</pubtitle>, lxxx. pp. 277<ndash/>311.</biblio>
+        <biblio type="raw" xml:id="ch20-biblio-daniels">A. L. Daniels, <sq>Notes on Weierstrass' methods,</sq> <pubtitle>American Journal</pubtitle>, <init>VI</init>. pp. 177<ndash/>182, 253<ndash/>269; <init>VII</init>. pp. 82<ndash/>99.</biblio>
+        <biblio type="raw" xml:id="ch20-biblio-liouville">J. Liouville (Lectures published by C. W. Borchardt), <pubtitle>Crelle</pubtitle>, <init>LXXX</init>. pp. 277<ndash/>311.</biblio>
         <biblio type="raw" xml:id="ch20-biblio-enneper">A. Enneper, <pubtitle>Elliptische Funktionen.</pubtitle> (Zweite Auflage, von F. Müller, Halle 1890.)</biblio>
         <biblio type="raw" xml:id="ch20-biblio-tannery-molk">J. Tannery et J. Molk, <pubtitle>Fonctions Elliptiques.</pubtitle></biblio>
     </references>
@@ -2431,7 +2431,7 @@
                         <mrow>(xy + cx + cy + \tfrac{1}{4} g_2)^2 = 4 (x + y + c)(cxy - \tfrac{1}{4} g_3),</mrow>
                     </md>
                     where <m>c = \wp(2a)</m>.
-                    (Burnside, <pubtitle>Messenger</pubtitle>, xxi.)
+                    (Burnside, <pubtitle>Messenger</pubtitle>, <init>XXI</init>.)
                 </p>
             </statement>
         </exercise>
@@ -2543,7 +2543,7 @@
                     <md>
                         <mrow>g_2 = 2p + \frac{1}{12} p^4, \quad g_3 = -1 - \frac{1}{6} p^3 - \frac{1}{216} p^6.</mrow>
                     </md>
-                    (De Brun, <pubtitle>Öfversigt af K. Vet. Akad., Stockholm</pubtitle>, liv.)
+                    (De Brun, <pubtitle>Öfversigt af K. Vet. Akad., Stockholm</pubtitle>, <init>LIV</init>.)
                 </p>
             </statement>
         </exercise>
@@ -2636,7 +2636,7 @@
                     </md>
                     where the product is taken for pairs of all integral values of <m>\lambda</m> and <m>\mu</m> from 0 to <m>n</m>, such
                     that <m>\lambda \lt \mu</m>.
-                    (Frobenius u. Stickelberger<!-- Original: footnote * --><fn>See also Hermite, <pubtitle>Crelle</pubtitle>, lxxxii. p. 346.</fn>, <pubtitle>Crelle</pubtitle>, lxxxiii. p. 179.)
+                    (Frobenius u. Stickelberger<!-- Original: footnote * --><fn>See also Hermite, <pubtitle>Crelle</pubtitle>, <init>LXXXII</init>. p. 346.</fn>, <pubtitle>Crelle</pubtitle>, <init>LXXXIII</init>. p. 179.)
                 </p>
             </statement>
         </exercise>
@@ -2729,7 +2729,7 @@
                     <md>
                         <mrow>a_1 \wp(z + b) + a_2 \wp'(z + b) + \ldots + a_n \wp^{(n-1)}(z + b),</mrow>
                     </md>
-                    where <m>b</m>, <m>a_1</m>, <m>a_2</m>, <m>\ldots</m> <m>a_n</m> are constants. (Painlevé, <pubtitle>Bulletin de la Soc. Math.</pubtitle> xxvii.)
+                    where <m>b</m>, <m>a_1</m>, <m>a_2</m>, <m>\ldots</m> <m>a_n</m> are constants. (Painlevé, <pubtitle>Bulletin de la Soc. Math.</pubtitle> <init>XXVII</init>.)
                 </p>
             </statement>
         </exercise>
@@ -2850,7 +2850,7 @@
                     <md>
                         <mrow>\begin{vmatrix} \wp'(z) \amp \wp''(z) \ldots \wp^{(n-1)}(z) \\ \wp''(z) \amp \wp'''(z) \ldots \wp^{(n)}(z) \\ \cdots\cdots \amp \cdots\cdots\cdots\cdots \\ \cdots\cdots \amp \cdots\cdots\cdots\cdots \\ \wp^{(n-1)}(z) \amp \wp^{(n)}(z) \ldots \wp^{(2n-3)}(z) \end{vmatrix} = (-)^{n-1} \{1\,!\; 2\,! \ldots (n - 1)\,!\}^2 \sigma(nu)/\{\sigma(u)\}^{n^2}.</mrow>
                     </md>
-                    (Kiepert, <pubtitle>Crelle</pubtitle>, lxxvi.)
+                    (Kiepert, <pubtitle>Crelle</pubtitle>, <init>LXXVI</init>.)
                 </p>
             </statement>
         </exercise>
@@ -2920,7 +2920,7 @@
                     <md>
                         <mrow>x^2 = a + \frac{1}{6} \frac{1}{\wp^2(z) - \wp^2(z_0)}, \quad g_2 = \frac{2b}{3a(a - b)}, \quad g_3 = 0, \quad \wp^2(z_0) = \frac{1}{6(a - b)}.</mrow>
                     </md>
-                    (Dolbnia, <pubtitle>Darboux' Bulletin</pubtitle> (2), xix.)
+                    (Dolbnia, <pubtitle>Darboux' Bulletin</pubtitle> (2), <init>XIX</init>.)
                 </p>
             </statement>
         </exercise>

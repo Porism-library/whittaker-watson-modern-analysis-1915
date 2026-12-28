@@ -13,11 +13,11 @@
         <p>
             In this chapter we shall consider a class of functions known as <em>Bessel
             functions</em> which have many analogies with the Legendre functions of
-            Chapter <xref ref="ch15" text="custom">xv</xref>. Just as the Legendre functions proved to be particular
+            Chapter <xref ref="ch15" text="custom"><init>XV</init></xref>. Just as the Legendre functions proved to be particular
             forms of the hypergeometric function with three regular singularities, so
             the Bessel functions are particular forms of the confluent hypergeometric
             function with one regular and one irregular singularity. As in the case of
-            the Legendre functions, we first introduce<!-- Original: footnote * --><fn>This procedure is due to Schlömilch, <pubtitle>Zeitschrift für Math.</pubtitle> ii. (1857).</fn> a certain set of the Bessel functions
+            the Legendre functions, we first introduce<!-- Original: footnote * --><fn>This procedure is due to Schlömilch, <pubtitle>Zeitschrift für Math.</pubtitle> <init>II</init>. (1857).</fn> a certain set of the Bessel functions
             as coefficients in an expansion.
         </p>
 
@@ -475,9 +475,9 @@
         <p>
             The relations of § <xref ref="ch17-section-recurrence" text="custom">17·21</xref> enable us to deduce the interesting theorem that
             <em>between any two consecutive real zeros of <m>z^{-n} J_n(z)</m>, there lies one and only one
-            zero</em><!-- Original: footnote * --><fn>Proofs of this theorem have been given by Bôcher, <pubtitle>Bull. American Math. Soc.</pubtitle> iv. (1897),
-            p. 206; Gegenbauer, <pubtitle>Monatshefte für Math.</pubtitle> viii. (1897); and Porter, <pubtitle>Bull. American Math.
-            Soc.</pubtitle> iv. (1898), p. 274.</fn> <em>of <m>z^{-n} J_{n+1}(z)</m>.</em>
+            zero</em><!-- Original: footnote * --><fn>Proofs of this theorem have been given by Bôcher, <pubtitle>Bull. American Math. Soc.</pubtitle> <init>IV</init>. (1897),
+            p. 206; Gegenbauer, <pubtitle>Monatshefte für Math.</pubtitle> <init>VIII</init>. (1897); and Porter, <pubtitle>Bull. American Math.
+            Soc.</pubtitle> <init>IV</init>. (1898), p. 274.</fn> <em>of <m>z^{-n} J_{n+1}(z)</m>.</em>
         </p>
 
         <!-- page 355 (PDF 367) -->
@@ -486,7 +486,7 @@
             <md>
                 <mrow>z^{-n} J_{n+1}(z) = \frac{d}{dz} \{z^{-n} J_n(z)\},</mrow>
             </md>
-            it follows from Rolle's theorem<!-- Original: footnote * --><fn>This is proved in Burnside and Panton's <pubtitle>Theory of Equations</pubtitle> (i. p. 157) for polynomials.
+            it follows from Rolle's theorem<!-- Original: footnote * --><fn>This is proved in Burnside and Panton's <pubtitle>Theory of Equations</pubtitle> (<init>I</init>. p. 157) for polynomials.
             It may be deduced for any functions with continuous differential coefficients by using the First
             Mean Value Theorem (<xref ref="ch4-section-mean-value" text="custom">§ 4·14</xref>).</fn> that between each consecutive pair of zeros
             of <m>z^{-n} J_n(z)</m> there is at least one zero of <m>z^{-n} J_{n+1}(z)</m>.
@@ -608,7 +608,7 @@
         <title>The modification of Bessel's integral when <m>n</m> is not an integer</title>
 
         <p>
-            We shall now shew that<!-- Original: footnote * --><fn>This result is due to Schläfli, <pubtitle>Math. Ann.</pubtitle> iii.</fn>, for general values of <m>n</m>,
+            We shall now shew that<!-- Original: footnote * --><fn>This result is due to Schläfli, <pubtitle>Math. Ann.</pubtitle> <init>III</init>.</fn>, for general values of <m>n</m>,
             <!-- Original: (A); the dotted leader before the label is not kept. -->
             <md>
                 <mrow xml:id="ch17-eq-schlafli-A">J_n(z) = \frac{1}{\pi} \int_0^{\pi} \cos(n\theta - z\sin\theta) \, d\theta - \frac{\sin n\pi}{\pi} \int_0^{\infty} e^{-n\theta - z\sinh\theta} \, d\theta, \tag{A}</mrow>
@@ -690,8 +690,8 @@
         </p>
 
         <p>
-            Equation <xref ref="ch17-eq-schlafli-A" text="custom">(A)</xref> is due to Schläfli, <pubtitle>Math. Ann.</pubtitle> iii. (1871), and equation <xref ref="ch17-eq-schlafli-B" text="custom">(B)</xref> was given by
-            Sonine, <pubtitle>Math. Ann.</pubtitle> xvi. (1880).
+            Equation <xref ref="ch17-eq-schlafli-A" text="custom">(A)</xref> is due to Schläfli, <pubtitle>Math. Ann.</pubtitle> <init>III</init>. (1871), and equation <xref ref="ch17-eq-schlafli-B" text="custom">(B)</xref> was given by
+            Sonine, <pubtitle>Math. Ann.</pubtitle> <init>XVI</init>. (1880).
         </p>
 
         <p>
@@ -817,7 +817,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading ("Hankel's contour integral*"); the note is hung on the first words of the section. -->
-            Consider the integral<!-- Original: footnote * --><fn><pubtitle>Math. Ann.</pubtitle> i.</fn>
+            Consider the integral<!-- Original: footnote * --><fn><pubtitle>Math. Ann.</pubtitle> <init>I</init>.</fn>
             <md>
                 <mrow>y = z^n \int_A^{(1+, -1-)} (t^2 - 1)^{n - \frac{1}{2}} \cos(zt) \, dt,</mrow>
             </md>
@@ -1017,7 +1017,7 @@
         <!-- Original: Example 1 (of § 17·4) -->
         <example xml:id="ch17-example-legendre-connexion-1">
             <p>
-                Shew that<!-- Original: footnote † --><fn>The special case of this when <m>m = 0</m> was given by Mehler, <pubtitle>Crelle</pubtitle>, lxviii.</fn>
+                Shew that<!-- Original: footnote † --><fn>The special case of this when <m>m = 0</m> was given by Mehler, <pubtitle>Crelle</pubtitle>, <init>LXVIII</init>.</fn>
                 <!-- The exponent -m of n is printed with a worn m (zoom p373d); read as -m. -->
                 <md>
                     <mrow>\lim_{n \to \infty} \left[n^{-m} P_n^m\left(\cos\frac{z}{n}\right)\right] = J_m(z).</mrow>
@@ -1095,15 +1095,15 @@
         </p>
 
         <p>
-            This asymptotic expansion was given by Poisson<!-- Original: footnote * --><fn><pubtitle>Journal de l'Éc. Polytechnique</pubtitle> (1), cah. 19 (1823).</fn> (for <m>n = 0</m>) and by Jacobi<!-- Original: footnote † --><fn><pubtitle>Astron. Nach.</pubtitle> xxviii. p. 94.</fn> (for
+            This asymptotic expansion was given by Poisson<!-- Original: footnote * --><fn><pubtitle>Journal de l'Éc. Polytechnique</pubtitle> (1), cah. 19 (1823).</fn> (for <m>n = 0</m>) and by Jacobi<!-- Original: footnote † --><fn><pubtitle>Astron. Nach.</pubtitle> <init>XXVIII</init>. p. 94.</fn> (for
             general integral values of <m>n</m>) for real values of <m>z</m>. Complex values of <m>z</m> were considered by
-            Hankel<!-- Original: footnote ‡ --><fn><pubtitle>Math. Ann.</pubtitle> i. p. 467.</fn> and several subsequent writers. The method of obtaining the expansion here
-            given is due to Barnes<!-- Original: footnote § --><fn><pubtitle>Trans. Camb. Phil. Soc.</pubtitle> xx. p. 274.</fn>.
+            Hankel<!-- Original: footnote ‡ --><fn><pubtitle>Math. Ann.</pubtitle> <init>I</init>. p. 467.</fn> and several subsequent writers. The method of obtaining the expansion here
+            given is due to Barnes<!-- Original: footnote § --><fn><pubtitle>Trans. Camb. Phil. Soc.</pubtitle> <init>XX</init>. p. 274.</fn>.
         </p>
 
         <p>
             Asymptotic expansions for <m>J_n(z)</m> when the order <m>n</m> is large have been given by Debye
-            (<pubtitle>Math. Ann.</pubtitle> lxvii. pp. 535<ndash/>558, <pubtitle>München. Sitzungsberichte</pubtitle>, xl. 1910, Abh. 5) and Nicholson
+            (<pubtitle>Math. Ann.</pubtitle> <init>LXVII</init>. pp. 535<ndash/>558, <pubtitle>München. Sitzungsberichte</pubtitle>, <init>XL</init>. 1910, Abh. 5) and Nicholson
             (<pubtitle>Phil. Mag.</pubtitle> 1907).
         </p>
 
@@ -1153,7 +1153,7 @@
 
             <p>
                 Further, determine <m>A</m> and <m>B</m> so that this may represent <m>J_n(z)</m>.
-                (Schafheitlin, <pubtitle>Crelle</pubtitle>, cxiv.)
+                (Schafheitlin, <pubtitle>Crelle</pubtitle>, <init>CXIV</init>.)
             </p>
         </example>
     </section>
@@ -1189,7 +1189,7 @@
                 <mrow>Y_n(z) = 2\pi e^{n\pi i} \frac{J_n(z) \cos n\pi - J_{-n}(z)}{\sin 2n\pi},</mrow>
             </md>
             which is a solution of Bessel's equation when <m>2n</m> is not an integer. The
-            introduction of this function <m>Y_n(z)</m> is due to Hankel<!-- Original: footnote * --><fn><pubtitle>Math. Ann.</pubtitle> i. p. 472.</fn>.
+            introduction of this function <m>Y_n(z)</m> is due to Hankel<!-- Original: footnote * --><fn><pubtitle>Math. Ann.</pubtitle> <init>I</init>. p. 472.</fn>.
         </p>
 
         <!-- page 364 (PDF 376) -->
@@ -1367,7 +1367,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading ("argument*"); the note is hung on the first words of the section. -->
-            The function<!-- Original: footnote * --><fn>This notation was introduced by Basset, <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> vi.</fn>
+            The function<!-- Original: footnote * --><fn>This notation was introduced by Basset, <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> <init>VI</init>.</fn>
             <md>
                 <mrow>I_n(z) = i^{-n} J_n(iz) = \sum_{r=0}^{\infty} \frac{(\frac{1}{2}z)^{n+2r}}{r\,!\,(n + r)\,!}</mrow>
             </md>
@@ -1435,7 +1435,7 @@
         <p>
             When <m>n</m> is a positive integer or zero, <m>I_{-n}(z) = I_n(z)</m>; to obtain a second
             solution of the modified Bessel equation (iv) of § <xref ref="ch17-section-imaginary-argument" text="custom">17·7</xref>, we define<!-- Original: footnote * --><fn>This notation is due to Gray and Mathews (<pubtitle>Bessel Functions</pubtitle>, p. 68) and is now generally
-            adopted (see example <xref ref="ch17-example-40" text="custom">40</xref>, <xref ref="ch17-example-40" text="custom">p. 377</xref>). The function was first considered by Hankel, <pubtitle>Math. Ann.</pubtitle> i.
+            adopted (see example <xref ref="ch17-example-40" text="custom">40</xref>, <xref ref="ch17-example-40" text="custom">p. 377</xref>). The function was first considered by Hankel, <pubtitle>Math. Ann.</pubtitle> <init>I</init>.
             p. 498.</fn> the function
             <m>K_n(z)</m> for all values of <m>n</m> by the equation
             <md>
@@ -1485,8 +1485,8 @@
         <!-- a / alpha on PDF 379: "alpha_0 J_0(z) + alpha_1 J_1(z) + alpha_2 J_2(z)" and "where alpha_0, alpha_1, alpha_2" zoomed (p379a): open bowls with crossed tails and no stem, Greek alpha. -->
         <p>
             <!-- The footnote mark † is printed on the heading ("Neumann's expansion†"); the note is hung on the first words of the section. -->
-            We shall now consider<!-- Original: footnote † --><fn>K. Neumann, <pubtitle>Journal für Math.</pubtitle> lxvii. p. 310 (1867). The exposition here given follows
-            Kapteyn, <pubtitle>Ann. de l'École Normale</pubtitle>, (3) x. p. 106 (1893).</fn> the expansion of an arbitrary function <m>f(z)</m>,
+            We shall now consider<!-- Original: footnote † --><fn>K. Neumann, <pubtitle>Journal für Math.</pubtitle> <init>LXVII</init>. p. 310 (1867). The exposition here given follows
+            Kapteyn, <pubtitle>Ann. de l'École Normale</pubtitle>, (3) <init>X</init>. p. 106 (1893).</fn> the expansion of an arbitrary function <m>f(z)</m>,
             analytic in a domain including the origin, in a series of Bessel coefficients, in
             the form
             <md>
@@ -1652,7 +1652,7 @@
 
         <!-- The whole of § 17·82 is in small type in the original. -->
         <p>
-            Schlömilch<!-- Original: footnote * --><fn><pubtitle>Zeitschrift für Math. u. Physik</pubtitle>, ii. (1857).</fn> has given an expansion of quite a different character from that of
+            Schlömilch<!-- Original: footnote * --><fn><pubtitle>Zeitschrift für Math. u. Physik</pubtitle>, <init>II</init>. (1857).</fn> has given an expansion of quite a different character from that of
             Neumann. His result may be stated thus:
         </p>
 
@@ -1756,34 +1756,34 @@
         <!-- page 371 (PDF 383) -->
         <p>
             Tables of <m>J_{\frac{1}{3}}(x)</m>, <m>J_{\frac{2}{3}}(x)</m>, <m>J_{-\frac{1}{3}}(x)</m>, <m>J_{-\frac{2}{3}}(x)</m> are given by Dinnik, <pubtitle>Archiv der Math. und
-            Phys.</pubtitle> xviii. (1911), p. 337.
+            Phys.</pubtitle> <init>XVIII</init>. (1911), p. 337.
         </p>
 
         <p>
             Tables of the second solution of Bessel's equation have been given by the following
-            writers: B. A. Smith, <pubtitle>Mess. of Math.</pubtitle> xxvi. (1897), p. 98; <pubtitle>Phil. Mag.</pubtitle> xlv. (1898), p. 106;
-            Aldis, <pubtitle>Proc. R. S.</pubtitle> lxvi. (1900), p. 32; Airey, <pubtitle>Phil. Mag.</pubtitle> xxii. (1911), p. 658.
+            writers: B. A. Smith, <pubtitle>Mess. of Math.</pubtitle> <init>XXVI</init>. (1897), p. 98; <pubtitle>Phil. Mag.</pubtitle> <init>XLV</init>. (1898), p. 106;
+            Aldis, <pubtitle>Proc. R. S.</pubtitle> <init>LXVI</init>. (1900), p. 32; Airey, <pubtitle>Phil. Mag.</pubtitle> <init>XXII</init>. (1911), p. 658.
         </p>
 
         <p>
             The functions <m>I_n(x)</m> have been tabulated in the <pubtitle>British Assoc. Reports</pubtitle>, (1889) p. 28,
-            (1893) p. 223, (1896) p. 98, (1907) p. 94; also by Aldis, <pubtitle>Proc. R. S.</pubtitle> lxiv. (1899); by
-            Isherwood, <pubtitle>Proc. Manchester Lit. and Phil. Soc.</pubtitle> xlviii. (1904); and by E. Anding, <pubtitle>Sechsstellige
+            (1893) p. 223, (1896) p. 98, (1907) p. 94; also by Aldis, <pubtitle>Proc. R. S.</pubtitle> <init>LXIV</init>. (1899); by
+            Isherwood, <pubtitle>Proc. Manchester Lit. and Phil. Soc.</pubtitle> <init>XLVIII</init>. (1904); and by E. Anding, <pubtitle>Sechsstellige
             Tafeln der Bessel'schen Funktionen imaginären Argumentes</pubtitle> (Leipzig, 1911).
         </p>
 
         <p>
             Tables of <m>J_n(x\sqrt{i})</m>, a function employed in the theory of alternating currents in wires,
             have been given in the <pubtitle>British Assoc. Reports</pubtitle>, 1889, 1893, 1896 and 1912; by Kelvin, <pubtitle>Math.
-            and Phys. Papers</pubtitle>, iii. p. 493; by Aldis, <pubtitle>Proc. R. S.</pubtitle> lxvi. (1900), p. 32; and by Savidge,
-            <pubtitle>Phil. Mag.</pubtitle> xix. (1910), p. 49.
+            and Phys. Papers</pubtitle>, <init>III</init>. p. 493; by Aldis, <pubtitle>Proc. R. S.</pubtitle> <init>LXVI</init>. (1900), p. 32; and by Savidge,
+            <pubtitle>Phil. Mag.</pubtitle> <init>XIX</init>. (1910), p. 49.
         </p>
 
         <p>
-            Formulae for computing the roots of <m>J_0(z)</m> were given by Stokes, <pubtitle>Camb. Phil. Trans.</pubtitle> ix.
+            Formulae for computing the roots of <m>J_0(z)</m> were given by Stokes, <pubtitle>Camb. Phil. Trans.</pubtitle> <init>IX</init>.
             and the 40 smallest roots were tabulated by Wilson and Peirce, <pubtitle>Bull. American Math.
-            Soc.</pubtitle> iii. (1897), p. 153. The roots of an equation involving Bessel functions were computed
-            by Kalähne, <pubtitle>Zeitschrift für Math. und Phys.</pubtitle> liv. (1907), p. 55.
+            Soc.</pubtitle> <init>III</init>. (1897), p. 153. The roots of an equation involving Bessel functions were computed
+            by Kalähne, <pubtitle>Zeitschrift für Math. und Phys.</pubtitle> <init>LIV</init>. (1907), p. 55.
         </p>
 
         <p>
@@ -1796,16 +1796,16 @@
     <!-- Small capitals in the authors' names are not kept. -->
     <references xml:id="ch17-references">
         <title>References</title>
-        <biblio type="raw" xml:id="ch17-biblio-lipschitz">R. Lipschitz, <pubtitle>Crelle</pubtitle>, lvi. (1859), pp. 189<ndash/>196.</biblio>
-        <biblio type="raw" xml:id="ch17-biblio-hankel">H. Hankel, <pubtitle>Math. Ann.</pubtitle> i. (1869), pp. 467<ndash/>501.</biblio>
+        <biblio type="raw" xml:id="ch17-biblio-lipschitz">R. Lipschitz, <pubtitle>Crelle</pubtitle>, <init>LVI</init>. (1859), pp. 189<ndash/>196.</biblio>
+        <biblio type="raw" xml:id="ch17-biblio-hankel">H. Hankel, <pubtitle>Math. Ann.</pubtitle> <init>I</init>. (1869), pp. 467<ndash/>501.</biblio>
         <biblio type="raw" xml:id="ch17-biblio-neumann">K. Neumann, <pubtitle>Theorie der Bessel'schen Funktionen.</pubtitle> (Leipzig, 1869.)</biblio>
-        <biblio type="raw" xml:id="ch17-biblio-lommel">E. Lommel, <pubtitle>Studien über die Bessel'schen Funktionen.</pubtitle> (Leipzig, 1868.) <pubtitle>Math. Ann.</pubtitle> iii. iv.</biblio>
+        <biblio type="raw" xml:id="ch17-biblio-lommel">E. Lommel, <pubtitle>Studien über die Bessel'schen Funktionen.</pubtitle> (Leipzig, 1868.) <pubtitle>Math. Ann.</pubtitle> <init>III</init>. <init>IV</init>.</biblio>
         <biblio type="raw" xml:id="ch17-biblio-heine">H. E. Heine, <pubtitle>Handbuch der Kugelfunktionen.</pubtitle> (Berlin, 1878.)</biblio>
         <biblio type="raw" xml:id="ch17-biblio-olbricht">R. Olbricht, <pubtitle>Studien über die Kugel- und Cylinder-funktionen.</pubtitle> (Halle, 1887.)</biblio>
-        <biblio type="raw" xml:id="ch17-biblio-sommerfeld">A. Sommerfeld, <pubtitle>Math. Ann.</pubtitle> xlvii.</biblio>
+        <biblio type="raw" xml:id="ch17-biblio-sommerfeld">A. Sommerfeld, <pubtitle>Math. Ann.</pubtitle> <init>XLVII</init>.</biblio>
         <biblio type="raw" xml:id="ch17-biblio-nielsen">N. Nielsen, <pubtitle>Handbuch der Cylinderfunktionen.</pubtitle> (Leipzig, 1904.)</biblio>
         <biblio type="raw" xml:id="ch17-biblio-gray-mathews">A. Gray and G. B. Mathews, <pubtitle>A Treatise on Bessel Functions.</pubtitle></biblio>
-        <biblio type="raw" xml:id="ch17-biblio-nicholson">J. W. Nicholson, <pubtitle>Quarterly Journal</pubtitle>, xlii. (1911), pp. 216<ndash/>224.</biblio>
+        <biblio type="raw" xml:id="ch17-biblio-nicholson">J. W. Nicholson, <pubtitle>Quarterly Journal</pubtitle>, <init>XLII</init>. (1911), pp. 216<ndash/>224.</biblio>
     </references>
 
     <!-- Original: unnumbered "Miscellaneous Examples.", page 371 (PDF 383) -->
@@ -1886,7 +1886,7 @@
                     <md>
                         <mrow>zJ_m^{k+2}(z) = 2mJ_m^{k+1}(z) - 2(k + 1)\{J_{m-1}^k(z) - J_{m+1}^k(z)\}.</mrow>
                     </md>
-                    (Bourget, <pubtitle>Liouville</pubtitle> (2) vi.)
+                    (Bourget, <pubtitle>Liouville</pubtitle> (2) <init>VI</init>.)
                 </p>
             </statement>
         </exercise>
@@ -2147,11 +2147,11 @@
                 </p>
 
                 <p>
-                    [This result is due to Hobson, <pubtitle>Proc. London Math. Soc.</pubtitle> (2) vii. p. 349; the formal
+                    [This result is due to Hobson, <pubtitle>Proc. London Math. Soc.</pubtitle> (2) <init>VII</init>. p. 349; the formal
                     expansion was given (when <m>n = 0</m>) by Fourier and (for general values of <m>n</m>) by Lommel.
                     The formula when <m>H = -n</m> was given incorrectly by Dini, <pubtitle>Serie di Fourier</pubtitle>, the term <m>A_0 x^n</m>
                     being printed as <m>A_0</m>, and this error was not corrected by Nielsen. See Bridgeman, <pubtitle>Phil.
-                    Mag.</pubtitle> (6) xvi. p. 947 and Chree, <pubtitle>Phil. Mag.</pubtitle> (6) xvii. p. 330.]
+                    Mag.</pubtitle> (6) <init>XVI</init>. p. 947 and Chree, <pubtitle>Phil. Mag.</pubtitle> (6) <init>XVII</init>. p. 330.]
                 </p>
             </statement>
         </exercise>
@@ -2320,7 +2320,7 @@
 
                 <p>
                     [<m>\left(1 + \dfrac{d^2}{dz^2}\right)^{n - \frac{1}{2}}</m> means <m>1 + \dfrac{n - \frac{1}{2}}{1\,!} \dfrac{d^2}{dz^2} + \dfrac{(n - \frac{1}{2})(n - \frac{3}{2})}{2\,!} \dfrac{d^4}{dz^4} + \ldots</m>. Write <m>\dfrac{e^{iz}}{z} = \displaystyle\int_{\infty i}^{1} ie^{izt} \, dt</m>.]
-                    (Hargreave, <pubtitle>Phil. Trans.</pubtitle> 1848; Macdonald, <pubtitle>Proc. London Math. Soc.</pubtitle> xxix.)
+                    (Hargreave, <pubtitle>Phil. Trans.</pubtitle> 1848; Macdonald, <pubtitle>Proc. London Math. Soc.</pubtitle> <init>XXIX</init>.)
                 </p>
             </statement>
         </exercise>
@@ -2439,7 +2439,7 @@
                         <mrow>W \amp = \frac{a^{-m} b^{-m} c^{-m}}{2^{3m-1} \pi^{\frac{1}{2}} \Gamma(m + \frac{1}{2})} \{2\Sigma b^2 c^2 - \Sigma a^4\}^{m - \frac{1}{2}} \amp \amp (a + b)^2 \gt c^2 \gt (a - b)^2,</mrow>
                         <mrow>W \amp = 0 \amp \amp (a + b)^2 \gt c^2.</mrow>
                     </md>
-                    (Sonine, <pubtitle>Math. Ann.</pubtitle> xvi.)
+                    (Sonine, <pubtitle>Math. Ann.</pubtitle> <init>XVI</init>.)
                 </p>
             </statement>
         </exercise>
@@ -2463,7 +2463,7 @@
                     <md>
                         <mrow>\mu = (a^2 + b^2 - c^2)/2ab, \quad \mu_1 = -\mu.</mrow>
                     </md>
-                    (Macdonald, <pubtitle>Proc. London Math. Soc.</pubtitle> (2) vii.)
+                    (Macdonald, <pubtitle>Proc. London Math. Soc.</pubtitle> (2) <init>VII</init>.)
                 </p>
             </statement>
         </exercise>
@@ -2489,7 +2489,7 @@
                     <md>
                         <mrow>K_m(z) = \pi^{-\frac{1}{2}} 2^m z^{-m} \Gamma(m + \tfrac{1}{2}) \cos m\pi \int_0^{\infty} (u^2 + z^2)^{-m-\frac{1}{2}} \cos u \, du.</mrow>
                     </md>
-                    (Math. Trip. 1898. Cf. Basset, <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> vi.)
+                    (Math. Trip. 1898. Cf. Basset, <pubtitle>Proc. Camb. Phil. Soc.</pubtitle> <init>VI</init>.)
                 </p>
 
                 <p>
@@ -2633,7 +2633,7 @@
                     <md>
                         <mrow>(y^2 - x^2)^{-1} = \Omega_0(y) \{J_0(x)\}^2 + 2 \sum_{n=1}^{\infty} \Omega_n(y) \{J_n(x)\}^2</mrow>
                     </md>
-                    when the series on the right converges. (K. Neumann, <pubtitle>Math. Ann.</pubtitle> iii.)
+                    when the series on the right converges. (K. Neumann, <pubtitle>Math. Ann.</pubtitle> <init>III</init>.)
                 </p>
             </statement>
         </exercise>
@@ -2647,7 +2647,7 @@
                     <md>
                         <mrow>J_n(a) J_n(b) = \frac{1}{2\pi i} \int_{c - \infty i}^{c + \infty i} t^{-1} \exp\{(t^2 - a^2 - b^2)/(2t)\} \,.\, I_n(ab/t) \, dt.</mrow>
                     </md>
-                    (Macdonald, <pubtitle>Proc. London Math. Soc.</pubtitle> xxxii.)
+                    (Macdonald, <pubtitle>Proc. London Math. Soc.</pubtitle> <init>XXXII</init>.)
                 </p>
             </statement>
         </exercise>
@@ -2661,7 +2661,7 @@
                         <mrow>\amp (a^2 + b^2 - 2ab\cos\theta)^{-\frac{1}{2}n} J_n\{(a^2 + b^2 - 2ab\cos\theta)^{\frac{1}{2}}\}</mrow>
                         <mrow>\amp \qquad = 2^n \Gamma(n) \sum_{m=0}^{\infty} (m + n) a^{-n} b^{-n} J_{m+n}(a) J_{m+n}(b) C_m^n(\cos\theta).</mrow>
                     </md>
-                    (Gegenbauer, <pubtitle>Wien. Sitzungsberichte</pubtitle>, lxix, lxxiv.)
+                    (Gegenbauer, <pubtitle>Wien. Sitzungsberichte</pubtitle>, <init>LXIX</init>, <init>LXXIV</init>.)
                 </p>
             </statement>
         </exercise>

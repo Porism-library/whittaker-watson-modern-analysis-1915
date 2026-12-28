@@ -59,7 +59,7 @@
             <!-- page 206 (PDF 218) -->
             <m>a \leqslant x, y, \xi \leqslant b</m>; also that the given function<!-- Original: footnote * --><fn>Bôcher in his important work on integral equations (<pubtitle>Camb. Math. Tracts</pubtitle>, No. 10), always
             considers the more general case in which <m>K(x, y)</m> has discontinuities <em>regularly distributed</em>,
-            i.e. the discontinuities are of the nature described in Chapter iv, <xref ref="ch4-example-10" text="custom">example 10</xref>. The reader will
+            i.e. the discontinuities are of the nature described in Chapter <init>IV</init>, <xref ref="ch4-example-10" text="custom">example 10</xref>. The reader will
             see from that example that the results of this chapter can almost all be generalised in this
             way. To make this chapter more simple we shall not consider such generalisations.</fn> <m>K(x, y)</m>, which occurs under the
             integral sign in the majority of equations considered, is a real function of
@@ -95,7 +95,7 @@
         </p>
 
         <p>
-            A lemma due to Hadamard<!-- Original: footnote † --><fn><pubtitle>Bulletin des Sciences Math.</pubtitle> sér. 2, t. xvii.</fn> generalises this result.
+            A lemma due to Hadamard<!-- Original: footnote † --><fn><pubtitle>Bulletin des Sciences Math.</pubtitle> sér. 2, t. <init>XVII</init>.</fn> generalises this result.
         </p>
 
         <p>
@@ -104,7 +104,7 @@
                 <mrow>\begin{vmatrix} a_{11}, \amp a_{12}, \ldots \amp a_{1n} \\ a_{21}, \amp a_{22}, \ldots \amp a_{2n} \\ \cdots \amp \cdots \amp \cdots \\ a_{n1}, \amp a_{n2}, \ldots \amp a_{nn} \end{vmatrix} = D,</mrow>
             </md>
             where <m>a_{mr}</m> is real and <m>\sum\limits_{r=1}^{n} a^2_{mr} = 1</m> <m>(m = 1, 2, \ldots n)</m>; let <m>A_{mr}</m> be the cofactor of <m>a_{mr}</m> in <m>D</m> and
-            let <m>\Delta</m> be the determinant whose elements are <m>A_{mr}</m>, so that, by a well-known theorem<!-- Original: footnote ‡ --><fn>Burnside and Panton, <pubtitle>Theory of Equations</pubtitle>, Vol. ii. p. 40.</fn>,
+            let <m>\Delta</m> be the determinant whose elements are <m>A_{mr}</m>, so that, by a well-known theorem<!-- Original: footnote ‡ --><fn>Burnside and Panton, <pubtitle>Theory of Equations</pubtitle>, Vol. <init>II</init>. p. 40.</fn>,
             <md>
                 <mrow>\Delta = D^{n-1}.</mrow>
             </md>
@@ -149,7 +149,7 @@
         <p>
             <!-- The footnote mark * is printed on "Fredholm's" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             An important<!-- Original: footnote * (on the heading) --><fn>Fredholm's first paper on the subject appeared in the <pubtitle>Proceedings of the Swedish Academy</pubtitle>,
-            Vol. lvii. (1900). His researches are also given in <pubtitle>Acta Mathematica</pubtitle>, Vol. xxvii. (1903).</fn> integral equation of a general type is
+            Vol. <init>LVII</init>. (1900). His researches are also given in <pubtitle>Acta Mathematica</pubtitle>, Vol. <init>XXVII</init>. (1903).</fn> integral equation of a general type is
             <md>
                 <mrow>\phi(x) = f(x) + \lambda \int_a^b K(x, \xi) \phi(\xi)\, d\xi,</mrow>
             </md>
@@ -524,7 +524,7 @@
 
         <!-- Small type in the original (the next two paragraphs) -->
         <p>
-            We observe that, since the right-hand side is continuous<!-- Original: footnote * --><fn>By <xref ref="ch4-example-10" text="custom">example 10</xref> at the end of Chapter iv.</fn>, the sum of two reciprocal
+            We observe that, since the right-hand side is continuous<!-- Original: footnote * --><fn>By <xref ref="ch4-example-10" text="custom">example 10</xref> at the end of Chapter <init>IV</init>.</fn>, the sum of two reciprocal
             functions is continuous.
         </p>
 
@@ -794,7 +794,7 @@
 
         <p>
             <!-- The footnote mark † is printed on "substitutions" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            A method<!-- Original: footnote † (on the heading) --><fn><pubtitle>Liouville's Journal</pubtitle>, ii. (1837), iii. (1838). K. Neumann's investigations were later (1870);
+            A method<!-- Original: footnote † (on the heading) --><fn><pubtitle>Liouville's Journal</pubtitle>, <init>II</init>. (1837), <init>III</init>. (1838). K. Neumann's investigations were later (1870);
             see his <pubtitle>Untersuchungen über das logarithmische und Newton'sche Potential</pubtitle>.</fn> of solving the equation
             <md>
                 <mrow>\phi(x) = f(x) + \lambda \int_a^b K(x, \xi) \phi(\xi)\, d\xi,</mrow>
@@ -928,7 +928,7 @@
             <statement>
                 <p>
                     <!-- The footnote mark * is printed on "Schmidt's" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the statement. -->
-                    If the nucleus<!-- Original: footnote * (on the heading) --><fn>The proof given is due to Kneser, <pubtitle>Palermo Rendiconti</pubtitle>, xxii.</fn> is symmetric, the equation
+                    If the nucleus<!-- Original: footnote * (on the heading) --><fn>The proof given is due to Kneser, <pubtitle>Palermo Rendiconti</pubtitle>, <init>XXII</init>.</fn> is symmetric, the equation
                     <m>D(\lambda) = 0</m> has at least one root.
                 </p>
             </statement>
@@ -989,7 +989,7 @@
         <p>
             The real continuous functions <m>\phi_1(x)</m>, <m>\phi_2(x)</m>, <m>\ldots</m> are said to be orthogonal
             and normal<!-- Original: footnote * --><fn>They are said to be orthogonal if the first equation only is satisfied; the systematic study
-            of such functions is due to Murphy, <pubtitle>Camb. Phil. Trans.</pubtitle>, Vols. iv. and v.</fn> for the range <m>(a, b)</m> if
+            of such functions is due to Murphy, <pubtitle>Camb. Phil. Trans.</pubtitle>, Vols. <init>IV</init>. and <init>V</init>.</fn> for the range <m>(a, b)</m> if
             <md>
                 <mrow>\int_a^b \phi_m(x) \phi_n(x)\, dx \begin{cases} = 0 \amp (m \neq n), \\ = 1 \amp (m = n). \end{cases}</mrow>
             </md>
@@ -1422,7 +1422,7 @@
             <statement>
                 <p>
                     <!-- The footnote mark § is printed on "Schlömilch's" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the statement. -->
-                    Let <m>f(x)</m> have<!-- Original: footnote § (on the heading) --><fn><pubtitle>Zeitschrift für Math.</pubtitle> ii. (1857). The reader will easily see that this is reducible to a case
+                    Let <m>f(x)</m> have<!-- Original: footnote § (on the heading) --><fn><pubtitle>Zeitschrift für Math.</pubtitle> <init>II</init>. (1857). The reader will easily see that this is reducible to a case
                     of Volterra's equation with a discontinuous nucleus.</fn> a continuous differential coefficient when <m>-\pi \leqslant x \leqslant \pi</m>. Then the equation
                     <md>
                         <mrow>f(x) = \frac{2}{\pi} \int_0^{\frac{1}{2}\pi} \phi(x \sin\theta)\, d\theta</mrow>
@@ -1501,9 +1501,9 @@
         <biblio type="raw" xml:id="ch11-biblio-heywood-frechet">H. B. Heywood et M. Fréchet, <pubtitle>L'Équation de Fredholm</pubtitle>.</biblio>
         <biblio type="raw" xml:id="ch11-biblio-volterra">V. Volterra, <pubtitle>Leçons sur les équations intégrales et les équations intégro-différentielles</pubtitle> (Borel Tracts).</biblio>
         <biblio type="raw" xml:id="ch11-biblio-lalesco">T. Lalesco, <pubtitle>Introduction à la théorie des équations intégrales</pubtitle>.</biblio>
-        <biblio type="raw" xml:id="ch11-biblio-fredholm">I. Fredholm, <pubtitle>Acta Mathematica</pubtitle>, xxvii. pp. 365<ndash/>390.</biblio>
+        <biblio type="raw" xml:id="ch11-biblio-fredholm">I. Fredholm, <pubtitle>Acta Mathematica</pubtitle>, <init>XXVII</init>. pp. 365<ndash/>390.</biblio>
         <biblio type="raw" xml:id="ch11-biblio-hilbert">D. Hilbert, <pubtitle>Grundzüge einer allgemeinen Theorie der linearen Integralgleichungen</pubtitle> (Leipzig, 1912).</biblio>
-        <biblio type="raw" xml:id="ch11-biblio-schmidt">E. Schmidt, <pubtitle>Math. Annalen</pubtitle>, lxiii. pp. 433<ndash/>476.</biblio>
+        <biblio type="raw" xml:id="ch11-biblio-schmidt">E. Schmidt, <pubtitle>Math. Annalen</pubtitle>, <init>LXIII</init>. pp. 433<ndash/>476.</biblio>
     </references>
 
     <!-- Original: unnumbered "Miscellaneous Examples.", page 224 (PDF 236) -->

@@ -43,7 +43,7 @@
         <p>
             The expressions <m>P_0(z)</m>, <m>P_1(z)</m>, <m>\ldots</m>, which are clearly all polynomials in <m>z</m>,
             are known as <em>Legendre polynomials</em><!-- Original: footnote * --><fn>Other names are <em>Legendre coefficients</em> and <em>Zonal Harmonics</em>. They were introduced into
-            analysis in 1784 by Legendre, <pubtitle>Mémoires par divers savans</pubtitle>, x. (1785).</fn>, <m>P_n(z)</m> being called the <em>Legendre
+            analysis in 1784 by Legendre, <pubtitle>Mémoires par divers savans</pubtitle>, <init>X</init>. (1785).</fn>, <m>P_n(z)</m> being called the <em>Legendre
             polynomial of degree <m>n</m></em>.
         </p>
 
@@ -107,7 +107,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading ("Rodrigues'*"). -->
-            It<!-- Original: footnote * (on the heading) --><fn><pubtitle>Corresp. sur l'école polytechnique</pubtitle>, iii. (1814<ndash/>1816), pp. 361<ndash/>385.</fn> is evident that, when <m>n</m> is an integer,
+            It<!-- Original: footnote * (on the heading) --><fn><pubtitle>Corresp. sur l'école polytechnique</pubtitle>, <init>III</init>. (1814<ndash/>1816), pp. 361<ndash/>385.</fn> is evident that, when <m>n</m> is an integer,
             <md>
                 <mrow>\frac{d^n}{dz^n}(z^2 - 1)^n \amp = \frac{d^n}{dz^n} \left\{\sum_{r=0}^{n} (-)^r \frac{n!}{r!\,(n-r)!} z^{2n-2r}\right\}</mrow>
                 <mrow>\amp = \sum_{r=0}^{m} (-)^r \frac{n!}{r!\,(n-r)!} \frac{(2n-2r)!}{(n-2r)!} z^{n-2r},</mrow>
@@ -294,7 +294,7 @@
 
         <!-- Small type in the original -->
         <p>
-            It follows that, in the language of Chapter <xref ref="ch11" text="custom">xi</xref>, the functions <m>(n + \frac{1}{2})^{\frac{1}{2}} P_n(z)</m> are normal
+            It follows that, in the language of Chapter <xref ref="ch11" text="custom"><init>XI</init></xref>, the functions <m>(n + \frac{1}{2})^{\frac{1}{2}} P_n(z)</m> are normal
             orthogonal functions for the range <m>(-1, 1)</m>.
         </p>
 
@@ -896,7 +896,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading ("integrals*"). -->
-            We<!-- Original: footnote * (on the heading) --><fn><pubtitle>Mécanique Céleste</pubtitle>, Livre xi. Chap. 2. For the contour employed in this section, and
+            We<!-- Original: footnote * (on the heading) --><fn><pubtitle>Mécanique Céleste</pubtitle>, Livre <init>XI</init>. Chap. 2. For the contour employed in this section, and
             for some others introduced later in the chapter, we are indebted to Mr J. Hodgkinson.</fn> shall next shew that, for all values of <m>n</m> and for certain values of <m>z</m>,
             the Legendre function <m>P_n(z)</m> can be represented by the integral (called
             <em>Laplace's first integral</em>)
@@ -1018,7 +1018,7 @@
                     <md>
                         <mrow>P_n(z) = \frac{1}{\pi} \int_0^{\pi} \frac{d\phi}{\{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^{n+1}},</mrow>
                     </md>
-                    a result, due to Jacobi (<pubtitle>Crelle</pubtitle>, xxvi.), known as <em>Laplace's second integral</em> for <m>P_n(z)</m>.
+                    a result, due to Jacobi (<pubtitle>Crelle</pubtitle>, <init>XXVI</init>.), known as <em>Laplace's second integral</em> for <m>P_n(z)</m>.
                 </p>
             </statement>
         </corollary>
@@ -1098,7 +1098,7 @@
         <!-- Small type in the original (the whole of § 15·231) -->
         <p>
             <!-- The footnote mark * is printed on the heading ("integral*"). -->
-            Another<!-- Original: footnote * (on the heading) --><fn>Dirichlet, <pubtitle>Crelle</pubtitle>, Bd. xvii. (1837), p. 35; Mehler, <pubtitle>Math. Ann.</pubtitle> Bd. v. (1872), p. 141.</fn> expression for the Legendre function as a definite integral may be obtained in
+            Another<!-- Original: footnote * (on the heading) --><fn>Dirichlet, <pubtitle>Crelle</pubtitle>, Bd. <init>XVII</init>. (1837), p. 35; Mehler, <pubtitle>Math. Ann.</pubtitle> Bd. <init>V</init>. (1872), p. 141.</fn> expression for the Legendre function as a definite integral may be obtained in
             the following way:
         </p>
 
@@ -1435,8 +1435,8 @@
             <p>
                 [This example shews the nature of the singularities of <m>Q_n(z)</m> at <m>\pm 1</m>, when <m>n</m> is an integer,
                 which make the cut from <m>-1</m> to <m>+1</m> necessary. For the connexion of the result with
-                the theory of continued fractions, see Gauss, <pubtitle>Werke</pubtitle>, iii. pp. 165<ndash/>206, and Frobenius,
-                <pubtitle>Crelle</pubtitle>, lxxiii. p. 16.]
+                the theory of continued fractions, see Gauss, <pubtitle>Werke</pubtitle>, <init>III</init>. pp. 165<ndash/>206, and Frobenius,
+                <pubtitle>Crelle</pubtitle>, <init>LXXIII</init>. p. 16.]
             </p>
         </example>
     </section>
@@ -1538,7 +1538,7 @@
         <!-- Small type in the original (the whole of § 15·34) -->
         <p>
             <!-- The footnote mark * is printed on the heading ("Neumann's*"). -->
-            When<!-- Original: footnote * (on the heading) --><fn>F. Neumann, <pubtitle>Crelle</pubtitle>, Bd. xxxvii. p. 24.</fn> <m>n</m> is a positive integer, and <m>z</m> is not a real number between <m>1</m> and <m>-1</m>, the
+            When<!-- Original: footnote * (on the heading) --><fn>F. Neumann, <pubtitle>Crelle</pubtitle>, Bd. <init>XXXVII</init>. p. 24.</fn> <m>n</m> is a positive integer, and <m>z</m> is not a real number between <m>1</m> and <m>-1</m>, the
             function <m>Q_n(z)</m> is expressed in terms of the Legendre function of the first kind by the
             relation
             <md>
@@ -1601,8 +1601,8 @@
                     <mrow>\sum_{n=0}^{\infty} h^n Q_n(z) \amp = \sum_{n=0}^{\infty} \frac{h^n}{2} \int_{-1}^{1} \frac{P_n(y) \, dy}{z - y} = \frac{1}{2} \int_{-1}^{1} \frac{(1 - 2hy + h^2)^{-\frac{1}{2}} \, dy}{(z - y)}</mrow>
                     <mrow>\amp = (1 - 2hz + h^2)^{-\frac{1}{2}} \operatorname{arc\,cosh} \left\{\frac{h - z}{(z^2 - 1)^{\frac{1}{2}}}\right\}.</mrow>
                 </md>
-                This result has been investigated by Heine, <pubtitle>Kugelfunktionen</pubtitle>, i. p. 134, and Laurent,
-                <pubtitle>Liouville's Journal</pubtitle>, (3) i. p. 373.]
+                This result has been investigated by Heine, <pubtitle>Kugelfunktionen</pubtitle>, <init>I</init>. p. 134, and Laurent,
+                <pubtitle>Liouville's Journal</pubtitle>, (3) <init>I</init>. p. 373.]
             </p>
         </example>
     </section>
@@ -1613,7 +1613,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading ("Heine's*"). -->
-            We<!-- Original: footnote * (on the heading) --><fn><pubtitle>Crelle</pubtitle>, Bd. xlii. p. 72.</fn> shall now obtain an expansion which will serve as the basis of
+            We<!-- Original: footnote * (on the heading) --><fn><pubtitle>Crelle</pubtitle>, Bd. <init>XLII</init>. p. 72.</fn> shall now obtain an expansion which will serve as the basis of
             a general class of expansions involving Legendre polynomials.
         </p>
 
@@ -1713,7 +1713,7 @@
         <p>
             <!-- The footnote mark * is printed on the heading ("Neumann's*"). -->
             We<!-- Original: footnote * (on the heading) --><fn>K. Neumann, <pubtitle>Ueber die Entwickelung einer Funktion nach den Kugelfunktionen</pubtitle> (Halle,
-            1862). See also Thomé, <pubtitle>Crelle</pubtitle>, Bd. lxvi. p. 337. Neumann also gives an expansion, in Legendre
+            1862). See also Thomé, <pubtitle>Crelle</pubtitle>, Bd. <init>LXVI</init>. p. 337. Neumann also gives an expansion, in Legendre
             functions of both kinds, valid in the annulus bounded by two ellipses.</fn> proceed now to discuss the expansion of a function in a series of
             Legendre polynomials. The expansion is of special interest, as it stands next
             in simplicity to Taylor's series, among expansions in series of polynomials.
@@ -1780,7 +1780,7 @@
 
         <p>
             For a proof of a more general form of the theorem, the reader is referred to memoirs
-            by Hobson<!-- Original: footnote † --><fn><pubtitle>Proc. London Math. Soc.</pubtitle> Vol. vi. (1908), pp. 388<ndash/>395; Vol. vii. (1909), pp. 24<ndash/>39.</fn> and Burkhardt<!-- Original: footnote ‡ --><fn><pubtitle>München. Sitzungsberichte</pubtitle>, Bd. xxxix. (1909), No. 10.</fn>.
+            by Hobson<!-- Original: footnote † --><fn><pubtitle>Proc. London Math. Soc.</pubtitle> Vol. <init>VI</init>. (1908), pp. 388<ndash/>395; Vol. <init>VII</init>. (1909), pp. 24<ndash/>39.</fn> and Burkhardt<!-- Original: footnote ‡ --><fn><pubtitle>München. Sitzungsberichte</pubtitle>, Bd. <init>XXXIX</init>. (1909), No. 10.</fn>.
         </p>
 
         <!-- Original: Example 1 (of § 15·41) -->
@@ -2073,7 +2073,7 @@
         <!-- Small type in the original (the whole of § 15·7) -->
         <p>
             <!-- The footnote mark * is printed on the heading ("polynomials*"). -->
-            Let<!-- Original: footnote * (on the heading) --><fn>Legendre, <pubtitle>Calc. Int.</pubtitle> t. ii. pp. 262<ndash/>269. An investigation of the theorem based on physical
+            Let<!-- Original: footnote * (on the heading) --><fn>Legendre, <pubtitle>Calc. Int.</pubtitle> t. <init>II</init>. pp. 262<ndash/>269. An investigation of the theorem based on physical
             reasoning will be given subsequently (<xref ref="ch18-section-sphere-boundary" text="custom">§ 18·4</xref>).</fn> <m>z = xx' - (x^2 - 1)^{\frac{1}{2}} (x'^2 - 1)^{\frac{1}{2}} \cos\omega</m>, where <m>x</m>, <m>x'</m>, <m>\omega</m> are unrestricted complex numbers.
             <!-- page 321 (PDF 333) -->
             Then we shall shew that
@@ -2272,8 +2272,8 @@
         <!-- nu on PDF 335 zoomed at 600 dpi (p335d): "n and \nu" prints the Greek nu, pointed at the foot with a hooked left stroke, unlike the italic v of the chapter (convention to add: \nu in Gegenbauer's C_n^\nu). -->
         <p>
             <!-- The footnote mark † is printed on the heading ("function†"). -->
-            A<!-- Original: footnote † (on the heading) --><fn>This function has been studied by Gegenbauer, <pubtitle>Wien. Sitzungsberichte</pubtitle>, Bde. lxx. lxxv.
-            xcvii, cii.</fn> function connected with the associated Legendre function <m>P_n^m(z)</m> is the function
+            A<!-- Original: footnote † (on the heading) --><fn>This function has been studied by Gegenbauer, <pubtitle>Wien. Sitzungsberichte</pubtitle>, Bde. <init>LXX</init>. <init>LXXV</init>.
+            <init>XCVII</init>, <init>CII</init>.</fn> function connected with the associated Legendre function <m>P_n^m(z)</m> is the function
             <m>C_n^{\nu}(z)</m>, which for integral values of <m>n</m> is defined to be the coefficient of <m>h^n</m> in the expansion
             of <m>(1 - 2hz + h^2)^{-\nu}</m> in ascending powers of <m>h</m>.
         </p>
@@ -2338,14 +2338,14 @@
     <!-- Small capitals in the authors' names are not kept. -->
     <references xml:id="ch15-references">
         <title>References</title>
-        <biblio type="raw" xml:id="ch15-biblio-legendre">A. M. Legendre, <pubtitle>Calcul Intégral</pubtitle>, t. ii.</biblio>
+        <biblio type="raw" xml:id="ch15-biblio-legendre">A. M. Legendre, <pubtitle>Calcul Intégral</pubtitle>, t. <init>II</init>.</biblio>
         <biblio type="raw" xml:id="ch15-biblio-heine">H. E. Heine, <pubtitle>Handbuch der Kugelfunktionen</pubtitle> (Berlin, 1878).<!-- Original: footnote * on "Heine*". A biblio admits no fn, so the footnote is a note of the entry. --><note><p>Before studying the Legendre function <m>P_n(z)</m> in this treatise, the reader should consult
         Hobson's memoir, as some of Heine's work is incorrect.</p></note></biblio>
         <biblio type="raw" xml:id="ch15-biblio-ferrers">N. M. Ferrers, <pubtitle>Spherical Harmonics</pubtitle> (1877).</biblio>
         <biblio type="raw" xml:id="ch15-biblio-todhunter">I. Todhunter, <pubtitle>Functions of Laplace, Lamé and Bessel</pubtitle> (1875).</biblio>
         <biblio type="raw" xml:id="ch15-biblio-schlafli">L. Schläfli, <pubtitle>Ueber die zwei Heine'schen Kugelfunktionen</pubtitle> (Bern, 1881).</biblio>
         <biblio type="raw" xml:id="ch15-biblio-hobson">E. W. Hobson, <pubtitle>Phil. Trans. of the Royal Society</pubtitle>, Vol. 187 A, pp. 443<ndash/>531.</biblio>
-        <biblio type="raw" xml:id="ch15-biblio-barnes">E. W. Barnes, <pubtitle>Quarterly Journal</pubtitle>, Vol. xxxix. pp. 97<ndash/>204.</biblio>
+        <biblio type="raw" xml:id="ch15-biblio-barnes">E. W. Barnes, <pubtitle>Quarterly Journal</pubtitle>, Vol. <init>XXXIX</init>. pp. 97<ndash/>204.</biblio>
         <biblio type="raw" xml:id="ch15-biblio-olbricht">R. Olbricht, <pubtitle>Studien ueber die Kugel- und Cylinder-funktionen</pubtitle> (Halle, 1887).</biblio>
     </references>
 
@@ -2503,7 +2503,7 @@
                     <md>
                         <mrow>A_m = \frac{1 \,.\, 3 \,.\, 5 \ldots (2m - 1)}{m!}.</mrow>
                     </md>
-                    (Adams, <pubtitle>Proc. Royal Soc.</pubtitle> xxvii.)
+                    (Adams, <pubtitle>Proc. Royal Soc.</pubtitle> <init>XXVII</init>.)
                 </p>
             </statement>
         </exercise>
@@ -2630,7 +2630,7 @@
                         <mrow>a_n = \frac{h^n}{(1 - h^2)^{k-2}} \frac{2^{\frac{1}{2}(k-3)} (2n + 1)}{1 \,.\, 3 \,.\, 5 \ldots (k - 2)} \left(h^2 \frac{\partial}{\partial x} + \frac{\partial}{\partial y}\right)^{\frac{1}{2}(k-3)} \times x^{-\frac{1}{2}(2n-k+4)} y^{\frac{1}{2}(2n+k-2)},</mrow>
                     </md>
                     where <m>x</m> and <m>y</m> are to be replaced by unity after the differentiations have been performed.
-                    (Routh, <pubtitle>Proc. London Math. Soc.</pubtitle> xxvi.)
+                    (Routh, <pubtitle>Proc. London Math. Soc.</pubtitle> <init>XXVI</init>.)
                 </p>
             </statement>
         </exercise>
@@ -2770,7 +2770,7 @@
                     <md>
                         <mrow>Q_n(z) = \frac{1}{2} P_n(z) \log \frac{z + 1}{z - 1} - f_{n-1}(z),</mrow>
                     </md>
-                    where<!-- Original: footnote * --><fn>The first of these expressions for <m>f_{n-1}(z)</m> was given by Christoffel, <pubtitle>Crelle</pubtitle>, lv.</fn>
+                    where<!-- Original: footnote * --><fn>The first of these expressions for <m>f_{n-1}(z)</m> was given by Christoffel, <pubtitle>Crelle</pubtitle>, <init>LV</init>.</fn>
                     <md>
                         <mrow>f_{n-1}(z) \amp = \frac{2n - 1}{1 \,.\, n} P_{n-1}(z) + \frac{2n - 5}{3(n - 1)} P_{n-3}(z) + \frac{2n - 9}{5(n - 2)} P_{n-5}(z) + \ldots</mrow>
                         <mrow>\amp = -\left\{k_n + (k_n - 1) \frac{n(n + 1)}{1^2} \left(\frac{z - 1}{2}\right) + \left(k_n - 1 - \frac{1}{2}\right) \frac{n(n - 1)(n + 1)(n + 2)}{1^2 2^2} \left(\frac{z - 1}{2}\right)^2\right.</mrow>
@@ -2928,7 +2928,7 @@
                     Shew that the values of <m>n</m>, for which <m>P_n^{-m}(\cos\theta)</m> vanishes, decrease as <m>\theta</m> increases
                     from <m>0</m> to <m>\pi</m> when <m>m</m> is positive; and that the number of real zeros of <m>P_n^{-m}(\cos\theta)</m> for
                     values of <m>\theta</m> between <m>-\pi</m> and <m>\pi</m> is the greatest integer less than <m>n - m + 1</m>.
-                    (Macdonald, <pubtitle>Proc. London Math. Soc.</pubtitle> xxxi, xxxiv.)
+                    (Macdonald, <pubtitle>Proc. London Math. Soc.</pubtitle> <init>XXXI</init>, <init>XXXIV</init>.)
                 </p>
             </statement>
         </exercise>

@@ -273,7 +273,7 @@
         </p>
 
         <p>
-            Secondly, we have to prove<!-- Original: footnote * --><fn>This proof is given by Stolz and Gmeiner, <pubtitle>Theoretische Arithmetik</pubtitle>, Bd. ii. (1902), p. 144.</fn> that this condition is <em>sufficient</em>, i.e. that if
+            Secondly, we have to prove<!-- Original: footnote * --><fn>This proof is given by Stolz and Gmeiner, <pubtitle>Theoretische Arithmetik</pubtitle>, Bd. <init>II</init>. (1902), p. 144.</fn> that this condition is <em>sufficient</em>, i.e. that if
             it is satisfied, then a limit exists.
         </p>
 
@@ -475,7 +475,7 @@
 
         <p>
             <!-- The footnote mark * is printed on "inequality" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            <em>Let</em><!-- Original: footnote * (on the heading) --><fn><pubtitle>Crelle's Journal</pubtitle>, Bd. i. (1826), pp. 311<ndash/>339. A particular case of the theorem of <xref ref="ch2-section-dirichlet-test" text="custom">§ 2·31</xref>,
+            <em>Let</em><!-- Original: footnote * (on the heading) --><fn><pubtitle>Crelle's Journal</pubtitle>, Bd. <init>I</init>. (1826), pp. 311<ndash/>339. A particular case of the theorem of <xref ref="ch2-section-dirichlet-test" text="custom">§ 2·31</xref>,
             <xref ref="ch2-corollary-dirichlet-1" text="custom">Corollary (i)</xref>, also appears in that memoir.</fn> <em><m>f_n \geqslant f_{n+1} \gt 0</m> for all integer values of <m>n</m>. Then <m>\left| \sum\limits_{n=1}^{m} a_n f_n \right| \leqslant Af_1</m>, where
             <m>A</m> is the greatest of the sums</em>
             <md>
@@ -524,9 +524,9 @@
         <p>
             <!-- The footnote mark * is printed on "Dirichlet's" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             <!-- The statement is in italics, except "independent", printed in roman for emphasis. -->
-            <em>Let</em><!-- Original: footnote * (on the heading) --><fn><pubtitle>Liouville's Journal</pubtitle>, sér. 2, t. vii. pp. 253<ndash/>255. Before the publication of the 2nd edition
+            <em>Let</em><!-- Original: footnote * (on the heading) --><fn><pubtitle>Liouville's Journal</pubtitle>, sér. 2, t. <init>VII</init>. pp. 253<ndash/>255. Before the publication of the 2nd edition
             of Jordan's <pubtitle>Cours d'Analyse</pubtitle>, Dirichlet's test and Abel's test were frequently jointly described
-            as the Dirichlet-Abel test, see e.g. Pringsheim, <pubtitle>Math. Ann.</pubtitle> xxv. p. 423.</fn> <em><m>\left| \sum\limits_{n=1}^{p} a_n \right| \lt K</m>, where <m>K</m> is</em> independent <em>of <m>p</m>. Then, if <m>f_n \geqslant f_{n+1} \gt 0</m>
+            as the Dirichlet-Abel test, see e.g. Pringsheim, <pubtitle>Math. Ann.</pubtitle> <init>XXV</init>. p. 423.</fn> <em><m>\left| \sum\limits_{n=1}^{p} a_n \right| \lt K</m>, where <m>K</m> is</em> independent <em>of <m>p</m>. Then, if <m>f_n \geqslant f_{n+1} \gt 0</m>
             and <m>\lim f_n = 0</m></em><!-- Original: footnote † --><fn>In these circumstances, we say <m>f_n \to 0</m> <em>steadily.</em></fn><em>, <m>\sum\limits_{n=1}^{\infty} a_n f_n</m> converges.</em>
         </p>
 
@@ -855,7 +855,7 @@
 
         <p>
             <!-- The footnote mark † is printed on "test" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            <em>If</em><!-- Original: footnote † (on the heading) --><fn><pubtitle>Oeuvres Mathématiques</pubtitle>, sér. 1, t. viii. p. 270.</fn> <em><m>\overline{\lim_{n \to \infty}}\, | u_n |^{1/n} \lt 1</m>, <m>\sum\limits_{n=1}^{\infty} u_n</m> converges absolutely.</em>
+            <em>If</em><!-- Original: footnote † (on the heading) --><fn><pubtitle>Oeuvres Mathématiques</pubtitle>, sér. 1, t. <init>VIII</init>. p. 270.</fn> <em><m>\overline{\lim_{n \to \infty}}\, | u_n |^{1/n} \lt 1</m>, <m>\sum\limits_{n=1}^{\infty} u_n</m> converges absolutely.</em>
         </p>
 
         <p>
@@ -880,7 +880,7 @@
         <p>
             <!-- The footnote mark * is printed on "D'Alembert's" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             <!-- The statement is in italics, except "independent", printed in roman for emphasis. -->
-            We shall<!-- Original: footnote * (on the heading) --><fn><pubtitle>Opuscules</pubtitle>, t. v. (1768), pp. 171<ndash/>182.</fn> now shew that <em>a series</em>
+            We shall<!-- Original: footnote * (on the heading) --><fn><pubtitle>Opuscules</pubtitle>, t. <init>V</init>. (1768), pp. 171<ndash/>182.</fn> now shew that <em>a series</em>
             <md>
                 <mrow>u_1 + u_2 + u_3 + u_4 + \ldots</mrow>
             </md>
@@ -988,7 +988,7 @@
         <p>
             <!-- The statement is in italics, except "positive", printed in roman for emphasis. -->
             We shall now shew that<!-- Original: footnote * --><fn>This is the second (D'Alembert's theorem given in <xref ref="ch2-section-dalembert-test" text="custom">§ 2·36</xref> being the first) of a hierarchy of
-            theorems due to De Morgan. See Chrystal, <pubtitle>Algebra</pubtitle>, Chap. xxvi. for an historical account of
+            theorems due to De Morgan. See Chrystal, <pubtitle>Algebra</pubtitle>, Chap. <init>XXVI</init>. for an historical account of
             these theorems.</fn> <em>a series <m>u_1 + u_2 + u_3 + \ldots</m>, in which <m>\lim\limits_{n \to \infty} \left| \dfrac{u_{n+1}}{u_n} \right| = 1</m>,
             will be absolutely convergent if a</em> positive <em>number <m>c</m> exists such that</em>
             <md>
@@ -1256,10 +1256,10 @@
         <p>
             <!-- The footnote mark † is printed on "series" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             Let<!-- Original: footnote † (on the heading) --><fn>A complete theory of double series, on which this account is based, is given by Pringsheim,
-            <pubtitle>Münchener Sitzungsberichte</pubtitle>, xxvii. pp. 101<ndash/>152. See further memoirs by that writer, <pubtitle>Math. Ann.</pubtitle>
-            liii. pp. 289<ndash/>321 and by London, <em>ibid.</em> pp. 322<ndash/>370, and also Bromwich, <pubtitle>Infinite Series</pubtitle>,
+            <pubtitle>Münchener Sitzungsberichte</pubtitle>, <init>XXVII</init>. pp. 101<ndash/>152. See further memoirs by that writer, <pubtitle>Math. Ann.</pubtitle>
+            <init>LIII</init>. pp. 289<ndash/>321 and by London, <em>ibid.</em> pp. 322<ndash/>370, and also Bromwich, <pubtitle>Infinite Series</pubtitle>,
             which, in addition to an account of Pringsheim's theory, contains many developments of the
-            subject. Other important theorems are given by Bromwich<!-- The final h of this "Bromwich" is broken on PDF 38 and looks like b. -->, <pubtitle>Proc. London Math. Soc.</pubtitle> i.
+            subject. Other important theorems are given by Bromwich<!-- The final h of this "Bromwich" is broken on PDF 38 and looks like b. -->, <pubtitle>Proc. London Math. Soc.</pubtitle> <init>I</init>.
             pp. 176<ndash/>201.</fn> <m>u_{m,n}</m> be a number determinate for all positive integral values of <m>m</m>
             and <m>n</m>; consider the array
             <md>
@@ -1298,7 +1298,7 @@
         </p>
 
         <p>
-            <em>Stolz' necessary and sufficient</em><!-- Original: footnote † --><fn>This condition, stated by Stolz (<pubtitle>Math. Ann.</pubtitle> xxiv.), appears to have been first proved by
+            <em>Stolz' necessary and sufficient</em><!-- Original: footnote † --><fn>This condition, stated by Stolz (<pubtitle>Math. Ann.</pubtitle> <init>XXIV</init>.), appears to have been first proved by
             Pringsheim.</fn> <em>condition for convergence.</em> A condition for
             convergence which is obviously necessary (see <xref ref="ch2-section-cauchy-condition" text="custom">§ 2·22</xref>) is that, given <m>\epsilon</m>, we can
             find <m>m</m> and <m>n</m> such that <m>| S_{\mu+\rho,\nu+\sigma} - S_{\mu,\nu} | \lt \epsilon</m> whenever <m>\mu \gt m</m> and <m>\nu \gt n</m> and
@@ -1451,7 +1451,7 @@
 
         <p>
             <!-- The footnote mark * is printed on "theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            We shall<!-- Original: footnote * (on the heading) --><fn><pubtitle>Analyse Algébraique</pubtitle>, Note vii.</fn> now shew that <em>if two series</em>
+            We shall<!-- Original: footnote * (on the heading) --><fn><pubtitle>Analyse Algébraique</pubtitle>, Note <init>VII</init>.</fn> now shew that <em>if two series</em>
             <md>
                 <mrow>S = u_1 + u_2 + u_3 + \ldots</mrow>
             </md>
@@ -1518,7 +1518,7 @@
 
         <p>
             <!-- The footnote mark † is printed on "Power-Series" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            A series<!-- Original: footnote † (on the heading) --><fn>The results of this section are due to Cauchy, <pubtitle>Analyse Algébraique</pubtitle>, Chap. ix.</fn> of the type
+            A series<!-- Original: footnote † (on the heading) --><fn>The results of this section are due to Cauchy, <pubtitle>Analyse Algébraique</pubtitle>, Chap. <init>IX</init>.</fn> of the type
             <md>
                 <mrow>a_0 + a_1 z + a_2 z^2 + a_3 z^3 + \ldots,</mrow>
             </md>
@@ -1763,8 +1763,8 @@
 
         <p>
             This establishes the result<!-- Original: footnote * --><fn>A discussion of the convergence of infinite products, in which the results are obtained
-            without making use of the logarithmic function, is given by Pringsheim, <pubtitle>Math. Ann.</pubtitle> xxxiii.
-            pp. 119<ndash/>154, and also by Bromwich, <pubtitle>Infinite Series</pubtitle>, Chap. vi.</fn>.
+            without making use of the logarithmic function, is given by Pringsheim, <pubtitle>Math. Ann.</pubtitle> <init>XXXIII</init>.
+            pp. 119<ndash/>154, and also by Bromwich, <pubtitle>Infinite Series</pubtitle>, Chap. <init>VI</init>.</fn>.
         </p>
 
         <!-- Small type in the original, from here to the end of § 2·7 -->
@@ -1990,15 +1990,15 @@
         <p>
             Infinite series and infinite products are not by any means the only
             known cases of limiting processes which can lead to intelligible results. The
-            researches of G. W. Hill in the Lunar Theory<!-- Original: footnote * --><fn>Reprinted in <pubtitle>Acta Mathematica</pubtitle>, viii. pp. 1<ndash/>36 (1886).</fn> brought into notice the
+            researches of G. W. Hill in the Lunar Theory<!-- Original: footnote * --><fn>Reprinted in <pubtitle>Acta Mathematica</pubtitle>, <init>VIII</init>. pp. 1<ndash/>36 (1886).</fn> brought into notice the
             possibilities of <em>infinite determinants.</em>
         </p>
 
         <!-- Small type in the original -->
         <p>
             The actual investigation of the convergence is due not to Hill but to Poincaré, <pubtitle>Bull. de
-            la Soc. Math. de France</pubtitle>, xiv. (1886), p. 87. We shall follow the exposition given by
-            H. von Koch, <pubtitle>Acta Math.</pubtitle> xvi. (1892), p. 217.
+            la Soc. Math. de France</pubtitle>, <init>XIV</init>. (1886), p. 87. We shall follow the exposition given by
+            H. von Koch, <pubtitle>Acta Math.</pubtitle> <init>XVI</init>. (1892), p. 217.
         </p>
 
         <p>
@@ -2139,16 +2139,16 @@
         <title>References</title>
         <!-- The subject headings of the list (printed in italics, not as entries) are kept as raw biblio elements, since a references division holds only biblio elements. Small capitals in author names are left out. -->
         <biblio type="raw" xml:id="ch2-biblio-heading-convergent"><em>Convergent series.</em></biblio>
-        <biblio type="raw" xml:id="ch2-biblio-pringsheim-xxxv">A. Pringsheim, <pubtitle>Math. Annalen</pubtitle>, Bd. xxxv.</biblio>
-        <biblio type="raw" xml:id="ch2-biblio-bromwich">T. J. I'A. Bromwich, <pubtitle>Theory of Infinite Series</pubtitle>, Chs. ii. iii. iv.</biblio>
+        <biblio type="raw" xml:id="ch2-biblio-pringsheim-xxxv">A. Pringsheim, <pubtitle>Math. Annalen</pubtitle>, Bd. <init>XXXV</init>.</biblio>
+        <biblio type="raw" xml:id="ch2-biblio-bromwich">T. J. I'A. Bromwich, <pubtitle>Theory of Infinite Series</pubtitle>, Chs. <init>II</init>. <init>III</init>. <init>IV</init>.</biblio>
         <biblio type="raw" xml:id="ch2-biblio-heading-conditionally"><em>Conditionally convergent series.</em></biblio>
         <biblio type="raw" xml:id="ch2-biblio-riemann">G. F. B. Riemann, <pubtitle>Ges. Math. Werke</pubtitle>, pp. 221<ndash/>225.</biblio>
-        <biblio type="raw" xml:id="ch2-biblio-pringsheim-xxii">A. Pringsheim, <pubtitle>Math. Annalen</pubtitle>, Bd. xxii.</biblio>
+        <biblio type="raw" xml:id="ch2-biblio-pringsheim-xxii">A. Pringsheim, <pubtitle>Math. Annalen</pubtitle>, Bd. <init>XXII</init>.</biblio>
         <biblio type="raw" xml:id="ch2-biblio-heading-double"><em>Double series.</em></biblio>
-        <biblio type="raw" xml:id="ch2-biblio-pringsheim-munchen">A. Pringsheim, <pubtitle>Münchener Sitzungsberichte</pubtitle>, Bd. xxvii.</biblio>
+        <biblio type="raw" xml:id="ch2-biblio-pringsheim-munchen">A. Pringsheim, <pubtitle>Münchener Sitzungsberichte</pubtitle>, Bd. <init>XXVII</init>.</biblio>
         <!-- The author of the next entry is printed as ditto marks under "A. Pringsheim". -->
-        <biblio type="raw" xml:id="ch2-biblio-pringsheim-liii">A. Pringsheim, <pubtitle>Math. Annalen</pubtitle>, Bd. liii.</biblio>
-        <biblio type="raw" xml:id="ch2-biblio-hardy">G. H. Hardy, <pubtitle>Proc. London Math. Soc.</pubtitle>, ser. 2, vol. i.</biblio>
+        <biblio type="raw" xml:id="ch2-biblio-pringsheim-liii">A. Pringsheim, <pubtitle>Math. Annalen</pubtitle>, Bd. <init>LIII</init>.</biblio>
+        <biblio type="raw" xml:id="ch2-biblio-hardy">G. H. Hardy, <pubtitle>Proc. London Math. Soc.</pubtitle>, ser. 2, vol. <init>I</init>.</biblio>
     </references>
 
     <!-- Original: unnumbered "Miscellaneous Examples.", page 38 (PDF 50) -->

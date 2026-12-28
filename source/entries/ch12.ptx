@@ -60,8 +60,8 @@
         </p>
 
         <p>
-            The Gamma-function was defined by Weierstrass<!-- Original: footnote * --><fn><pubtitle>Crelle</pubtitle>, li. (1856). This formula for <m>\Gamma(z)</m> had been obtained from Euler's formula (§ <xref ref="ch12-section-euler-formula" text="custom">12·11</xref>)
-            in 1848 by F. W. Newman, <pubtitle>Cambridge and Dublin Journal</pubtitle>, iii.</fn> by the equation
+            The Gamma-function was defined by Weierstrass<!-- Original: footnote * --><fn><pubtitle>Crelle</pubtitle>, <init>LI</init>. (1856). This formula for <m>\Gamma(z)</m> had been obtained from Euler's formula (§ <xref ref="ch12-section-euler-formula" text="custom">12·11</xref>)
+            in 1848 by F. W. Newman, <pubtitle>Cambridge and Dublin Journal</pubtitle>, <init>III</init>.</fn> by the equation
             <md>
                 <mrow>\frac{1}{\Gamma(z)} = z e^{\gamma z} \prod_{n=1}^{\infty} \left\{\left(1 + \frac{z}{n}\right) e^{-\frac{z}{n}}\right\};</mrow>
             </md>
@@ -71,7 +71,7 @@
 
         <!-- Small type in the original (this paragraph and the examples) -->
         <p>
-            Proofs have been published by Hölder<!-- Original: footnote † --><fn><pubtitle>Math. Annalen</pubtitle>, Bd. xxviii. p. 1.</fn>, Moore<!-- Original: footnote ‡ --><fn><pubtitle>Math. Annalen</pubtitle>, Bd. xlviii. p. 49.</fn>, and Barnes<!-- Original: footnote § --><fn><pubtitle>Messenger of Mathematics</pubtitle>, Vol. xxix. p. 64.</fn> of a theorem known to
+            Proofs have been published by Hölder<!-- Original: footnote † --><fn><pubtitle>Math. Annalen</pubtitle>, Bd. <init>XXVIII</init>. p. 1.</fn>, Moore<!-- Original: footnote ‡ --><fn><pubtitle>Math. Annalen</pubtitle>, Bd. <init>XLVIII</init>. p. 49.</fn>, and Barnes<!-- Original: footnote § --><fn><pubtitle>Messenger of Mathematics</pubtitle>, Vol. <init>XXIX</init>. p. 64.</fn> of a theorem known to
             Weierstrass that the Gamma-function does not satisfy any differential equation with
             rational coefficients.
         </p>
@@ -363,7 +363,7 @@
 
         <p>
             <!-- The footnote mark * is printed on "Gauss" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            We shall next<!-- Original: footnote * (on "Gauss" in the heading) --><fn><pubtitle>Werke</pubtitle>, Bd. iii. p. 149. The case in which <m>n = 2</m> was given by Legendre.</fn> obtain the result
+            We shall next<!-- Original: footnote * (on "Gauss" in the heading) --><fn><pubtitle>Werke</pubtitle>, Bd. <init>III</init>. p. 149. The case in which <m>n = 2</m> was given by Legendre.</fn> obtain the result
             <md>
                 <mrow>\Gamma(z) \Gamma\left(z + \frac{1}{n}\right) \Gamma\left(z + \frac{2}{n}\right) \ldots \Gamma\left(z + \frac{n-1}{n}\right) = (2\pi)^{\frac{1}{2}(n-1)} n^{\frac{1}{2} - nz} \Gamma(nz).</mrow>
             </md>
@@ -553,7 +553,7 @@
                 <mrow>1 - \left(1 - \frac{t^2}{n^2}\right)^n \leqslant \frac{t^2}{n}</mrow>
             </md>
             and so<!-- Original: footnote * --><fn>This analysis is a modification of that given by Schlömilch, <pubtitle>Compendium der höheren
-            Analysis</pubtitle>, ii. p. 243. A simple method of obtaining a less precise inequality (which is sufficient
+            Analysis</pubtitle>, <init>II</init>. p. 243. A simple method of obtaining a less precise inequality (which is sufficient
             for the object required) is given by Bromwich, <pubtitle>Infinite Series</pubtitle>, p. 459.</fn>
             <md>
                 <mrow>0 \leqslant e^{-t} - \left(1 - \frac{t}{n}\right)^n \leqslant e^{-t} t^2/n,</mrow>
@@ -637,7 +637,7 @@
 
         <p>
             The formula of the last article is no longer applicable when the real part of <m>z</m> is
-            negative. Saalschütz<!-- Original: footnote * --><fn><pubtitle>Zeitschrift für Math. und Phys.</pubtitle> xxxii, xxxiii.</fn> has shewn however that, for negative arguments, an analogous
+            negative. Saalschütz<!-- Original: footnote * --><fn><pubtitle>Zeitschrift für Math. und Phys.</pubtitle> <init>XXXII</init>, <init>XXXIII</init>.</fn> has shewn however that, for negative arguments, an analogous
             theorem exists. This can be obtained in the following way.
         </p>
 
@@ -718,7 +718,7 @@
         <p>
             The integrals obtained for <m>\Gamma(z)</m> in §§ <xref ref="ch12-section-euler-integral" text="custom">12·2</xref>, <xref ref="ch12-section-negative-argument" text="custom">12·21</xref> are members of a large
             class of definite integrals by which the Gamma-function can be defined.
-            The most general integral of the class in question is due to Hankel<!-- Original: footnote * --><fn><pubtitle>Math. Annalen</pubtitle>, i.</fn>; this
+            The most general integral of the class in question is due to Hankel<!-- Original: footnote * --><fn><pubtitle>Math. Annalen</pubtitle>, <init>I</init>.</fn>; this
             integral will now be investigated.
         </p>
 
@@ -895,7 +895,7 @@
 
         <p>
             <!-- The footnote mark * is printed at the end of the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            We shall now<!-- Original: footnote * (on the heading) --><fn><pubtitle>Werke</pubtitle>, Bd. iii. p. 159.</fn> express the function <m>\dfrac{d}{dz} \log \Gamma(z) = \dfrac{\Gamma'(z)}{\Gamma(z)}</m> as an infinite
+            We shall now<!-- Original: footnote * (on the heading) --><fn><pubtitle>Werke</pubtitle>, Bd. <init>III</init>. p. 159.</fn> express the function <m>\dfrac{d}{dz} \log \Gamma(z) = \dfrac{\Gamma'(z)}{\Gamma(z)}</m> as an infinite
             integral when the real part of <m>z</m> is positive; the function in question is
             frequently written <m>\psi(z)</m>. We first need a new formula for <m>\gamma</m>.
         </p>
@@ -992,7 +992,7 @@
             <md>
                 <mrow>\Gamma'(z) = \Gamma(z) \int_0^{\infty} \left\{e^{-x} - \frac{1}{(1+x)^z}\right\} \frac{dx}{x},</mrow>
             </md>
-            an equation due to Dirichlet<!-- Original: footnote * --><fn><pubtitle>Werke</pubtitle>, Bd. i. p. 275.</fn>.
+            an equation due to Dirichlet<!-- Original: footnote * --><fn><pubtitle>Werke</pubtitle>, Bd. <init>I</init>. p. 275.</fn>.
         </p>
 
         <!-- page 242 (PDF 254) -->
@@ -1024,7 +1024,7 @@
         <title>Binet's first expression for <m>\log \Gamma(z)</m> in terms of an infinite integral</title>
 
         <p>
-            Binet<!-- Original: footnote * --><fn><pubtitle>Journal de l'École Polytechnique</pubtitle>, xvi. (1839), pp. 123<ndash/>143.</fn> has given two expressions for <m>\log \Gamma(z)</m> which are of great
+            Binet<!-- Original: footnote * --><fn><pubtitle>Journal de l'École Polytechnique</pubtitle>, <init>XVI</init>. (1839), pp. 123<ndash/>143.</fn> has given two expressions for <m>\log \Gamma(z)</m> which are of great
             importance as shewing the way in which <m>\log \Gamma(z)</m> behaves as <m>|z| \to \infty</m>. To
             obtain the first of these expressions, we observe that, when the real part of
             <m>z</m> is positive,
@@ -1076,7 +1076,7 @@
         <!-- page 243 (PDF 255) -->
         <!-- Small type in the original (the evaluation of the second integral) -->
         <p>
-            To evaluate the second of these integrals, let<!-- Original: footnote * --><fn>This artifice is due to Pringsheim, <pubtitle>Math. Annalen</pubtitle>, xxxi.</fn>
+            To evaluate the second of these integrals, let<!-- Original: footnote * --><fn>This artifice is due to Pringsheim, <pubtitle>Math. Annalen</pubtitle>, <init>XXXI</init>.</fn>
             <md>
                 <!-- As printed: no "dt" in the second integral. -->
                 <mrow>\int_0^{\infty} \left(\frac{1}{2} - \frac{1}{t} + \frac{1}{e^t - 1}\right) \frac{e^{-t}}{t}\, dt = I, \quad \int_0^{\infty} \left(\frac{1}{2} - \frac{1}{t} + \frac{1}{e^t - 1}\right) \frac{e^{-\frac{1}{2}t}}{t} = J;</mrow>
@@ -1187,7 +1187,7 @@
         <title>Binet's second expression for <m>\log \Gamma(z)</m> in terms of an infinite integral</title>
 
         <p>
-            Consider the application of example 7 of Chapter vii (p. 145)<!-- XREF: ch7, Miscellaneous Example 7, page 145 (PDF 157) --> to the
+            Consider the application of example 7 of Chapter <init>VII</init> (p. 145)<!-- XREF: ch7, Miscellaneous Example 7, page 145 (PDF 157) --> to the
             equation (§ <xref ref="ch12-section-logarithmic-derivates" text="custom">12·16</xref>)
             <md>
                 <mrow>\frac{d^2}{dz^2} \log \Gamma(z) = \sum_{n=0}^{\infty} \frac{1}{(z+n)^2}.</mrow>
@@ -1384,7 +1384,7 @@
 
         <!-- page 247 (PDF 259) -->
         <p>
-            This is generally known as Stirling's series. In <xref ref="ch13" text="custom">Chapter xiii</xref>, it will be
+            This is generally known as Stirling's series. In <xref ref="ch13" text="custom">Chapter <init>XIII</init></xref>, it will be
             established over the extended range <m>|\arg z| \leqslant \pi - \Delta</m>.
         </p>
 
@@ -1428,7 +1428,7 @@
         <p>
             Tables of the function <m>\log \Gamma(x)</m>, correct to 12 decimal places, for values of <m>x</m> between
             1 and 2, were constructed in this way by Legendre, and published in his <pubtitle>Exercices de
-            Calcul Intégral</pubtitle>, Tome ii. p. 85, in 1817, and his <pubtitle>Traité des fonctions elliptiques</pubtitle> (1826),
+            Calcul Intégral</pubtitle>, Tome <init>II</init>. p. 85, in 1817, and his <pubtitle>Traité des fonctions elliptiques</pubtitle> (1826),
             p. 489.
         </p>
 
@@ -1472,7 +1472,7 @@
             <md>
                 <mrow>B(p, q) = \int_0^1 x^{p-1} (1 - x)^{q-1}\, dx,</mrow>
             </md>
-            which was first studied by Euler and Legendre<!-- Original: footnote * --><fn>Euler, <pubtitle>Petrop. N. Comm.</pubtitle> xvi. (1772); Legendre, <pubtitle>Exercices</pubtitle>, i. p. 221.</fn>. In this integral, the real
+            which was first studied by Euler and Legendre<!-- Original: footnote * --><fn>Euler, <pubtitle>Petrop. N. Comm.</pubtitle> <init>XVI</init>. (1772); Legendre, <pubtitle>Exercices</pubtitle>, <init>I</init>. p. 221.</fn>. In this integral, the real
             parts of <m>p</m> and <m>q</m> are supposed to be positive; and <m>x^{p-1}</m>, <m>(1 - x)^{q-1}</m> are to be
             understood to mean those values of <m>e^{(p-1) \log x}</m> and <m>e^{(q-1) \log(1-x)}</m> which correspond
             to the real determinations of the logarithms.
@@ -1720,7 +1720,7 @@
 
         <p>
             <!-- The footnote mark * is printed on "Pochhammer's" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            We have seen<!-- Original: footnote * (on "Pochhammer's" in the heading) --><fn><pubtitle>Math. Annalen</pubtitle>, Bd. xxxv. p. 495.</fn> in § <xref ref="ch12-section-hankel" text="custom">12·22</xref> that it is possible to replace the second Eulerian
+            We have seen<!-- Original: footnote * (on "Pochhammer's" in the heading) --><fn><pubtitle>Math. Annalen</pubtitle>, Bd. <init>XXXV</init>. p. 495.</fn> in § <xref ref="ch12-section-hankel" text="custom">12·22</xref> that it is possible to replace the second Eulerian
             integral for <m>\Gamma(z)</m> by a contour integral which converges for all values of <m>z</m>.
             A similar process has been carried out by Pochhammer for Eulerian integrals
             of the first kind.
@@ -1812,7 +1812,7 @@
 
         <p>
             <!-- The footnote mark * is printed at the end of the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            We shall now<!-- Original: footnote * (on the heading) --><fn><pubtitle>Ges. Werke</pubtitle>, i. pp. 375, 391.</fn> shew how the repeated integral
+            We shall now<!-- Original: footnote * (on the heading) --><fn><pubtitle>Ges. Werke</pubtitle>, <init>I</init>. pp. 375, 391.</fn> shew how the repeated integral
             <md>
                 <mrow>I = \iint \ldots \int f(t_1 + t_2 + \ldots + t_n) t_1^{\alpha_1 - 1} t_2^{\alpha_2 - 1} \ldots t_n^{\alpha_n - 1}\, dt_1\, dt_2 \ldots dt_n</mrow>
             </md>
@@ -1926,9 +1926,9 @@
     <references xml:id="ch12-references">
         <title>References</title>
         <biblio type="raw" xml:id="ch12-biblio-nielsen">N. Nielsen, <pubtitle>Handbuch der Gamma-funktion</pubtitle>.<!-- Original: footnote * on the title, "This work contains a complete bibliography."; a biblio holds no fn, so the footnote is given as the entry's note. --><note><p>This work contains a complete bibliography.</p></note></biblio>
-        <biblio type="raw" xml:id="ch12-biblio-schlomilch">O. Schlömilch, <pubtitle>Compendium der höheren Analysis</pubtitle>, Bd. ii.</biblio>
-        <biblio type="raw" xml:id="ch12-biblio-lindelof">E. L. Lindelöf, <pubtitle>Le Calcul des Résidus</pubtitle>, Ch. iv.</biblio>
-        <biblio type="raw" xml:id="ch12-biblio-pringsheim">A. Pringsheim, <pubtitle>Math. Ann.</pubtitle> xxxi.</biblio>
+        <biblio type="raw" xml:id="ch12-biblio-schlomilch">O. Schlömilch, <pubtitle>Compendium der höheren Analysis</pubtitle>, Bd. <init>II</init>.</biblio>
+        <biblio type="raw" xml:id="ch12-biblio-lindelof">E. L. Lindelöf, <pubtitle>Le Calcul des Résidus</pubtitle>, Ch. <init>IV</init>.</biblio>
+        <biblio type="raw" xml:id="ch12-biblio-pringsheim">A. Pringsheim, <pubtitle>Math. Ann.</pubtitle> <init>XXXI</init>.</biblio>
     </references>
 
     <!-- Original: unnumbered "Miscellaneous Examples.", page 253 (PDF 265) -->
@@ -2133,7 +2133,7 @@
                         <mrow>\amp + \sin\{x + (a - 2) \operatorname{arc\,cot}(-x)\}]\, dx,</mrow>
                     </md>
                     the arc cot denoting an obtuse angle.
-                    (Bourguet, <pubtitle>Acta Mathematica</pubtitle>, i. p. 367.)
+                    (Bourguet, <pubtitle>Acta Mathematica</pubtitle>, <init>I</init>. p. 367.)
                 </p>
             </statement>
         </exercise>
@@ -2235,7 +2235,7 @@
                     <md>
                         <mrow>u = z \log z - z + \tfrac{1}{2} \log 2\pi.</mrow>
                     </md>
-                    (Raabe, <pubtitle>Crelle</pubtitle>, xxv.)
+                    (Raabe, <pubtitle>Crelle</pubtitle>, <init>XXV</init>.)
                 </p>
             </statement>
         </exercise>
@@ -2248,7 +2248,7 @@
                     <md>
                         <mrow>\log \Gamma(z) = (z - \tfrac{1}{2}) \log z - z + \tfrac{1}{2} \log(2\pi) + \sum_{n=1}^{\infty} \int_0^{\infty} \frac{dx}{x + z} \frac{\sin 2n\pi x}{n\pi}.</mrow>
                     </md>
-                    (Bourguet<!-- Original: footnote * --><fn>This result is attributed to Bourguet by Stieltjes, <pubtitle>Liouville's Journal</pubtitle>, (4) v. p. 432.</fn>.)
+                    (Bourguet<!-- Original: footnote * --><fn>This result is attributed to Bourguet by Stieltjes, <pubtitle>Liouville's Journal</pubtitle>, (4) <init>V</init>. p. 432.</fn>.)
                 </p>
             </statement>
         </exercise>
@@ -2638,8 +2638,8 @@
                 </p>
                 <p>
                     (Various evaluations of the coefficients in this expansion have been given by Bourguet,
-                    <pubtitle>Bull. des Sci. Math.</pubtitle> v. (1881), p. 43; Bourguet, <pubtitle>Acta Math.</pubtitle> ii. (1883), p. 261; Schlömilch,
-                    <pubtitle>Zeitschrift für Math.</pubtitle> xxv. (1880), pp. 35, 351.)
+                    <pubtitle>Bull. des Sci. Math.</pubtitle> <init>V</init>. (1881), p. 43; Bourguet, <pubtitle>Acta Math.</pubtitle> <init>II</init>. (1883), p. 261; Schlömilch,
+                    <pubtitle>Zeitschrift für Math.</pubtitle> <init>XXV</init>. (1880), pp. 35, 351.)
                 </p>
             </statement>
         </exercise>
@@ -2661,7 +2661,7 @@
                 </p>
                 <p>
                     (The most important properties of the <m>G</m>-function are discussed in Barnes' memoir
-                    <pubtitle>Quarterly Journal</pubtitle>, xxxi.)
+                    <pubtitle>Quarterly Journal</pubtitle>, <init>XXXI</init>.)
                 </p>
             </statement>
         </exercise>

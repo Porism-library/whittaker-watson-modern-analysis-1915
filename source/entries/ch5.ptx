@@ -237,7 +237,7 @@
         <p>
             <!-- The footnote mark * is printed on "theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             A simple closed curve<!-- Original: footnote * (on the heading) --><fn><pubtitle>Mémoire sur les intégrales définies prises entre des limites imaginaires</pubtitle> (1825). The proof
-            here given is that due to Goursat (<pubtitle>Cours d'Analyse</pubtitle>, t. ii.).</fn> <m>C</m> in the plane of the variable <m>z</m> is often called
+            here given is that due to Goursat (<pubtitle>Cours d'Analyse</pubtitle>, t. <init>II</init>.).</fn> <m>C</m> in the plane of the variable <m>z</m> is often called
             a <em>contour</em>; if <m>A</m>, <m>B</m>, <m>D</m> be points taken in order in the counter-clockwise sense
             along the arc of the contour, and if <m>f(z)</m> be a one-valued continuous<!-- Original: footnote † --><fn>It is sufficient for <m>f(z)</m> to be continuous when variations of <m>z</m> <em>along the arc only</em> are
             considered.</fn>
@@ -415,7 +415,7 @@
         <p>
             <!-- Small type in the original. -->
             An extension of Cauchy's theorem <m>\displaystyle\int f(z)\, dz = 0</m>, to curves lying on a cone whose vertex
-            is at the origin, has been made by Raout (<pubtitle>Nouv. Annales de Math.</pubtitle> (3) xvi. (1897),
+            is at the origin, has been made by Raout (<pubtitle>Nouv. Annales de Math.</pubtitle> (3) <init>XVI</init>. (1897),
             pp. 365<ndash/>7). Osgood (<pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 1896) has shewn that the property <m>\displaystyle\int f(z)\, dz = 0</m>
             may be taken as the property defining an analytic function, the other properties being
             deducible from it.
@@ -1068,7 +1068,7 @@
 
         <p>
             <!-- Small type in the original. -->
-            Darboux gave in 1876 (<pubtitle>Journal de Math.</pubtitle> (3) ii. p. 291) a form for the remainder in
+            Darboux gave in 1876 (<pubtitle>Journal de Math.</pubtitle> (3) <init>II</init>. p. 291) a form for the remainder in
             Taylor's Series, which is applicable to complex variables and resembles the above form
             given by Lagrange for the case of real variables.
         </p>
@@ -1138,7 +1138,7 @@
             of other power series, which between them define the value of the function
             at all points of a domain, any point of which can be reached from <m>P</m> without
             passing through a singularity of the function; and the aggregate<!-- Original: footnote § (printed after a space) --><fn>Such an aggregate of power series has been obtained for various functions by M. J. M. Hill,
-            by purely algebraical processes, <pubtitle>Proc. London Math. Soc.</pubtitle> Vol. xxxv. (1903), pp. 388 et seq.</fn> of all
+            by purely algebraical processes, <pubtitle>Proc. London Math. Soc.</pubtitle> Vol. <init>XXXV</init>. (1903), pp. 388 et seq.</fn> of all
             the power series thus obtained constitutes the analytical expression of the
             function.
         </p>
@@ -1328,7 +1328,7 @@
         <title>Laurent's Theorem</title>
 
         <p>
-            A very important theorem was published in 1843 by Laurent<!-- Original: footnote * --><fn><pubtitle>Comptes Rendus</pubtitle>, t. xvii.</fn>; it relates
+            A very important theorem was published in 1843 by Laurent<!-- Original: footnote * --><fn><pubtitle>Comptes Rendus</pubtitle>, t. <init>XVII</init>.</fn>; it relates
             to expansions of functions to which Taylor's Theorem cannot be applied.
         </p>
 
@@ -1770,8 +1770,8 @@
             <statement>
                 <p>
                     <!-- The footnote mark * is printed on "Theorem" in the section heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-                    Let <m>f(z)</m> be<!-- Original: footnote * (on the heading) --><fn>This theorem (first published in 1844 by Cauchy, <pubtitle>Comptes Rendus</pubtitle>, xix) was given this name
-                    by Borchardt (<pubtitle>Crelle</pubtitle>, lxxxviii), who heard it in Liouville's lectures in 1847.</fn> analytic for all values of <m>z</m> and let <m>| f(z) | \lt K</m> for all values
+                    Let <m>f(z)</m> be<!-- Original: footnote * (on the heading) --><fn>This theorem (first published in 1844 by Cauchy, <pubtitle>Comptes Rendus</pubtitle>, <init>XIX</init>) was given this name
+                    by Borchardt (<pubtitle>Crelle</pubtitle>, <init>LXXXVIII</init>), who heard it in Liouville's lectures in 1847.</fn> analytic for all values of <m>z</m> and let <m>| f(z) | \lt K</m> for all values
                     of <m>z</m>, where <m>K</m> is a constant (so that <m>| f(z) |</m> is bounded as <m>| z | \to \infty</m>). Then
                     <m>f(z)</m> is a constant.
                 </p>
@@ -1981,10 +1981,10 @@
     <references xml:id="ch5-references">
         <title>References</title>
 
-        <biblio type="raw" xml:id="ch5-biblio-goursat">E. Goursat, <pubtitle>Cours d'Analyse</pubtitle>, Chs. xiv and xvi.</biblio>
+        <biblio type="raw" xml:id="ch5-biblio-goursat">E. Goursat, <pubtitle>Cours d'Analyse</pubtitle>, Chs. <init>XIV</init> and <init>XVI</init>.</biblio>
         <biblio type="raw" xml:id="ch5-biblio-hadamard">J. Hadamard, <pubtitle>La Série de Taylor et son prolongement analytique</pubtitle> (Scientia).</biblio>
         <biblio type="raw" xml:id="ch5-biblio-lindelof">E. Lindelöf, <pubtitle>Le Calcul des Résidus</pubtitle> (Borel Tracts).</biblio>
-        <biblio type="raw" xml:id="ch5-biblio-vallee-poussin">C. J. de la Vallée Poussin, <pubtitle>Cours d'Analyse Infinitésimale</pubtitle>, Ch. x.</biblio>
+        <biblio type="raw" xml:id="ch5-biblio-vallee-poussin">C. J. de la Vallée Poussin, <pubtitle>Cours d'Analyse Infinitésimale</pubtitle>, Ch. <init>X</init>.</biblio>
         <biblio type="raw" xml:id="ch5-biblio-borel">E. Borel, <pubtitle>Leçons sur les Fonctions Entières</pubtitle>.</biblio>
         <biblio type="raw" xml:id="ch5-biblio-watson">G. N. Watson, <pubtitle>Complex Integration and Cauchy's Theorem</pubtitle> (Camb. Math. Tracts).</biblio>
     </references>
@@ -2208,7 +2208,7 @@
                     and that it has no singularities except at the point <m>z = 1</m>.
                 </p>
                 <p>
-                    (Lerch, <pubtitle>Monatshefte für Math. und Phys.</pubtitle> viii.)
+                    (Lerch, <pubtitle>Monatshefte für Math. und Phys.</pubtitle> <init>VIII</init>.)
                 </p>
             </statement>
         </exercise>
