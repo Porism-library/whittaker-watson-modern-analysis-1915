@@ -17,7 +17,7 @@
             is a uniformly convergent series of analytic functions (<xref ref="ch2-section-geometric-series" text="custom">§§ 2·33</xref>, <xref ref="ch3-section-weierstrass-test" text="custom">3·34</xref>) in any
             domain in which <m>\sigma \geqslant 1 + \delta</m>; and consequently the series is an analytic function
             of <m>s</m> in such a domain. The function is called the <em>Zeta-function</em>; although
-            it was known to Euler<!-- Original: footnote † --><fn><pubtitle>Commentationes Acad. Sci. Imp. Petropolitanae</pubtitle>, Vol. ix. (1737), pp. 160<ndash/>188.</fn>, its most remarkable properties were not discovered
+            it was known to Euler<!-- Original: footnote † --><fn><pubtitle>Commentationes Acad. Sci. Imp. Petropolitanae</pubtitle>, Vol. <init>IX</init>. (1737), pp. 160<ndash/>188.</fn>, its most remarkable properties were not discovered
             before Riemann<!-- Original: footnote ‡ --><fn><pubtitle>Ges. Werke</pubtitle> (1876), pp. 136<ndash/>144.</fn> who discussed it in his memoir on prime numbers; it has
             since proved to be of fundamental importance, not only in the Theory of
             Prime Numbers, but also in the higher theory of the Gamma-function and
@@ -32,7 +32,7 @@
         <p>
             <!-- The footnote mark § is printed on the heading ("Zeta-function§"). -->
             Many<!-- Original: footnote § (on the heading) --><fn>The introduction of this function appears to be due to Hurwitz, <pubtitle>Zeitschrift für Math. und
-            Phys.</pubtitle> xxvii. (1882).</fn> of the properties possessed by the Zeta-function are particular cases
+            Phys.</pubtitle> <init>XXVII</init>. (1882).</fn> of the properties possessed by the Zeta-function are particular cases
             of properties possessed by a more general function defined, when <m>\sigma \geqslant 1 + \delta</m>,
             by the equation
             <md>
@@ -235,7 +235,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading ("formula*"). -->
-            Consider<!-- Original: footnote * (on the heading) --><fn><pubtitle>Zeitschrift für Math. und Phys.</pubtitle> xxvii. (1882), p. 95.</fn> <m>-\dfrac{1}{2\pi i} \displaystyle\int_C \dfrac{(-z)^{s-1} e^{-az}}{1 - e^{-z}}\, dz</m> taken round a contour <m>C</m> consisting of
+            Consider<!-- Original: footnote * (on the heading) --><fn><pubtitle>Zeitschrift für Math. und Phys.</pubtitle> <init>XXVII</init>. (1882), p. 95.</fn> <m>-\dfrac{1}{2\pi i} \displaystyle\int_C \dfrac{(-z)^{s-1} e^{-az}}{1 - e^{-z}}\, dz</m> taken round a contour <m>C</m> consisting of
             a (large) circle of radius <m>(2N + 1)\pi</m>, (<m>N</m> an integer), starting at the point
             <m>(2N + 1)\pi</m> and encircling the origin in the positive direction, <m>\arg(-z)</m> being
             zero at <m>z = -(2N + 1)\pi</m>.
@@ -349,7 +349,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading ("Hermite's*"). -->
-            Let<!-- Original: footnote * (on the heading) --><fn><pubtitle>Annali di Matematica</pubtitle>, ser. iii. t. v. (1901).</fn> us apply the result of example 7 of Chapter vii (p. 145)<!-- XREF: ch7, Miscellaneous Example 7, page 145 (PDF 157) --> to the
+            Let<!-- Original: footnote * (on the heading) --><fn><pubtitle>Annali di Matematica</pubtitle>, ser. <init>III</init>. t. <init>V</init>. (1901).</fn> us apply the result of example 7 of Chapter <init>VII</init> (p. 145)<!-- XREF: ch7, Miscellaneous Example 7, page 145 (PDF 157) --> to the
             function <m>\phi(z) = (a + z)^{-s}</m>, where <m>\arg(a + z)</m> has its principal value.
         </p>
 
@@ -581,7 +581,7 @@
         <p>
             It was conjectured by Riemann, but it has not yet been proved, that all
             the zeros of <m>\zeta(s)</m> in this strip lie on the line <m>\sigma = \dfrac{1}{2}</m>; while it has quite recently
-            been proved by Hardy<!-- Original: footnote † --><fn><pubtitle>Comptes Rendus</pubtitle>, t. clviii. (1914), p. 1012.</fn> that an infinity of zeros of <m>\zeta(s)</m> actually lie on <m>\sigma = \dfrac{1}{2}</m>.
+            been proved by Hardy<!-- Original: footnote † --><fn><pubtitle>Comptes Rendus</pubtitle>, t. <init>CLVIII</init>. (1914), p. 1012.</fn> that an infinity of zeros of <m>\zeta(s)</m> actually lie on <m>\sigma = \dfrac{1}{2}</m>.
             It is highly probable that Riemann's conjecture is correct, and the proof of
             it would have far-reaching consequences in the theory of Prime Numbers.
         </p>
@@ -607,7 +607,7 @@
         </p>
 
         <p>
-            Now, if <m>\varpi(x) = \sum\limits_{n=1}^{\infty} e^{-n^2 \pi x}</m>, since, by <xref ref="ch6-example-17" text="custom">example 17</xref> of Chapter vi (p. 124),
+            Now, if <m>\varpi(x) = \sum\limits_{n=1}^{\infty} e^{-n^2 \pi x}</m>, since, by <xref ref="ch6-example-17" text="custom">example 17</xref> of Chapter <init>VI</init> (p. 124),
             <m>1 + 2\varpi(x) = x^{-\frac{1}{2}} \{1 + 2\varpi(1/x)\}</m>, we have <m>\lim\limits_{x \to 0} x^{\frac{1}{2}} \varpi(x) = 1</m>; and hence
             <!-- A reader has pencilled "/2" after the printed 1 (making 1/2); the pencil mark is not transcribed. -->
             <m>\displaystyle\int_0^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, dx</m> converges when <m>\sigma \gt 1</m>.
@@ -1063,8 +1063,8 @@
         <title>References</title>
         <biblio type="raw" xml:id="ch13-biblio-riemann">G. F. B. Riemann, <pubtitle>Ges. Werke</pubtitle>, pp. 145<ndash/>155.</biblio>
         <biblio type="raw" xml:id="ch13-biblio-landau">E. G. H. Landau, <pubtitle>Handbuch der Primzahlen</pubtitle>.</biblio>
-        <biblio type="raw" xml:id="ch13-biblio-lindelof">E. L. Lindelöf, <pubtitle>Le Calcul des Résidus</pubtitle>, Chap. iv.</biblio>
-        <biblio type="raw" xml:id="ch13-biblio-barnes">E. W. Barnes, <pubtitle>Messenger of Mathematics</pubtitle>, Vol. xxix. (1899), pp. 64<ndash/>128.</biblio>
+        <biblio type="raw" xml:id="ch13-biblio-lindelof">E. L. Lindelöf, <pubtitle>Le Calcul des Résidus</pubtitle>, Chap. <init>IV</init>.</biblio>
+        <biblio type="raw" xml:id="ch13-biblio-barnes">E. W. Barnes, <pubtitle>Messenger of Mathematics</pubtitle>, Vol. <init>XXIX</init>. (1899), pp. 64<ndash/>128.</biblio>
     </references>
 
     <!-- Original: unnumbered "Miscellaneous Examples.", page 273 (PDF 285) -->
@@ -1103,7 +1103,7 @@
         <exercise xml:id="ch13-example-3">
             <statement>
                 <p>
-                    Discuss the asymptotic expansion of <m>\log G(z + a)</m>, (Chapter xii, <xref ref="ch12-example-48" text="custom">example 48</xref>) by
+                    Discuss the asymptotic expansion of <m>\log G(z + a)</m>, (Chapter <init>XII</init>, <xref ref="ch12-example-48" text="custom">example 48</xref>) by
                     aid of the generalised Zeta-function. (Barnes.)
                 </p>
             </statement>
@@ -1144,7 +1144,7 @@
                     <md>
                         <mrow>\int_0^{\infty} \frac{e^{-x^2}\, dx}{\left(1 + \dfrac{w^2}{4x^2}\right)^{\frac{s}{2}}} = \frac{\pi^{\frac{1}{2}}}{\Gamma(\frac{1}{2}s)} \int_0^{\infty} e^{-x^2 - wx} x^{s-1}\, dx.</mrow>
                     </md>
-                    (Lerch, <pubtitle>Kraków Rozprawy</pubtitle><!-- Original: footnote * --><fn>See the <pubtitle>Jahrbuch über die Fortschritte der Math.</pubtitle> 1893<ndash/>1894, p. 482.</fn>, ii.)
+                    (Lerch, <pubtitle>Kraków Rozprawy</pubtitle><!-- Original: footnote * --><fn>See the <pubtitle>Jahrbuch über die Fortschritte der Math.</pubtitle> 1893<ndash/>1894, p. 482.</fn>, <init>II</init>.)
                 </p>
             </statement>
         </exercise>
@@ -1166,7 +1166,7 @@
                     <md>
                         <mrow>\lim_{x \to 1} (1 - x)^{1-s} \phi(s, x) = \Gamma(1 - s).</mrow>
                     </md>
-                    (Appell, <pubtitle>Comptes Rendus</pubtitle>, lxxxvii.)
+                    (Appell, <pubtitle>Comptes Rendus</pubtitle>, <init>LXXXVII</init>.)
                 </p>
             </statement>
         </exercise>
@@ -1187,7 +1187,7 @@
                     <md>
                         <mrow>\phi(x, a, 1 - s) = \frac{\Gamma(s)}{(2\pi)^s} \left\{\begin{array}{l} e^{\pi i(\frac{1}{2}s - 2ax)} \phi(-a, x, s) \\ + e^{\pi i\{-\frac{1}{2}s + 2a(1 - x)\}} \phi(a, 1 - x, s) \end{array}\right\}.</mrow>
                     </md>
-                    (Lerch, <pubtitle>Acta Mathematica</pubtitle>, xi.)
+                    (Lerch, <pubtitle>Acta Mathematica</pubtitle>, <init>XI</init>.)
                 </p>
             </statement>
         </exercise>

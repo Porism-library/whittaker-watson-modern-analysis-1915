@@ -31,7 +31,7 @@
             arithmetic, but it is also necessary to utilise a further set of axioms of a more definitely
             geometrical character, concerning properties of points, straight lines and planes<!-- Original: footnote * --><fn>It is not our object to give any account of the foundations of geometry in this work. They
             are investigated by various writers, such as Whitehead, <pubtitle>Axioms of Projective Geometry</pubtitle> (Cambridge
-            Tracts) and Mathews, <pubtitle>Projective Geometry</pubtitle>. A perusal of Chapters i, xx, xxii and xxv of the
+            Tracts) and Mathews, <pubtitle>Projective Geometry</pubtitle>. A perusal of Chapters <init>I</init>, <init>XX</init>, <init>XXII</init> and <init>XXV</init> of the
             latter work will convince the reader that it is even more laborious to develop geometry in a
             logical manner, from the minimum number of axioms, than it is to evolve the theory of the
             circular functions by purely analytical methods. A complete account of the elements both of
@@ -44,21 +44,21 @@
             Apart from this, it seems unsatisfactory to the aesthetic taste of the mathematician to
             employ one branch of mathematics as an essential constituent in the structure of another;
             particularly when the former has, to some extent, a material basis whereas the latter
-            is of a purely abstract nature<!-- Original: footnote † --><fn>Cf. Merz, <pubtitle>History of European Thought in the Nineteenth Century</pubtitle>, Vol. ii. pp. 631 (note 2)
+            is of a purely abstract nature<!-- Original: footnote † --><fn>Cf. Merz, <pubtitle>History of European Thought in the Nineteenth Century</pubtitle>, Vol. <init>II</init>. pp. 631 (note 2)
             and 707 (note 1), where a letter from Weierstrass to Schwarz is quoted. See also Sylvester,
-            <pubtitle>Math. Papers</pubtitle>, iii. p. 50.</fn>.
+            <pubtitle>Math. Papers</pubtitle>, <init>III</init>. p. 50.</fn>.
         </p>
 
         <p>
             The reasons for pursuing the somewhat illogical and unaesthetic procedure, adopted in
             the earlier part of this work, were, firstly, that the properties of the elementary transcendental
-            functions were required gradually in the course of <xref ref="ch2" text="custom">Chapter ii</xref>, and it seemed
+            functions were required gradually in the course of <xref ref="ch2" text="custom">Chapter <init>II</init></xref>, and it seemed
             <!-- page 530 (PDF 542) -->
             undesirable that the course of a general development of the various infinite processes
             should be frequently interrupted in order to prove theorems (with which the reader was,
             in all probability, already familiar) concerning a single particular function; and, secondly,
             that (in connexion with the assumption of results based on geometrical considerations)
-            a purely arithmetical mode of development of Chapters <xref ref="ch1" text="custom">i</xref><ndash/><xref ref="ch4" text="custom">iv</xref>, deriving no help or illustrations
+            a purely arithmetical mode of development of Chapters <xref ref="ch1" text="custom"><init>I</init></xref><ndash/><xref ref="ch4" text="custom"><init>IV</init></xref>, deriving no help or illustrations
             from geometrical processes, would have very greatly increased the difficulties of
             the reader unacquainted with the methods and the spirit of the analyst.
         </p>
@@ -74,7 +74,7 @@
 
         <p>
             In §§ <xref ref="appendix-section-exponential-function" text="custom">A·2</xref><ndash/><xref ref="appendix-section-properties-exp" text="custom">A·22</xref>, the exponential function is defined by a power series. From this
-            definition, combined with results contained in <xref ref="ch2" text="custom">Chapter ii</xref>, are derived the elementary
+            definition, combined with results contained in <xref ref="ch2" text="custom">Chapter <init>II</init></xref>, are derived the elementary
             properties (apart from the periodic properties) of this function. It is then easy to deduce
             corresponding properties of logarithms of positive numbers (§§ <xref ref="appendix-section-logarithms-positive" text="custom">A·3</xref><ndash/><xref ref="appendix-section-expansion-logarithm" text="custom">A·33</xref>).
         </p>
@@ -119,19 +119,19 @@
         <title>A logical order of development of the elements of Analysis</title>
 
         <p>
-            The reader will find it instructive to read Chapters <xref ref="ch1" text="custom">i</xref><ndash/><xref ref="ch4" text="custom">iv</xref> and the Appendix a second
+            The reader will find it instructive to read Chapters <xref ref="ch1" text="custom"><init>I</init></xref><ndash/><xref ref="ch4" text="custom"><init>IV</init></xref> and the Appendix a second
             time in the following order:
             <!-- The original sets these as indented lines with no marks. -->
             <ul marker="">
-                <li><xref ref="ch1" text="custom">Chapter i</xref> (omitting<!-- Original: footnote † --><fn xml:id="appendix-fn-argument">The properties of the argument of a complex number are not required in the text before
-                <xref ref="ch5" text="custom">Chapter v</xref>.</fn> all of <xref ref="ch1-section-argand-diagram" text="custom">§ 1·5</xref> except the first two paragraphs).</li>
-                <li><xref ref="ch2" text="custom">Chapter ii</xref> to the end of <xref ref="ch2-section-derived-series" text="custom">§ 2·61</xref> (omitting the examples in <xref ref="ch2-section-dirichlet-test" text="custom">§§ 2·31</xref><ndash/><xref ref="ch2-section-derived-series" text="custom">2·61</xref>).</li>
-                <li><xref ref="ch3" text="custom">Chapter iii</xref> to the end of <xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref> and <xref ref="ch3-section-concept-uniformity" text="custom">§§ 3·5</xref><ndash/><xref ref="ch3-section-vanishing-power-series" text="custom">3·73</xref>.</li>
+                <li><xref ref="ch1" text="custom">Chapter <init>I</init></xref> (omitting<!-- Original: footnote † --><fn xml:id="appendix-fn-argument">The properties of the argument of a complex number are not required in the text before
+                <xref ref="ch5" text="custom">Chapter <init>V</init></xref>.</fn> all of <xref ref="ch1-section-argand-diagram" text="custom">§ 1·5</xref> except the first two paragraphs).</li>
+                <li><xref ref="ch2" text="custom">Chapter <init>II</init></xref> to the end of <xref ref="ch2-section-derived-series" text="custom">§ 2·61</xref> (omitting the examples in <xref ref="ch2-section-dirichlet-test" text="custom">§§ 2·31</xref><ndash/><xref ref="ch2-section-derived-series" text="custom">2·61</xref>).</li>
+                <li><xref ref="ch3" text="custom">Chapter <init>III</init></xref> to the end of <xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref> and <xref ref="ch3-section-concept-uniformity" text="custom">§§ 3·5</xref><ndash/><xref ref="ch3-section-vanishing-power-series" text="custom">3·73</xref>.</li>
                 <li>The Appendix, §§ <xref ref="appendix-section-exponential-function" text="custom">A·2</xref><ndash/><xref ref="appendix-section-logarithms-complex" text="custom">A·6</xref> (omitting §§ <xref ref="appendix-section-differentiation-logarithm" text="custom">A·32</xref>, <xref ref="appendix-section-expansion-logarithm" text="custom">A·33</xref>).</li>
-                <li><xref ref="ch2" text="custom">Chapter ii</xref>, the examples of <xref ref="ch2-section-dirichlet-test" text="custom">§§ 2·31</xref><ndash/><xref ref="ch2-section-derived-series" text="custom">2·61</xref>.</li>
-                <li><xref ref="ch3" text="custom">Chapter iii</xref>, <xref ref="ch3-section-infinite-products" text="custom">§§ 3·341</xref><ndash/><xref ref="ch3-section-double-series" text="custom">3·4</xref>.</li>
-                <li><xref ref="ch4" text="custom">Chapter iv</xref>, inserting §§ <xref ref="appendix-section-differentiation-logarithm" text="custom">A·32</xref>, <xref ref="appendix-section-expansion-logarithm" text="custom">A·33</xref>, <xref ref="appendix-section-angle" text="custom">A·7</xref> after <xref ref="ch4-section-general-theorem" text="custom">§ 4·13</xref>.</li>
-                <li><xref ref="ch2" text="custom">Chapter ii</xref>, <xref ref="ch2-section-infinite-products" text="custom">§§ 2·7</xref><ndash/><xref ref="ch2-section-rearrangement" text="custom">2·82</xref>.</li>
+                <li><xref ref="ch2" text="custom">Chapter <init>II</init></xref>, the examples of <xref ref="ch2-section-dirichlet-test" text="custom">§§ 2·31</xref><ndash/><xref ref="ch2-section-derived-series" text="custom">2·61</xref>.</li>
+                <li><xref ref="ch3" text="custom">Chapter <init>III</init></xref>, <xref ref="ch3-section-infinite-products" text="custom">§§ 3·341</xref><ndash/><xref ref="ch3-section-double-series" text="custom">3·4</xref>.</li>
+                <li><xref ref="ch4" text="custom">Chapter <init>IV</init></xref>, inserting §§ <xref ref="appendix-section-differentiation-logarithm" text="custom">A·32</xref>, <xref ref="appendix-section-expansion-logarithm" text="custom">A·33</xref>, <xref ref="appendix-section-angle" text="custom">A·7</xref> after <xref ref="ch4-section-general-theorem" text="custom">§ 4·13</xref>.</li>
+                <li><xref ref="ch2" text="custom">Chapter <init>II</init></xref>, <xref ref="ch2-section-infinite-products" text="custom">§§ 2·7</xref><ndash/><xref ref="ch2-section-rearrangement" text="custom">2·82</xref>.</li>
             </ul>
         </p>
 
@@ -151,10 +151,10 @@
         <title>The exponential function <m>\exp z</m></title>
 
         <p>
-            The exponential function, of a complex variable <m>z</m>, is defined by the series<!-- Original: footnote † --><fn>It was formerly customary to define <m>\exp z</m> as <m>\lim\limits_{n \to \infty} \left(1 + \dfrac{z}{n}\right)^n</m>, cf. Cauchy, <pubtitle>Cours d'Analyse</pubtitle>, i.
+            The exponential function, of a complex variable <m>z</m>, is defined by the series<!-- Original: footnote † --><fn>It was formerly customary to define <m>\exp z</m> as <m>\lim\limits_{n \to \infty} \left(1 + \dfrac{z}{n}\right)^n</m>, cf. Cauchy, <pubtitle>Cours d'Analyse</pubtitle>, <init>I</init>.
             p. 167. Cauchy (<em>ibid.</em> pp. 168, 309) also derived the properties of the function from the series,
             but his investigation when <m>z</m> is not rational is incomplete. See also Schlömilch, <pubtitle>Handbuch der
-            alg. Analysis</pubtitle> (1889), pp. 29, 178, 246. Hardy has pointed out (<pubtitle>Math. Gazette</pubtitle>, iii. p. 284) that
+            alg. Analysis</pubtitle> (1889), pp. 29, 178, 246. Hardy has pointed out (<pubtitle>Math. Gazette</pubtitle>, <init>III</init>. p. 284) that
             the limit definition has many disadvantages.</fn>
             <md>
                 <mrow>\exp z = 1 + \frac{z}{1!} + \frac{z^2}{2!} + \frac{z^3}{3!} + \ldots = 1 + \sum_{n=1}^{\infty} \frac{z^n}{n!}.</mrow>
@@ -317,7 +317,7 @@
         <!-- Original: [Note. ...], a bracketed note in smaller type, headed "Note" in small capitals. The brackets that enclose it are left out, the note element supplying the heading. -->
         <note xml:id="appendix-note-tannery">
             <p>
-                Tannery, <pubtitle>Leçons d'Algèbre et d'Analyse</pubtitle> (1906), i. p. 45, practically defines <m>e^x</m>,
+                Tannery, <pubtitle>Leçons d'Algèbre et d'Analyse</pubtitle> (1906), <init>I</init>. p. 45, practically defines <m>e^x</m>,
                 when <m>x</m> is irrational, as the <em>only</em> number <m>X</m> such that <m>e^{a_1} \leqslant X \leqslant e^{a_2}</m>, for every <m>a_1</m> and <m>a_2</m>.
                 From the definition we have given it is easily seen that such a <em>unique</em> number exists.
                 For <m>\exp x</m> (<m>= X</m>) satisfies the inequality, and if <m>X'</m> (<m>\neq X</m>) also did so, then
@@ -337,7 +337,7 @@
         <p>
             <!-- The footnote mark * is printed on the heading ("Logarithms of positive numbers*"); PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             It has been seen<!-- Original: footnote * (on the heading) --><fn>Many mathematicians define the Logarithm by the integral formula given in § <xref ref="appendix-section-differentiation-logarithm" text="custom">A·32</xref>. The
-            reader should consult a memoir by Hurwitz (<pubtitle>Math. Ann.</pubtitle> lxx.) on the foundations of the theory
+            reader should consult a memoir by Hurwitz (<pubtitle>Math. Ann.</pubtitle> <init>LXX</init>.) on the foundations of the theory
             of the logarithm.</fn> (§§ <xref ref="appendix-section-exponential-function" text="custom">A·2</xref>, <xref ref="appendix-section-addition-theorem-exp" text="custom">A·21</xref>) that, when <m>x</m> is real, <m>\exp x</m> is a positive continuous
             increasing function of <m>x</m>, and obviously <m>\exp x \to +\infty</m> as <m>x \to +\infty</m>, while
             <md>
@@ -482,7 +482,7 @@
 
         <p>
             Hence, when <m>-1 \lt a \lt 1</m>, <m>\operatorname{Log}\, (1 + a)</m> can be expanded into the convergent series<!-- Original: footnote * --><fn>This method of obtaining the Logarithmic expansion is, in effect, due to Wallis, <pubtitle>Phil.
-            Trans.</pubtitle> ii. (1668), p. 754.</fn>
+            Trans.</pubtitle> <init>II</init>. (1668), p. 754.</fn>
             <md>
                 <mrow>\operatorname{Log}\, (1 + a) = a - \tfrac{1}{2}a^2 + \tfrac{1}{3}a^3 - \ldots = \sum_{n=1}^{\infty} (-)^{n-1} a^n/n.</mrow>
             </md>
@@ -536,7 +536,7 @@
             On comparing these series with the exponential series, it is apparent that the sine and
             cosine are not essentially new functions, but they can be expressed in terms of exponential
             functions by the equations<!-- Original: footnote * --><fn>These equations were derived by Euler [they were given in a letter to Johann Bernoulli in
-            1740 and published in the <pubtitle>Hist. Acad. Berlin</pubtitle>, v. (1749), p. 279] from the geometrical definitions
+            1740 and published in the <pubtitle>Hist. Acad. Berlin</pubtitle>, <init>V</init>. (1749), p. 279] from the geometrical definitions
             of the sine and cosine, upon which the theory of the circular functions was then universally
             based.</fn>
             <md>
@@ -903,7 +903,7 @@
 
         <p>
             The <em>principal value</em><!-- Original: footnote ‡ --><fn>The term <em>principal value</em> was introduced in 1845 by Björling; see the <pubtitle>Archiv der Math.
-            und Phys.</pubtitle> (1) ix. (1847), p. 408.</fn> <em>of the argument</em> of a complex number <m>z</m> (<m>\neq 0</m>) can now be defined
+            und Phys.</pubtitle> (1) <init>IX</init>. (1847), p. 408.</fn> <em>of the argument</em> of a complex number <m>z</m> (<m>\neq 0</m>) can now be defined
             analytically as the principal solution of the equations
             <md>
                 <mrow>| z | \cos \phi = R(z), \quad | z | \sin \phi = I(z),</mrow>
@@ -1064,7 +1064,7 @@
             radii of a given circle and the arc of the circle terminated by the radii, is proportional to
             one of the values of the angle between the radii, so that an angle (in the analytical sense)
             possesses the property which is given at the beginning of all text-books on Trigonometry<!-- Original: footnote † --><fn>Euclid's definition of an angle does not, in itself, afford a <em>measure</em> of an angle; it is shewn
-            in treatises on Trigonometry (cf. Hobson, <pubtitle>Plane Trigonometry</pubtitle>, Chapter i) that an angle is
+            in treatises on Trigonometry (cf. Hobson, <pubtitle>Plane Trigonometry</pubtitle>, Chapter <init>I</init>) that an angle is
             measured by twice the area of the sector which the angle cuts off from a unit circle whose centre
             is at the vertex of the angle.</fn>.
         </p>

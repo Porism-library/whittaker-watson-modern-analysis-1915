@@ -107,7 +107,7 @@
         </p>
 
         <p>
-            The definition which has just been given is due to Poincaré<!-- Original: footnote * --><fn><pubtitle>Acta Mathematica</pubtitle>, viii. (1886), pp. 295<ndash/>344.</fn>. Special
+            The definition which has just been given is due to Poincaré<!-- Original: footnote * --><fn><pubtitle>Acta Mathematica</pubtitle>, <init>VIII</init>. (1886), pp. 295<ndash/>344.</fn>. Special
             asymptotic expansions had, however, been discovered and used in the
             eighteenth century by Stirling, Maclaurin and Euler. Asymptotic expansions
             are of great importance in the theory of Linear Differential Equations,
@@ -344,7 +344,7 @@
 
         <p>
             Important examples of asymptotic expansions will be discussed later, in connexion
-            with the Gamma-function (<xref ref="ch12" text="custom">Chapter xii</xref>) and Bessel functions (<xref ref="ch17" text="custom">Chapter xvii</xref>).
+            with the Gamma-function (<xref ref="ch12" text="custom">Chapter <init>XII</init></xref>) and Bessel functions (<xref ref="ch17" text="custom">Chapter <init>XVII</init></xref>).
         </p>
     </section>
 
@@ -418,7 +418,7 @@
 
         <p>
             <!-- The footnote mark † is printed on the heading, after "Cesàro's". -->
-            Let<!-- Original: footnote † (on the heading) --><fn><pubtitle>Bulletin des Sciences Math.</pubtitle> sér. 2, t. xiv. p. 114.</fn> <m>s_n = a_1 + a_2 + \ldots + a_n</m>; then <em>if <m>S = \lim\limits_{n \to \infty} \dfrac{1}{n} (s_1 + s_2 + \ldots + s_n)</m> exists,</em> we
+            Let<!-- Original: footnote † (on the heading) --><fn><pubtitle>Bulletin des Sciences Math.</pubtitle> sér. 2, t. <init>XIV</init>. p. 114.</fn> <m>s_n = a_1 + a_2 + \ldots + a_n</m>; then <em>if <m>S = \lim\limits_{n \to \infty} \dfrac{1}{n} (s_1 + s_2 + \ldots + s_n)</m> exists,</em> we
             say that <m>\sum\limits_{n=1}^{\infty} a_n</m> is <sq><em>summable <m>(C\,1)</m></em>,</sq> and that its sum <m>(C\,1)</m> is <m>S</m>. It is
             <!-- The footnote mark ‡ is printed inside the quotation marks, after "consistency" and before the comma; PreTeXt allows no fn inside sq, so it follows the closing mark. -->
             necessary to establish the <sq>condition of consistency,</sq><!-- Original: footnote ‡ --><fn>See the end of § <xref ref="ch8-section-summing" text="custom">8·4</xref>.</fn> namely that <m>S = \sum\limits_{n=1}^{\infty} a_n</m>
@@ -519,7 +519,7 @@
 
         <p>
             <!-- The footnote mark † is printed on the heading, after "Riesz". -->
-            A more extended method<!-- Original: footnote † (on the heading) --><fn><pubtitle>Comptes Rendus</pubtitle>, cxlix. pp. 18<ndash/>21.</fn> of <sq>summing</sq> a series than the preceding is by means of
+            A more extended method<!-- Original: footnote † (on the heading) --><fn><pubtitle>Comptes Rendus</pubtitle>, <init>CXLIX</init>. pp. 18<ndash/>21.</fn> of <sq>summing</sq> a series than the preceding is by means of
             <md>
                 <mrow>\lim_{\nu \to \infty} \sum_{n=1}^{\nu} \left(1 - \frac{\lambda_n}{\lambda_\nu}\right)^r a_n</mrow>
             </md>
@@ -536,7 +536,7 @@
         <theorem xml:id="ch8-theorem-hardy">
             <statement>
                 <p>
-                    Let<!-- Original: footnote ‡ (on the heading) --><fn><pubtitle>Proc. London Math. Soc.</pubtitle> ser. 2, vol. viii. pp. 302<ndash/>304. For the proof here given, we are
+                    Let<!-- Original: footnote ‡ (on the heading) --><fn><pubtitle>Proc. London Math. Soc.</pubtitle> ser. 2, vol. <init>VIII</init>. pp. 302<ndash/>304. For the proof here given, we are
                     indebted to Mr Littlewood.</fn> <m>\sum\limits_{n=1}^{\infty} a_n</m> be a series which is summable <m>(C\,1)</m>. Then if
                     <md>
                         <mrow>a_n = O (1/n),</mrow>
@@ -669,7 +669,7 @@
         </p>
 
         <p>
-            The reader will see in <xref ref="ch9" text="custom">Chapter ix</xref> that this result is of great importance
+            The reader will see in <xref ref="ch9" text="custom">Chapter <init>IX</init></xref> that this result is of great importance
             in the modern theory of Fourier series.
         </p>
 
@@ -711,13 +711,13 @@
     <references xml:id="ch8-references">
         <title>References</title>
 
-        <biblio type="raw" xml:id="ch8-biblio-poincare">H. Poincaré, <pubtitle>Acta Mathematica</pubtitle>, vol. viii. (1886), pp. 295<ndash/>344.</biblio>
+        <biblio type="raw" xml:id="ch8-biblio-poincare">H. Poincaré, <pubtitle>Acta Mathematica</pubtitle>, vol. <init>VIII</init>. (1886), pp. 295<ndash/>344.</biblio>
         <biblio type="raw" xml:id="ch8-biblio-borel">E. Borel, <pubtitle>Leçons sur les Séries Divergentes</pubtitle>.</biblio>
-        <biblio type="raw" xml:id="ch8-biblio-bromwich">T. J. I'A. Bromwich, <pubtitle>Theory of Infinite Series</pubtitle>, Ch. xi.</biblio>
+        <biblio type="raw" xml:id="ch8-biblio-bromwich">T. J. I'A. Bromwich, <pubtitle>Theory of Infinite Series</pubtitle>, Ch. <init>XI</init>.</biblio>
         <biblio type="raw" xml:id="ch8-biblio-barnes">E. W. Barnes, <pubtitle>Phil. Trans. of the Royal Society</pubtitle>, 206, A, pp. 249<ndash/>297.</biblio>
-        <biblio type="raw" xml:id="ch8-biblio-hardy-littlewood">G. H. Hardy and J. E. Littlewood, <pubtitle>Proc. London Math. Soc.</pubtitle> ser. 2, vol. xi. pp. 1<ndash/>16<!-- Original: footnote * after "1-16"; PreTeXt allows no fn in a biblio, so the footnote is the entry's note. -->.<note><p>This paper contains many references to recent developments of the subject.</p></note></biblio>
+        <biblio type="raw" xml:id="ch8-biblio-hardy-littlewood">G. H. Hardy and J. E. Littlewood, <pubtitle>Proc. London Math. Soc.</pubtitle> ser. 2, vol. <init>XI</init>. pp. 1<ndash/>16<!-- Original: footnote * after "1-16"; PreTeXt allows no fn in a biblio, so the footnote is the entry's note. -->.<note><p>This paper contains many references to recent developments of the subject.</p></note></biblio>
         <biblio type="raw" xml:id="ch8-biblio-watson">G. N. Watson, <pubtitle>Phil. Trans. of the Royal Society</pubtitle>, 213, A, pp. 279<ndash/>313.</biblio>
-        <biblio type="raw" xml:id="ch8-biblio-chapman">S. Chapman<!-- Original: footnote † after "Chapman"; PreTeXt allows no fn in a biblio, so the footnote is the entry's note. -->, <pubtitle>Proc. London Math. Soc.</pubtitle> ser. 2, vol. ix. pp. 369<ndash/>409.<note><p>A bibliography of the literature of summable series will be found on p. 372 of this
+        <biblio type="raw" xml:id="ch8-biblio-chapman">S. Chapman<!-- Original: footnote † after "Chapman"; PreTeXt allows no fn in a biblio, so the footnote is the entry's note. -->, <pubtitle>Proc. London Math. Soc.</pubtitle> ser. 2, vol. <init>IX</init>. pp. 369<ndash/>409.<note><p>A bibliography of the literature of summable series will be found on p. 372 of this
         memoir.</p></note></biblio>
     </references>
 

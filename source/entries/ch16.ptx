@@ -13,7 +13,7 @@
             We have seen (§ <xref ref="ch10-section-two-singularities" text="custom">10·8</xref>) that the linear differential equation with two
             regular singularities only can be integrated in terms of elementary functions;
             while the solution of the linear differential equation with three regular
-            singularities is substantially the topic of Chapter <xref ref="ch14" text="custom">xiv</xref>. As the next type
+            singularities is substantially the topic of Chapter <xref ref="ch14" text="custom"><init>XIV</init></xref>. As the next type
             in order of complexity, we shall consider a modified form of the differential
             equation which is obtained from Riemann's equation by the confluence of
             two of the singularities. This confluence gives an equation with an irregular
@@ -40,7 +40,7 @@
 
         <p>
             We modify this equation by writing <m>u = e^{-\frac{1}{2}z} W_{k, m}(z)</m> and obtain as the
-            equation<!-- Original: footnote * --><fn>This equation was given by Whittaker, <pubtitle>Bulletin American Math. Soc.</pubtitle> x.</fn> for <m>W_{k, m}(z)</m>
+            equation<!-- Original: footnote * --><fn>This equation was given by Whittaker, <pubtitle>Bulletin American Math. Soc.</pubtitle> <init>X</init>.</fn> for <m>W_{k, m}(z)</m>
             <!-- Original: (B); the dotted leader before the label is not kept. -->
             <md>
                 <mrow xml:id="ch16-eq-B">\frac{d^2 W}{dz^2} + \left\{-\frac{1}{4} + \frac{k}{z} + \frac{\frac{1}{4} - m^2}{z^2}\right\} W = 0. \tag{B}</mrow>
@@ -63,8 +63,8 @@
         <!-- Small type in the original -->
         <!-- a / alpha on PDF 344: "- ay = 0, of which 1F1(a; rho; z)" zoomed at 600 dpi (p344b, p344c): both closed bowls with a stem, Latin a. -->
         <p>
-            [Note. Series of the type in <m>\{\ \}</m> were first considered by Kummer<!-- Original: footnote * --><fn><pubtitle>Crelle</pubtitle>, xv. p. 139.</fn> and more recently
-            by Jacobsthal<!-- Original: footnote † --><fn><pubtitle>Math. Ann.</pubtitle> lvi. pp. 129<ndash/>154.</fn> and Barnes<!-- Original: footnote ‡ --><fn><pubtitle>Trans. Camb. Phil. Soc.</pubtitle> xx. pp. 253<ndash/>279.</fn>. In the notation of Kummer, modified by Barnes, they would
+            [Note. Series of the type in <m>\{\ \}</m> were first considered by Kummer<!-- Original: footnote * --><fn><pubtitle>Crelle</pubtitle>, <init>XV</init>. p. 139.</fn> and more recently
+            by Jacobsthal<!-- Original: footnote † --><fn><pubtitle>Math. Ann.</pubtitle> <init>LVI</init>. pp. 129<ndash/>154.</fn> and Barnes<!-- Original: footnote ‡ --><fn><pubtitle>Trans. Camb. Phil. Soc.</pubtitle> <init>XX</init>. pp. 253<ndash/>279.</fn>. In the notation of Kummer, modified by Barnes, they would
             be written <m>{}_1F_1\{\frac{1}{2} \pm m - k;\ \pm 2m + 1;\ z\}</m>; the reason for discussing solutions of equation <xref ref="ch16-eq-B" text="custom">(B)</xref>
             rather than those of the equation <m>z \dfrac{d^2 y}{dz^2} - (z - \rho) \dfrac{dy}{dz} - ay = 0</m>, of which <m>{}_1F_1(a;\ \rho;\ z)</m> is a
             solution, is the greater appearance of symmetry in the formulae, together with a simplicity
@@ -126,7 +126,7 @@
                 <mrow>\amp \frac{(\frac{1}{2} + m)(\frac{3}{2} + m) \ldots (n - m + \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} F(-n,\, -2m - n;\ -n + \tfrac{1}{2} - m;\ \tfrac{1}{2})</mrow>
                 <mrow>\amp \qquad = \frac{(\frac{1}{2} + m)(\frac{3}{2} + m) \ldots (n - m + \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} F(-\tfrac{1}{2}n,\, -m - \tfrac{1}{2}n;\ -n + \tfrac{1}{2} - m;\ 1),</mrow>
             </md>
-            by Kummer's relation<!-- Original: footnote * --><fn>See Chapter <xref ref="ch14" text="custom">xiv</xref>, examples <xref ref="ch14-example-12" text="custom">12</xref> and <xref ref="ch14-example-13" text="custom">13</xref>, p. 292.</fn>
+            by Kummer's relation<!-- Original: footnote * --><fn>See Chapter <xref ref="ch14" text="custom"><init>XIV</init></xref>, examples <xref ref="ch14-example-12" text="custom">12</xref> and <xref ref="ch14-example-13" text="custom">13</xref>, p. 292.</fn>
             <md>
                 <mrow>F(2\alpha,\, 2\beta;\ \alpha + \beta + \tfrac{1}{2};\ x) = F\{\alpha,\, \beta;\ \alpha + \beta + \tfrac{1}{2};\ 4x(1 - x)\},</mrow>
             </md>
@@ -240,7 +240,7 @@
         <title>Expression of various functions by functions of the type <m>W_{k, m}(z)</m></title>
 
         <p>
-            It has been shewn<!-- Original: footnote ‡ --><fn>Whittaker, <pubtitle>Bulletin American Math. Soc.</pubtitle> x.; this paper contains a more complete account
+            It has been shewn<!-- Original: footnote ‡ --><fn>Whittaker, <pubtitle>Bulletin American Math. Soc.</pubtitle> <init>X</init>.; this paper contains a more complete account
             than is given here.</fn> that various functions employed in Applied Mathematics
             are expressible by means of the function <m>W_{k, m}(z)</m>; the following are a
             few examples:
@@ -290,8 +290,8 @@
         </example>
 
         <p>
-            (II) <em>The Incomplete Gamma function</em>, studied by Legendre and others<!-- Original: footnote † --><fn>Legendre, <pubtitle>Exercices</pubtitle>, i. p. 239; Hočevar, <pubtitle>Zeitschrift für Math.</pubtitle> xxi. p. 449; Schlömilch,
-            <pubtitle>Zeitschrift für Math.</pubtitle> xvi. p. 261; Prym, <pubtitle>Crelle</pubtitle>, lxxxii. p. 165.</fn>
+            (II) <em>The Incomplete Gamma function</em>, studied by Legendre and others<!-- Original: footnote † --><fn>Legendre, <pubtitle>Exercices</pubtitle>, <init>I</init>. p. 239; Hočevar, <pubtitle>Zeitschrift für Math.</pubtitle> <init>XXI</init>. p. 449; Schlömilch,
+            <pubtitle>Zeitschrift für Math.</pubtitle> <init>XVI</init>. p. 261; Prym, <pubtitle>Crelle</pubtitle>, <init>LXXXII</init>. p. 165.</fn>
             is defined by the equation
             <md>
                 <mrow>\gamma(n, x) = \int_0^x t^{n-1} e^{-t} \, dt.</mrow>
@@ -309,10 +309,10 @@
         <!-- The sign in "|arg{-log z}| < pi" zoomed at 600 dpi (p347b): a plain <. -->
         <p>
             (III) <em>The Logarithmic-integral function</em>, which has been discussed by
-            Euler and others<!-- Original: footnote ‡ --><fn>Euler, <pubtitle>Inst. Calc. Int.</pubtitle> i.; Soldner, <pubtitle>Monatliche Correspondenz</pubtitle>, von Zach (1811), p. 182;
+            Euler and others<!-- Original: footnote ‡ --><fn>Euler, <pubtitle>Inst. Calc. Int.</pubtitle> <init>I</init>.; Soldner, <pubtitle>Monatliche Correspondenz</pubtitle>, von Zach (1811), p. 182;
             <pubtitle>Briefwechsel zwischen Gauss und Bessel</pubtitle> (1880), pp. 114<ndash/>120; Bessel, <pubtitle>Königsberger Archiv</pubtitle>, 1812;
-            Laguerre, <pubtitle>Bulletin de la Soc. Math. de France</pubtitle>, vii. (1879); Stieltjes, <pubtitle>Ann. de l'Éc. Norm. Sup.</pubtitle>
-            sér. 3, t. iii. The logarithmic-integral function is of considerable importance in the higher
+            Laguerre, <pubtitle>Bulletin de la Soc. Math. de France</pubtitle>, <init>VII</init>. (1879); Stieltjes, <pubtitle>Ann. de l'Éc. Norm. Sup.</pubtitle>
+            sér. 3, t. <init>III</init>. The logarithmic-integral function is of considerable importance in the higher
             parts of the Theory of Prime Numbers. See Landau, <pubtitle>Primzahlen</pubtitle>, p. 11.</fn>, is defined, when <m>|\arg\{-\log z\}| \lt \pi</m>, by the equation
             <md>
                 <mrow>\operatorname{li}(z) = \int_0^z \frac{dt}{\log t}.</mrow>
@@ -333,7 +333,7 @@
 
         <p>
             It will appear later that Weber's Parabolic Cylinder functions (§ <xref ref="ch16-section-parabolic-cylinder" text="custom">16·5</xref>) and
-            Bessel's Circular Cylinder functions (Chapter <xref ref="ch17" text="custom">xvii</xref>) are particular cases of the
+            Bessel's Circular Cylinder functions (Chapter <xref ref="ch17" text="custom"><init>XVII</init></xref>) are particular cases of the
             <m>W_{k, m}</m> function. Other functions of like nature are given in the <xref ref="ch16-examples" text="custom">Miscellaneous
             Examples</xref> at the end of this chapter.
         </p>
@@ -341,7 +341,7 @@
         <!-- Small type in the original -->
         <p>
             [Note. The error function has been tabulated by Encke, <pubtitle>Berliner ast. Jahrbuch</pubtitle>, 1834,
-            and Burgess, <pubtitle>Trans. Roy. Soc. Edin.</pubtitle> xxxix. The logarithmic-integral function has been
+            and Burgess, <pubtitle>Trans. Roy. Soc. Edin.</pubtitle> <init>XXXIX</init>. The logarithmic-integral function has been
             tabulated by Bessel and by Soldner. Jahnke und Emde, <pubtitle>Funktiontafeln</pubtitle> (Leipzig, 1909),
             and Glaisher, <pubtitle>Factor Tables</pubtitle>, should also be consulted.]
         </p>
@@ -358,7 +358,7 @@
         </p>
 
         <p>
-            For this purpose, we employ the result given in Chap. v, <xref ref="ch5-example-6" text="custom">example 6</xref>, that
+            For this purpose, we employ the result given in Chap. <init>V</init>, <xref ref="ch5-example-6" text="custom">example 6</xref>, that
             <md>
                 <mrow>\left(1 + \frac{t}{z}\right)^{\lambda} = 1 + \frac{\lambda}{1} \frac{t}{z} + \ldots + \frac{\lambda(\lambda - 1) \ldots (\lambda - n + 1)}{n\,!} \frac{t^n}{z^n} + R_n(t, z),</mrow>
             </md>
@@ -717,7 +717,7 @@
 
         <p>
             Accordingly <m>D_n(z)</m> is one of the functions associated with the parabolic
-            cylinder in harmonic analysis<!-- Original: footnote * --><fn>Weber, <pubtitle>Math. Ann.</pubtitle> i.; Whittaker, <pubtitle>Proc. London Math. Soc.</pubtitle> xxxv.</fn>; the equation satisfied by it will be called
+            cylinder in harmonic analysis<!-- Original: footnote * --><fn>Weber, <pubtitle>Math. Ann.</pubtitle> <init>I</init>.; Whittaker, <pubtitle>Proc. London Math. Soc.</pubtitle> <init>XXXV</init>.</fn>; the equation satisfied by it will be called
             Weber's equation.
         </p>
 
@@ -967,7 +967,7 @@
                 <mrow>D_n(z) \amp = (-)^n \frac{n\,!\,e^{-\frac{1}{4}z^2}}{2\pi i} \int^{(z+)} \frac{e^{-\frac{1}{2}v^2}}{(v - z)^{n+1}} \, dv</mrow>
                 <mrow>\amp = (-)^n e^{\frac{1}{4}z^2} \frac{d^n}{dz^n} (e^{-\frac{1}{2}z^2}),</mrow>
             </md>
-            a result due to Hermite<!-- Original: footnote * --><fn><pubtitle>Comptes Rendus</pubtitle>, lviii. pp. 266<ndash/>273.</fn>.
+            a result due to Hermite<!-- Original: footnote * --><fn><pubtitle>Comptes Rendus</pubtitle>, <init>LVIII</init>. pp. 266<ndash/>273.</fn>.
         </p>
 
         <p>
@@ -1033,16 +1033,16 @@
     <!-- Small capitals in the authors' names are not kept. -->
     <references xml:id="ch16-references">
         <title>References</title>
-        <biblio type="raw" xml:id="ch16-biblio-jacobsthal">W. Jacobsthal, <pubtitle>Math. Ann.</pubtitle> Bd. lvi. pp. 129<ndash/>154.</biblio>
-        <biblio type="raw" xml:id="ch16-biblio-barnes">E. W. Barnes, <pubtitle>Trans. Camb. Phil. Soc.</pubtitle> Vol. xx. pp. 253<ndash/>279.</biblio>
-        <biblio type="raw" xml:id="ch16-biblio-whittaker-bulletin">E. T. Whittaker, <pubtitle>Bulletin American Math. Soc.</pubtitle> Vol. x. pp. 125<ndash/>134.</biblio>
-        <biblio type="raw" xml:id="ch16-biblio-weber">H. Weber, <pubtitle>Math. Ann.</pubtitle> Bd. i. pp. 1<ndash/>36.</biblio>
+        <biblio type="raw" xml:id="ch16-biblio-jacobsthal">W. Jacobsthal, <pubtitle>Math. Ann.</pubtitle> Bd. <init>LVI</init>. pp. 129<ndash/>154.</biblio>
+        <biblio type="raw" xml:id="ch16-biblio-barnes">E. W. Barnes, <pubtitle>Trans. Camb. Phil. Soc.</pubtitle> Vol. <init>XX</init>. pp. 253<ndash/>279.</biblio>
+        <biblio type="raw" xml:id="ch16-biblio-whittaker-bulletin">E. T. Whittaker, <pubtitle>Bulletin American Math. Soc.</pubtitle> Vol. <init>X</init>. pp. 125<ndash/>134.</biblio>
+        <biblio type="raw" xml:id="ch16-biblio-weber">H. Weber, <pubtitle>Math. Ann.</pubtitle> Bd. <init>I</init>. pp. 1<ndash/>36.</biblio>
         <!-- The dash in the page range "127 143" is faint on the page; read as a dash. -->
-        <biblio type="raw" xml:id="ch16-biblio-adamoff">A. Adamoff, <pubtitle>Ann. de l'Institut Polytechnique de St Pétersbourg</pubtitle>, t. v. (1906), pp. 127<ndash/>143.</biblio>
-        <biblio type="raw" xml:id="ch16-biblio-whittaker-proc">E. T. Whittaker, <pubtitle>Proc. London Math. Soc.</pubtitle> Vol. xxxv. pp. 417<ndash/>427.</biblio>
-        <biblio type="raw" xml:id="ch16-biblio-watson">G. N. Watson, <pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. viii. pp. 393<ndash/>421.</biblio>
-        <biblio type="raw" xml:id="ch16-biblio-curzon">H. E. J. Curzon, <pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. xii. pp. 236<ndash/>259.</biblio>
-        <biblio type="raw" xml:id="ch16-biblio-milne">A. Milne, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> Vol. xxxii. pp. 2<ndash/>14, Vol. xxxiii. pp. 48<ndash/>64.</biblio>
+        <biblio type="raw" xml:id="ch16-biblio-adamoff">A. Adamoff, <pubtitle>Ann. de l'Institut Polytechnique de St Pétersbourg</pubtitle>, t. <init>V</init>. (1906), pp. 127<ndash/>143.</biblio>
+        <biblio type="raw" xml:id="ch16-biblio-whittaker-proc">E. T. Whittaker, <pubtitle>Proc. London Math. Soc.</pubtitle> Vol. <init>XXXV</init>. pp. 417<ndash/>427.</biblio>
+        <biblio type="raw" xml:id="ch16-biblio-watson">G. N. Watson, <pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. <init>VIII</init>. pp. 393<ndash/>421.</biblio>
+        <biblio type="raw" xml:id="ch16-biblio-curzon">H. E. J. Curzon, <pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. <init>XII</init>. pp. 236<ndash/>259.</biblio>
+        <biblio type="raw" xml:id="ch16-biblio-milne">A. Milne, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> Vol. <init>XXXII</init>. pp. 2<ndash/>14, Vol. <init>XXXIII</init>. pp. 48<ndash/>64.</biblio>
     </references>
 
     <!-- page 346 (PDF 358) -->
@@ -1124,7 +1124,7 @@
             <statement>
                 <p>
                     Shew that the cosine integral of Schlömilch and Besso (<pubtitle>Giornale di Matematiche</pubtitle>,
-                    vi.), defined by the equation
+                    <init>VI</init>.), defined by the equation
                     <md>
                         <mrow>\operatorname{Ci}(z) = \int_z^{\infty} \frac{\cos t}{t} \, dt</mrow>
                     </md>
@@ -1154,7 +1154,7 @@
             <statement>
                 <p>
                     <!-- The footnote mark * is printed after the number of the example ("8*."); the note is hung on the first word. -->
-                    Shew<!-- Original: footnote * (on the number of Example 8) --><fn xml:id="ch16-fn-bateman">The results of examples <xref ref="ch16-example-8" text="custom">8</xref>, <xref ref="ch16-example-9" text="custom">9</xref>, <xref ref="ch16-example-10" text="custom">10</xref> were communicated to us by Mr Bateman.</fn> that Sonine's polynomial (<pubtitle>Math. Ann.</pubtitle> xvi. p. 41)
+                    Shew<!-- Original: footnote * (on the number of Example 8) --><fn xml:id="ch16-fn-bateman">The results of examples <xref ref="ch16-example-8" text="custom">8</xref>, <xref ref="ch16-example-9" text="custom">9</xref>, <xref ref="ch16-example-10" text="custom">10</xref> were communicated to us by Mr Bateman.</fn> that Sonine's polynomial (<pubtitle>Math. Ann.</pubtitle> <init>XVI</init>. p. 41)
                     <md>
                         <mrow>T_m^n(z) = \frac{z^n}{n\,!\,(m + n)\,!\,0\,!} - \frac{z^{n-1}}{(n - 1)\,!\,(m + n - 1)\,!\,1\,!} + \frac{z^{n-2}}{(n - 2)\,!\,(m + n - 2)\,!\,2\,!} - \ldots,</mrow>
                     </md>
@@ -1185,7 +1185,7 @@
         <exercise xml:id="ch16-example-10">
             <statement>
                 <p>
-                    Shew that the Pearson-Cunningham function (<pubtitle>Proc. Royal Soc.</pubtitle> lxxxi. p. 310)
+                    Shew that the Pearson-Cunningham function (<pubtitle>Proc. Royal Soc.</pubtitle> <init>LXXXI</init>. p. 310)
                     <md>
                         <mrow>\omega_{n, m}(z) = \frac{e^{-z} (-z)^{n - \frac{1}{2}m}}{\Gamma(n - \frac{1}{2}m + 1)} \amp \left\{1 - \frac{(n + \frac{1}{2}m)(n - \frac{1}{2}m)}{z}\right.</mrow>
                         <mrow>\amp \quad \left. + \frac{(n + \frac{1}{2}m)(n + \frac{1}{2}m - 1)(n - \frac{1}{2}m)(n - \frac{1}{2}m - 1)}{2\,!\,z^2} - \ldots\right\}</mrow>

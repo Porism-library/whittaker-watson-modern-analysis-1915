@@ -31,8 +31,8 @@
         <p>
             <!-- The footnote mark † is printed on "integrals" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             Let <m>f(x)</m> be<!-- Original: footnote † (on the heading) --><fn>The following procedure for establishing existence theorems concerning integrals is based
-            on that given in Goursat's <pubtitle>Cours d'Analyse</pubtitle>, Chapter iv. The concepts of upper and lower
-            integrals are due to Darboux, <pubtitle>Annales de l'École norm. sup.</pubtitle> sér. 2, t. iv.</fn> a bounded function of <m>x</m> in the range <m>(a, b)</m>. Divide the
+            on that given in Goursat's <pubtitle>Cours d'Analyse</pubtitle>, Chapter <init>IV</init>. The concepts of upper and lower
+            integrals are due to Darboux, <pubtitle>Annales de l'École norm. sup.</pubtitle> sér. 2, t. <init>IV</init>.</fn> a bounded function of <m>x</m> in the range <m>(a, b)</m>. Divide the
             interval at the points <m>x_1, x_2, \ldots x_{n-1}</m> <m>(a \leqslant x_1 \leqslant x_2 \leqslant \ldots \leqslant x_{n-1} \leqslant b)</m>. Let <m>U</m>, <m>L</m> be
             the bounds of <m>f(x)</m> in the range <m>(a, b)</m>, and let <m>U_r</m>, <m>L_r</m> be the bounds of <m>f(x)</m>
             in the range <m>(x_{r-1}, x_r)</m>, where <m>x_0 = a</m>, <m>x_n = b</m>.
@@ -169,7 +169,7 @@
             <!-- The footnote mark * is printed on "integrability" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             A function is<!-- Original: footnote * (on the heading) --><fn>Riemann (<pubtitle>Ges. Math. Werke</pubtitle>, p. 239) bases his definition of an integral on the limit of the
             sum occurring in § <xref ref="ch4-section-general-theorem" text="custom">4·13</xref>; but it is then difficult to prove the uniqueness of the limit. A more
-            general definition of integration has been given by Lebesgue, <pubtitle>Annali di Mat.</pubtitle> Ser. iii. A, t. vii.
+            general definition of integration has been given by Lebesgue, <pubtitle>Annali di Mat.</pubtitle> Ser. <init>III</init>. A, t. <init>VII</init>.
             See also his <pubtitle>Leçons sur l'intégration</pubtitle>.</fn> said to be <sq>integrable in the sense of Riemann</sq> if (with the
             notation of § <xref ref="ch4-section-upper-lower" text="custom">4·11</xref>) <m>S_n</m> and <m>s_n</m> have a common limit (called the <em>Riemann
             integral</em> of the function) when the number of intervals <m>(x_{r-1}, x_r)</m> increases
@@ -296,7 +296,7 @@
 
         <!-- Small type in the original, from "As an example" to the end of § 4·13 (Examples 1-6, PDF 76-77) -->
         <p>
-            As an example<!-- Original: footnote * --><fn>Netto, <pubtitle>Zeitschrift für Math.</pubtitle> xl. (1895).</fn> of the evaluation of a definite integral directly from the theorem
+            As an example<!-- Original: footnote * --><fn>Netto, <pubtitle>Zeitschrift für Math.</pubtitle> <init>XL</init>. (1895).</fn> of the evaluation of a definite integral directly from the theorem
             of this section consider <m>\displaystyle\int_0^X \frac{dx}{(1 - x^2)^{\frac{1}{2}}}</m>, where <m>X \lt 1</m>.
         </p>
 
@@ -488,7 +488,7 @@
         <!-- page 66 (PDF 78) -->
         <p>
             (II) Let <m>f(x)</m> and <m>\phi (x)</m> be integrable in the range <m>(a, b)</m> and let <m>\phi (x)</m> be a <em>positive
-            decreasing</em> function of <m>x</m>. Then <em>Bonnet's</em><!-- Original: footnote * --><fn><pubtitle>Liouville's Journal</pubtitle>, Vol. xiv. (1849), p. 249. The proof given is a slight modification
+            decreasing</em> function of <m>x</m>. Then <em>Bonnet's</em><!-- Original: footnote * --><fn><pubtitle>Liouville's Journal</pubtitle>, Vol. <init>XIV</init>. (1849), p. 249. The proof given is a slight modification
             of one due to Hölder.</fn> <em>form of the Second Mean Value Theorem</em> is
             that a number <m>\xi</m> exists such that <m>a \leqslant \xi \leqslant b</m>, and
             <md>
@@ -784,7 +784,7 @@
 
         <p>
             If <m>\displaystyle\lim_{b \to \infty} \left(\int_a^b f(x)\, dx\right)</m> exists, we denote it by <m>\displaystyle\int_a^\infty f(x)\, dx</m>; and the limit in
-            question is called an <em>infinite integral</em><!-- Original: footnote † --><fn>This phrase, due to Hardy (<pubtitle>Proc. London Math. Soc.</pubtitle> Vol. xxxiv. p. 16), suggests the
+            question is called an <em>infinite integral</em><!-- Original: footnote † --><fn>This phrase, due to Hardy (<pubtitle>Proc. London Math. Soc.</pubtitle> Vol. <init>XXXIV</init>. p. 16), suggests the
             analogy between an infinite integral and an infinite series.</fn>.
         </p>
 
@@ -901,7 +901,7 @@
         <!-- Original: [Note. ...], a bracketed note in small type, headed "Note" in small capitals, page 71 (PDF 83). The brackets that enclose it are kept. -->
         <note xml:id="ch4-note-dirichlet">
             <p>
-                [It was observed by Dirichlet<!-- Original: footnote * --><fn><pubtitle>Crelle</pubtitle>, Bd. xvii.</fn> that it is <em>not necessary</em> for the convergence of
+                [It was observed by Dirichlet<!-- Original: footnote * --><fn><pubtitle>Crelle</pubtitle>, Bd. <init>XVII</init>.</fn> that it is <em>not necessary</em> for the convergence of
                 <m>\displaystyle\int_a^\infty f(x)\, dx</m> that <m>f(x) \to 0</m> as <m>x \to \infty</m>: the reader may see this by considering the function
                 <md>
                     <mrow>f(x) \amp= 0 \amp\amp (n \leqslant x \leqslant n + 1 - (n + 1)^{-2}),</mrow>
@@ -917,8 +917,8 @@
         </note>
 
         <p>
-            (II) <em>The Maclaurin-Cauchy</em><!-- Original: footnote † --><fn>Maclaurin (<pubtitle>Fluxions</pubtitle>, Vol. i. pp. 289, 290) makes a verbal statement practically equivalent
-            to this result. Cauchy's result is given in his <pubtitle>Collected Works</pubtitle>, sér. ii. t. vii. p. 269.</fn> <em>test.</em> If <m>f(x) \gt 0</m> and <m>f(x) \to 0</m> steadily,
+            (II) <em>The Maclaurin-Cauchy</em><!-- Original: footnote † --><fn>Maclaurin (<pubtitle>Fluxions</pubtitle>, Vol. <init>I</init>. pp. 289, 290) makes a verbal statement practically equivalent
+            to this result. Cauchy's result is given in his <pubtitle>Collected Works</pubtitle>, sér. <init>II</init>. t. <init>VII</init>. p. 269.</fn> <em>test.</em> If <m>f(x) \gt 0</m> and <m>f(x) \to 0</m> steadily,
             <m>\displaystyle\int_1^\infty f(x)\, dx</m> and <m>\displaystyle\sum_{n=1}^{\infty} f(n)</m> converge or diverge together.
         </p>
 
@@ -944,7 +944,7 @@
         </p>
 
         <p>
-            (III) <em>Bertrand's</em><!-- Original: footnote ‡ --><fn><pubtitle>Liouville's Journal</pubtitle>, t. vii. pp. 38, 39.</fn> <em>test.</em> If <m>f(x) = O(x^{\lambda - 1})</m>, <m>\displaystyle\int_a^\infty f(x)\, dx</m> converges when
+            (III) <em>Bertrand's</em><!-- Original: footnote ‡ --><fn><pubtitle>Liouville's Journal</pubtitle>, t. <init>VII</init>. pp. 38, 39.</fn> <em>test.</em> If <m>f(x) = O(x^{\lambda - 1})</m>, <m>\displaystyle\int_a^\infty f(x)\, dx</m> converges when
             <m>\lambda \lt 0</m>; and if <m>f(x) = O(x^{-1} \{\log x\}^{\lambda - 1})</m>, <m>\displaystyle\int_a^\infty f(x)\, dx</m> converges when <m>\lambda \lt 0</m>.
         </p>
 
@@ -955,7 +955,7 @@
 
         <!-- page 72 (PDF 84) -->
         <p>
-            (IV) <em>Chartier's test</em><!-- Original: footnote * --><fn><pubtitle>Liouville's Journal</pubtitle>, t. xviii. (1853). It is remarkable that this test for <em>conditionally</em>
+            (IV) <em>Chartier's test</em><!-- Original: footnote * --><fn><pubtitle>Liouville's Journal</pubtitle>, t. <init>XVIII</init>. (1853). It is remarkable that this test for <em>conditionally</em>
             convergent integrals should have been given some years before formal definitions of absolutely
             convergent integrals.</fn> <em>for integrals involving periodic functions.</em>
         </p>
@@ -998,7 +998,7 @@
         <p>
             <!-- The footnote mark † is printed on "integral" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             (I)<!-- Original: footnote † (on the heading) --><fn>The results of this section and of § <xref ref="ch4-section-uniform-theorems" text="custom">4·44</xref> are due to de la Vallée Poussin, <pubtitle>Ann. de la Soc.
-            Scientifique de Bruxelles</pubtitle>, t. xvi. pp. 150<ndash/>180.</fn> <em>De la Vallée Poussin's test</em><!-- Original: footnote ‡ --><fn>This name is due to Osgood.</fn>. The reader will easily see by using
+            Scientifique de Bruxelles</pubtitle>, t. <init>XVI</init>. pp. 150<ndash/>180.</fn> <em>De la Vallée Poussin's test</em><!-- Original: footnote ‡ --><fn>This name is due to Osgood.</fn>. The reader will easily see by using
             the reasoning of <xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref> that <m>\displaystyle\int_a^\infty f(x, \alpha)\, dx</m> converges uniformly with regard
             to <m>\alpha</m> in a domain of values of <m>\alpha</m> if <m>| f(x, \alpha) | \lt \mu (x)</m>, where <m>\mu (x)</m> is independent
             of <m>\alpha</m> and <m>\displaystyle\int_a^\infty \mu (x)\, dx</m> converges. [For, choosing <m>X</m> so that <m>\displaystyle\int_{x'}^{x''} \mu (x)\, dx \lt \epsilon</m>
@@ -1298,7 +1298,7 @@
 
         <p>
             This integral, which was first employed by Dirichlet, is of importance in the theory of
-            integral equations; the investigation which we shall give is due to Hurwitz<!-- Original: footnote * --><fn><pubtitle>Annals of Mathematics</pubtitle>, Vol. ix (1908), p. 183.</fn>.
+            integral equations; the investigation which we shall give is due to Hurwitz<!-- Original: footnote * --><fn><pubtitle>Annals of Mathematics</pubtitle>, Vol. <init>IX</init> (1908), p. 183.</fn>.
         </p>
 
         <p>
@@ -1695,10 +1695,10 @@
         <biblio type="raw" xml:id="ch4-biblio-riemann">G. F. B. Riemann, <pubtitle>Ges. Math. Werke</pubtitle>, pp. 239<ndash/>241.</biblio>
         <biblio type="raw" xml:id="ch4-biblio-dirichlet">G. Lejeune-Dirichlet, <pubtitle>Vorlesungen.</pubtitle> (Brunswick, 1904.)</biblio>
         <biblio type="raw" xml:id="ch4-biblio-meyer">F. G. Meyer, <pubtitle>Bestimmte Integrale.</pubtitle> (Leipzig, 1871.)</biblio>
-        <biblio type="raw" xml:id="ch4-biblio-goursat">E. Goursat, <pubtitle>Cours d'Analyse</pubtitle>, Chapters iv, xiv.</biblio>
-        <biblio type="raw" xml:id="ch4-biblio-vallee-poussin">C. J. de la Vallée Poussin, <pubtitle>Cours d'Analyse Infinitésimale</pubtitle>, Chapter vi.</biblio>
-        <biblio type="raw" xml:id="ch4-biblio-hobson">E. W. Hobson, <pubtitle>Functions of a Real Variable</pubtitle>, Chapter v.</biblio>
-        <biblio type="raw" xml:id="ch4-biblio-bromwich">T. J. I'A. Bromwich, <pubtitle>Theory of Infinite Series</pubtitle>, Appendix iii.</biblio>
+        <biblio type="raw" xml:id="ch4-biblio-goursat">E. Goursat, <pubtitle>Cours d'Analyse</pubtitle>, Chapters <init>IV</init>, <init>XIV</init>.</biblio>
+        <biblio type="raw" xml:id="ch4-biblio-vallee-poussin">C. J. de la Vallée Poussin, <pubtitle>Cours d'Analyse Infinitésimale</pubtitle>, Chapter <init>VI</init>.</biblio>
+        <biblio type="raw" xml:id="ch4-biblio-hobson">E. W. Hobson, <pubtitle>Functions of a Real Variable</pubtitle>, Chapter <init>V</init>.</biblio>
+        <biblio type="raw" xml:id="ch4-biblio-bromwich">T. J. I'A. Bromwich, <pubtitle>Theory of Infinite Series</pubtitle>, Appendix <init>III</init>.</biblio>
     </references>
 
     <!-- page 81 (PDF 93) -->

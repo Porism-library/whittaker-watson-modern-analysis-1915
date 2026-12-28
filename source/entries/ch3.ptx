@@ -56,7 +56,7 @@
         </p>
 
         <p>
-            A third suggestion, due to Heffter<!-- Original: footnote * --><fn><pubtitle>Zeitschrift für Math. u. Phys.</pubtitle> xliv. (1899), p. 235.</fn>, is to write
+            A third suggestion, due to Heffter<!-- Original: footnote * --><fn><pubtitle>Zeitschrift für Math. u. Phys.</pubtitle> <init>XLIV</init>. (1899), p. 235.</fn>, is to write
             <md>
                 <mrow>\zeta = re^{i\theta},</mrow>
             </md>
@@ -153,7 +153,7 @@
             definition, then it also satisfies what we have called the popular definition; this result
             <!-- page 43 (PDF 55) -->
             will be proved in <xref ref="ch3-section-intermediate-values" text="custom">§ 3·63</xref>. But the converse is not true, as was shewn by Darboux. This
-            fact may be illustrated by the following example<!-- Original: footnote * --><fn>Due to Mansion, <pubtitle>Mathesis</pubtitle>, ix. (1899).</fn>.
+            fact may be illustrated by the following example<!-- Original: footnote * --><fn>Due to Mansion, <pubtitle>Mathesis</pubtitle>, <init>IX</init>. (1899).</fn>.
         </p>
 
         <p>
@@ -326,7 +326,7 @@
             Consequently, although the series is an absolutely convergent series of
             continuous functions of <m>x</m>, the sum is a discontinuous function of <m>x</m>. We
             naturally enquire the reason of this rather remarkable phenomenon, which
-            was investigated in 1841<ndash/>1848 by Stokes<!-- Original: footnote * --><fn><pubtitle>Collected Papers</pubtitle>, i. p. 236.</fn>, Seidel<!-- Original: footnote † --><fn><pubtitle>München Abhandlungen</pubtitle>, v. (1848), p. 381.</fn> and Weierstrass<!-- Original: footnote ‡ --><fn><pubtitle>Ges. Math. Werke</pubtitle>, i. pp. 67, 75.</fn>, who
+            was investigated in 1841<ndash/>1848 by Stokes<!-- Original: footnote * --><fn><pubtitle>Collected Papers</pubtitle>, <init>I</init>. p. 236.</fn>, Seidel<!-- Original: footnote † --><fn><pubtitle>München Abhandlungen</pubtitle>, <init>V</init>. (1848), p. 381.</fn> and Weierstrass<!-- Original: footnote ‡ --><fn><pubtitle>Ges. Math. Werke</pubtitle>, <init>I</init>. pp. 67, 75.</fn>, who
             shewed that it cannot occur except in connexion with another phenomenon,
             that of <em>non-uniform</em> convergence, which will now be explained.
         </p>
@@ -368,7 +368,7 @@
 
         <p>
             If no such number <m>N</m> exists, the convergence is said to be non-uniform<!-- Original: footnote * --><fn>The reader who is unacquainted with the concept of uniformity of convergence will find it
-            made much clearer by consulting Bromwich, <pubtitle>Infinite Series</pubtitle>, Chap. vii., where an illuminating
+            made much clearer by consulting Bromwich, <pubtitle>Infinite Series</pubtitle>, Chap. <init>VII</init>., where an illuminating
             account of Osgood's graphical investigation<!-- The page shows "invest gation": the i did not print. --> is given.</fn>.
         </p>
 
@@ -651,7 +651,7 @@
         <p>
             <!-- The footnote mark * is printed on "Weierstrass" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             A sufficient<!-- Original: footnote * (on the heading) --><fn><pubtitle>Abhandlungen aus der Funktionenlehre</pubtitle>, p. 70. The test given by this condition is usually
-            described (e.g. by Osgood, <pubtitle>Annals of Mathematics</pubtitle>, Vol. iii. p. 130) as the <m>M</m>-test.</fn>, though not <em>necessary</em>, condition for the uniform convergence
+            described (e.g. by Osgood, <pubtitle>Annals of Mathematics</pubtitle>, Vol. <init>III</init>. p. 130) as the <m>M</m>-test.</fn>, though not <em>necessary</em>, condition for the uniform convergence
             of a series may be enunciated as follows:<mdash/>
         </p>
 
@@ -739,7 +739,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            The reader<!-- Original: footnote * (on the heading) --><fn><pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. iv. (1907), pp. 247<ndash/>265. These results, which are
+            The reader<!-- Original: footnote * (on the heading) --><fn><pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. <init>IV</init>. (1907), pp. 247<ndash/>265. These results, which are
             generalisations of Abel's theorem (<xref ref="ch3-section-abel-continuity" text="custom">§ 3·71</xref>, below), though well known, do not appear to have been
             published before 1907. From their resemblance to the tests of Dirichlet and Abel for convergence,
             Bromwich proposes to call them Dirichlet's and Abel's tests respectively.</fn> will see, from <xref ref="ch2-section-dirichlet-test" text="custom">§ 2·31</xref>, that if, in a given domain, <m>\left|\sum\limits_{n=1}^{p} a_n(z)\right| \leqslant k</m> where <m>a_n(z)</m> is
@@ -910,7 +910,7 @@
                 </md>
                 in which the summation extends over all positive and negative integral values and zero
                 values of <m>m_1</m>, <m>m_2</m>, <m>\ldots</m> <m>m_r</m>, except the set of simultaneous zero values, is absolutely convergent
-                if <m>\mu \gt \frac{1}{2}r</m>. (Eisenstein, <pubtitle>Crelle</pubtitle>, xxxv.)
+                if <m>\mu \gt \frac{1}{2}r</m>. (Eisenstein, <pubtitle>Crelle</pubtitle>, <init>XXXV</init>.)
             </p>
         </example>
     </section>
@@ -997,7 +997,7 @@
                     point) <m>P_r</m>, such that no point of <m>J_r</m> lies outside the interval <m>I(P_r)</m> associated
                     (by means of the given law) with that point <m>P_r</m><!-- Original: footnote § --><fn>This statement of the Heine-Borel theorem is given in Hobson's <pubtitle>Functions of a Real
                     Variable</pubtitle>, p. 87, where it is pointed out that the theorem is practically given in Goursat's proof
-                    of Cauchy's theorem (<pubtitle>Trans. American Math. Soc.</pubtitle> Vol. i. p. 15); the ordinary form of the
+                    of Cauchy's theorem (<pubtitle>Trans. American Math. Soc.</pubtitle> Vol. <init>I</init>. p. 15); the ordinary form of the
                     Heine-Borel theorem with historical references will also be found in the treatise cited.</fn>.
                 </p>
             </statement>
@@ -1073,7 +1073,7 @@
         <p>
             From the theorem just proved, it follows without difficulty that if a
             function <m>f(x)</m> of a real variable <m>x</m> is continuous when <m>a \leqslant x \leqslant b</m>, then <m>f(x)</m>
-            is <em>uniformly</em> continuous<!-- Original: footnote ‡ --><fn>This result is due to Heine; see <pubtitle>Crelle</pubtitle>, lxxi. p. 361, and lxxiv. p. 188.</fn> throughout the range <m>a \leqslant x \leqslant b</m>.
+            is <em>uniformly</em> continuous<!-- Original: footnote ‡ --><fn>This result is due to Heine; see <pubtitle>Crelle</pubtitle>, <init>LXXI</init>. p. 361, and <init>LXXIV</init>. p. 188.</fn> throughout the range <m>a \leqslant x \leqslant b</m>.
         </p>
 
         <p>
@@ -1358,7 +1358,7 @@
 
         <p>
             <!-- The footnote mark * is printed on "Abel's theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            Let<!-- Original: footnote * (on the heading) --><fn><pubtitle>Crelle's Journal</pubtitle>, i. (1826), pp. 311<ndash/>339, Theorem iv. Abel's proof employs directly the
+            Let<!-- Original: footnote * (on the heading) --><fn><pubtitle>Crelle's Journal</pubtitle>, <init>I</init>. (1826), pp. 311<ndash/>339, Theorem <init>IV</init>. Abel's proof employs directly the
             arguments by which the theorems of <xref ref="ch3-section-discontinuity" text="custom">§ 3·32</xref> and <xref ref="ch3-section-hardy-tests" text="custom">§ 3·35</xref> are proved. In the case when <m>\sum a_n</m><!-- As printed: no modulus bars, though the sum is set with wide spaces on either side of a_n, where bars may have failed to print (the sense, through § 3·7, wants Σ|a_n|). See the notes. -->
             converges, the theorem is obvious from <xref ref="ch3-section-power-series" text="custom">§ 3·7</xref>.</fn> <m>\sum\limits_{n=0}^{\infty} a_n z^n</m> be a power series, whose radius of convergence is unity, such
             that <m>\sum\limits_{n=0}^{\infty} a_n</m> converges; and let <m>0 \leqslant x \leqslant 1</m>; then Abel's theorem asserts that
@@ -1383,7 +1383,7 @@
 
         <p>
             <!-- The footnote mark * is printed on "Abel's theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            This is<!-- Original: footnote * (on the heading) --><fn><pubtitle>Crelle's Journal</pubtitle>, i. (1826), pp. 311<ndash/>339, Theorem vi. This is Abel's original proof. In
+            This is<!-- Original: footnote * (on the heading) --><fn><pubtitle>Crelle's Journal</pubtitle>, <init>I</init>. (1826), pp. 311<ndash/>339, Theorem <init>VI</init>. This is Abel's original proof. In
             some text-books a more elaborate proof, by the use of Cesàro's sums (<xref ref="ch8-section-cesaro" text="custom">§ 8·43</xref>), is given.</fn> a modification of the theorem of <xref ref="ch2-section-multiplication" text="custom">§ 2·53</xref> for absolutely convergent
             series.
         </p>
@@ -1486,12 +1486,12 @@
     <references xml:id="ch3-references">
         <title>References</title>
         <!-- Small capitals in the authors' names are not kept. -->
-        <biblio type="raw" xml:id="ch3-biblio-bromwich">T. J. I'A. Bromwich, <pubtitle>Theory of Infinite Series</pubtitle>, Ch. vii.</biblio>
-        <biblio type="raw" xml:id="ch3-biblio-goursat">E. Goursat, <pubtitle>Cours d'Analyse</pubtitle>, Chs. i, xiv.</biblio>
-        <biblio type="raw" xml:id="ch3-biblio-de-la-vallee-poussin">C. J. de la Vallée Poussin, <pubtitle>Cours d'Analyse Infinitésimale</pubtitle>, Introduction and Ch. viii.</biblio>
-        <biblio type="raw" xml:id="ch3-biblio-hardy">G. H. Hardy, <pubtitle>A course of Pure Mathematics</pubtitle>, Ch. v.</biblio>
-        <biblio type="raw" xml:id="ch3-biblio-osgood">W. F. Osgood, <pubtitle>Lehrbuch der Funktionentheorie</pubtitle>, Chs. ii, iii.</biblio>
-        <biblio type="raw" xml:id="ch3-biblio-watson">G. N. Watson, <pubtitle>Complex Integration and Cauchy's Theorem</pubtitle> (Camb. Math. Tracts, No. 15), Chs. i, ii.</biblio>
+        <biblio type="raw" xml:id="ch3-biblio-bromwich">T. J. I'A. Bromwich, <pubtitle>Theory of Infinite Series</pubtitle>, Ch. <init>VII</init>.</biblio>
+        <biblio type="raw" xml:id="ch3-biblio-goursat">E. Goursat, <pubtitle>Cours d'Analyse</pubtitle>, Chs. <init>I</init>, <init>XIV</init>.</biblio>
+        <biblio type="raw" xml:id="ch3-biblio-de-la-vallee-poussin">C. J. de la Vallée Poussin, <pubtitle>Cours d'Analyse Infinitésimale</pubtitle>, Introduction and Ch. <init>VIII</init>.</biblio>
+        <biblio type="raw" xml:id="ch3-biblio-hardy">G. H. Hardy, <pubtitle>A course of Pure Mathematics</pubtitle>, Ch. <init>V</init>.</biblio>
+        <biblio type="raw" xml:id="ch3-biblio-osgood">W. F. Osgood, <pubtitle>Lehrbuch der Funktionentheorie</pubtitle>, Chs. <init>II</init>, <init>III</init>.</biblio>
+        <biblio type="raw" xml:id="ch3-biblio-watson">G. N. Watson, <pubtitle>Complex Integration and Cauchy's Theorem</pubtitle> (Camb. Math. Tracts, No. 15), Chs. <init>I</init>, <init>II</init>.</biblio>
     </references>
 
     <!-- Original: unnumbered "Miscellaneous Examples.", page 59 (PDF 71) -->

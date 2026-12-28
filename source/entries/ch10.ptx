@@ -46,7 +46,7 @@
         <p>
             <!-- The footnote mark † is printed on "Solution" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             Let <m>b</m> be<!-- Original: footnote † (on the heading) --><fn>This method is only applicable to equations of the second order. For a method applicable
-            to equations of any order, see Forsyth, <pubtitle>Differential Equations</pubtitle>, vol. iv. (1902), Chap. i.</fn> an ordinary point of the differential equation, and let <m>S_b</m> be the
+            to equations of any order, see Forsyth, <pubtitle>Differential Equations</pubtitle>, vol. <init>IV</init>. (1902), Chap. <init>I</init>.</fn> an ordinary point of the differential equation, and let <m>S_b</m> be the
             domain formed by a circle of radius <m>r_b</m>, whose centre is <m>b</m>, and its interior, the
             radius of the circle being such that every point of <m>S_b</m> is a point of <m>S</m>, and is
             an ordinary point of the equation.
@@ -251,7 +251,7 @@
         <p>
             Suppose that a point <m>c</m> of <m>S</m> is such that, although <m>p(z)</m> or <m>q(z)</m> or both
             have poles at <m>c</m>, the poles are of such orders that <m>(z - c) p(z)</m>, <m>(z - c)^2 q(z)</m> are
-            analytic at <m>c</m>. Such a point is called a <em>regular point</em><!-- Original: footnote * --><fn>The name <sq>regular point</sq> is due to Thomé, <pubtitle>Crelle's Journal</pubtitle>, Bd. lxxv. (1872), p. 266.
+            analytic at <m>c</m>. Such a point is called a <em>regular point</em><!-- Original: footnote * --><fn>The name <sq>regular point</sq> is due to Thomé, <pubtitle>Crelle's Journal</pubtitle>, Bd. <init>LXXV</init>. (1872), p. 266.
             Fuchs had previously used the phrase <sq>point of determinateness.</sq></fn> for the differential
             equation. Any poles of <m>p(z)</m> or of <m>q(z)</m> which are not of this nature are called
             <em>irregular points</em>. The reason for making the distinction will become apparent
@@ -307,7 +307,7 @@
         </p>
 
         <p>
-            The first of these equations, called the <em>indicial equation</em><!-- Original: footnote * --><fn>The name is due to Cayley, <pubtitle>Quarterly Journal</pubtitle>, vol. xxi. (1886), p. 326.</fn>, determines two
+            The first of these equations, called the <em>indicial equation</em><!-- Original: footnote * --><fn>The name is due to Cayley, <pubtitle>Quarterly Journal</pubtitle>, vol. <init>XXI</init>. (1886), p. 326.</fn>, determines two
             values (which may, however, be equal) for <m>\alpha</m>. The reader will easily convince
             himself that if <m>c</m> were an <em>irregular</em> point, the indicial equation would have
             been (at most) of the first degree; and he will now appreciate the distinction
@@ -520,7 +520,7 @@
             a function <m>\overline{w}_1(z) = \sum\limits_{n=0}^{\infty} b_n (z - c)^{\rho_2 + n}</m>, by substituting <m>w_1(z) \log(z - c) + \overline{w}_1(z)</m> in
             the left-hand side of the equation and equating to zero the coefficients of the
             various powers of <m>z - c</m> in the resulting expression. An alternative method
-            due to Frobenius<!-- Original: footnote * --><fn><pubtitle>Crelle</pubtitle>, lxxvi. pp. 214<ndash/>224.</fn> is given by Forsyth, <pubtitle>Treatise on Differential Equations</pubtitle>,
+            due to Frobenius<!-- Original: footnote * --><fn><pubtitle>Crelle</pubtitle>, <init>LXXVI</init>. pp. 214<ndash/>224.</fn> is given by Forsyth, <pubtitle>Treatise on Differential Equations</pubtitle>,
             pp. 243<ndash/>258.
         </p>
 
@@ -657,7 +657,7 @@
             We shall see later (e.g. <xref ref="ch16-section-asymptotic-expansion" text="custom">§ 16·3</xref>) what is the nature of the solution near
             <!-- page 197 (PDF 209) -->
             such points in some simple cases. A general investigation of such solutions<!-- Original: footnote * --><fn>Some elementary investigations are given in Forsyth's <pubtitle>Differential Equations</pubtitle> (1914).
-            Complete investigations are given in his <pubtitle>Theory of Differential Equations</pubtitle>, Vol. iv.</fn>
+            Complete investigations are given in his <pubtitle>Theory of Differential Equations</pubtitle>, Vol. <init>IV</init>.</fn>
             is beyond the scope of this book.
         </p>
 
@@ -810,7 +810,7 @@
         <p>
             These equations are usually known by the names of the mathematicians
             in the last column<!-- Original: footnote † (printed on "Stokes" in the last row of the scheme; PreTeXt allows no footnote in a table cell, so it hangs here) --><fn>The equation of this type was considered by Stokes in his researches on Diffraction
-            (<pubtitle>Collected Papers</pubtitle>, ii.); it is, however, easily transformed into a particular case of Bessel's
+            (<pubtitle>Collected Papers</pubtitle>, <init>II</init>.); it is, however, easily transformed into a particular case of Bessel's
             equation (example <xref ref="ch10-example-lame-6" text="custom">6</xref>, below).</fn>. Speaking generally, the later an equation comes in
             this scheme, the more simple are the properties of its solution. The
             solutions of (II)<mdash/>(VI) are discussed<!-- Original: footnote ‡ --><fn>For properties of equations of type (I), the reader is referred to the works of Klein and
@@ -995,12 +995,12 @@
         </p>
 
         <p>
-            This equation was first given by Papperitz<!-- Original: footnote ‡ --><fn><pubtitle>Math. Ann.</pubtitle> xxv. (1885), p. 213.</fn>.
+            This equation was first given by Papperitz<!-- Original: footnote ‡ --><fn><pubtitle>Math. Ann.</pubtitle> <init>XXV</init>. (1885), p. 213.</fn>.
         </p>
 
         <p>
             To express the fact that <m>u</m> satisfies an equation of this type (which will be
-            called Riemann's <m>P</m>-equation), Riemann<!-- Original: footnote § --><fn><pubtitle>Abhandlungen d. K. Gesell. d. Wiss. zu Göttingen</pubtitle>, vii. (1857). It will be seen from this
+            called Riemann's <m>P</m>-equation), Riemann<!-- Original: footnote § --><fn><pubtitle>Abhandlungen d. K. Gesell. d. Wiss. zu Göttingen</pubtitle>, <init>VII</init>. (1857). It will be seen from this
             memoir that, although Riemann did not apparently construct the equation, he must have inferred
             its existence from the hypergeometric equation.</fn> wrote
             <md>
@@ -1126,13 +1126,13 @@
     <references xml:id="ch10-references">
         <title>References</title>
 
-        <biblio type="raw" xml:id="ch10-biblio-fuchs">L. Fuchs, <pubtitle>Crelle</pubtitle>, lxvi.</biblio>
-        <biblio type="raw" xml:id="ch10-biblio-thome">L. W. Thomé, <pubtitle>Crelle</pubtitle>, lxxv, lxxxvii.</biblio>
+        <biblio type="raw" xml:id="ch10-biblio-fuchs">L. Fuchs, <pubtitle>Crelle</pubtitle>, <init>LXVI</init>.</biblio>
+        <biblio type="raw" xml:id="ch10-biblio-thome">L. W. Thomé, <pubtitle>Crelle</pubtitle>, <init>LXXV</init>, <init>LXXXVII</init>.</biblio>
         <biblio type="raw" xml:id="ch10-biblio-schlesinger">L. Schlesinger, <pubtitle>Handbuch der linearen Differentialgleichungen</pubtitle>.</biblio>
-        <biblio type="raw" xml:id="ch10-biblio-frobenius">G. Frobenius, <pubtitle>Crelle</pubtitle>, lxxvi.</biblio>
+        <biblio type="raw" xml:id="ch10-biblio-frobenius">G. Frobenius, <pubtitle>Crelle</pubtitle>, <init>LXXVI</init>.</biblio>
         <biblio type="raw" xml:id="ch10-biblio-riemann">G. F. B. Riemann, <pubtitle>Ges. Math. Werke</pubtitle>, pp. 67<ndash/>87.</biblio>
         <biblio type="raw" xml:id="ch10-biblio-klein">F. C. Klein, <pubtitle>Ueber lineare Differentialgleichungen der zweiter Ordnung</pubtitle>.</biblio>
-        <biblio type="raw" xml:id="ch10-biblio-forsyth">A. R. Forsyth, <pubtitle>Theory of Differential Equations</pubtitle>, Part iii. (Vol. iv.).</biblio>
+        <biblio type="raw" xml:id="ch10-biblio-forsyth">A. R. Forsyth, <pubtitle>Theory of Differential Equations</pubtitle>, Part <init>III</init>. (Vol. <init>IV</init>.).</biblio>
         <biblio type="raw" xml:id="ch10-biblio-craig">T. Craig, <pubtitle>Differential Equations</pubtitle>.</biblio>
     </references>
 

@@ -175,7 +175,7 @@
             throughout this section, suppose that no one of the exponent differences
             <m>\alpha - \alpha'</m>, <m>\beta - \beta'</m>, <m>\gamma - \gamma'</m> is zero or an integer, as (§ <xref ref="ch10-section-second-solution" text="custom">10·32</xref>) in this exceptional
             case the general solution of the differential equation may involve logarithmic
-            terms; the formulae in the exceptional case will be found in a memoir<!-- Original: footnote ‡ --><fn><pubtitle>Acta Soc. Scient. Fennicae</pubtitle>, xix. (1893). See also Klein's Lectures, <pubtitle>Ueber die hypergeometrische Funktion</pubtitle>.</fn> by
+            terms; the formulae in the exceptional case will be found in a memoir<!-- Original: footnote ‡ --><fn><pubtitle>Acta Soc. Scient. Fennicae</pubtitle>, <init>XIX</init>. (1893). See also Klein's Lectures, <pubtitle>Ueber die hypergeometrische Funktion</pubtitle>.</fn> by
             Lindelöf, to which the reader is referred.
         </p>
 
@@ -266,8 +266,8 @@
         </p>
 
         <p>
-            The existence of these 24 solutions was first shewn by Kummer<!-- Original: footnote * --><fn><pubtitle>Crelle's Journal</pubtitle>, xv. They are obtained in a different manner in Forsyth's <pubtitle>Treatise
-            on Differential Equations</pubtitle>, Chap. vi.</fn>.
+            The existence of these 24 solutions was first shewn by Kummer<!-- Original: footnote * --><fn><pubtitle>Crelle's Journal</pubtitle>, <init>XV</init>. They are obtained in a different manner in Forsyth's <pubtitle>Treatise
+            on Differential Equations</pubtitle>, Chap. <init>VI</init>.</fn>.
         </p>
     </section>
 
@@ -338,7 +338,7 @@
 
         <p>
             <!-- The footnote mark * is printed on the heading ("function*"). -->
-            Consider<!-- Original: footnote * (on the heading) --><fn><pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. vi. pp. 141<ndash/>177. References to previous work on
+            Consider<!-- Original: footnote * (on the heading) --><fn><pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. <init>VI</init>. pp. 141<ndash/>177. References to previous work on
             similar topics by Barnes and Mellin are there given.</fn>
             <md>
                 <mrow>\frac{1}{2\pi i} \int_{-\infty i}^{\infty i} \frac{\Gamma(a + s) \Gamma(b + s) \Gamma(-s)}{\Gamma(c + s)} (-z)^s\, ds,</mrow>
@@ -770,7 +770,7 @@
 
         <!-- Small type in the original (this paragraph and the examples) -->
         <p>
-            The reader is referred to the memoirs of Pochhammer (<pubtitle>Math. Ann.</pubtitle> xxxv.) and Hobson
+            The reader is referred to the memoirs of Pochhammer (<pubtitle>Math. Ann.</pubtitle> <init>XXXV</init>.) and Hobson
             (<pubtitle>Phil. Trans.</pubtitle> 187 A) for an account of the methods by which integrals of this type
             are transformed so as to give rise to the relations of §§ <xref ref="ch14-section-continuation" text="custom">14·51</xref>, <xref ref="ch14-section-connexion" text="custom">14·53</xref>.
         </p>
@@ -1074,12 +1074,12 @@
     <!-- Small capitals in the authors' names are not kept. -->
     <references xml:id="ch14-references">
         <title>References</title>
-        <biblio type="raw" xml:id="ch14-biblio-gauss">C. F. Gauss, <pubtitle>Ges. Werke</pubtitle>, Bd. iii. pp. 123<ndash/>163, 207<ndash/>229.</biblio>
-        <biblio type="raw" xml:id="ch14-biblio-kummer">E. E. Kummer, <pubtitle>Crelle</pubtitle>, Bd. xv. pp. 39<ndash/>83.</biblio>
+        <biblio type="raw" xml:id="ch14-biblio-gauss">C. F. Gauss, <pubtitle>Ges. Werke</pubtitle>, Bd. <init>III</init>. pp. 123<ndash/>163, 207<ndash/>229.</biblio>
+        <biblio type="raw" xml:id="ch14-biblio-kummer">E. E. Kummer, <pubtitle>Crelle</pubtitle>, Bd. <init>XV</init>. pp. 39<ndash/>83.</biblio>
         <biblio type="raw" xml:id="ch14-biblio-riemann">G. F. B. Riemann, <pubtitle>Ges. Math. Werke</pubtitle>, pp. 67<ndash/>84.</biblio>
-        <biblio type="raw" xml:id="ch14-biblio-papperitz">E. Papperitz, <pubtitle>Math. Ann.</pubtitle> Bd. xxv. pp. 212<ndash/>221.</biblio>
-        <biblio type="raw" xml:id="ch14-biblio-barnes">E. W. Barnes, <pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. vi. pp. 141<ndash/>177.</biblio>
-        <biblio type="raw" xml:id="ch14-biblio-mellin">H. J. Mellin, <pubtitle>Acta Soc. Fennicae</pubtitle>, Vol. xx. No. 12.</biblio>
+        <biblio type="raw" xml:id="ch14-biblio-papperitz">E. Papperitz, <pubtitle>Math. Ann.</pubtitle> Bd. <init>XXV</init>. pp. 212<ndash/>221.</biblio>
+        <biblio type="raw" xml:id="ch14-biblio-barnes">E. W. Barnes, <pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. <init>VI</init>. pp. 141<ndash/>177.</biblio>
+        <biblio type="raw" xml:id="ch14-biblio-mellin">H. J. Mellin, <pubtitle>Acta Soc. Fennicae</pubtitle>, Vol. <init>XX</init>. No. 12.</biblio>
     </references>
 
     <!-- Original: unnumbered "Miscellaneous Examples.", page 290 (PDF 302) -->
@@ -1211,7 +1211,7 @@
                         <mrow>S_n \div \frac{\Gamma(\gamma) n^{\alpha+\beta-\gamma}}{(\alpha + \beta - \gamma) \Gamma(\alpha) \Gamma(\beta)} \to 1</mrow>
                     </md>
                     as <m>n \to \infty</m>; where <m>S_n</m> denotes the sum of the first <m>n</m> terms of the series for <m>F(\alpha, \beta; \gamma; 1)</m>.
-                    (M. J. M. Hill, <pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. v.)
+                    (M. J. M. Hill, <pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. <init>V</init>.)
                 </p>
             </statement>
         </exercise>
@@ -1230,7 +1230,7 @@
                         <mrow>\frac{d^3z}{dx^3} + 3P \frac{d^2z}{dx^2} + \left\{2P^2 + \frac{dP}{dx} + 4Q\right\} \frac{dz}{dx} + \left\{4PQ + 2 \frac{dQ}{dx}\right\} z = 0</mrow>
                     </md>
                     is <m>z = Ay_1^2 + By_1y_2 + Cy_2^2</m>, where <m>A</m>, <m>B</m>, <m>C</m> are constants.
-                    (Appell, <pubtitle>Comptes Rendus</pubtitle>, xci.)
+                    (Appell, <pubtitle>Comptes Rendus</pubtitle>, <init>XCI</init>.)
                 </p>
             </statement>
         </exercise>
@@ -1243,7 +1243,7 @@
                     <md>
                         <mrow>\{F(a, b; c; x)\}^2 = \frac{\Gamma(c) \Gamma(2c - 1)}{\Gamma(2a) \Gamma(2b) \Gamma(a + b)} \sum_{n=0}^{\infty} \frac{\Gamma(2a + n) \Gamma(a + b + n) \Gamma(2b + n)}{n!\, \Gamma(c + n) \Gamma(2c - 1 + n)} x^n.</mrow>
                     </md>
-                    (Clausen, <pubtitle>Crelle</pubtitle>, iii.)
+                    (Clausen, <pubtitle>Crelle</pubtitle>, <init>III</init>.)
                 </p>
             </statement>
         </exercise>
@@ -1296,7 +1296,7 @@
                     <md>
                         <mrow>F(-\tfrac{1}{2}n, -\tfrac{1}{2}n + \tfrac{1}{2}; n + \tfrac{3}{2}; -\tfrac{1}{3}) = (\tfrac{8}{9})^n \frac{\Gamma(\frac{4}{3}) \Gamma(n + \frac{3}{2})}{\Gamma(\frac{3}{2}) \Gamma(n + \frac{4}{3})}.</mrow>
                     </md>
-                    (Heymann, <pubtitle>Zeitschrift f. Math.</pubtitle> xliv.)
+                    (Heymann, <pubtitle>Zeitschrift f. Math.</pubtitle> <init>XLIV</init>.)
                 </p>
             </statement>
         </exercise>
@@ -1314,7 +1314,7 @@
                         <mrow>\amp F(\alpha, \beta; \gamma + \tfrac{1}{2}; x) F(\gamma - \alpha, \gamma - \beta; \gamma + \tfrac{1}{2}; x)</mrow>
                         <mrow>\amp \qquad = 1 + \frac{\gamma}{\gamma + \frac{1}{2}} Bx + \frac{\gamma \,.\, \gamma + 1}{(\gamma + \frac{1}{2})(\gamma + \frac{3}{2})} Cx^2 + \frac{\gamma(\gamma + 1)(\gamma + 2)}{(\gamma + \frac{1}{2})(\gamma + \frac{3}{2})(\gamma + \frac{5}{2})} Dx^3 + \ldots.</mrow>
                     </md>
-                    (Cayley, <pubtitle>Phil. Mag.</pubtitle> Ser. 4, Vol. xvi.)
+                    (Cayley, <pubtitle>Phil. Mag.</pubtitle> Ser. 4, Vol. <init>XVI</init>.)
                 </p>
             </statement>
         </exercise>
@@ -1445,7 +1445,7 @@
                     </md>
                     and four similar equations, derived from these by interchanging <m>x</m> with <m>y</m> and <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> with
                     <m>\alpha'</m>, <m>\beta'</m>, <m>\gamma'</m> when <m>\alpha'</m>, <m>\beta'</m>, <m>\gamma'</m> occur in the corresponding series.
-                    (Appell, <pubtitle>Comptes Rendus</pubtitle>, xc.)
+                    (Appell, <pubtitle>Comptes Rendus</pubtitle>, <init>XC</init>.)
                 </p>
             </statement>
         </exercise>
@@ -1469,7 +1469,7 @@
                         <mrow>G(x) \amp = \left(1 + \frac{x}{\alpha - 1}\right) \left(1 + \frac{x}{\alpha - 2}\right) \ldots\ldots \left(1 + \frac{x}{\alpha - \nu}\right),</mrow>
                         <mrow>G_n(x) \amp = \frac{G(x) - G(-n)}{x + n}.</mrow>
                     </md>
-                    (Hermite, <pubtitle>Crelle</pubtitle>, xcii.)
+                    (Hermite, <pubtitle>Crelle</pubtitle>, <init>XCII</init>.)
                 </p>
             </statement>
         </exercise>
@@ -1510,7 +1510,7 @@
                     <md>
                         <mrow>\rho_n = \frac{(-)^n \alpha(\alpha + 1) \ldots (\alpha + n - 1)}{n!}.</mrow>
                     </md>
-                    (Hermite, <pubtitle>Crelle</pubtitle>, xcii.)
+                    (Hermite, <pubtitle>Crelle</pubtitle>, <init>XCII</init>.)
                 </p>
             </statement>
         </exercise>
@@ -1528,11 +1528,11 @@
                     <md>
                         <mrow>f_n(x, y, v) = \frac{\Gamma(y) \Gamma(y - x + n) \Gamma(x + v) \Gamma(v + n)}{\Gamma(y - x) \Gamma(y + n) \Gamma(v) \Gamma(x + v + n)}.</mrow>
                     </md>
-                    (Saalschütz, <pubtitle>Zeitschrift f. Math.</pubtitle> xxxv.)
+                    (Saalschütz, <pubtitle>Zeitschrift f. Math.</pubtitle> <init>XXXV</init>.)
                 </p>
 
                 <p>
-                    [See also Dougall, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> xxv., for a large number of similar
+                    [See also Dougall, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> <init>XXV</init>., for a large number of similar
                     results.]
                 </p>
             </statement>
@@ -1551,7 +1551,7 @@
                     <md>
                         <mrow>F(\alpha, \alpha - \delta + 1, \alpha - \epsilon + 1; \delta, \epsilon; 1) = 2^{-\alpha} \frac{\Gamma(\frac{1}{2}) \Gamma(\delta) \Gamma(\epsilon) \Gamma(\delta + \epsilon - \frac{3}{2}\alpha - 1)}{\Gamma(\delta - \frac{1}{2}\alpha) \Gamma(\epsilon - \frac{1}{2}\alpha) \Gamma(\frac{1}{2} + \frac{1}{2}\alpha) \Gamma(\delta + \epsilon - \alpha - 1)}.</mrow>
                     </md>
-                    (A. C. Dixon, <pubtitle>Proc. London Math. Soc.</pubtitle> xxxv.)
+                    (A. C. Dixon, <pubtitle>Proc. London Math. Soc.</pubtitle> <init>XXXV</init>.)
                 </p>
             </statement>
         </exercise>
@@ -1564,7 +1564,7 @@
                     <md>
                         <mrow>1 + \sum_{n=1}^{\infty} \left\{\frac{\alpha(\alpha + 1) \ldots (\alpha + n - 1)}{n!}\right\}^3 = \cos(\tfrac{1}{2}\pi\alpha) \frac{\Gamma(1 - \frac{3}{2}\alpha)}{\{\Gamma(1 - \frac{1}{2}\alpha)\}^3}.</mrow>
                     </md>
-                    (Morley, <pubtitle>Proc. London Math. Soc.</pubtitle> xxxiv.)
+                    (Morley, <pubtitle>Proc. London Math. Soc.</pubtitle> <init>XXXIV</init>.)
                 </p>
             </statement>
         </exercise>

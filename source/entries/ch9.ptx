@@ -57,9 +57,9 @@
         </p>
 
         <p>
-            In 1829, Dirichlet gave the first rigorous proof<!-- Original: footnote * --><fn><pubtitle>Crelle's Journal</pubtitle>, Bd. iv.</fn> that, for a general class of functions,
+            In 1829, Dirichlet gave the first rigorous proof<!-- Original: footnote * --><fn><pubtitle>Crelle's Journal</pubtitle>, Bd. <init>IV</init>.</fn> that, for a general class of functions,
             the Fourier series, defined as above, does converge to the sum <m>f(x)</m>. A modification of this
-            proof was given later by Bonnet<!-- Original: footnote † --><fn><pubtitle>Mémoires des Savants étrangers</pubtitle> of the Belgian Academy, vol. xxiii. Bonnet employs the
+            proof was given later by Bonnet<!-- Original: footnote † --><fn><pubtitle>Mémoires des Savants étrangers</pubtitle> of the Belgian Academy, vol. <init>XXIII</init>. Bonnet employs the
             second mean value theorem directly, while Dirichlet's original proof makes use of arguments
             precisely similar to those by which that theorem is proved.</fn>.
         </p>
@@ -324,7 +324,7 @@
             <statement>
                 <p>
                     <!-- The footnote mark * is printed on "theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-                    The Fourier series<!-- Original: footnote * (on the heading) --><fn><pubtitle>Math. Annalen</pubtitle>, Bd. lviii. pp. 51<ndash/>69.</fn> of a function <m>f(x)</m> is summable<!-- Original: footnote † --><fn>See <xref ref="ch8-section-cesaro" text="custom">§ 8·43</xref>.</fn> <m>(C1)</m> at all points <m>x</m>
+                    The Fourier series<!-- Original: footnote * (on the heading) --><fn><pubtitle>Math. Annalen</pubtitle>, Bd. <init>LVIII</init>. pp. 51<ndash/>69.</fn> of a function <m>f(x)</m> is summable<!-- Original: footnote † --><fn>See <xref ref="ch8-section-cesaro" text="custom">§ 8·43</xref>.</fn> <m>(C1)</m> at all points <m>x</m>
                     at which the limits <m>f(x + 0)</m>, <m>f(x - 0)</m> exist. And its sum <m>(C1)</m> is
                     <md>
                         <mrow>\tfrac{1}{2} \{f(x + 0) + f(x - 0)\}.</mrow>
@@ -550,7 +550,7 @@
             <statement>
                 <p>
                     <!-- The footnote mark * is printed on "lemma" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-                    Let<!-- Original: footnote * (on the heading) --><fn><pubtitle>Séries Trigonométriques</pubtitle>, Chapter iii.</fn> <m>\int_a^b |\Psi(\theta)|\, d\theta</m> exist and let <m>\Psi(\theta)</m> be such that when a finite number of
+                    Let<!-- Original: footnote * (on the heading) --><fn><pubtitle>Séries Trigonométriques</pubtitle>, Chapter <init>III</init>.</fn> <m>\int_a^b |\Psi(\theta)|\, d\theta</m> exist and let <m>\Psi(\theta)</m> be such that when a finite number of
                     arbitrarily small intervals <m>\delta_1, \delta_2, \ldots \delta_r</m> are omitted from the range <m>(a, b)</m>, <m>\Psi(\theta)</m>
                     has limited total fluctuation in each of the <m>r + 1</m> surviving portions of the range.
                     Then, as <m>\lambda \to \infty</m>, <m>\int_a^b \Psi(\theta) \sin (\lambda\theta)\, d\theta</m> is <m>o(1)</m>.
@@ -1264,7 +1264,7 @@
             <statement>
                 <p>
                     <!-- The footnote mark † is printed on "Liapounoff" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-                    Let<!-- Original: footnote † (on the heading) --><fn><pubtitle>Math. Annalen</pubtitle>, lvii. (1903), p. 426. Liapounoff discovered the theorem in 1896.</fn> <m>f(x)</m> be bounded and satisfy Dirichlet's conditions (<xref ref="ch9-section-lebesgue-lemma" text="custom">§ 9·22</xref>), so that
+                    Let<!-- Original: footnote † (on the heading) --><fn><pubtitle>Math. Annalen</pubtitle>, <init>LVII</init>. (1903), p. 426. Liapounoff discovered the theorem in 1896.</fn> <m>f(x)</m> be bounded and satisfy Dirichlet's conditions (<xref ref="ch9-section-lebesgue-lemma" text="custom">§ 9·22</xref>), so that
                     its Fourier constants <m>a_n</m>, <m>b_n</m> exist. Then <m>\frac{1}{2} a_0^2 + \sum\limits_{n=1}^{\infty} (a_n^2 + b_n^2)</m> converges to the
                     sum<!-- Original: footnote ‡ --><fn>This integral converges, by <xref ref="ch4-section-riemann-condition" text="custom">§ 4·12</xref> example 1.</fn> <m>\dfrac{1}{\pi} \int_{-\pi}^{\pi} \{f(x)\}^2\, dx</m>.
                 </p>
@@ -1374,7 +1374,7 @@
             made by Riemann, who considered properties of functions defined by a series
             of the type<!-- Original: footnote * --><fn>Throughout §§ <xref ref="ch9-section-riemann-theory" text="custom">9·6</xref><ndash/><xref ref="ch9-section-proof-riemann-theorem" text="custom">9·632</xref> the letters <m>a_n</m>, <m>b_n</m> do not necessarily denote Fourier constants.</fn> <m>\frac{1}{2} a_0 + \sum\limits_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx)</m>, where it is for the most part
             assumed that <m>\lim\limits_{n \to \infty} (a_n \cos nx + b_n \sin nx) = 0</m>. We shall give, as an illustration
-            of Riemann's theory, the propositions leading up to the theorem<!-- Original: footnote † --><fn>The proof given is due to G. Cantor, <pubtitle>Journal für Math.</pubtitle> lxxii.</fn> that if two
+            of Riemann's theory, the propositions leading up to the theorem<!-- Original: footnote † --><fn>The proof given is due to G. Cantor, <pubtitle>Journal für Math.</pubtitle> <init>LXXII</init>.</fn> that if two
             trigonometrical series converge and are equal at all points of the range
             <m>(-\pi, \pi)</m> with the possible exception of a finite number of points, corresponding
             coefficients in the two series are equal.
@@ -1418,7 +1418,7 @@
             <statement>
                 <p>
                     If<!-- Original: footnote ‡ --><fn>Riemann appears to have regarded this result as obvious. The proof here given is a
-                    modification of Cantor's proof (<pubtitle>Math. Annalen</pubtitle>, iv.).</fn> <m>\lim\limits_{n \to \infty} A_n(x) = 0</m> for all values of <m>x</m> such that <m>a \leqslant x \leqslant b</m>, then <m>a_n \to 0</m>,
+                    modification of Cantor's proof (<pubtitle>Math. Annalen</pubtitle>, <init>IV</init>.).</fn> <m>\lim\limits_{n \to \infty} A_n(x) = 0</m> for all values of <m>x</m> such that <m>a \leqslant x \leqslant b</m>, then <m>a_n \to 0</m>,
                     <m>b_n \to 0</m>.
                     <!-- The footnote mark ‡ is printed after "Cantor's lemma" in the run-in heading; it hangs on the first word of the statement. -->
                 </p>
@@ -1635,7 +1635,7 @@
             <statement>
                 <p>
                     <!-- The footnote mark † is printed on "theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-                    Two<!-- Original: footnote † (on the heading) --><fn>The proof we give is due to Cantor, <pubtitle>Journal für Math.</pubtitle> lxxii.</fn> trigonometrical series which converge and are equal at all points of
+                    Two<!-- Original: footnote † (on the heading) --><fn>The proof we give is due to Cantor, <pubtitle>Journal für Math.</pubtitle> <init>LXXII</init>.</fn> trigonometrical series which converge and are equal at all points of
                     the range <m>(-\pi, \pi)</m>, with the exception of a finite number of points, must have
                     corresponding coefficients equal.
                 </p>
@@ -1697,7 +1697,7 @@
             <statement>
                 <p>
                     <!-- The footnote mark * is printed on "lemma" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-                    In<!-- Original: footnote * (on the heading) --><fn>Quoted by G. Cantor, <pubtitle>Journal für Math.</pubtitle> lxxii.</fn> the range <m>\xi_1 \lt x \lt \xi_2</m>, <m>F(x)</m> is a linear function of <m>x</m>,
+                    In<!-- Original: footnote * (on the heading) --><fn>Quoted by G. Cantor, <pubtitle>Journal für Math.</pubtitle> <init>LXXII</init>.</fn> the range <m>\xi_1 \lt x \lt \xi_2</m>, <m>F(x)</m> is a linear function of <m>x</m>,
                     if <m>f(x) = 0</m> in this range.
                 </p>
             </statement>
@@ -1810,7 +1810,7 @@
 
         <p>
             <!-- The footnote mark * is printed on "integral" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            It<!-- Original: footnote * (on the heading) --><fn><pubtitle>Théorie Analytique de la Chaleur</pubtitle>, Ch. ix.</fn> follows from <xref ref="ch9-section-dirichlet" text="custom">§ 9·23</xref> <xref ref="ch9-example-dirichlet-1" text="custom">example 1</xref> that, if <m>f(x)</m> be continuous except at a
+            It<!-- Original: footnote * (on the heading) --><fn><pubtitle>Théorie Analytique de la Chaleur</pubtitle>, Ch. <init>IX</init>.</fn> follows from <xref ref="ch9-section-dirichlet" text="custom">§ 9·23</xref> <xref ref="ch9-example-dirichlet-1" text="custom">example 1</xref> that, if <m>f(x)</m> be continuous except at a
             finite number of discontinuities and if it have limited total fluctuation
             in the range <m>(-\infty, \infty)</m>, then, if <m>x</m> be any <em>internal</em> point of the range <m>(-\alpha, \beta)</m>,
             <md>
@@ -1915,9 +1915,9 @@
         <title>References</title>
         <!-- Small capitals in the authors' names are left out. -->
         <biblio type="raw" xml:id="ch9-biblio-riemann">G. F. B. Riemann, <pubtitle>Ges. Werke</pubtitle>, pp. 213<ndash/>250.</biblio>
-        <biblio type="raw" xml:id="ch9-biblio-hobson">E. W. Hobson, <pubtitle>Functions of a Real Variable</pubtitle>, Chap. vii.</biblio>
+        <biblio type="raw" xml:id="ch9-biblio-hobson">E. W. Hobson, <pubtitle>Functions of a Real Variable</pubtitle>, Chap. <init>VII</init>.</biblio>
         <biblio type="raw" xml:id="ch9-biblio-lebesgue">H. Lebesgue, <pubtitle>Leçons sur les Séries Trigonométriques</pubtitle>. (Borel tract.)</biblio>
-        <biblio type="raw" xml:id="ch9-biblio-de-la-vallee-poussin">C. J. de la Vallée Poussin, <pubtitle>Cours d'Analyse</pubtitle>, t. ii. Chap. iv.</biblio>
+        <biblio type="raw" xml:id="ch9-biblio-de-la-vallee-poussin">C. J. de la Vallée Poussin, <pubtitle>Cours d'Analyse</pubtitle>, t. <init>II</init>. Chap. <init>IV</init>.</biblio>
     </references>
 
     <!-- Original: unnumbered "Miscellaneous Examples.", page 184 (PDF 196) -->

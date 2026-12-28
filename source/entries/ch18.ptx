@@ -199,7 +199,7 @@
 
         <p>
             <!-- The footnote mark † is printed on the heading ("Laplace's equation†"); the note is hung on the first words of the section. -->
-            It is possible<!-- Original: footnote † --><fn>Whittaker, <pubtitle>Math. Ann.</pubtitle> lvii. (1902), p. 333.</fn> to construct a general solution of Laplace's equation in
+            It is possible<!-- Original: footnote † --><fn>Whittaker, <pubtitle>Math. Ann.</pubtitle> <init>LVII</init>. (1902), p. 333.</fn> to construct a general solution of Laplace's equation in
             the form of a definite integral. This solution can be employed in solving
             problems involving boundary conditions of a certain type.
         </p>
@@ -332,7 +332,7 @@
             [Note. A distinction has to be drawn between the primitive of an ordinary differential
             equation and general integrals of a partial differential equation of order higher than the
             first<!-- Original: footnote * --><fn>For a discussion of general integrals of such equations, see Forsyth, <pubtitle>Theory of Differential
-            Equations</pubtitle>, Part iv. (Vol. vi.) Chap. xii.</fn>.
+            Equations</pubtitle>, Part <init>IV</init>. (Vol. <init>VI</init>.) Chap. <init>XII</init>.</fn>.
         </p>
 
         <p>
@@ -386,7 +386,7 @@
                     <mrow>p^{\frac{1}{2}} + q^{\frac{1}{2}} = x + y</mrow>
                 </md>
                 <m>\left(\text{where } p = \dfrac{\partial z}{\partial x}, \ q = \dfrac{\partial z}{\partial y}\right)</m>, integrals of Charpit's subsidiary equations (see Forsyth, <pubtitle>Differential
-                Equations</pubtitle>, Chap. ix.) are
+                Equations</pubtitle>, Chap. <init>IX</init>.) are
                 <md>
                     <mrow>\amp \text{(i)} \quad p^{\frac{1}{2}} - x = y - q^{\frac{1}{2}} = a,</mrow>
                     <mrow>\amp \text{(ii)} \quad p = q + a^2.</mrow>
@@ -585,7 +585,7 @@
         </p>
 
         <p>
-            If, in this formula, we make use of the result of <xref ref="ch15-example-23" text="custom">example 23</xref> of Chapter <xref ref="ch15" text="custom">xv</xref>
+            If, in this formula, we make use of the result of <xref ref="ch15-example-23" text="custom">example 23</xref> of Chapter <xref ref="ch15" text="custom"><init>XV</init></xref>
             (<xref ref="ch15-example-23" text="custom">p. 326</xref>), we get
             <md>
                 <mrow>4\pi V(r, \theta, \phi) = \int_{-\pi}^{\pi} \int_0^{\pi} f(\theta', \phi') \frac{a(a^2 - r^2) \sin\theta' \, d\theta' \, d\phi'}{(r^2 - 2ar \cos\theta_1' + a^2)^{\frac{3}{2}}},</mrow>
@@ -729,8 +729,8 @@
         <!-- The whole of § 18·51 is in small type in the original. -->
         <p>
             <!-- The footnote mark * is printed on the heading ("membrane*"); the note is hung on the first words of the section. -->
-            The equation<!-- Original: footnote * --><fn>Poisson, <pubtitle>Mém. de l'Académie</pubtitle>, viii.; Bourget, <pubtitle>Ann. de l'École Normale</pubtitle>, iii. For a detailed
-            discussion of vibrations of membranes, see also Rayleigh, <pubtitle>Theory of Sound</pubtitle>, Chapter ix.</fn> satisfied by the displacement <m>V</m> at time <m>t</m> of a point <m>(x, y)</m> of a uniform
+            The equation<!-- Original: footnote * --><fn>Poisson, <pubtitle>Mém. de l'Académie</pubtitle>, <init>VIII</init>.; Bourget, <pubtitle>Ann. de l'École Normale</pubtitle>, <init>III</init>. For a detailed
+            discussion of vibrations of membranes, see also Rayleigh, <pubtitle>Theory of Sound</pubtitle>, Chapter <init>IX</init>.</fn> satisfied by the displacement <m>V</m> at time <m>t</m> of a point <m>(x, y)</m> of a uniform
             plane membrane vibrating harmonically is
             <md>
                 <mrow>\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} = \frac{1}{c^2} \frac{\partial^2 V}{\partial t^2},</mrow>
@@ -791,8 +791,8 @@
         <title>A general solution of the equation of wave motions</title>
 
         <p>
-            It may be shewn<!-- Original: footnote * --><fn>See the paper previously cited, <pubtitle>Math. Ann.</pubtitle> lvii. pp. 342<ndash/>345, or <pubtitle>Messenger of Mathematics</pubtitle>,
-            xxxvi. pp. 98<ndash/>106.</fn> by the methods of § <xref ref="ch18-section-general-solution-laplace" text="custom">18·3</xref> that <em>a general solution of
+            It may be shewn<!-- Original: footnote * --><fn>See the paper previously cited, <pubtitle>Math. Ann.</pubtitle> <init>LVII</init>. pp. 342<ndash/>345, or <pubtitle>Messenger of Mathematics</pubtitle>,
+            <init>XXXVI</init>. pp. 98<ndash/>106.</fn> by the methods of § <xref ref="ch18-section-general-solution-laplace" text="custom">18·3</xref> that <em>a general solution of
             the equation of wave motions</em>
             <md>
                 <mrow>\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2} = \frac{1}{c^2} \frac{\partial^2 V}{\partial t^2}</mrow>
@@ -969,9 +969,9 @@
         <biblio type="raw" xml:id="ch18-biblio-burkhardt">H. Burkhardt, <pubtitle>Entwickelungen nach oscillirenden Funktionen.</pubtitle> (Leipzig, 1908.)</biblio>
         <biblio type="raw" xml:id="ch18-biblio-bateman-wave-motion">H. Bateman, <pubtitle>Electrical and Optical Wave-motion.</pubtitle></biblio>
         <biblio type="raw" xml:id="ch18-biblio-whittaker">E. T. Whittaker, <pubtitle>History of the Theories of Aether and Electricity.</pubtitle></biblio>
-        <biblio type="raw" xml:id="ch18-biblio-love">A. E. H. Love, <pubtitle>Proc. London Math. Soc.</pubtitle> xxx. pp. 308<ndash/>321.</biblio>
-        <biblio type="raw" xml:id="ch18-biblio-bateman-proc">H. Bateman, <pubtitle>Proc. London Math. Soc.</pubtitle> (2) i. pp. 451<ndash/>458.</biblio>
-        <biblio type="raw" xml:id="ch18-biblio-filon">L. N. G. Filon, <pubtitle>Philosophical Magazine</pubtitle> (6) vi. (1903), pp. 193<ndash/>213.</biblio>
+        <biblio type="raw" xml:id="ch18-biblio-love">A. E. H. Love, <pubtitle>Proc. London Math. Soc.</pubtitle> <init>XXX</init>. pp. 308<ndash/>321.</biblio>
+        <biblio type="raw" xml:id="ch18-biblio-bateman-proc">H. Bateman, <pubtitle>Proc. London Math. Soc.</pubtitle> (2) <init>I</init>. pp. 451<ndash/>458.</biblio>
+        <biblio type="raw" xml:id="ch18-biblio-filon">L. N. G. Filon, <pubtitle>Philosophical Magazine</pubtitle> (6) <init>VI</init>. (1903), pp. 193<ndash/>213.</biblio>
     </references>
 
     <!-- Original: unnumbered "Miscellaneous Examples.", page 392 (PDF 404) -->
@@ -1021,7 +1021,7 @@
                     </md>
                     shew that (subject to certain general conditions) any function of <m>u</m> is a solution of
                     Laplace's equation.
-                    (Forsyth, <pubtitle>Messenger of Mathematics</pubtitle>, xxvii.)
+                    (Forsyth, <pubtitle>Messenger of Mathematics</pubtitle>, <init>XXVII</init>.)
                 </p>
             </statement>
         </exercise>
@@ -1126,7 +1126,7 @@
                     <md>
                         <mrow>e^{ir\cos\theta} = \sum_{n=0}^{\infty} i^n (2\pi)^{\frac{1}{2}} (2n + 1) r^{-\frac{1}{2}} P_n(\cos\theta) J_{n+\frac{1}{2}}(r).</mrow>
                     </md>
-                    (Bauer, <pubtitle>Crelle</pubtitle>, lvi.)
+                    (Bauer, <pubtitle>Crelle</pubtitle>, <init>LVI</init>.)
                 </p>
             </statement>
         </exercise>
@@ -1137,10 +1137,10 @@
                 <p>
                     <!-- The footnote mark * is printed after the example number ("10*."); the note is hung on the first word of the example. -->
                     Shew<!-- Original: footnote * --><fn>Examples <xref ref="ch18-example-10" text="custom">10</xref>, <xref ref="ch18-example-11" text="custom">11</xref>, <xref ref="ch18-example-12" text="custom">12</xref> and <xref ref="ch18-example-14" text="custom">14</xref> are most easily proved by using Lamé's result (<pubtitle>Journal de
-                    l'École Polyt.</pubtitle> xiv.) that if <m>(\lambda, \mu, \nu)</m> be orthogonal coordinates for which the line-element is given
+                    l'École Polyt.</pubtitle> <init>XIV</init>.) that if <m>(\lambda, \mu, \nu)</m> be orthogonal coordinates for which the line-element is given
                     by the formula <m>(\delta x)^2 + (\delta y)^2 + (\delta z)^2 = (H_1 \delta\lambda)^2 + (H_2 \delta\mu)^2 + (H_3 \delta\nu)^2</m>, Laplace's equation in these
                     coordinates is<!-- The footnote sets this equation on a line of its own; PreTeXt allows no display inside fn, so it is inline here. --> <m>\displaystyle\frac{\partial}{\partial\lambda} \left(\frac{H_2 H_3}{H_1} \frac{\partial V}{\partial\lambda}\right) + \frac{\partial}{\partial\mu} \left(\frac{H_3 H_1}{H_2} \frac{\partial V}{\partial\mu}\right) + \frac{\partial}{\partial\nu} \left(\frac{H_1 H_2}{H_3} \frac{\partial V}{\partial\nu}\right) = 0.</m>
-                    A simple method (due to W. Thomson, <pubtitle>Camb. Math. Journal</pubtitle>, iv.) of proving this result is
+                    A simple method (due to W. Thomson, <pubtitle>Camb. Math. Journal</pubtitle>, <init>IV</init>.) of proving this result is
                     reproduced by Lamb, <pubtitle>Hydrodynamics</pubtitle> (1906), p. 141.</fn> that if <m>x \pm iy = h \cosh(\xi \pm i\eta)</m>, the equation of two-dimensional wave motions
                     in the coordinates <m>\xi</m> and <m>\eta</m> is
                     <md>
@@ -1190,7 +1190,7 @@
                     <md>
                         <mrow>V = (\cosh\sigma - \cos\omega)^{\frac{1}{2}} \cos n\omega \cos m\phi \, P^m_{n-\frac{1}{2}}(\cosh\sigma).</mrow>
                     </md>
-                    (Hicks, <pubtitle>Phil. Trans.</pubtitle> clxxii. p. 617 et seq.)
+                    (Hicks, <pubtitle>Phil. Trans.</pubtitle> <init>CLXXII</init>. p. 617 et seq.)
                 </p>
             </statement>
         </exercise>
@@ -1334,7 +1334,7 @@
                     <md>
                         <mrow>l\lambda = (b - c)(\zeta - a), \quad m\mu = (c - a)(\zeta - b), \quad n\nu = (a - b)(\zeta - c).</mrow>
                     </md>
-                    (Bateman, <pubtitle>Proc. London Math. Soc.</pubtitle> (2) vii.)
+                    (Bateman, <pubtitle>Proc. London Math. Soc.</pubtitle> (2) <init>VII</init>.)
                 </p>
             </statement>
         </exercise>
@@ -1355,7 +1355,7 @@
                     <md>
                         <mrow>\int_{-\pi}^{\pi} P_n\left(\frac{x \cos t + y \sin t + iz}{c}\right) \genfrac{}{}{0pt}{}{\cos}{\sin} mt \, dt = 2\pi \frac{(n - m)\,!}{(n + m)\,!} P_n^m(ir) P_n^m(\cos\theta) \genfrac{}{}{0pt}{}{\cos}{\sin} m\phi.</mrow>
                     </md>
-                    (Blades, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> xxxiii.)
+                    (Blades, <pubtitle>Proc. Edinburgh Math. Soc.</pubtitle> <init>XXXIII</init>.)
                 </p>
             </statement>
         </exercise>

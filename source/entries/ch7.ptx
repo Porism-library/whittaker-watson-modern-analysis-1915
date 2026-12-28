@@ -13,7 +13,7 @@
 
         <p>
             <!-- The footnote mark * is printed on "Darboux" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            Let <m>f(z)</m> be<!-- Original: footnote * (on the heading) --><fn><pubtitle>Liouville's Journal</pubtitle> (3), ii. (1876), p. 271.</fn> analytic at all points of the straight line joining <m>a</m> to <m>z</m>, and
+            Let <m>f(z)</m> be<!-- Original: footnote * (on the heading) --><fn><pubtitle>Liouville's Journal</pubtitle> (3), <init>II</init>. (1876), p. 271.</fn> analytic at all points of the straight line joining <m>a</m> to <m>z</m>, and
             let <m>\phi(t)</m> be any polynomial of degree <m>n</m> in <m>t</m>.
         </p>
 
@@ -98,7 +98,7 @@
         <!-- Small type in the original. -->
         <p>
             A proof of this result, depending on contour integration, is given by Carda, <pubtitle>Monatshefte
-            für Math. und Phys.</pubtitle> v. (1894), pp. 321<ndash/>4.
+            für Math. und Phys.</pubtitle> <init>V</init>. (1894), pp. 321<ndash/>4.
         </p>
 
         <!-- Original: unnumbered Example (of § 7·2), page 126 (PDF 138) -->
@@ -117,7 +117,7 @@
         </p>
 
         <p>
-            The <em>Bernoullian polynomial</em><!-- Original: footnote ‡ --><fn>The name was given by Raabe, <pubtitle>Journal für Math.</pubtitle> Bd. xlii. (1851), p. 348.</fn> <em>of order <m>n</m></em> is defined to be the coefficient of
+            The <em>Bernoullian polynomial</em><!-- Original: footnote ‡ --><fn>The name was given by Raabe, <pubtitle>Journal für Math.</pubtitle> Bd. <init>XLII</init>. (1851), p. 348.</fn> <em>of order <m>n</m></em> is defined to be the coefficient of
             <m>\dfrac{t^n}{n!}</m> in this expansion. It is denoted by <m>\phi_n(z)</m>, so that
             <md>
                 <!-- Original: (1) -->
@@ -218,7 +218,7 @@
         <!-- page 128 (PDF 140) -->
         <p>
             Substituting the values of <m>\phi_n{}^{(n-k)}(1)</m> and <m>\phi_n{}^{(n-k)}(0)</m> thus obtained in
-            Darboux's result, we find what is usually<!-- Original: footnote * --><fn>A history of the formula is given by Barnes, <pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. iii.
+            Darboux's result, we find what is usually<!-- Original: footnote * --><fn>A history of the formula is given by Barnes, <pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. <init>III</init>.
             p. 253. It was discovered by Euler (1732), and rediscovered by Maclaurin (1742).</fn> known as the <em>Euler-Maclaurin
             sum formula</em>,
             <md>
@@ -298,7 +298,7 @@
 
         <p>
             <!-- The footnote mark * is printed on "theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            We shall next<!-- Original: footnote * (on the heading) --><fn><pubtitle>Mémoires de l'Institut</pubtitle>, ii. p. 13.</fn> consider several theorems which have for their object <em>the
+            We shall next<!-- Original: footnote * (on the heading) --><fn><pubtitle>Mémoires de l'Institut</pubtitle>, <init>II</init>. p. 13.</fn> consider several theorems which have for their object <em>the
             expansion of one function in powers of another function</em>.
         </p>
 
@@ -473,7 +473,7 @@
         </p>
 
         <p>
-            The general statement of the theorem is due to Teixeira<!-- Original: footnote * --><fn><pubtitle>Crelle's Journal</pubtitle>, cxxii. (1900), pp. 97<ndash/>123.</fn>, whose exposition we shall follow in this section.
+            The general statement of the theorem is due to Teixeira<!-- Original: footnote * --><fn><pubtitle>Crelle's Journal</pubtitle>, <init>CXXII</init>. (1900), pp. 97<ndash/>123.</fn>, whose exposition we shall follow in this section.
         </p>
 
         <p>
@@ -632,7 +632,7 @@
         </theorem>
 
         <p>
-            This result was published by Lagrange<!-- Original: footnote * --><fn><pubtitle>Mém. de l'Acad. de Berlin</pubtitle>, t. xxiv.; <pubtitle>Oeuvres</pubtitle>, t. ii. p. 25.</fn> in 1770.
+            This result was published by Lagrange<!-- Original: footnote * --><fn><pubtitle>Mém. de l'Acad. de Berlin</pubtitle>, t. <init>XXIV</init>.; <pubtitle>Oeuvres</pubtitle>, t. <init>II</init>. p. 25.</fn> in 1770.
         </p>
 
         <!-- Original: Example 1 (of § 7·32) -->
@@ -704,7 +704,7 @@
 
         <p>
             <!-- The footnote mark * is printed on "fractions" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            Consider a function<!-- Original: footnote * (on the heading) --><fn>Mittag-Leffler, <pubtitle>Acta Soc. Fennicae</pubtitle>, Vol. xi. p. 273.</fn> <m>f(z)</m>, whose only singularities in the finite part
+            Consider a function<!-- Original: footnote * (on the heading) --><fn>Mittag-Leffler, <pubtitle>Acta Soc. Fennicae</pubtitle>, Vol. <init>XI</init>. p. 273.</fn> <m>f(z)</m>, whose only singularities in the finite part
             of the plane are simple poles <m>a_1, a_2, a_3, \ldots</m>, where <m>| a_1 | \leqslant | a_2 | \leqslant | a_3 | \leqslant \ldots</m>: let
             <m>b_1, b_2, b_3, \ldots</m> be the residues at these poles, and let it be possible to choose a
             sequence of circles <m>C_m</m> (the radius of <m>C_m</m> being <m>R_m</m>) with centre at <m>O</m>, not
@@ -1027,7 +1027,7 @@
 
         <p>
             <!-- The footnote mark * is printed on "Weierstrass" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            The theorem of<!-- Original: footnote * (on the heading) --><fn><pubtitle>Math. Werke</pubtitle>, Bd. ii. pp. 77<ndash/>124.</fn> § <xref ref="ch7-section-infinite-products" text="custom">7·5</xref> is very similar to a more general theorem in which
+            The theorem of<!-- Original: footnote * (on the heading) --><fn><pubtitle>Math. Werke</pubtitle>, Bd. <init>II</init>. pp. 77<ndash/>124.</fn> § <xref ref="ch7-section-infinite-products" text="custom">7·5</xref> is very similar to a more general theorem in which
             the character of the function <m>f(z)</m>, as <m>| z | \to \infty</m>, is not so narrowly restricted.
         </p>
 
@@ -1237,7 +1237,7 @@
 
         <p>
             <!-- The footnote mark † is printed on "integral" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            Let<!-- Original: footnote † (on the heading) --><fn><pubtitle>Leçons sur les séries divergentes</pubtitle>, Ch. iii. See also the memoirs cited on p. 94 of that
+            Let<!-- Original: footnote † (on the heading) --><fn><pubtitle>Leçons sur les séries divergentes</pubtitle>, Ch. <init>III</init>. See also the memoirs cited on p. 94 of that
             work.</fn> <m>f(z) = \sum\limits_{n=0}^{\infty} a_n z^n</m> be analytic when <m>| z | \leqslant r</m>, so that, by <xref ref="ch5-section-cauchy-inequality" text="custom">§ 5·23</xref>, <m>| a_n r^n | \lt M</m>,
             where <m>M</m> is independent of <m>n</m>.
         </p>
@@ -1530,12 +1530,12 @@
     <references xml:id="ch7-references">
         <title>References</title>
 
-        <biblio type="raw" xml:id="ch7-biblio-goursat">E. Goursat, <pubtitle>Cours d'Analyse</pubtitle>, Chs. xv, xvi.</biblio>
+        <biblio type="raw" xml:id="ch7-biblio-goursat">E. Goursat, <pubtitle>Cours d'Analyse</pubtitle>, Chs. <init>XV</init>, <init>XVI</init>.</biblio>
         <biblio type="raw" xml:id="ch7-biblio-borel">E. Borel, <pubtitle>Leçons sur les séries divergentes</pubtitle>.</biblio>
         <!-- The original puts a footnote mark * on "Bromwich", with the footnote at the foot of p. 144. PreTeXt allows no fn in a biblio, so the footnote's text is a note at the end of the entry. -->
-        <biblio type="raw" xml:id="ch7-biblio-bromwich">T. J. I'A. Bromwich, <pubtitle>Theory of Infinite Series</pubtitle>, Chs. viii, x, xi. <note><p>The expansions considered by Bromwich are obtained by elementary methods, i.e. without
+        <biblio type="raw" xml:id="ch7-biblio-bromwich">T. J. I'A. Bromwich, <pubtitle>Theory of Infinite Series</pubtitle>, Chs. <init>VIII</init>, <init>X</init>, <init>XI</init>. <note><p>The expansions considered by Bromwich are obtained by elementary methods, i.e. without
         the use of Cauchy's theorem.</p></note></biblio>
-        <biblio type="raw" xml:id="ch7-biblio-schlomilch">O. Schlömilch, <pubtitle>Compendium der höheren Analysis</pubtitle>, ii (Dresden, 1874).</biblio>
+        <biblio type="raw" xml:id="ch7-biblio-schlomilch">O. Schlömilch, <pubtitle>Compendium der höheren Analysis</pubtitle>, <init>II</init> (Dresden, 1874).</biblio>
     </references>
 
     <!-- Original: unnumbered "Miscellaneous Examples.", page 144 (PDF 156) -->
@@ -1802,7 +1802,7 @@
                     </md>
                 </p>
                 <p>
-                    (Wronski, <pubtitle>Philosophie de la Technie</pubtitle>, Section ii. p. 381.)
+                    (Wronski, <pubtitle>Philosophie de la Technie</pubtitle>, Section <init>II</init>. p. 381.)
                 </p>
             </statement>
         </exercise>
@@ -1865,7 +1865,7 @@
                     </md>
                 </p>
                 <p>
-                    (Mangeot, <pubtitle>Ann. de l'École norm. sup.</pubtitle> (3) xiv.)
+                    (Mangeot, <pubtitle>Ann. de l'École norm. sup.</pubtitle> (3) <init>XIV</init>.)
                 </p>
             </statement>
         </exercise>
