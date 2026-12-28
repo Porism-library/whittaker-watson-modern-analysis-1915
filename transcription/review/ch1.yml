@@ -42,4 +42,14 @@ decisions:
     severity: minor
     verdict: rejected
     note: "When zoomed, all four k's have a tall ascender, so they are italic Latin k. The transcription is right (covered by the same new k/κ rule as on PDF 20)."
+  - pdf_page: 18
+    where: 'p. 6'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>(A+B)</m> nor to <m>(a+b)</m>'
+    corrected: '<m>(A_1+B_1)</m> nor to <m>(A_2+B_2)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Of the seven findings, one was fixed: a comment now records the faint modulus bar on PDF 20. The other six were rejected because the transcription already matches the page or PreTeXt cannot express the request. The k/κ question is now settled by shape, and the pilot's markup choices (footnote on a heading, paragraph-set (i)/(ii) items, subject headings in the References) are written into conventions.md."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

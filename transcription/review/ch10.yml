@@ -36,4 +36,32 @@ decisions:
     severity: minor
     verdict: fixed
     note: "At zoom the letter is the Greek ν, in the same face as the μ beside it and unlike the pointed italic v, so \\nu stays. Added a comment recording this first ν, which conventions.md (u / υ, v / ν) asks to have reviewed; a reviewer has now confirmed it."
+  - pdf_page: 203
+    where: 'p. 191, the second solution'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'z - \tfrac{5}{24} z^3 + \tfrac{15}{128} z^5 - \ldots'
+    corrected: 'z + \tfrac{5}{24} z^3 + \tfrac{15}{128} z^5 + \ldots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 205
+    where: 'p. 193, the exponent of $r$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '| a_n'' | \lt M^n \kappa^n r^{-m},'
+    corrected: '| a_n'' | \lt M^n \kappa^n r^{-n},'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 206
+    where: 'p. 194'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int^z \left\{1 + \sum_{n=1}^{\infty} (z - c)^n\right\} (z'
+    corrected: '\int^z \left\{1 + \sum_{n=1}^{\infty} g_n (z - c)^n\right\} (z'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Four of the reviewers' findings were real and are fixed: the dropped ∞ upper limit on PDF 205, two places on PDF 216 where the printed italic a had been written as α, and the unflagged first Greek ν on PDF 216, which now has a comment. The ∓ on PDF 209 (a stray mark) and the moved Stokes footnote on PDF 210 (PreTeXt allows no footnote in a table cell) are rejected."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

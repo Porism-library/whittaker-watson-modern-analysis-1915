@@ -7,4 +7,59 @@ decisions:
     verdict: fixed
     cause: punctuation
     note: "the page prints a comma after the label (A); added before \\tag, as the other entries place punctuation printed after a label"
+  - pdf_page: 99
+    where: 'p. 87'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'has been made by Raout ('
+    corrected: 'has been made by Ravut ('
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 94
+    where: 'p. 82, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{z - z''}{2!} + \frac{(z - z'')^2}{3!}'
+    corrected: '\frac{z'' - z}{2!} + \frac{(z'' - z)^2}{3!}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 101
+    where: 'p. 89'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left| \int_\gamma \epsilon\, dz \right| \leqslant 2\pi'
+    corrected: '\left| \int_\gamma v\, dz \right| \leqslant 2\pi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 101
+    where: 'p. 89'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'less than the upper bound of <m>\frac{1}{2} | z - a |</m>'
+    corrected: 'less than the lower bound of <m>\frac{1}{2} | z - a |</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 108
+    where: 'p. 96, the exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(1 - t)^{r-1}'
+    corrected: '(1 - t)^{n-1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 114
+    where: 'p. 102'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'descending powers of <m>a</m> valid'
+    corrected: 'descending powers of <m>z - a</m> valid'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding, a comma dropped after display (A) on PDF 107, was confirmed on the scan and fixed. Nothing else was reported or found."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

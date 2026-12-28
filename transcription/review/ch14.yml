@@ -42,4 +42,32 @@ decisions:
     severity: minor
     verdict: rejected
     note: "A faint broken stray mark with no closing bracket, and it does not affect the sense; the transcription is right without it."
+  - pdf_page: 301
+    where: 'p. 289, the integrand'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(z - a)^{\gamma + \alpha + \beta'' - 1} (z - b)^{\alpha + \beta + \gamma'' - 1}'
+    corrected: '(t - b)^{\gamma + \alpha + \beta'' - 1} (t - c)^{\alpha + \beta + \gamma'' - 1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 301
+    where: 'p. 289'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{(a + \beta + \gamma)}{z - c} P'
+    corrected: '\frac{(\alpha + \beta + \gamma)}{z - c} P'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 304
+    where: 'p. 292'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(1 - uy) - \beta''\, du,</mrow>'
+    corrected: '(1 - uy)^{-\beta''}\, du,</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Four real departures from the page are corrected: two punctuation marks (PDF 289, 300), and on PDF 293 and 298 an absolute-value bar and a prime that had been supplied silently, now kept as printed with misprint comments. 'differentiaticn' (PDF 301) is read as a broken o with a comment. The two stray marks on PDF 306 are rejected."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

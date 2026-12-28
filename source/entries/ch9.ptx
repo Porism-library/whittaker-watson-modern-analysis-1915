@@ -829,8 +829,7 @@
             </md>
             and then if <m>i_r</m> be the range <m>(\frac{1}{2} x - \frac{1}{2} a, \frac{1}{2} \pi)</m> with the intervals <m>\gamma_1, \gamma_2, \ldots \gamma_r</m> omitted, we have
             <md>
-                <!-- Misprint kept as printed: no opening modulus bar is printed before the integral on PDF 182, only the closing bar. -->
-                <mrow>\left. \int_{i_r} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x - 2\theta)\, d\theta \right| \lt N (2m + 1)^{-1},</mrow>
+                <mrow>\left| \int_{i_r} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x - 2\theta)\, d\theta \right| \lt N (2m + 1)^{-1},</mrow>
             </md>
             where <m>N</m> is four times the fluctuation of <m>f(x - 2\theta) \cosec \theta</m> in the range <m>i_r</m>; and it follows
             from <xref ref="ch3-section-fluctuation" text="custom">§ 3·64</xref> example 4 that
@@ -844,8 +843,7 @@
         <p>
             Therefore
             <md>
-                <!-- Misprint kept as printed: no opening modulus bar is printed before the integral on PDF 182, only the closing bar. -->
-                <mrow>\left. \int_{\frac{1}{2}(x - a)}^{\frac{1}{2}\pi} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x - 2\theta)\, d\theta \right| \amp\lt \frac{(r + 1) N_0}{(2m + 1) \sin \delta} + r\epsilon</mrow>
+                <mrow>\left| \int_{\frac{1}{2}(x - a)}^{\frac{1}{2}\pi} \frac{\sin (2m + 1) \theta}{\sin \theta} f(x - 2\theta)\, d\theta \right| \amp\lt \frac{(r + 1) N_0}{(2m + 1) \sin \delta} + r\epsilon</mrow>
                 <mrow>\amp\lt (2r + 1) \epsilon</mrow>
             </md>
             <!-- "2m + 1 > N_0": specks lie on and beside the sign; it is read as >. -->
@@ -921,10 +919,9 @@
             <md>
                 <mrow>\frac{1}{2} \{f(x + 0) + f(x - 0)\} = \frac{1}{2} a_0 + \sum_{n=1}^{\infty} \left\{a_n \cos \frac{n\pi x}{l} + b_n \sin \frac{n\pi x}{l}\right\},</mrow>
             </md>
-            where, by <xref ref="ch9-section-other-ranges" text="custom">§ 9·3</xref>,
+            where, by <xref ref="ch9-section-other-ranges" text="custom">§ 9·3</xref>,<fn xml:id="ch9-corrected-1">The original prints <m>dx</m> in the last integral, an apparent misprint.</fn>
             <md>
-                <!-- "dx" at the end of the first line is as printed; a reader has written "dt" over it in pencil. -->
-                <mrow>l a_n \amp= \int_{-l}^{l} f(t) \cos \frac{n\pi t}{l}\, dt = 2 \int_0^l f(t) \cos \frac{n\pi t}{l}\, dx,</mrow>
+                <mrow>l a_n \amp= \int_{-l}^{l} f(t) \cos \frac{n\pi t}{l}\, dt = 2 \int_0^l f(t) \cos \frac{n\pi t}{l}\, dt,</mrow>
                 <mrow>l b_n \amp= \int_{-l}^{l} f(t) \sin \frac{n\pi t}{l}\, dt = 0,</mrow>
             </md>
             so that when <m>-l \leqslant x \leqslant l</m>,
@@ -935,10 +932,9 @@
         </p>
 
         <p>
-            If, however, we define <m>f(x)</m> in the range <m>(0, -l)</m> by the equation
+            If, however, we define <m>f(x)</m> in the range <m>(0, -l)</m> by the equation<fn xml:id="ch9-corrected-2">The original prints <m>f(-x)</m> in the right side, an apparent misprint.</fn>
             <md>
-                <!-- As printed: "f(- x) = - f(- x)", where the argument needs f(-x) = -f(x). -->
-                <mrow>f(-x) = -f(-x),</mrow>
+                <mrow>f(-x) = -f(x),</mrow>
             </md>
             <!-- page 172 (PDF 184) -->
             we get, when <m>-l \leqslant x \leqslant l</m>,
@@ -1113,10 +1109,9 @@
             <md>
                 <mrow>b_m = \frac{B_m}{m} + \frac{a_m'}{m},</mrow>
             </md>
-            where
+            where<fn xml:id="ch9-corrected-3">The original prints <m>\pi \cos m</m>, an apparent misprint.</fn>
             <md>
-                <!-- "- pi cos m{...}" is as printed; a reader has struck through the pi in pencil and written a pi after the m. -->
-                <mrow>\pi B_m = -\sum_{r=1}^{n} \cos m k_r \{f(k_r - 0) - f(k_r + 0)\} - \pi \cos m \{f(\pi - 0) - f(-\pi + 0)\},</mrow>
+                <mrow>\pi B_m = -\sum_{r=1}^{n} \cos m k_r \{f(k_r - 0) - f(k_r + 0)\} - \cos m\pi \{f(\pi - 0) - f(-\pi + 0)\},</mrow>
             </md>
             and <m>a_m'</m> is a Fourier constant of <m>f'(x)</m>.
         </p>
@@ -1318,12 +1313,11 @@
             <md>
                 <mrow>\int_{-\pi}^{\pi} f(x) \cos nx\, dx = \pi a_n, \quad \int_{-\pi}^{\pi} f(x) \sin nx\, dx = \pi b_n,</mrow>
             </md>
-            we have
+            we have<fn xml:id="ch9-corrected-4">The original prints no factor <m>\pi</m> in the second line of the chain, an apparent misprint.</fn>
             <md>
-                <!-- As printed: the second line has no factor pi before the sum. -->
                 <mrow>\amp\int_{-\pi}^{\pi} \left\{f(x) - \frac{1}{m} \sum_{n=0}^{m-1} S_n(x)\right\}^2 dx</mrow>
                 <mrow>\amp\quad = \int_{-\pi}^{\pi} \{f(x)\}^2\, dx - \pi a_0^2 - 2\pi \sum_{n=1}^{m-1} \frac{m - n}{m} (a_n^2 + b_n^2) + \frac{1}{2} \pi a_0^2</mrow>
-                <mrow>\amp\qquad\qquad + \sum_{n=1}^{m-1} \left(\frac{m - n}{m}\right)^2 (a_n^2 + b_n^2)</mrow>
+                <mrow>\amp\qquad\qquad + \pi \sum_{n=1}^{m-1} \left(\frac{m - n}{m}\right)^2 (a_n^2 + b_n^2)</mrow>
                 <mrow>\amp\quad = \int_{-\pi}^{\pi} \{f(x)\}^2\, dx - \frac{1}{2} \pi a_0^2 - \pi \sum_{n=1}^{m-1} (a_n^2 + b_n^2) + \frac{\pi}{m^2} \sum_{n=1}^{m-1} n^2 (a_n^2 + b_n^2)</mrow>
                 <mrow>\amp\quad = \int_{-\pi}^{\pi} \left\{f(x) - \frac{1}{2} a_0 - \sum_{n=1}^{m-1} A_n(x)\right\}^2 dx + \frac{\pi}{m^2} \sum_{n=1}^{m-1} n^2 (a_n^2 + b_n^2).</mrow>
             </md>
@@ -1575,9 +1569,8 @@
         <example xml:id="ch9-example-riemann-first-lemma">
             <p>
                 <!-- a / alpha: the letter beside beta in this small-type example is read as alpha (conventions.md, a / alpha). -->
-                <!-- Misprint kept as printed: the page shows "β α" with a gap between them and no solidus; β/α is meant, since the condition is that α/β and β/α remain finite. -->
                 If <m>H(x, \alpha, \beta) = \dfrac{F(x + \alpha + \beta) - F(x + \alpha - \beta) - F(x - \alpha + \beta) + F(x - \alpha - \beta)}{\alpha\beta}</m> shew
-                that <m>H(x, \alpha, \beta) \to f(x)</m> when <m>f(x)</m> converges if <m>\alpha, \beta \to 0</m> in such a way that <m>\alpha/\beta</m> and <m>\beta\;\alpha</m>
+                that <m>H(x, \alpha, \beta) \to f(x)</m> when <m>f(x)</m> converges if <m>\alpha, \beta \to 0</m> in such a way that <m>\alpha/\beta</m> and <m>\beta/\alpha</m>
                 remain finite.
             </p>
 
@@ -1658,10 +1651,9 @@
             which represent <m>f(x)</m> between <m>0</m> and <m>2\pi</m>; for write <m>x = 2\xi</m>, and consider a function <m>\phi(\xi)</m>,
             which is such that <m>\phi(\xi) = f(2\xi)</m> when <m>-\frac{1}{2} \pi \lt \xi \lt \frac{1}{2} \pi</m>, and <m>\phi(\xi) = g(\xi)</m> when <m>-\pi \lt \xi \lt -\frac{1}{2} \pi</m>,
             and when <m>\frac{1}{2} \pi \lt \xi \lt \pi</m>, where <m>g(\xi)</m> is any function satisfying Dirichlet's conditions. Then on
-            expanding <m>\phi(\xi)</m> in a Fourier series of the form
+            expanding <m>\phi(\xi)</m> in a Fourier series of the form<fn xml:id="ch9-corrected-5">The original prints <m>\cos</m> in the second term, an apparent misprint.</fn>
             <md>
-                <!-- As printed: "cos m xi" in both terms, and the sum from m = 0. -->
-                <mrow>a_0 + \sum_{m=0}^{\infty} (\alpha_m \cos m\xi + \beta_m \cos m\xi),</mrow>
+                <mrow>a_0 + \sum_{m=0}^{\infty} (\alpha_m \cos m\xi + \beta_m \sin m\xi),</mrow>
             </md>
             this expansion represents <m>f(x)</m> when <m>-\pi \lt x \lt \pi</m>; and clearly by choosing the function <m>g(\xi)</m>
             in different ways an unlimited number of such expansions can be obtained.
@@ -2168,9 +2160,9 @@
         <exercise xml:id="ch9-misc-example-15">
             <statement>
                 <p>
-                    If
+                    If<fn xml:id="ch9-corrected-6">The original prints <m>\frac{1}{6n - 3}</m> in the first sum. The author's own list of errata corrects it.</fn>
                     <md>
-                        <mrow>f(x) \amp= \sum_{n=1}^{\infty} \frac{1}{6n - 3} \sin (6n - 3) x - 2 \sum_{n=1}^{\infty} \frac{1}{2n - 1} \sin (2n - 1) x</mrow>
+                        <mrow>f(x) \amp= \sum_{n=1}^{\infty} \frac{1}{2n - 1} \sin (6n - 3) x - 2 \sum_{n=1}^{\infty} \frac{1}{2n - 1} \sin (2n - 1) x</mrow>
                         <mrow>\amp\qquad + \frac{3 \sqrt{3}}{\pi} \left\{\sin x - \frac{\sin 5x}{5^2} + \frac{\sin 7x}{7^2} - \frac{\sin 11x}{11^2} + \ldots\right\},</mrow>
                     </md>
                     shew that
@@ -2205,11 +2197,11 @@
                         <mrow>f(x) \amp= \frac{2 \sqrt{3}}{3} \left(\cos x - \frac{1}{5} \cos 5x + \frac{1}{7} \cos 7x - \frac{1}{11} \cos 11x + \ldots\right)</mrow>
                         <mrow>\amp= \sin 2x + \frac{1}{2} \sin 4x + \frac{1}{4} \sin 8x + \frac{1}{5} \sin 10x + \ldots</mrow>
                     </md>
-                    where
+                    where<fn xml:id="ch9-corrected-7">The original prints <m>\tfrac{1}{3} \pi</m> in the last range. The author's own list of errata corrects it.</fn>
                     <md>
                         <mrow>f(x) \amp= \tfrac{1}{3} \pi \amp\amp (0 \lt x \lt \tfrac{1}{3} \pi),</mrow>
                         <mrow>f(x) \amp= 0 \amp\amp (\tfrac{1}{3} \pi \lt x \lt \tfrac{2}{3} \pi),</mrow>
-                        <mrow>f(x) \amp= \tfrac{1}{3} \pi \amp\amp (\tfrac{2}{3} \pi \lt x \lt \pi).</mrow>
+                        <mrow>f(x) \amp= -\tfrac{1}{3} \pi \amp\amp (\tfrac{2}{3} \pi \lt x \lt \pi).</mrow>
                     </md>
                 </p>
                 <p>

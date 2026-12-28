@@ -23,4 +23,23 @@ decisions:
     verdict: rejected
     cause: misread
     note: "The page prints 'etc.'; the 'ete' in the text layer is the OCR damage, not the transcription."
+  - pdf_page: 510
+    where: 'p. 498'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>-\frac{1}{4}\Sigma e_2 e_3</m> and <m>\frac{1}{4} e_1 e_2 e_3</m>'
+    corrected: '<m>-4\Sigma e_2 e_3</m> and <m>4 e_1 e_2 e_3</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 522
+    where: 'p. 510'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '2mK + (2n + 1) iK</m>'
+    corrected: '2mK + (2n + 1) iK''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both reviewer findings were right: in small type on PDF 504 and 510 the heavy α had been read as Latin a, and is now \\alpha per the conventions. The automated 'etc' check was a false alarm, since the page prints 'etc.'."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

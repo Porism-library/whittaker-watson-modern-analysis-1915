@@ -99,4 +99,77 @@ decisions:
     severity: meaning
     verdict: fixed
     note: "The page prints e^{¼z²t} (zoom p359ex11: its denominator is a 4, unlike the 2 in -½n beside it); ½ corrected to ¼."
+  - pdf_page: 345
+    where: 'p. 333, the last factor of the numerator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\frac{3}{2} + m) \ldots (n - m + \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} F(-n,'
+    corrected: '(\frac{3}{2} + m) \ldots (n + m - \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} F(-n,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 345
+    where: 'p. 333, the last factor of the numerator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\frac{3}{2} + m) \ldots (n - m + \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} F(-\tfrac{1}{2}n,'
+    corrected: '(\frac{3}{2} + m) \ldots (n + m - \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} F(-\tfrac{1}{2}n,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 345
+    where: 'p. 333, the last factor of the numerator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\frac{3}{2} + m) \ldots (n - m + \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} \frac{\Gamma'
+    corrected: '(\frac{3}{2} + m) \ldots (n + m - \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} \frac{\Gamma'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 347
+    where: 'p. 335, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x^{\frac{1}{2}} e^{-\frac{1}{2}x^2} \int_0^{\infty} \left(1 + \frac{t}{x^2}\right) e^{-t}'
+    corrected: 'x^{-\frac{1}{2}} e^{-\frac{1}{2}x^2} \int_0^{\infty} \left(1 + \frac{t}{x^2}\right)^{-\frac{1}{2}} e^{-t}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 347
+    where: 'p. 335'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'dt = \pi^{\frac{1}{2}} - \operatorname{Erfc}(x)'
+    corrected: 'dt = \frac{1}{2}\pi^{\frac{1}{2}} - \operatorname{Erfc}(x)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 353
+    where: 'p. 341, the second argument'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left\{-\frac{1}{2} n;\ -\frac{1}{2};\ \frac{1}{2} z^2\right\}'
+    corrected: '\left\{-\frac{1}{2} n;\ \frac{1}{2};\ \frac{1}{2} z^2\right\}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 355
+    where: 'p. 343'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '-\frac{1}{4} \pi \gt \arg z \gt \frac{3}{4} \pi</m>'
+    corrected: '-\frac{1}{4} \pi \gt \arg z \gt -\frac{5}{4} \pi</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 355
+    where: 'p. 343, the exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_0^{\infty} e^{-n} u^{-\frac{1}{2}n - 1}'
+    corrected: '\int_0^{\infty} e^{-u} u^{-\frac{1}{2}n - 1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error in the mathematics was fixed: Example 11 has e^{¼z²t}, not ½. References to the transcribed chapters X, XII, XIII and XIV are now xrefs. Marks missing because of broken type (modulus bars, a parenthesis, a minus sign) are kept from the sense, with comments saying what the page shows. The other findings were rejected, and no questions remain."
+corrections: "2026-12-28: 8 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

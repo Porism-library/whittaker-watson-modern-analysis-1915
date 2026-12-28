@@ -293,10 +293,9 @@
                     <mrow>G(\eta) = \int_{-\pi}^{\pi} e^{mh \cos\eta \cos\theta} \phi(\theta) \, d\theta,</mrow>
                 </md>
                 then <m>G(\eta)</m> is an even periodic integral function of <m>\eta</m> and
-                <!-- As printed: the first integral ends in d∂, where dθ is meant. -->
                 <md>
                     <mrow>\frac{d^2 G(\eta)}{d\eta^2} + (A + m^2 h^2 \cos^2\eta) G(\eta)</mrow>
-                    <mrow>= \int_{-\pi}^{\pi} \{m^2 h^2 (\sin^2\eta \cos^2\theta + \cos^2\eta) - mh \cos\eta \cos\theta + A\} e^{mh \cos\eta \cos\theta} \phi(\theta) \, d\partial</mrow>
+                    <mrow>= \int_{-\pi}^{\pi} \{m^2 h^2 (\sin^2\eta \cos^2\theta + \cos^2\eta) - mh \cos\eta \cos\theta + A\} e^{mh \cos\eta \cos\theta} \phi(\theta) \, d\theta</mrow>
                     <mrow>= -\left[\{mh \sin\theta \cos\eta \phi(\theta) + \phi'(\theta)\} e^{mh \cos\eta \cos\theta}\right]_{-\pi}^{\pi}</mrow>
                     <mrow>\qquad + \int_{-\pi}^{\pi} \{\phi''(\theta) + (A + m^2 h^2 \cos^2\theta) \phi(\theta)\} e^{mh \cos\eta \cos\theta} \, d\theta,</mrow>
                 </md>
@@ -955,8 +954,7 @@
         <subsection xml:id="ch19-sec-19-52">
             <title>The determination of the integral function associated with Mathieu's general equation</title>
             <p>
-                <!-- As printed: F(z), where F(ζ) is meant (the letter is the flat-topped z, not ζ). -->
-                The integral function <m>F(z) \equiv Ay_{10}^2 + By_{11}^2</m>, just introduced, can be
+                The integral function <m>F(\zeta) \equiv Ay_{10}^2 + By_{11}^2</m><fn xml:id="ch19-corrected-1">The original prints <m>F(z)</m>, an apparent misprint.</fn>, just introduced, can be
                 determined without difficulty; for if <m>y_{10}</m> and <m>y_{11}</m> are any solutions of
                 <md>
                     <mrow>\frac{d^2 u}{d\zeta^2} + P(\zeta) \frac{du}{d\zeta} + Q(\zeta) u = 0,</mrow>
@@ -1203,12 +1201,11 @@
             </p>
             <!-- page 415 (PDF 427) -->
             <p>
-                It follows that
-                <!-- As printed: the last line has U_{m-1}(z) summed from m = 0 to n - 1. -->
+                It follows that<fn xml:id="ch19-corrected-2">The original prints <m>U_{m-1}</m>, an apparent misprint.</fn>
                 <md>
                     <mrow>\left\{\frac{d^2}{dz^2} + N^2\right\} \sum_{m=0}^{n} U_m(z) = \sum_{m=1}^{n} W_m(z)</mrow>
                     <mrow>\qquad = \sum_{m=1}^{n} V_m(z) + \left(\sum_{m=1}^{n} \alpha_m\right) \cos Nz</mrow>
-                    <mrow>\qquad = -8(p + 2q \cos 2z) \sum_{m=0}^{n-1} U_{m-1}(z) + \left(\sum_{m=1}^{n} \alpha_m\right) \cos Nz.</mrow>
+                    <mrow>\qquad = -8(p + 2q \cos 2z) \sum_{m=0}^{n-1} U_m(z) + \left(\sum_{m=1}^{n} \alpha_m\right) \cos Nz.</mrow>
                 </md>
             </p>
             <p>
@@ -1500,10 +1497,9 @@
             <md>
                 <mrow>a_1 = -\tfrac{1}{2} i (\tfrac{1}{4} - M^2 + k^2), \quad a_2 = -\tfrac{1}{8} (\tfrac{1}{4} - M^2 + k^2)(\tfrac{9}{4} - M^2 + k^2) + \tfrac{1}{4} k^2,</mrow>
             </md>
-            the general coefficient being given by the recurrence formula
-            <!-- As printed: no factor a_r after the first brace. -->
+            the general coefficient being given by the recurrence formula<fn xml:id="ch19-corrected-3">The original prints no <m>a_r</m>, an apparent misprint.</fn>
             <md>
-                <mrow>2i(r + 1) a_{r+1} = \{\tfrac{1}{4} - M^2 + k^2 + r(r + 1)\} + (2r - 1) ik^2 a_{r-1} - (r^2 - 2r + \tfrac{3}{4}) k^2 a_{r-2}.</mrow>
+                <mrow>2i(r + 1) a_{r+1} = \{\tfrac{1}{4} - M^2 + k^2 + r(r + 1)\} a_r + (2r - 1) ik^2 a_{r-1} - (r^2 - 2r + \tfrac{3}{4}) k^2 a_{r-2}.</mrow>
             </md>
         </p>
         <p>
@@ -1706,10 +1702,9 @@
                     <md>
                         <mrow>\mathit{ce}_n(z, q) = \lambda_n \int_{-\pi}^{\pi} e^{k \cos z \cos\theta} \mathit{ce}_n(\theta, q) \, d\theta,</mrow>
                     </md>
-                    then <m>\lambda_n</m> is given by one or other of the series
-                    <!-- As printed: the numerator of the first series is 2m. -->
+                    then <m>\lambda_n</m> is given by one or other of the series<fn xml:id="ch19-corrected-4">The original prints <m>2m</m> in the numerator of the first series, an apparent misprint.</fn>
                     <md>
-                        <mrow>A_0 = 2\pi\lambda_n \sum_{m=0}^{\infty} \frac{2m}{2^{2m} (m!)^2} A_m, \quad B_0 = 2\pi\lambda_n k \sum_{m=0}^{\infty} \frac{(2m + 1)!}{2^{2m+1} m!\, (m + 1)!} B_m,</mrow>
+                        <mrow>A_0 = 2\pi\lambda_n \sum_{m=0}^{\infty} \frac{(2m)!}{2^{2m} (m!)^2} A_m, \quad B_0 = 2\pi\lambda_n k \sum_{m=0}^{\infty} \frac{(2m + 1)!}{2^{2m+1} m!\, (m + 1)!} B_m,</mrow>
                     </md>
                     provided that these series converge.
                 </p>

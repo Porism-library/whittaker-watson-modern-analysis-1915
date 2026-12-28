@@ -42,4 +42,41 @@ decisions:
     verdict: rejected
     cause: settled
     note: "A minus-width gap stands before the 1 (zoom p493a): an un-inked minus. The product of ∏(1+q^{2n})^6 and ∏(1+q^{2n-1})^6 gives k'^{-1}, so the minus is certain. It is kept, with the comment already there."
+  - pdf_page: 478
+    where: 'p. 466'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'with the product of § <xref ref="ch21-section-products" text="custom">21·4</xref>'
+    corrected: 'with the product of § <xref ref="ch21-section-products" text="custom">21·3</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 479
+    where: 'p. 467, the last denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\vartheta_3 \vartheta_3''''}{\vartheta_1''^3},</mrow>'
+    corrected: '\frac{\vartheta_3 \vartheta_3''''}{\vartheta_1''^2},</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 479
+    where: 'p. 467, the last denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\vartheta_3 \vartheta_3''''}{\vartheta_1''^3}.</mrow>'
+    corrected: '\frac{\vartheta_3 \vartheta_3''''}{\vartheta_1''^2}.</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 488
+    where: 'p. 476, the third fraction'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{f(\tau'')} \frac{df(\tau'')}'
+    corrected: '\frac{1}{f(\tau'') - c} \frac{df(\tau'')}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Six findings were checked on the page images, and all six were rejected: two OCR flags were already right, three supplied glyphs (a parenthesis, a decimal point, a minus) stand where faint traces or gaps show failed inking, and the full-size photograph of PDF 486 shows the solidus in h(τ) = −f(τ)/g(τ) clearly, so that question and its reader note are gone."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

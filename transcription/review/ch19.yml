@@ -7,4 +7,41 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Zoomed at 300 dpi: the final differential is clearly printed d∂ (open-topped curl, unlike the θ in φ(θ) beside it), a misprint for dθ. Kept as printed (d\\partial) with an XML comment, following the file's practice for other misprints."
+  - pdf_page: 423
+    where: 'p. 411'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'function <m>F(z) \equiv'
+    corrected: 'function <m>F(\zeta) \equiv'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 427
+    where: 'p. 415'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\qquad = -8(p + 2q \cos 2z) \sum_{m=0}^{n-1} U_{m-1}(z)'
+    corrected: '<mrow>\qquad = -8(p + 2q \cos 2z) \sum_{m=0}^{n-1} U_m(z)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 430
+    where: 'p. 418'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\{\tfrac{1}{4} - M^2 + k^2 + r(r + 1)\} + (2r - 1)'
+    corrected: '\{\tfrac{1}{4} - M^2 + k^2 + r(r + 1)\} a_r + (2r - 1)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 433
+    where: 'p. 421, the numerator of the first series'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{2m}{2^{2m} (m!)^2} A_m'
+    corrected: '\frac{(2m)!}{2^{2m} (m!)^2} A_m'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One finding (claude); codex found none. The silently corrected misprint d∂ on PDF 413 is now kept as printed with a comment; nothing else changed."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

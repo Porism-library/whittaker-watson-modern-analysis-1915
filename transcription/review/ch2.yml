@@ -62,4 +62,104 @@ decisions:
     verdict: fixed
     cause: dropped
     note: "Zoomed: a multiplication point is printed between q^{n−ν} and x^{½ν(ν+1)}. It is now written \\,.\\, as elsewhere in the entry."
+  - pdf_page: 25
+    where: 'p. 13'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'Analyse Algébraique</pubtitle>, p. 125.'
+    corrected: 'Analyse Algébrique</pubtitle>, p. 125.'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 28
+    where: 'p. 16'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'Analyse Algébraique</pubtitle> in 1821'
+    corrected: 'Analyse Algébrique</pubtitle> in 1821'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 39
+    where: 'p. 27'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'Analyse Algébraique</pubtitle>, p. 540)'
+    corrected: 'Analyse Algébrique</pubtitle>, p. 540)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 41
+    where: 'p. 29'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'Analyse Algébraique</pubtitle>, Note'
+    corrected: 'Analyse Algébrique</pubtitle>, Note'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 41
+    where: 'p. 29'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'Analyse Algébraique</pubtitle>, Chap.'
+    corrected: 'Analyse Algébrique</pubtitle>, Chap.'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 31
+    where: 'p. 19'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{2}{2^s} \lt \frac{1}{2^{s-1}},'
+    corrected: '\frac{2}{2^s} = \frac{1}{2^{s-1}},'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 31
+    where: 'p. 19'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{4}{4^s} \lt \frac{1}{4^{s-1}},'
+    corrected: '\frac{4}{4^s} = \frac{1}{4^{s-1}},'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 37
+    where: 'p. 25'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\text{ so that } S_n = \sigma_{2n}'
+    corrected: '\text{ so that } S_{2n} = \sigma_{2n}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 39
+    where: 'p. 27, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- (S_{\mu,\nu-1} - S_{\mu-1,\nu-1})'
+    corrected: '- (S_{\mu-1,\nu} - S_{\mu-1,\nu-1})'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 48
+    where: 'p. 36, the exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(1 - \frac{z}{r\pi}\right) e^{r\pi}'
+    corrected: '\left(1 - \frac{z}{r\pi}\right) e^{\frac{z}{r\pi}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 51
+    where: 'p. 39'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a_{0,n} = 2^{-n}'
+    corrected: 'a_{0,n} = -2^{-n}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three findings fixed: a stray italic on PDF 28, a dropped multiplication point on PDF 51, and a missing comment on the unprinted fraction rule on PDF 45. Six findings about modulus and fraction rules that did not print are rejected: the standing rule keeps the sensible reading with a comment, and the file does that."
+corrections: "2026-12-28: 11 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

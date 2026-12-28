@@ -239,7 +239,7 @@
 
         <p>
             <!-- The footnote mark † is printed on "Cauchy's" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            We shall<!-- Original: footnote † (on the heading) --><fn><pubtitle>Analyse Algébraique</pubtitle>, p. 125.</fn> now shew that the necessary and sufficient condition for the
+            We shall<!-- Original: footnote † (on the heading) --><fn><pubtitle>Analyse Algébrique</pubtitle>, p. 125.</fn><fn xml:id="ch2-corrected-1">The original prints <q>Algébraique</q>. The author's own list of errata corrects it.</fn> now shew that the necessary and sufficient condition for the
             existence of a limiting value of a sequence of numbers <m>z_1, z_2, z_3, \ldots</m> is that,
             <em>corresponding to any given positive number <m>\epsilon</m>, however small, it shall be
             possible to find a number <m>n</m> such that</em>
@@ -464,7 +464,7 @@
         <p>
             The modern theory of convergence may be said to date from the publication of
             Gauss' <pubtitle>Disquisitiones circa seriem infinitam</pubtitle> <m>1 + \dfrac{\alpha \,.\, \beta}{1 \,.\, \gamma} x + \ldots</m> in 1812, and Cauchy's <pubtitle>Analyse
-            Algébraique</pubtitle> in 1821. See Reiff, <pubtitle>Geschichte der unendlichen Reihen</pubtitle> (Tübingen, 1889).
+            Algébrique</pubtitle> in 1821<fn xml:id="ch2-corrected-2">The original prints <q>Algébraique</q>. The author's own list of errata corrects it.</fn>. See Reiff, <pubtitle>Geschichte der unendlichen Reihen</pubtitle> (Tübingen, 1889).
             <!-- a / alpha: the squat, heavy letter of the small type beside beta and gamma is read as alpha (conventions.md). -->
         </p>
     </section>
@@ -694,11 +694,10 @@
         </p>
 
         <p>
-            We have
+            We have<fn xml:id="ch2-corrected-3">The original prints <m>&lt;</m> (the second sign), an apparent misprint.</fn><fn xml:id="ch2-corrected-4">The original prints <m>&lt;</m> (the second sign), an apparent misprint.</fn>
             <md>
-                <!-- The second sign of each line is printed "<", although 2/2^s = 1/2^{s-1} and 4/4^s = 1/4^{s-1}; kept as printed. -->
-                <mrow>\frac{1}{2^s} + \frac{1}{3^s} \lt \frac{2}{2^s} \lt \frac{1}{2^{s-1}},</mrow>
-                <mrow>\frac{1}{4^s} + \frac{1}{5^s} + \frac{1}{6^s} + \frac{1}{7^s} \lt \frac{4}{4^s} \lt \frac{1}{4^{s-1}},</mrow>
+                <mrow>\frac{1}{2^s} + \frac{1}{3^s} \lt \frac{2}{2^s} = \frac{1}{2^{s-1}},</mrow>
+                <mrow>\frac{1}{4^s} + \frac{1}{5^s} + \frac{1}{6^s} + \frac{1}{7^s} \lt \frac{4}{4^s} = \frac{1}{4^{s-1}},</mrow>
             </md>
             and so on. Thus the sum of <m>2^p - 1</m> terms of the series is less than
             <md>
@@ -1138,10 +1137,9 @@
         </p>
 
         <p>
-            Let
+            Let<fn xml:id="ch2-corrected-5">The original prints <m>S_n</m>, an apparent misprint.</fn>
             <md>
-                <!-- "S_n" is printed so; the computation below uses S_{2n} = sigma_{2n} - sigma_n. Kept as printed. -->
-                <mrow>\sigma_n = \frac{1}{1} + \frac{1}{2} + \ldots + \frac{1}{n}, \text{ so that } S_n = \sigma_{2n} - \sigma_n.</mrow>
+                <mrow>\sigma_n = \frac{1}{1} + \frac{1}{2} + \ldots + \frac{1}{n}, \text{ so that } S_{2n} = \sigma_{2n} - \sigma_n.</mrow>
             </md>
             Then
             <md>
@@ -1276,7 +1274,7 @@
             <md>
                 <mrow>| S_{\mu,\nu} - S | \lt \epsilon</mrow>
             </md>
-            whenever both <m>\mu \gt m</m> and <m>\nu \gt n</m>, we say<!-- Original: footnote * --><fn>This definition is practically due to Cauchy (<pubtitle>Analyse Algébraique</pubtitle>, p. 540).</fn> that the <em>double series of which the
+            whenever both <m>\mu \gt m</m> and <m>\nu \gt n</m>, we say<!-- Original: footnote * --><fn>This definition is practically due to Cauchy (<pubtitle>Analyse Algébrique</pubtitle>, p. 540).</fn><fn xml:id="ch2-corrected-6">The original prints <q>Algébraique</q>. The author's own list of errata corrects it.</fn> that the <em>double series of which the
             general element is <m>u_{\mu,\nu}</m> converges to the sum <m>S</m></em>, and we write
             <md>
                 <mrow>\lim_{\mu \to \infty, \nu \to \infty} S_{\mu,\nu} = S.</mrow>
@@ -1289,9 +1287,8 @@
         </p>
 
         <p>
-            Since <m>u_{\mu,\nu} = (S_{\mu,\nu} - S_{\mu,\nu-1}) - (S_{\mu,\nu-1} - S_{\mu-1,\nu-1})</m>, it is easily seen that, if
+            Since <m>u_{\mu,\nu} = (S_{\mu,\nu} - S_{\mu,\nu-1}) - (S_{\mu-1,\nu} - S_{\mu-1,\nu-1})</m><fn xml:id="ch2-corrected-7">The original prints <m>S_{\mu,\nu-1}</m>, an apparent misprint.</fn>, it is easily seen that, if
             the double series is convergent, then
-            <!-- The third term is printed S_{mu,nu-1}; in this copy a reader has struck out its suffix in ink and written "mu-1, nu" beneath. The printed form is kept; the reader's mark is not transcribed. -->
             <md>
                 <mrow>\lim_{\mu \to \infty, \nu \to \infty} u_{\mu,\nu} = 0.</mrow>
             </md>
@@ -1451,7 +1448,7 @@
 
         <p>
             <!-- The footnote mark * is printed on "theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            We shall<!-- Original: footnote * (on the heading) --><fn><pubtitle>Analyse Algébraique</pubtitle>, Note <init>VII</init>.</fn> now shew that <em>if two series</em>
+            We shall<!-- Original: footnote * (on the heading) --><fn><pubtitle>Analyse Algébrique</pubtitle>, Note <init>VII</init>.</fn><fn xml:id="ch2-corrected-8">The original prints <q>Algébraique</q>. The author's own list of errata corrects it.</fn> now shew that <em>if two series</em>
             <md>
                 <mrow>S = u_1 + u_2 + u_3 + \ldots</mrow>
             </md>
@@ -1518,7 +1515,7 @@
 
         <p>
             <!-- The footnote mark † is printed on "Power-Series" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
-            A series<!-- Original: footnote † (on the heading) --><fn>The results of this section are due to Cauchy, <pubtitle>Analyse Algébraique</pubtitle>, Chap. <init>IX</init>.</fn> of the type
+            A series<!-- Original: footnote † (on the heading) --><fn>The results of this section are due to Cauchy, <pubtitle>Analyse Algébrique</pubtitle>, Chap. <init>IX</init>.</fn><fn xml:id="ch2-corrected-9">The original prints <q>Algébraique</q>. The author's own list of errata corrects it.</fn> of the type
             <md>
                 <mrow>a_0 + a_1 z + a_2 z^2 + a_3 z^3 + \ldots,</mrow>
             </md>
@@ -1963,10 +1960,9 @@
                     <mrow>= \lim_{k \to \infty} \amp e^{-\frac{z}{\pi}\left(1 - \frac{1}{2} + \frac{1}{3} - \ldots + \frac{1}{2k - 1} - \frac{1}{2k}\right)} z \left(1 - \frac{z}{\pi}\right) e^{\frac{z}{\pi}} \left(1 + \frac{z}{\pi}\right) e^{-\frac{z}{\pi}} \left(1 - \frac{z}{2\pi}\right) e^{\frac{z}{2\pi}} \left(1 + \frac{z}{2\pi}\right) e^{-\frac{z}{2\pi}} \ldots,</mrow>
                 </md>
                 <!-- page 36 (PDF 48) -->
-                since the product whose factors are
+                since the product whose factors are<fn xml:id="ch2-corrected-10">The original prints <m>r\pi</m> in the exponent, an apparent misprint.</fn>
                 <md>
-                    <!-- The exponent is printed "r pi" with nothing above it (PDF 48, at 600 dpi); the argument needs z/(r pi), as in the factors above. Kept as printed. -->
-                    <mrow>\left(1 - \frac{z}{r\pi}\right) e^{r\pi}</mrow>
+                    <mrow>\left(1 - \frac{z}{r\pi}\right) e^{\frac{z}{r\pi}}</mrow>
                 </md>
                 is <em>absolutely</em> convergent, and so the order of its factors can be altered.
             </p>
@@ -2366,11 +2362,10 @@
         <exercise xml:id="ch2-example-15">
             <statement>
                 <p>
-                    If
+                    If<fn xml:id="ch2-corrected-11">The original prints no minus sign, an apparent typo.</fn>
                     <md>
                         <mrow>a_{m,n} = \frac{m - n}{2^{m+n}} \frac{(m + n - 1)!}{m!\, n!} \qquad (m, n \gt 0)</mrow>
-                        <!-- a_{0,n} is printed 2^{-n}, with no minus sign before the 2 (PDF 51, at 600 dpi). -->
-                        <mrow>a_{m,0} = 2^{-m}, \quad a_{0,n} = 2^{-n}, \quad a_{0,0} = 0,</mrow>
+                        <mrow>a_{m,0} = 2^{-m}, \quad a_{0,n} = -2^{-n}, \quad a_{0,0} = 0,</mrow>
                     </md>
                     shew that
                     <md>

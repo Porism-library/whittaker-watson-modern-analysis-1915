@@ -1095,8 +1095,7 @@
                 </p>
 
                 <p>
-                    <!-- "r'^n P_n'(cos θ)" as printed (zoom p405h, 600 dpi). -->
-                    Obtain a similar expansion for <m>r'^n P_n'(\cos\theta)</m>.
+                    Obtain a similar expansion for <m>r'^n P_n(\cos\theta')</m><fn xml:id="ch18-corrected-1">The original prints <m>P_n'(\cos\theta)</m>, an apparent misprint.</fn>.
                     (Trinity, 1893.)
                 </p>
             </statement>
@@ -1328,7 +1327,7 @@
                     </md>
                     and obtain a solution of this equation in the form
                     <md>
-                        <mrow>l^{-\alpha} \lambda^{-\alpha'} m^{-\beta} \mu^{-\beta'} n^{-\gamma} \nu^{-\gamma'} P \left\{\begin{matrix} a, \amp b, \amp c \amp \\ a, \amp \beta, \amp \gamma, \amp \zeta \\ a', \amp \beta', \amp \gamma' \amp \end{matrix}\right\},</mrow>
+                        <mrow>l^{-\alpha} \lambda^{-\alpha'} m^{-\beta} \mu^{-\beta'} n^{-\gamma} \nu^{-\gamma'} P \left\{\begin{matrix} a, \amp b, \amp c \amp \\ \alpha, \amp \beta, \amp \gamma, \amp \zeta \\ \alpha', \amp \beta', \amp \gamma' \amp \end{matrix}\right\},</mrow>
                     </md>
                     where
                     <md>

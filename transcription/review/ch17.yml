@@ -84,4 +84,59 @@ decisions:
     severity: minor
     verdict: fixed
     note: "Each pair of rows has a tall right brace after the conditions, and the full stop follows the second brace (zoom p387ex27). Each pair is now one mrow, \\left.\\begin{aligned}…\\end{aligned}\\right\\}, as in ch15."
+  - pdf_page: 362
+    where: 'p. 350, the exponent in the first sum'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(\frac{1}{2} z\right)^{n}}{r\,!\,(n + r)\,!}</mrow>'
+    corrected: '\left(\frac{1}{2} z\right)^{n + 2r}}{r\,!\,(n + r)\,!}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 362
+    where: 'p. 350, the exponent in the first sum'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(\frac{1}{2} z\right)^{2r - s}}{r\,!\,(r - m)\,!}'
+    corrected: '\left(\frac{1}{2} z\right)^{2r - m}}{r\,!\,(r - m)\,!}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 362
+    where: 'p. 350'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'welcheraus'
+    corrected: 'welcher aus'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 363
+    where: 'p. 351'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'with regard to <m>n</m>'
+    corrected: 'with regard to <m>z</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 373
+    where: 'p. 361'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{(-)^r \left(\frac{1}{2}z\right)^r}{(m + 1)(m + 2) \ldots (m + r)\, r\,!}'
+    corrected: '\frac{(-)^r \left(\frac{1}{2}z\right)^{2r}}{(m + 1)(m + 2) \ldots (m + r)\, r\,!}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 382
+    where: 'p. 370, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- 2(x^2 - \pi^2),</mrow>'
+    corrected: '- 2(x^2 - \pi^2)^{\frac{1}{2}},</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Seven pages fixed: printed punctuation after the tags (A)–(D), Schläfli's (A) and (B); 'welcheraus' kept as printed; a comment on the unprinted bars of |arg z| on PDF 373; the product dot in Ex. 9; the braces in Ex. 27. Three questions are left: the pencil-struck exponent on PDF 362, the faint z/u on PDF 363, and a conventions ruling on ν (PDF 384)."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

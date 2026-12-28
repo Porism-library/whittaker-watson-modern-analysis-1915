@@ -233,9 +233,8 @@
                 discontinuities is integrable.
             </p>
             <p>
-                <!-- As printed: the opening modulus bar before x' - x is not printed (zoom p75d, 600 dpi). -->
                 [If <m>f(x)</m> have an ordinary discontinuity at <m>c</m>, enclose <m>c</m> in an interval of length <m>\delta_1</m>;
-                given <m>\epsilon</m>, we can find <m>\delta</m> so that <m>| f(x') - f(x) | \lt \epsilon</m> when <m>x' - x | \lt \delta</m> and <m>x</m>, <m>x'</m> are not in this
+                given <m>\epsilon</m>, we can find <m>\delta</m> so that <m>| f(x') - f(x) | \lt \epsilon</m> when <m>| x' - x | \lt \delta</m> and <m>x</m>, <m>x'</m> are not in this
                 interval.
             </p>
             <p>
@@ -469,8 +468,7 @@
             If <m>F(x)</m> has a continuous differential coefficient <m>F'(x)</m> in the range <m>(a, b)</m>, we have, on
             writing <m>F'(x)</m> for <m>f(x)</m>,
             <md>
-                <!-- As printed: F'' (two primes) on the right (zoom p77g, 600 dpi), where F' is meant. -->
-                <mrow>F(b) - F(a) = (b - a) F''(\xi)</mrow>
+                <mrow>F(b) - F(a) = (b - a) F'(\xi)</mrow>
             </md>
             for some value of <m>\xi</m> such that <m>a \leqslant \xi \leqslant b</m>.
         </p>
@@ -828,9 +826,8 @@
         </p>
 
         <p>
-            <!-- As printed: no dx in the integral defining S_n (zoom p82e, 600 dpi). -->
             The condition is obviously necessary; to prove that it is sufficient, suppose
-            it is satisfied; then, if <m>n \geqslant X - a</m> and <m>n</m> be a positive integer and <m>\displaystyle S_n = \int_a^{a+n} f(x)</m>,
+            it is satisfied; then, if <m>n \geqslant X - a</m> and <m>n</m> be a positive integer and <m>\displaystyle S_n = \int_a^{a+n} f(x)\, dx</m><fn xml:id="ch4-corrected-1">The original prints no <m>dx</m>, an apparent misprint.</fn>,
             we have
             <md>
                 <mrow>| S_{n+p} - S_n | \lt \epsilon.</mrow>
@@ -1342,11 +1339,10 @@
         </p>
 
         <p>
-            Therefore, writing <m>x = (1 - \delta) x_1</m>, we have<!-- Original: footnote † --><fn><m>\displaystyle\int_0^1 x_1^{\lambda - 1} (1 - x_1)^{\nu - 1}\, dx_1 = B(\lambda, \nu)</m> exists if <m>\lambda \gt 0</m>, <m>\nu \gt 0</m> (§ <xref ref="ch4-section-improper-integrals" text="custom">4·5</xref> <xref ref="ch4-example-improper-2" text="custom">example 2</xref>).</fn>
+            Therefore, writing <m>x = (1 - \delta) x_1</m>, we have<!-- Original: footnote † --><fn><m>\displaystyle\int_0^1 x_1^{\lambda - 1} (1 - x_1)^{\nu - 1}\, dx_1 = B(\lambda, \nu)</m> exists if <m>\lambda \gt 0</m>, <m>\nu \gt 0</m> (§ <xref ref="ch4-section-improper-integrals" text="custom">4·5</xref> <xref ref="ch4-example-improper-2" text="custom">example 2</xref>).</fn><fn xml:id="ch4-corrected-2">The original prints <m>dx</m>, an apparent misprint.</fn>
             <md>
-                <!-- As printed: dx, not dx_1, in the second line. -->
                 <mrow>\left| \int_\delta^{1-2\delta} I_1\, dx \right| \amp\leqslant M\delta^\mu \mu^{-1} \int_0^{1-\delta} x^{\lambda - 1} (1 - x - \delta)^{\nu - 1}\, dx</mrow>
-                <mrow>\amp\leqslant M\delta^\mu \mu^{-1} (1 - \delta)^{\lambda + \nu - 1} \int_0^1 x_1^{\lambda - 1} (1 - x_1)^{\nu - 1}\, dx</mrow>
+                <mrow>\amp\leqslant M\delta^\mu \mu^{-1} (1 - \delta)^{\lambda + \nu - 1} \int_0^1 x_1^{\lambda - 1} (1 - x_1)^{\nu - 1}\, dx_1</mrow>
                 <mrow>\amp\lt M\delta^\mu \mu^{-1} (1 - \delta)^{\lambda + \nu - 1} B(\lambda, \nu) \to 0 \text{ as } \delta \to 0.</mrow>
             </md>
         </p>

@@ -959,7 +959,7 @@
         </p>
 
         <p>
-            If we compare this result with the product of § <xref ref="ch21-section-differential-equation" text="custom">21·4</xref><!-- As printed: "§ 21·4"; the product for \vartheta_1 is in § 21·3. --> for <m>\vartheta_1(z \mid \tau)</m>, we see at once that
+            If we compare this result with the product of § <xref ref="ch21-section-products" text="custom">21·3</xref><fn xml:id="ch21-corrected-1">The original prints 21·4, an apparent typo. The products are in § 21·3.</fn> for <m>\vartheta_1(z \mid \tau)</m>, we see at once that
             <md>
                 <mrow>\sigma(z) = \frac{2\omega_1}{\pi} \exp\left(\frac{\eta_1 z^2}{2\omega_1}\right) \,.\, \frac{1}{2} q^{-\frac{1}{4}} \prod_{n=1}^{\infty} (1 - q^{2n})^{-3} \vartheta_1\left(\frac{\pi z}{2\omega_1} \middle| \frac{\omega_2}{\omega_1}\right).</mrow>
             </md>
@@ -1058,17 +1058,16 @@
         </p>
 
         <!-- Small type in the original (the example of § 21·5) -->
-        <!-- In both displays the exponent of \vartheta_1' in the last denominator is a printed digit struck through in pencil, with a reader's "2" written after it (zooms p479d, p479e). The printed digit has the shape of a 3, and is kept; the other terms make the expression homogeneous only with 2. -->
         <!-- Original: Example (of § 21·5) -->
         <example xml:id="ch21-example-elliptic-functions-1">
             <p>
-                Shew that
+                Shew that<fn xml:id="ch21-corrected-2">The original prints <m>\vartheta_1'^3</m> in the last denominator, an apparent misprint.</fn>
                 <md>
-                    <mrow>\frac{\vartheta_3^2(z)}{\vartheta_1^2(z)} = -\frac{\vartheta_3^2}{\vartheta_1'^2} \frac{d}{dz} \frac{\vartheta_1'(z)}{\vartheta_1(z)} + \frac{\vartheta_3 \vartheta_3''}{\vartheta_1'^3},</mrow>
+                    <mrow>\frac{\vartheta_3^2(z)}{\vartheta_1^2(z)} = -\frac{\vartheta_3^2}{\vartheta_1'^2} \frac{d}{dz} \frac{\vartheta_1'(z)}{\vartheta_1(z)} + \frac{\vartheta_3 \vartheta_3''}{\vartheta_1'^2},</mrow>
                 </md>
-                and deduce that
+                and deduce that<fn xml:id="ch21-corrected-3">The original prints <m>\vartheta_1'^3</m> in the last denominator, an apparent misprint.</fn>
                 <md>
-                    <mrow>\int_z^{\frac{1}{2}\pi} \frac{\vartheta_3^2(z)}{\vartheta_1^2(z)} \, dz = \frac{\vartheta_3^2}{\vartheta_1'^2} \frac{\vartheta_1'(z)}{\vartheta_1(z)} + \left(\frac{1}{2}\pi - z\right) \frac{\vartheta_3 \vartheta_3''}{\vartheta_1'^3}.</mrow>
+                    <mrow>\int_z^{\frac{1}{2}\pi} \frac{\vartheta_3^2(z)}{\vartheta_1^2(z)} \, dz = \frac{\vartheta_3^2}{\vartheta_1'^2} \frac{\vartheta_1'(z)}{\vartheta_1(z)} + \left(\frac{1}{2}\pi - z\right) \frac{\vartheta_3 \vartheta_3''}{\vartheta_1'^2}.</mrow>
                 </md>
             </p>
         </example>
@@ -1762,10 +1761,9 @@
                 <mrow>\left\{\int_{D'C'} + \int_{CD}\right\} \frac{1}{f(\tau) - c} \frac{df(\tau)}{d\tau} = \int_{B'AB} \frac{1}{h(\tau) - c} \frac{dh(\tau)}{d\tau} \, d\tau;</mrow>
             </md>
             but as <m>\tau'</m> describes <m>B'AB</m>, <m>\tau</m> describes <m>EE'</m>, and so the integral round the complete contour
-            reduces to
-            <!-- The third fraction prints 1/f(\tau'), without "- c" (zoom p488g); kept as printed. -->
+            reduces to<fn xml:id="ch21-corrected-4">The original prints no <m>-\,c</m> in the third fraction, an apparent misprint.</fn>
             <md>
-                <mrow>\amp \int_{EE'} \left\{\frac{1}{f(\tau) - c} \frac{df(\tau)}{d\tau} + \frac{1}{h(\tau') - c} \frac{dh(\tau')}{d\tau} + \frac{1}{f(\tau')} \frac{df(\tau')}{d\tau}\right\} d\tau</mrow>
+                <mrow>\amp \int_{EE'} \left\{\frac{1}{f(\tau) - c} \frac{df(\tau)}{d\tau} + \frac{1}{h(\tau') - c} \frac{dh(\tau')}{d\tau} + \frac{1}{f(\tau') - c} \frac{df(\tau')}{d\tau}\right\} d\tau</mrow>
                 <mrow>\amp \qquad = \int_{EE'} \left\{\frac{1}{f(\tau) - c} \frac{df(\tau)}{d\tau} - \frac{1}{h(\tau) \{1 - c \,.\, h(\tau)\}} \frac{dh(\tau)}{d\tau} + \frac{1}{g(\tau) - c} \frac{dg(\tau)}{d\tau}\right\} d\tau.</mrow>
             </md>
         </p>

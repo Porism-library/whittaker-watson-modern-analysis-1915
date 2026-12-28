@@ -18,4 +18,59 @@ decisions:
     severity: minor
     verdict: rejected
     note: "Zoomed at 300 dpi next to the Latin v in 'v(x) + iw(x)' (PDF 232). The letter here has a rounded foot and a curved right arm, which is the Greek ν. The Latin v has a pointed foot. The \\nu in the transcription is right, so no change. conventions.md (u/υ, v/ν entry) still says no ν was seen; a maintainer may want to record this occurrence there."
+  - pdf_page: 220
+    where: 'p. 208'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\delta^{-1} D(x_\mu, x_\nu)</m> to be'
+    corrected: '\delta^{-1} D_n(x_\mu, x_\nu)</m> to be'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 221
+    where: 'p. 209, the exponent of $n$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>n^{\frac{1}{2}} M^n (b - a)^n = n!'
+    corrected: '<m>n^{\frac{1}{2}n} M^n (b - a)^n = n!'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 225
+    where: 'p. 213'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\{K(x, \xi_1) + k(x, \xi; \lambda)\} \phi(\xi_1)'
+    corrected: '\{K(x, \xi_1) + k(x, \xi_1; \lambda)\} \phi(\xi_1)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 225
+    where: 'p. 213, the lower limit'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '-\lambda \int_{-a}^b K(x, \xi_1)'
+    corrected: '-\lambda \int_{a}^b K(x, \xi_1)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 228
+    where: 'p. 216'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'K_n(\xi'', \xi)\, d\xi'' = K_{m+n}(\xi, \xi''),'
+    corrected: 'K_n(\xi'', \xi)\, d\xi'' = K_{m+n}(x, \xi),'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 231
+    where: 'p. 219, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_a^b K(x, \xi) \phi_m(\xi) \right]^2 dy,</mrow>'
+    corrected: '\int_a^b K(x, \xi) \phi_m(\xi)\, d\xi \right]^2 dy,</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three findings, all on PDF 229. The K_{2^{n-1}} subscripts keep their reading with a new comment on how they are printed; the theorem-block structure and the Greek ν are confirmed against the scan and left as they are."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -73,4 +73,23 @@ decisions:
     severity: minor
     verdict: rejected
     note: "A biblio cannot contain an fn, so the footnote is kept as a note of the entry, with a comment recording the printed mark."
+  - pdf_page: 332
+    where: 'p. 320, the exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\right)^{m} F(-n, n + 1'
+    corrected: '\right)^{\frac{m}{2}} F(-n, n + 1'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 314
+    where: 'p. 302, the numerator of the last fraction'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- \frac{2}{2^{n+1} \pi i} \int_C'
+    corrected: '- \frac{z}{2^{n+1} \pi i} \int_C'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed the semicolon for a colon on PDF 309, the punctuation after labels (A)–(V), two stretches wrongly set in italic on PDF 320 and 330, and a missed paragraph break on PDF 324. Two questions remain: the worn exponent n ± 1 on PDF 333 (kept as n + 1) and whether uncaptioned diagrams should stay as figures with empty captions."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

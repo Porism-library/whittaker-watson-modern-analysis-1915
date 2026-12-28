@@ -14,4 +14,14 @@ decisions:
     verdict: fixed
     cause: mended
     note: "At 300 dpi the page clearly prints 'independent of ζ'. The sense wants ξ, so this is a misprint. The transcription had corrected it silently; it now keeps ζ as printed, with a comment."
+  - pdf_page: 67
+    where: 'p. 55'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<em>independent</em> of <m>\zeta</m>'
+    corrected: '<em>independent</em> of <m>\xi</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two findings checked on the scan. The ζ misprint in § 3·61, which had been silently corrected, is now kept as printed with a comment. The closing modulus bar in § 3·341 failed to print and was already supplied with a comment, so that finding is rejected."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

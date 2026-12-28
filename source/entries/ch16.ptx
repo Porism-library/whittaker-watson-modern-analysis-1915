@@ -120,19 +120,18 @@
             <md>
                 <mrow>z^{m + \frac{1}{2}} e^{-\frac{1}{2}z} {}_1F_1(m + \tfrac{1}{2};\ 2m + 1;\ z),</mrow>
             </md>
-            of which the second and third factors possess absolutely convergent expansions, is (<xref ref="ch3-section-vanishing-power-series" text="custom">§ 3·73</xref>)
-            <!-- "(n - m + 1/2)" in the numerators is as printed (zoom p345e). -->
+            of which the second and third factors possess absolutely convergent expansions, is (<xref ref="ch3-section-vanishing-power-series" text="custom">§ 3·73</xref>)<fn xml:id="ch16-corrected-1">The original prints <m>n - m + \frac{1}{2}</m> in the last factor of the numerator, an apparent misprint.</fn><fn xml:id="ch16-corrected-2">The original prints <m>n - m + \frac{1}{2}</m> in the last factor of the numerator, an apparent misprint.</fn>
             <md>
-                <mrow>\amp \frac{(\frac{1}{2} + m)(\frac{3}{2} + m) \ldots (n - m + \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} F(-n,\, -2m - n;\ -n + \tfrac{1}{2} - m;\ \tfrac{1}{2})</mrow>
-                <mrow>\amp \qquad = \frac{(\frac{1}{2} + m)(\frac{3}{2} + m) \ldots (n - m + \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} F(-\tfrac{1}{2}n,\, -m - \tfrac{1}{2}n;\ -n + \tfrac{1}{2} - m;\ 1),</mrow>
+                <mrow>\amp \frac{(\frac{1}{2} + m)(\frac{3}{2} + m) \ldots (n + m - \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} F(-n,\, -2m - n;\ -n + \tfrac{1}{2} - m;\ \tfrac{1}{2})</mrow>
+                <mrow>\amp \qquad = \frac{(\frac{1}{2} + m)(\frac{3}{2} + m) \ldots (n + m - \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} F(-\tfrac{1}{2}n,\, -m - \tfrac{1}{2}n;\ -n + \tfrac{1}{2} - m;\ 1),</mrow>
             </md>
             by Kummer's relation<!-- Original: footnote * --><fn>See Chapter <xref ref="ch14" text="custom"><init>XIV</init></xref>, examples <xref ref="ch14-example-12" text="custom">12</xref> and <xref ref="ch14-example-13" text="custom">13</xref>, p. 292.</fn>
             <md>
                 <mrow>F(2\alpha,\, 2\beta;\ \alpha + \beta + \tfrac{1}{2};\ x) = F\{\alpha,\, \beta;\ \alpha + \beta + \tfrac{1}{2};\ 4x(1 - x)\},</mrow>
             </md>
-            valid when <m>0 \leqslant x \leqslant \frac{1}{2}</m>; and so the coefficient of <m>z^{n + m + \frac{1}{2}}</m> (by § <xref ref="ch14-section-value-at-unity" text="custom">14·11</xref>) is
+            valid when <m>0 \leqslant x \leqslant \frac{1}{2}</m>; and so the coefficient of <m>z^{n + m + \frac{1}{2}}</m> (by § <xref ref="ch14-section-value-at-unity" text="custom">14·11</xref>) is<fn xml:id="ch16-corrected-3">The original prints <m>n - m + \frac{1}{2}</m> in the last factor of the numerator, an apparent misprint.</fn>
             <md>
-                <mrow>\amp \frac{(\frac{1}{2} + m)(\frac{3}{2} + m) \ldots (n - m + \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} \frac{\Gamma(-n + \frac{1}{2} - m) \Gamma(\frac{1}{2})}{\Gamma(\frac{1}{2} - m - \frac{1}{2}n) \Gamma(\frac{1}{2} - \frac{1}{2}n)}</mrow>
+                <mrow>\amp \frac{(\frac{1}{2} + m)(\frac{3}{2} + m) \ldots (n + m - \frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n)} \frac{\Gamma(-n + \frac{1}{2} - m) \Gamma(\frac{1}{2})}{\Gamma(\frac{1}{2} - m - \frac{1}{2}n) \Gamma(\frac{1}{2} - \frac{1}{2}n)}</mrow>
                 <mrow>\amp \qquad = \frac{\Gamma(\frac{1}{2} - m) \Gamma(\frac{1}{2})}{n\,!\,(2m + 1)(2m + 2) \ldots (2m + n) \Gamma(\frac{1}{2} - m - \frac{1}{2}n) \Gamma(\frac{1}{2} - \frac{1}{2}n)},</mrow>
             </md>
             and when <m>n</m> is odd this vanishes; for even values of <m>n</m> <m>(= 2p)</m> it is
@@ -249,8 +248,7 @@
         <!-- page 335 (PDF 347) -->
         <p>
             (I) <em>The Error function</em><!-- Original: footnote * --><fn>This name is also applied to the function
-            <!-- The formula is displayed in the original; PreTeXt allows no md in a fn, so it is set inline. "pi^(1/2)" as printed (zoom p347f). -->
-            <m>\displaystyle\operatorname{Erf}(x) = \int_0^x e^{-t^2} \, dt = \pi^{\frac{1}{2}} - \operatorname{Erfc}(x)</m>.</fn> which occurs in connexion with the theories of
+            <m>\displaystyle\operatorname{Erf}(x) = \int_0^x e^{-t^2} \, dt = \frac{1}{2}\pi^{\frac{1}{2}} - \operatorname{Erfc}(x)</m>.</fn><fn xml:id="ch16-corrected-4">The original prints <m>\pi^{\frac{1}{2}}</m>, an apparent misprint.</fn> which occurs in connexion with the theories of
             Probability, Errors of Observation, Refraction and Conduction of Heat is
             defined by the equation
             <md>
@@ -261,10 +259,9 @@
 
         <p>
             Writing <m>t = x^2(w^2 - 1)</m> and then <m>w = s/x</m> in the integral for <m>W_{-\frac{1}{4}, \frac{1}{4}}(x^2)</m>,
-            we get
-            <!-- The bracket (1 + t/x^2) in the first line is printed with no exponent, and a space stands before x^(1/2) (zoom p347d); both as printed. -->
+            we get<fn xml:id="ch16-corrected-5">The original prints the factor <m>x^{\frac{1}{2}}</m>, and no exponent after the bracket in the first line, an apparent misprint.</fn>
             <md>
-                <mrow>W_{-\frac{1}{4}, \frac{1}{4}}(x^2) \amp = x^{\frac{1}{2}} e^{-\frac{1}{2}x^2} \int_0^{\infty} \left(1 + \frac{t}{x^2}\right) e^{-t} \, dt</mrow>
+                <mrow>W_{-\frac{1}{4}, \frac{1}{4}}(x^2) \amp = x^{-\frac{1}{2}} e^{-\frac{1}{2}x^2} \int_0^{\infty} \left(1 + \frac{t}{x^2}\right)^{-\frac{1}{2}} e^{-t} \, dt</mrow>
                 <mrow>\amp = 2x^{\frac{3}{2}} e^{-\frac{1}{2}x^2} \int_1^{\infty} e^{x^2(1 - w^2)} \, dw</mrow>
                 <mrow>\amp = 2x^{\frac{1}{2}} e^{\frac{1}{2}x^2} \int_x^{\infty} e^{-s^2} \, ds,</mrow>
             </md>
@@ -731,10 +728,9 @@
         </p>
 
         <p>
-            But
-            <!-- The second argument of the first 1F1 is printed "-1/2" (zoom p353a); as printed. -->
+            But<fn xml:id="ch16-corrected-6">The original prints <m>-\frac{1}{2}</m> in the second argument, an apparent misprint.</fn>
             <md>
-                <mrow>z^{-\frac{1}{2}} M_{\frac{1}{2}n + \frac{1}{4}, -\frac{1}{4}}\left(\frac{1}{2} z^2\right) \amp = 2^{-\frac{1}{4}} e^{-\frac{1}{4}z^2} {}_1F_1\left\{-\frac{1}{2} n;\ -\frac{1}{2};\ \frac{1}{2} z^2\right\},</mrow>
+                <mrow>z^{-\frac{1}{2}} M_{\frac{1}{2}n + \frac{1}{4}, -\frac{1}{4}}\left(\frac{1}{2} z^2\right) \amp = 2^{-\frac{1}{4}} e^{-\frac{1}{4}z^2} {}_1F_1\left\{-\frac{1}{2} n;\ \frac{1}{2};\ \frac{1}{2} z^2\right\},</mrow>
                 <mrow>z^{-\frac{1}{2}} M_{\frac{1}{2}n + \frac{1}{4}, \frac{1}{4}}\left(\frac{1}{2} z^2\right) \amp = 2^{-\frac{3}{4}} z e^{-\frac{1}{4}z^2} {}_1F_1\left\{\frac{1}{2} - \frac{1}{2} n;\ \frac{3}{2};\ \frac{1}{2} z^2\right\},</mrow>
             </md>
             and these are <em>one-valued</em> analytic functions of <m>z</m> throughout the <m>z</m>-plane.
@@ -837,9 +833,8 @@
             validity, viz. <m>\frac{1}{4}\pi \lt \arg z \lt \frac{3}{4}\pi</m>, <m>e^{\frac{1}{2}z^2} z^{-2n-1}</m> is <m>o(z^{-m})</m> for all positive values of <m>m</m>.
         </p>
 
-        <!-- Relation signs on PDF 355 zoomed (p355a, p355b): plain > in the range below; the slanted \leqslant in "-pi <= arg z <= pi". The range "-1/4 pi > arg z > 3/4 pi" is as printed (p355a). -->
         <p>
-            To obtain a formula valid in the range <m>-\frac{1}{4} \pi \gt \arg z \gt \frac{3}{4} \pi</m>, we use the
+            To obtain a formula valid in the range <m>-\frac{1}{4} \pi \gt \arg z \gt -\frac{5}{4} \pi</m><fn xml:id="ch16-corrected-7">The original prints <m>\frac{3}{4} \pi</m>, an apparent misprint.</fn>, we use the
             formula
             <md>
                 <mrow>D_n(z) = e^{-n\pi i} D_n(-z) + \frac{\sqrt{(2\pi)}}{\Gamma(-n)} e^{-\frac{1}{2}(n + 1)\pi i} D_{-n-1}(iz),</mrow>
@@ -884,11 +879,10 @@
 
         <p>
             To evaluate these integrals, which are analytic functions of <m>n</m>, we suppose first that
-            <m>R(n) \lt 0</m>; then, deforming the paths of integration, we get
-            <!-- The exponent of e in the second line is printed as an n, unlike the u beside it (zoom p355g); as printed. -->
+            <m>R(n) \lt 0</m>; then, deforming the paths of integration, we get<fn xml:id="ch16-corrected-8">The original prints <m>-n</m> in the exponent, an apparent misprint.</fn>
             <md>
                 <mrow>E_n(0) \amp = -2i \sin(n + 1)\pi \int_0^{\infty} e^{-\frac{1}{2}t^2} t^{-n-1} \, dt</mrow>
-                <mrow>\amp = 2^{-\frac{1}{2}n} i \sin n\pi \int_0^{\infty} e^{-n} u^{-\frac{1}{2}n - 1} \, du</mrow>
+                <mrow>\amp = 2^{-\frac{1}{2}n} i \sin n\pi \int_0^{\infty} e^{-u} u^{-\frac{1}{2}n - 1} \, du</mrow>
                 <mrow>\amp = 2^{-\frac{1}{2}n} i \sin(n\pi) \Gamma(-\tfrac{1}{2}n).</mrow>
             </md>
             Similarly

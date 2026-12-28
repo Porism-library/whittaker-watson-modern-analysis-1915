@@ -7,4 +7,32 @@ decisions:
     verdict: fixed
     cause: markup
     note: "the scan sets 'if the function ℘(z) be constructed† with the invariants g2 and g3,' in roman; italics begin only at 'it is possible'. Emphasis moved accordingly."
+  - pdf_page: 436
+    where: 'p. 424'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>f(z)</m>, and the right-hand side becomes'
+    corrected: '<m>z</m>, and the right-hand side becomes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 440
+    where: 'p. 428'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\wp''(-z) = -\wp(z).'
+    corrected: '\wp''(-z) = -\wp''(z).'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 465
+    where: 'p. 453'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'whose <m>n</m>th row is'
+    corrected: 'whose <m>i</m>th row is'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One finding, confirmed on the scan and fixed: an italic run on PDF 458 began too early. Nothing else to add."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

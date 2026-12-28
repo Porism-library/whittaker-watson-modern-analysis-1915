@@ -7,4 +7,14 @@ decisions:
     verdict: fixed
     cause: markup
     note: "the page sets 348 in italic (a reference to an example); it was in roman and is now <em>348</em>"
+  - pdf_page: 559
+    where: 'p. 547'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<xref ref="ch16" text="custom"><init>XV</init>'
+    corrected: '<xref ref="ch16" text="custom"><init>XVI</init>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One finding, and it was right: the page number 348 after 'zeros of' under Parabolic cylinder functions (PDF 567) is italic on the page and is now set in italic. Nothing else changed."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

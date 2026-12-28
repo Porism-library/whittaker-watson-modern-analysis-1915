@@ -234,8 +234,7 @@
         </p>
 
         <p>
-            <!-- As printed: "D" with no subscript n in the next line. -->
-            So that the limiting form for <m>\delta^{-1} D(x_\mu, x_\nu)</m> to be considered<!-- Original: footnote † --><fn>The law of formation of successive terms is obvious from those written down.</fn> is
+            So that the limiting form for <m>\delta^{-1} D_n(x_\mu, x_\nu)</m> to be<fn xml:id="ch11-corrected-1">The original prints <m>D</m>, an apparent misprint.</fn> considered<!-- Original: footnote † --><fn>The law of formation of successive terms is obvious from those written down.</fn> is
             <md>
                 <mrow>D(x_\mu, x_\nu; \lambda) = \lambda K(x_\mu, x_\nu) - \lambda^2 \int_a^b \begin{vmatrix} K(x_\mu, x_\nu) \amp K(x_\mu, \xi_1) \\ K(\xi_1, x_\nu) \amp K(\xi_1, \xi_1) \end{vmatrix} d\xi_1</mrow>
                 <mrow>+ \frac{1}{2!} \lambda^3 \int_a^b \int_a^b \begin{vmatrix} K(x_\mu, x_\nu) \amp K(x_\mu, \xi_1) \amp K(x_\mu, \xi_2) \\ K(\xi_1, x_\nu) \amp K(\xi_1, \xi_1) \amp K(\xi_1, \xi_2) \\ K(\xi_2, x_\nu) \amp K(\xi_2, \xi_1) \amp K(\xi_2, \xi_2) \end{vmatrix} d\xi_1\, d\xi_2 - \ldots.</mrow>
@@ -313,9 +312,8 @@
         </p>
 
         <p>
-            <!-- As printed: the exponent of n is 1/2 (not 1/2 n) in "n^{1/2} M^n (b - a)^n = n! b_n". -->
             <!-- Under the second lim the ∞ prints thin, like an x (as do several small ∞ on page 222 (PDF 234)); read as ∞. -->
-            Write <m>n^{\frac{1}{2}} M^n (b - a)^n = n!\, b_n</m>; then
+            Write <m>n^{\frac{1}{2}n} M^n (b - a)^n = n!\, b_n</m><fn xml:id="ch11-corrected-2">The original prints <m>\frac{1}{2}</m>, an apparent misprint.</fn>; then
             <md>
                 <mrow>\lim_{n \to \infty} (b_{n+1}/b_n) = \lim_{n \to \infty} \frac{(b - a) M}{(n + 1)^{\frac{1}{2}}} \left\{ \left(1 + \frac{1}{n}\right)^n \right\}^{\frac{1}{2}} = 0,</mrow>
             </md>
@@ -579,16 +577,14 @@
         <p>
             Reversing the order of integration<!-- Original: footnote * --><fn>The reader will have no difficulty in extending the result of <xref ref="ch4-section-double-integrals" text="custom">§ 4·3</xref> to the integral under
             consideration.</fn> in the repeated integral and making
-            use of the relation defining reciprocal functions, we get
+            use of the relation defining reciprocal functions, we get<fn xml:id="ch11-corrected-3">The original prints <m>\xi</m>, an apparent misprint.</fn>
             <md>
                 <mrow>\amp \int_a^b k(x, \xi; \lambda) \phi(\xi)\, d\xi</mrow>
-                <!-- As printed: "k(x, ξ; λ)" (not ξ_1) inside the braces. -->
-                <mrow>\amp\quad = \int_a^b k(x, \xi; \lambda) f(\xi)\, d\xi + \int_a^b \{K(x, \xi_1) + k(x, \xi; \lambda)\} \phi(\xi_1)\, d\xi_1,</mrow>
+                <mrow>\amp\quad = \int_a^b k(x, \xi; \lambda) f(\xi)\, d\xi + \int_a^b \{K(x, \xi_1) + k(x, \xi_1; \lambda)\} \phi(\xi_1)\, d\xi_1,</mrow>
             </md>
-            and so
+            and so<fn xml:id="ch11-corrected-4">The original prints <m>-a</m> in the lower limit, an apparent misprint.</fn>
             <md>
-                <!-- As printed: the lower limit of the integral on the right is -a. -->
-                <mrow>\lambda \int_a^b k(x, \xi; \lambda) f(\xi)\, d\xi \amp= -\lambda \int_{-a}^b K(x, \xi_1) \phi(\xi_1)\, d\xi_1</mrow>
+                <mrow>\lambda \int_a^b k(x, \xi; \lambda) f(\xi)\, d\xi \amp= -\lambda \int_{a}^b K(x, \xi_1) \phi(\xi_1)\, d\xi_1</mrow>
                 <mrow>\amp= -\phi(x) + f(x).</mrow>
             </md>
             Hence
@@ -870,10 +866,9 @@
             <md>
                 <mrow>-k(x, \xi; \lambda) = \sum_{m=0}^{\infty} \lambda^m K_{m+1}(x, \xi),</mrow>
             </md>
-            while
+            while<fn xml:id="ch11-corrected-5">The original prints <m>\xi, \xi'</m>, an apparent misprint.</fn>
             <md>
-                <!-- As printed: the right-hand side reads K_{m+n}(ξ, ξ′). -->
-                <mrow>\int_a^b K_m(x, \xi') K_n(\xi', \xi)\, d\xi' = K_{m+n}(\xi, \xi'),</mrow>
+                <mrow>\int_a^b K_m(x, \xi') K_n(\xi', \xi)\, d\xi' = K_{m+n}(x, \xi),</mrow>
             </md>
             as may be seen at once on writing each side as an <m>(m + n - 1)</m>-tuple integral.
         </p>
@@ -1115,10 +1110,9 @@
         </p>
 
         <p>
-            Then since the functions <m>\phi_m</m> are orthogonal
+            Then since the functions <m>\phi_m</m> are orthogonal<fn xml:id="ch11-corrected-6">The original prints no <m>d\xi</m> in the right side, an apparent misprint.</fn>
             <md>
-                <!-- As printed: no dξ inside the square bracket on the right. -->
-                <mrow>\int_a^b \left[ \sum_{m=1}^{n} \phi_m(y) \int_a^b K(x, \xi) \phi_m(\xi)\, d\xi \right]^2 dy = \sum_{m=1}^{n} \int_a^b \left[ \phi_m(y) \int_a^b K(x, \xi) \phi_m(\xi) \right]^2 dy,</mrow>
+                <mrow>\int_a^b \left[ \sum_{m=1}^{n} \phi_m(y) \int_a^b K(x, \xi) \phi_m(\xi)\, d\xi \right]^2 dy = \sum_{m=1}^{n} \int_a^b \left[ \phi_m(y) \int_a^b K(x, \xi) \phi_m(\xi)\, d\xi \right]^2 dy,</mrow>
             </md>
             and it is easily seen that the expression on the right may be written in the
             form
