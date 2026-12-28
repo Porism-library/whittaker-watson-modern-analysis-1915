@@ -149,7 +149,7 @@
         <p>
             <!-- The footnote mark * is printed on "Fredholm's" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             An important<!-- Original: footnote * (on the heading) --><fn>Fredholm's first paper on the subject appeared in the <pubtitle>Proceedings of the Swedish Academy</pubtitle>,
-            Vol. <init>LVII</init>. (1900). His researches are also given in <pubtitle>Acta Mathematica</pubtitle>, Vol. <init>XXVII</init>. (1903).</fn> integral equation of a general type is
+            Vol. <init>LVII</init>. (1900). His researches are also given in <url href="https://porism-library.org/acta-mathematica-1903-v27/fredholm-1903.html" visual=""><pubtitle>Acta Mathematica</pubtitle>, Vol. <init>XXVII</init>. (1903)</url>.</fn> integral equation of a general type is
             <md>
                 <mrow>\phi(x) = f(x) + \lambda \int_a^b K(x, \xi) \phi(\xi)\, d\xi,</mrow>
             </md>
@@ -1501,7 +1501,7 @@
         <biblio type="raw" xml:id="ch11-biblio-heywood-frechet">H. B. Heywood et M. Fréchet, <pubtitle>L'Équation de Fredholm</pubtitle>.</biblio>
         <biblio type="raw" xml:id="ch11-biblio-volterra">V. Volterra, <pubtitle>Leçons sur les équations intégrales et les équations intégro-différentielles</pubtitle> (Borel Tracts).</biblio>
         <biblio type="raw" xml:id="ch11-biblio-lalesco">T. Lalesco, <pubtitle>Introduction à la théorie des équations intégrales</pubtitle>.</biblio>
-        <biblio type="raw" xml:id="ch11-biblio-fredholm">I. Fredholm, <pubtitle>Acta Mathematica</pubtitle>, <init>XXVII</init>. pp. 365<ndash/>390.</biblio>
+        <biblio type="raw" xml:id="ch11-biblio-fredholm">I. Fredholm, <url href="https://porism-library.org/acta-mathematica-1903-v27/fredholm-1903.html" visual=""><pubtitle>Acta Mathematica</pubtitle>, <init>XXVII</init>. pp. 365<ndash/>390</url>.</biblio>
         <biblio type="raw" xml:id="ch11-biblio-hilbert">D. Hilbert, <pubtitle>Grundzüge einer allgemeinen Theorie der linearen Integralgleichungen</pubtitle> (Leipzig, 1912).</biblio>
         <biblio type="raw" xml:id="ch11-biblio-schmidt">E. Schmidt, <pubtitle>Math. Annalen</pubtitle>, <init>LXIII</init>. pp. 433<ndash/>476.</biblio>
     </references>
