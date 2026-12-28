@@ -170,7 +170,7 @@
             A function is<!-- Original: footnote * (on the heading) --><fn>Riemann (<pubtitle>Ges. Math. Werke</pubtitle>, p. 239) bases his definition of an integral on the limit of the
             sum occurring in § <xref ref="ch4-section-general-theorem" text="custom">4·13</xref>; but it is then difficult to prove the uniqueness of the limit. A more
             general definition of integration has been given by Lebesgue, <pubtitle>Annali di Mat.</pubtitle> Ser. <init>III</init>. A, t. <init>VII</init>.
-            See also his <pubtitle>Leçons sur l'intégration</pubtitle>.</fn> said to be <sq>integrable in the sense of Riemann</sq> if (with the
+            See also his <url href="https://porism-library.org/lebesgue-integration-1904/" visual=""><pubtitle>Leçons sur l'intégration</pubtitle></url>.</fn> said to be <sq>integrable in the sense of Riemann</sq> if (with the
             notation of § <xref ref="ch4-section-upper-lower" text="custom">4·11</xref>) <m>S_n</m> and <m>s_n</m> have a common limit (called the <em>Riemann
             integral</em> of the function) when the number of intervals <m>(x_{r-1}, x_r)</m> increases
             indefinitely in such a way that the length of the longest of them tends to

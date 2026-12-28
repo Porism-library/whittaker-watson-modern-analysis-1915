@@ -962,7 +962,7 @@
     <!-- Small capitals in the authors' names are not kept. -->
     <references xml:id="ch18-references">
         <title>References</title>
-        <biblio type="raw" xml:id="ch18-biblio-fourier">J. Fourier, <pubtitle>Théorie Analytique de la Chaleur.</pubtitle> (Translated by A. Freeman.)</biblio>
+        <biblio type="raw" xml:id="ch18-biblio-fourier">J. Fourier, <url href="https://porism-library.org/fourier-theorie-analytique-chaleur-1822/" visual=""><pubtitle>Théorie Analytique de la Chaleur.</pubtitle></url> (Translated by A. Freeman.)</biblio>
         <biblio type="raw" xml:id="ch18-biblio-thomson-tait">W. Thomson and P. G. Tait, <pubtitle>Natural Philosophy.</pubtitle></biblio>
         <biblio type="raw" xml:id="ch18-biblio-rayleigh">Lord Rayleigh, <pubtitle>Theory of Sound.</pubtitle></biblio>
         <biblio type="raw" xml:id="ch18-biblio-pockels">F. Pockels, <pubtitle>Über die partielle Differentialgleichung <m>\Delta u + k^2 u = 0</m>.</pubtitle> (Leipzig, 1891.)</biblio>

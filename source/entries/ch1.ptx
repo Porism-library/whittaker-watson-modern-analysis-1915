@@ -545,7 +545,7 @@
         <biblio type="raw" xml:id="ch1-biblio-heading-complex"><em>On complex numbers.</em></biblio>
         <biblio type="raw" xml:id="ch1-biblio-hankel">H. Hankel, <pubtitle>Theorie der complexen Zahlen-systeme</pubtitle>. (Leipzig, 1867.)</biblio>
         <biblio type="raw" xml:id="ch1-biblio-stolz">O. Stolz, <pubtitle>Vorlesungen über allgemeine Arithmetik</pubtitle>, II. (Leipzig, 1886.)</biblio>
-        <biblio type="raw" xml:id="ch1-biblio-hardy">G. H. Hardy, <pubtitle>A course of Pure Mathematics</pubtitle>, Ch. III.</biblio>
+        <biblio type="raw" xml:id="ch1-biblio-hardy">G. H. Hardy, <url href="https://porism-library.org/hardy-course-pure-mathematics-1908/" visual=""><pubtitle>A course of Pure Mathematics</pubtitle>, Ch. III</url>.</biblio>
     </references>
 
     <!-- Original: unnumbered "Miscellaneous Examples.", page 10 (PDF 22) -->

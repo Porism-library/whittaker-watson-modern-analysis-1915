@@ -48,7 +48,7 @@
         </p>
 
         <p>
-            Fourier, in his <pubtitle>Théorie de la Chaleur</pubtitle>, investigated a number of trigonometrical series
+            Fourier, in his <url href="https://porism-library.org/fourier-theorie-analytique-chaleur-1822/" visual=""><pubtitle>Théorie de la Chaleur</pubtitle></url>, investigated a number of trigonometrical series
             and shewed that in a large number of particular cases a Fourier series <em>actually converged</em>
             <!-- page 161 (PDF 173) -->
             <em>to the sum <m>f(x)</m>.</em> Poisson attempted a general proof of this theorem. Two proofs were
