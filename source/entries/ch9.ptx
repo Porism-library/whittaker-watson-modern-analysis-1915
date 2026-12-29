@@ -18,7 +18,7 @@
                 <mrow>\qquad = \tfrac{1}{2} a_0 + \sum_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx),</mrow>
             </md>
             where <m>a_n</m>, <m>b_n</m> are independent of <m>x</m>, are of great importance in many investigations.
-            They are called <em>trigonometrical series.</em>
+            They are called <term>trigonometrical series.</term>
         </p>
 
         <p>
@@ -27,7 +27,7 @@
             <md>
                 <mrow>\pi a_n = \int_{-\pi}^{\pi} f(t) \cos nt\, dt, \quad \pi b_n = \int_{-\pi}^{\pi} f(t) \sin nt\, dt,</mrow>
             </md>
-            then the trigonometrical series is called a <em>Fourier series.</em>
+            then the trigonometrical series is called a <term>Fourier series.</term>
         </p>
 
         <!-- Small type in the original, from here to the end of § 9·1 -->
@@ -71,7 +71,7 @@
             <md>
                 <mrow>f(x + 2\pi) = f(x)</mrow>
             </md>
-            outside the range <m>(-\pi, \pi)</m>, then, provided that<!-- Original: footnote ‡ --><fn>The numbers <m>a_n</m>, <m>b_n</m> are called the <em>Fourier constants</em> of <m>f(x)</m>. The letters <m>a_n</m>, <m>b_n</m> will
+            outside the range <m>(-\pi, \pi)</m>, then, provided that<!-- Original: footnote ‡ --><fn>The numbers <m>a_n</m>, <m>b_n</m> are called the <term>Fourier constants</term> of <m>f(x)</m>. The letters <m>a_n</m>, <m>b_n</m> will
             be employed in this sense throughout §§ <xref ref="ch9-section-definition" text="custom">9·1</xref><ndash/><xref ref="ch9-section-hurwitz-liapounoff" text="custom">9·5</xref>. It is easily seen that the integrals defining
             <m>a_n</m>, <m>b_n</m> converge absolutely if <m>\int_{-\pi}^{\pi} |f(t)|\, dt</m> converges.</fn>
             <md>
@@ -560,8 +560,8 @@
 
         <!-- Small type in the original -->
         <p>
-            A function possessing the properties attributed to <m>\Psi(\theta)</m> will be said to satisfy <em>Dirichlet's
-            conditions</em> in the range <m>(a, b)</m>. This phraseology is convenient, although Dirichlet really
+            A function possessing the properties attributed to <m>\Psi(\theta)</m> will be said to satisfy <term>Dirichlet's
+            conditions</term> in the range <m>(a, b)</m>. This phraseology is convenient, although Dirichlet really
             contemplated only such functions as were continuous except at a finite number of ordinary
             discontinuities and had only a finite number of maxima and minima<!-- Original: footnote † --><fn>These functions are such as occur in applications of Fourier series in various branches of
             Applied Mathematics.</fn>.
@@ -928,7 +928,7 @@
             <md>
                 <mrow>\frac{1}{2} \{f(x + 0) + f(x - 0)\} = \frac{1}{2} a_0 + \sum_{n=1}^{\infty} a_n \cos \frac{n\pi x}{l};</mrow>
             </md>
-            this is called the <em>cosine series.</em>
+            this is called the <term>cosine series.</term>
         </p>
 
         <p>
@@ -945,7 +945,7 @@
             <md>
                 <mrow>l b_n = 2 \int_0^l f(t) \sin \frac{n\pi t}{l}\, dt;</mrow>
             </md>
-            this is called the <em>sine series.</em>
+            this is called the <term>sine series.</term>
         </p>
 
         <p>
@@ -1878,7 +1878,7 @@
         </p>
 
         <p>
-            This result is known as <em>Fourier's integral theorem</em><!-- Original: footnote * --><fn>For a proof of the theorem when <m>f(x)</m> is subject to less stringent restrictions, see
+            This result is known as <term>Fourier's integral theorem</term><!-- Original: footnote * --><fn>For a proof of the theorem when <m>f(x)</m> is subject to less stringent restrictions, see
             Hobson, <pubtitle>Functions of a Real Variable</pubtitle>, §§ 492<ndash/>493. The reader should observe that, although
             <m>\lim\limits_{\lambda \to \infty} \int_{-\infty}^{\infty} \int_0^{\lambda}</m> exists, the repeated integral <m>\int_{-\infty}^{\infty} \left\{\int_0^{\infty} \sin u (t - x)\, du\right\} f(t)\, dt</m> does not.<!-- The infinity signs of this footnote are printed faint and broken (they look like small x's); they are read as infinity signs. --></fn>.
         </p>

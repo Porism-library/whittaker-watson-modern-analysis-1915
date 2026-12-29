@@ -16,7 +16,7 @@
             </md>
             is a uniformly convergent series of analytic functions (<xref ref="ch2-section-geometric-series" text="custom">§§ 2·33</xref>, <xref ref="ch3-section-weierstrass-test" text="custom">3·34</xref>) in any
             domain in which <m>\sigma \geqslant 1 + \delta</m>; and consequently the series is an analytic function
-            of <m>s</m> in such a domain. The function is called the <em>Zeta-function</em>; although
+            of <m>s</m> in such a domain. The function is called the <term>Zeta-function</term>; although
             it was known to Euler<!-- Original: footnote † --><fn><pubtitle>Commentationes Acad. Sci. Imp. Petropolitanae</pubtitle>, Vol. <init>IX</init>. (1737), pp. 160<ndash/>188.</fn>, its most remarkable properties were not discovered
             before Riemann<!-- Original: footnote ‡ --><fn><pubtitle>Ges. Werke</pubtitle> (1876), pp. 136<ndash/>144.</fn> who discussed it in his memoir on prime numbers; it has
             since proved to be of fundamental importance, not only in the Theory of

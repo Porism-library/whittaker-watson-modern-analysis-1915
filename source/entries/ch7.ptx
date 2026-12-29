@@ -67,7 +67,7 @@
             <md>
                 <mrow>\tfrac{1}{2} z \cot \tfrac{1}{2} z = 1 - B_1 \frac{z^2}{2!} - B_2 \frac{z^4}{4!} - B_3 \frac{z^6}{6!} - \ldots;</mrow>
             </md>
-            then <m>B_n</m> is called the <m>n</m>th <em>Bernoullian number</em><!-- Original: footnote * --><fn>These numbers were introduced by Jakob Bernoulli in his <pubtitle>Ars Conjectandi</pubtitle>.</fn>. It is found that<!-- Original: footnote † --><fn>Tables of the first sixty-two Bernoullian numbers have been given by Adams, <pubtitle>Brit. Ass. Rep.</pubtitle> 1877.</fn>
+            then <m>B_n</m> is called the <m>n</m>th <term>Bernoullian number</term><!-- Original: footnote * --><fn>These numbers were introduced by Jakob Bernoulli in his <pubtitle>Ars Conjectandi</pubtitle>.</fn>. It is found that<!-- Original: footnote † --><fn>Tables of the first sixty-two Bernoullian numbers have been given by Adams, <pubtitle>Brit. Ass. Rep.</pubtitle> 1877.</fn>
             <md>
                 <mrow>B_1 = \frac{1}{6}, \ B_2 = \frac{1}{30}, \ B_3 = \frac{1}{42}, \ B_4 = \frac{1}{30}, \ B_5 = \frac{5}{66}, \ \ldots.</mrow>
             </md>
@@ -117,7 +117,7 @@
         </p>
 
         <p>
-            The <em>Bernoullian polynomial</em><!-- Original: footnote ‡ --><fn>The name was given by Raabe, <pubtitle>Journal für Math.</pubtitle> Bd. <init>XLII</init>. (1851), p. 348.</fn> <em>of order <m>n</m></em> is defined to be the coefficient of
+            The <term>Bernoullian polynomial</term><!-- Original: footnote ‡ --><fn>The name was given by Raabe, <pubtitle>Journal für Math.</pubtitle> Bd. <init>XLII</init>. (1851), p. 348.</fn> <em>of order <m>n</m></em> is defined to be the coefficient of
             <m>\dfrac{t^n}{n!}</m> in this expansion. It is denoted by <m>\phi_n(z)</m>, so that
             <md>
                 <!-- Original: (1) -->
@@ -219,8 +219,8 @@
         <p>
             Substituting the values of <m>\phi_n{}^{(n-k)}(1)</m> and <m>\phi_n{}^{(n-k)}(0)</m> thus obtained in
             Darboux's result, we find what is usually<!-- Original: footnote * --><fn>A history of the formula is given by Barnes, <pubtitle>Proc. London Math. Soc.</pubtitle> Ser. 2, Vol. <init>III</init>.
-            p. 253. It was discovered by Euler (1732), and rediscovered by Maclaurin (1742).</fn> known as the <em>Euler-Maclaurin
-            sum formula</em>,
+            p. 253. It was discovered by Euler (1732), and rediscovered by Maclaurin (1742).</fn> known as the <term>Euler-Maclaurin
+            sum formula</term>,
             <md>
                 <mrow>(z - a) f'(a) \amp= f(z) - f(a) - \frac{z - a}{2} \{f'(z) - f'(a)\}</mrow>
                 <mrow>\amp\qquad + \sum_{m=1}^{n-1} \frac{(-)^{m-1} B_m (z - a)^{2m}}{(2m)!} \{f^{(2m)}(z) - f^{(2m)}(a)\}</mrow>
@@ -331,7 +331,7 @@
 
         <p>
             The actual coefficients in the expansion are given by the following
-            theorem, which is generally known as <em>Burmann's theorem</em>.
+            theorem, which is generally known as <term>Burmann's theorem</term>.
         </p>
 
         <!-- Original: unnumbered theorem (Burmann's theorem), set in italics without a heading, page 129 (PDF 141) -->
@@ -1295,13 +1295,13 @@
         </theorem>
 
         <p>
-            where <m>\phi(z) = \sum\limits_{n=0}^{\infty} \dfrac{a_n z^n}{n!}</m>; <m>\phi(z)</m> is called <em>Borel's function</em> associated with <m>\sum\limits_{n=0}^{\infty} a_n z^n</m>.
+            where <m>\phi(z) = \sum\limits_{n=0}^{\infty} \dfrac{a_n z^n}{n!}</m>; <m>\phi(z)</m> is called <term>Borel's function</term> associated with <m>\sum\limits_{n=0}^{\infty} a_n z^n</m>.
         </p>
 
         <!-- Small type in the original. -->
         <p>
             If <m>S = \sum\limits_{n=0}^{\infty} a_n</m> and <m>\phi(z) = \sum\limits_{n=0}^{\infty} \dfrac{a_n z^n}{n!}</m> and if we can establish the relation <m>S = \displaystyle\int_0^\infty e^{-t} \phi(t)\, dt</m>,
-            the series <m>S</m> is said (<xref ref="ch8-section-borel" text="custom">§ 8·41</xref>) to be <sq><em>summable</em> (<m>B</m>)</sq>; so that the theorem just proved
+            the series <m>S</m> is said (<xref ref="ch8-section-borel" text="custom">§ 8·41</xref>) to be <sq><term>summable</term> (<m>B</m>)</sq>; so that the theorem just proved
             shews that a Taylor's series representing an analytic function is summable (<m>B</m>).
         </p>
     </section>

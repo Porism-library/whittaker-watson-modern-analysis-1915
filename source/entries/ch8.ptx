@@ -63,7 +63,7 @@
         </p>
 
         <p>
-            The series is on this account said to be an <em>asymptotic expansion</em> of the
+            The series is on this account said to be an <term>asymptotic expansion</term> of the
             function <m>f(x)</m>. The precise definition of an asymptotic expansion will now
             be given.
         </p>
@@ -78,8 +78,8 @@
             <md>
                 <mrow>A_0 + \frac{A_1}{z} + \frac{A_2}{z^2} + \ldots + \frac{A_n}{z^n} + \ldots,</mrow>
             </md>
-            in which the sum of the first <m>(n + 1)</m> terms is <m>S_n (z)</m>, is said to be an <em>asymptotic
-            expansion</em> of a function <m>f(z)</m> for a given range of values of <m>\arg z</m>, if the
+            in which the sum of the first <m>(n + 1)</m> terms is <m>S_n (z)</m>, is said to be an <term>asymptotic
+            expansion</term> of a function <m>f(z)</m> for a given range of values of <m>\arg z</m>, if the
             expression <m>R_n (z) = z^n \{f(z) - S_n (z)\}</m> satisfies the condition
             <md>
                 <mrow>\lim_{|z| \to \infty} R_n (z) = 0 \quad (n \text{ fixed}),</mrow>
@@ -381,7 +381,7 @@
             where <m>\phi (tz) = \sum\limits_{n=0}^{\infty} \dfrac{a_n t^n z^n}{n!}</m>, the equation certainly being true inside the circle
             <!-- page 155 (PDF 167) -->
             of convergence of <m>\sum\limits_{n=0}^{\infty} a_n z^n</m>. If the integral exists at points <m>z</m> outside this
-            circle, we define the <sq>Borel sum</sq> of <m>\sum\limits_{n=0}^{\infty} a_n z^n</m> to mean the integral.
+            circle, we define the <sq><term>Borel sum</term></sq> of <m>\sum\limits_{n=0}^{\infty} a_n z^n</m> to mean the integral.
         </p>
 
         <p>
@@ -389,7 +389,7 @@
             <md>
                 <mrow>\int_0^\infty e^{-t} e^{tz}\, dt = (1 - z)^{-1}.</mrow>
             </md>
-            If the <sq>Borel sum</sq> exists we say that the series is <sq>summable <m>(B)</m>.</sq>
+            If the <sq>Borel sum</sq> exists we say that the series is <sq><term>summable <m>(B)</m></term>.</sq>
         </p>
     </section>
 
@@ -418,7 +418,7 @@
         <p>
             <!-- The footnote mark † is printed on the heading, after "Cesàro's". -->
             Let<!-- Original: footnote † (on the heading) --><fn><pubtitle>Bulletin des Sciences Math.</pubtitle> sér. 2, t. <init>XIV</init>. p. 114.</fn> <m>s_n = a_1 + a_2 + \ldots + a_n</m>; then <em>if <m>S = \lim\limits_{n \to \infty} \dfrac{1}{n} (s_1 + s_2 + \ldots + s_n)</m> exists,</em> we
-            say that <m>\sum\limits_{n=1}^{\infty} a_n</m> is <sq><em>summable <m>(C\,1)</m></em>,</sq> and that its sum <m>(C\,1)</m> is <m>S</m>. It is
+            say that <m>\sum\limits_{n=1}^{\infty} a_n</m> is <sq><term>summable <m>(C\,1)</m></term>,</sq> and that its sum <m>(C\,1)</m> is <m>S</m>. It is
             <!-- The footnote mark ‡ is printed inside the quotation marks, after "consistency" and before the comma; PreTeXt allows no fn inside sq, so it follows the closing mark. -->
             necessary to establish the <sq>condition of consistency,</sq><!-- Original: footnote ‡ --><fn>See the end of § <xref ref="ch8-section-summing" text="custom">8·4</xref>.</fn> namely that <m>S = \sum\limits_{n=1}^{\infty} a_n</m>
             when this series is convergent.
@@ -497,7 +497,7 @@
         <title>Cesàro's general method of summation</title>
 
         <p>
-            A series <m>\sum\limits_{n=0}^{\infty} a_n</m> is said to be <sq>summable <m>(Cr)</m></sq> if <m>\lim\limits_{\nu \to \infty} \sum\limits_{n=0}^{\nu} a_n b_{n,\nu}</m> exists, where
+            A series <m>\sum\limits_{n=0}^{\infty} a_n</m> is said to be <sq><term>summable <m>(Cr)</m></term></sq> if <m>\lim\limits_{\nu \to \infty} \sum\limits_{n=0}^{\nu} a_n b_{n,\nu}</m> exists, where
             <md>
                 <mrow>b_{0,\nu} = 1, \quad b_{n,\nu} = \left\{\left(1 + \frac{r}{\nu + 1 - n}\right) \left(1 + \frac{r}{\nu + 2 - n}\right) \ldots \left(1 + \frac{r}{\nu - 1}\right)\right\}^{-1}.</mrow>
             </md>
@@ -522,7 +522,7 @@
                 <mrow>\lim_{\nu \to \infty} \sum_{n=1}^{\nu} \left(1 - \frac{\lambda_n}{\lambda_\nu}\right)^r a_n</mrow>
             </md>
             in which <m>\lambda_n</m> is any real function of <m>n</m> which tends to infinity with <m>n</m>. A series for which
-            this limit exists is said to be <sq>summable <m>(Rr)</m> with sum function <m>\lambda_n</m>.</sq>
+            this limit exists is said to be <sq><term>summable <m>(Rr)</m></term> with <term>sum function</term> <m>\lambda_n</m>.</sq>
         </p>
     </section>
 

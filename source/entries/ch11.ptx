@@ -11,7 +11,7 @@
         <title>Definition of an integral equation</title>
 
         <p>
-            An integral equation is one which involves an unknown function under
+            An <term>integral equation</term> is one which involves an unknown function under
             the sign of integration; and the process of determining the unknown function
             is called solving the equation<!-- Original: footnote * --><fn>Except in the case of Fourier's integral (<xref ref="ch9-section-fourier-integral" text="custom">§ 9·7</xref>) we practically <em>always</em> need <em>continuous</em>
             solutions of integral equations.</fn>.
@@ -157,13 +157,13 @@
             complex) and <m>K(x, \xi)</m> is subject to the conditions<!-- Original: footnote † --><fn>The reader will observe that if <m>K(x, \xi) = 0</m> <m>(\xi \gt x)</m>, the equation may be written
             <!-- Displayed in the original; PreTeXt allows no display inside a footnote, so it is inline here. -->
             <m>\displaystyle \phi(x) = f(x) + \lambda \int_a^x K(x, \xi) \phi(\xi)\, d\xi.</m>
-            This is called an equation with <em>variable upper limit</em>.</fn> laid down in § <xref ref="ch11-section-definition" text="custom">11·1</xref>.
-            <m>K(x, \xi)</m> is called the <em>nucleus</em><!-- Original: footnote ‡ --><fn>Another term is <em>kernel</em>; French <em>noyau</em>, German <em>Kern</em>.</fn> of the equation.
+            This is called an equation with <term>variable upper limit</term>.</fn> laid down in § <xref ref="ch11-section-definition" text="custom">11·1</xref>.
+            <m>K(x, \xi)</m> is called the <term>nucleus</term><!-- Original: footnote ‡ --><fn>Another term is <term>kernel</term>; French <em>noyau</em>, German <em>Kern</em>.</fn> of the equation.
         </p>
 
         <p>
-            This integral equation is known as <em>Fredholm's equation</em> or <em>the integral
-            equation of the second kind</em> (see § <xref ref="ch11-section-first-second-kinds" text="custom">11·3</xref>). It was observed by Volterra that an
+            This integral equation is known as <term>Fredholm's equation</term> or <term>the integral
+            equation of the second kind</term> (see § <xref ref="ch11-section-first-second-kinds" text="custom">11·3</xref>). It was observed by Volterra that an
             equation of this type could be regarded as a limiting form of a system
             of linear equations. Fredholm's investigation involved the tentative carrying
             out of a similar limiting process, and justifying it by the reasoning given
@@ -512,7 +512,7 @@
         <title>Volterra's reciprocal functions</title>
 
         <p>
-            Two functions <m>K(x, y)</m>, <m>k(x, y; \lambda)</m> are said to be <em>reciprocal</em> if they are
+            Two functions <m>K(x, y)</m>, <m>k(x, y; \lambda)</m> are said to be <term>reciprocal</term> if they are
             bounded in the ranges <m>a \leqslant x, y \leqslant b</m>, if any discontinuities they may have are
             regularly distributed (§ <xref ref="ch11-section-definition" text="custom">11·1</xref>, footnote), and if
             <md>
@@ -605,15 +605,15 @@
         <title>Homogeneous integral equations</title>
 
         <p>
-            The equation <m>\phi(x) = \lambda \int_a^b K(x, \xi) \phi(\xi)\, d\xi</m> is called a homogeneous integral
-            equation. We have seen (§ <xref ref="ch11-section-fredholm-solution" text="custom">11·21</xref> corollary) that the only continuous solution
+            The equation <m>\phi(x) = \lambda \int_a^b K(x, \xi) \phi(\xi)\, d\xi</m> is called a <term>homogeneous integral
+            equation</term>. We have seen (§ <xref ref="ch11-section-fredholm-solution" text="custom">11·21</xref> corollary) that the only continuous solution
             of the homogeneous equation, when <m>D(\lambda) \neq 0</m>, is <m>\phi(x) = 0</m>.
         </p>
 
         <p>
             The roots of the equation <m>D(\lambda) = 0</m> are therefore of considerable
             importance in the theory of the integral equation. They are called the
-            <em>characteristic numbers</em><!-- Original: footnote † --><fn>French <em>valeurs caractéristiques</em>, German <em>Eigenwerthe</em>.</fn> <em>of the nucleus</em>.
+            <term>characteristic numbers</term><!-- Original: footnote † --><fn>French <em>valeurs caractéristiques</em>, German <em>Eigenwerthe</em>.</fn> <em>of the nucleus</em>.
         </p>
 
         <p>
@@ -720,12 +720,12 @@
         <title>Integral equations of the first and second kinds</title>
 
         <p>
-            Fredholm's equation is sometimes called an <em>integral equation of the second
-            kind</em>; while the equation
+            Fredholm's equation is sometimes called an <term>integral equation of the second
+            kind</term>; while the equation
             <md>
                 <mrow>f(x) = \lambda \int_a^b K(x, \xi) \phi(\xi)\, d\xi</mrow>
             </md>
-            is called the <em>integral equation of the first kind</em>.
+            is called the <term>integral equation of the first kind</term>.
         </p>
 
         <p>
@@ -738,7 +738,7 @@
         </p>
 
         <p>
-            These are described as equations with <em>variable upper limits</em>.
+            These are described as equations with <term>variable upper limits</term>.
         </p>
     </section>
 
@@ -748,7 +748,7 @@
 
         <p>
             The equation of the first kind with variable upper limit is frequently
-            known as Volterra's equation. The problem of solving it has been reduced
+            known as <term>Volterra's equation</term>. The problem of solving it has been reduced
             by that writer to the solution of Fredholm's equation.
         </p>
 
@@ -874,7 +874,7 @@
         </p>
 
         <p>
-            The functions <m>K_m(x, \xi)</m> are called <em>iterated</em> functions.
+            The functions <m>K_m(x, \xi)</m> are called <term>iterated</term> functions.
         </p>
     </section>
     <!-- page 217 (PDF 229) -->
@@ -883,7 +883,7 @@
         <title>Symmetric nuclei</title>
 
         <p>
-            Let <m>K_1(x, y) \equiv K_1(y, x)</m>; then the nucleus <m>K(x, y)</m> is said to be <em>symmetric</em>.
+            Let <m>K_1(x, y) \equiv K_1(y, x)</m>; then the nucleus <m>K(x, y)</m> is said to be <term>symmetric</term>.
         </p>
 
         <p>
@@ -982,8 +982,8 @@
         <title>Orthogonal functions</title>
 
         <p>
-            The real continuous functions <m>\phi_1(x)</m>, <m>\phi_2(x)</m>, <m>\ldots</m> are said to be orthogonal
-            and normal<!-- Original: footnote * --><fn>They are said to be orthogonal if the first equation only is satisfied; the systematic study
+            The real continuous functions <m>\phi_1(x)</m>, <m>\phi_2(x)</m>, <m>\ldots</m> are said to be <term>orthogonal
+            and normal</term><!-- Original: footnote * --><fn>They are said to be <term>orthogonal</term> if the first equation only is satisfied; the systematic study
             of such functions is due to Murphy, <pubtitle>Camb. Phil. Trans.</pubtitle>, Vols. <init>IV</init>. and <init>V</init>.</fn> for the range <m>(a, b)</m> if
             <md>
                 <mrow>\int_a^b \phi_m(x) \phi_n(x)\, dx \begin{cases} = 0 \amp (m \neq n), \\ = 1 \amp (m = n). \end{cases}</mrow>
@@ -1165,7 +1165,7 @@
         </p>
 
         <p>
-            These <m>n</m> orthogonal functions are called <em>characteristic functions</em> (or <em>autofunctions</em>) corresponding to <m>\lambda_0</m>.
+            These <m>n</m> orthogonal functions are called <term>characteristic functions</term> (or <term>autofunctions</term>) corresponding to <m>\lambda_0</m>.
         </p>
 
         <p>

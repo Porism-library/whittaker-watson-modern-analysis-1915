@@ -20,7 +20,7 @@
         </p>
 
         <p>
-            (I) <em>Laplace's equation</em>
+            (I) <term>Laplace's equation</term>
             <md>
                 <mrow>\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2} = 0,</mrow>
             </md>
@@ -70,7 +70,7 @@
 
         <!-- page 380 (PDF 392) -->
         <p>
-            (II) <em>The equation of wave motions</em>
+            (II) <term>The equation of wave motions</term>
             <md>
                 <mrow>\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2} = \frac{1}{c^2} \frac{\partial^2 V}{\partial t^2}.</mrow>
             </md>
@@ -87,7 +87,7 @@
         </p>
 
         <p>
-            (III) <em>The equation of conduction of heat</em>
+            (III) <term>The equation of conduction of heat</term>
             <md>
                 <mrow>\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2} = \frac{1}{k} \frac{\partial V}{\partial t}.</mrow>
             </md>
@@ -115,7 +115,7 @@
         </p>
 
         <p>
-            (V) <em>The equation of telegraphy</em>
+            (V) <term>The equation of telegraphy</term>
             <md>
                 <mrow>LK \frac{\partial^2 V}{\partial t^2} + KR \frac{\partial V}{\partial t} = \frac{\partial^2 V}{\partial x^2}.</mrow>
             </md>
@@ -222,7 +222,7 @@
             </md>
             <!-- page 382 (PDF 394) -->
             where <m>a</m> is some positive constant<!-- Original: footnote * --><fn>The functions of applied mathematics satisfy this condition.</fn>. If this expansion exists, <m>V</m> is said to
-            be analytic at <m>(x_0, y_0, z_0)</m>. It can be proved by the methods of <xref ref="ch3-section-power-series" text="custom">§§ 3·7</xref>, <xref ref="ch4-section-infinite-series" text="custom">4·7</xref>
+            be <term>analytic</term> at <m>(x_0, y_0, z_0)</m>. It can be proved by the methods of <xref ref="ch3-section-power-series" text="custom">§§ 3·7</xref>, <xref ref="ch4-section-infinite-series" text="custom">4·7</xref>
             that the series converges uniformly throughout the domain indicated and
             may be differentiated term-by-term with regard to <m>X</m>, <m>Y</m> or <m>Z</m> any number of
             times at points inside the domain.
@@ -473,8 +473,8 @@
             <md>
                 <mrow>A_n P_n(\cos\theta) + \sum_{m=1}^{n} \left(A_n^{(m)} \cos m\phi + B_n^{(m)} \sin m\phi\right) P_n^m(\cos\theta),</mrow>
             </md>
-            where <m>n</m> is a positive integer, is called a <em>surface harmonic</em> of degree <m>n</m>;
-            a surface harmonic of degree <m>n</m> multiplied by <m>r^n</m> is called a <em>solid harmonic</em>
+            where <m>n</m> is a positive integer, is called a <term>surface harmonic</term> of degree <m>n</m>;
+            a surface harmonic of degree <m>n</m> multiplied by <m>r^n</m> is called a <term>solid harmonic</term>
             of degree <m>n</m>.
         </p>
 
@@ -1344,8 +1344,8 @@
             <statement>
                 <p>
                     <!-- The footnote mark * is printed after the example number ("21*."); the note is hung on the first word of the example. -->
-                    If<!-- Original: footnote * --><fn>The functions introduced in examples <xref ref="ch18-example-21" text="custom">21</xref> and <xref ref="ch18-example-22" text="custom">22</xref> are known as <em>internal</em> and <em>external
-                    spheroidal harmonics</em> respectively.</fn> <m>(r, \theta, \phi)</m> are spheroidal coordinates, defined by the equations
+                    If<!-- Original: footnote * --><fn>The functions introduced in examples <xref ref="ch18-example-21" text="custom">21</xref> and <xref ref="ch18-example-22" text="custom">22</xref> are known as <term>internal</term> and <term>external
+                    spheroidal harmonics</term> respectively.</fn> <m>(r, \theta, \phi)</m> are spheroidal coordinates, defined by the equations
                     <md>
                         <mrow>x = c(r^2 + 1)^{\frac{1}{2}} \sin\theta \cos\phi, \quad y = c(r^2 + 1)^{\frac{1}{2}} \sin\theta \sin\phi, \quad z = cr \cos\theta,</mrow>
                     </md>

@@ -13,7 +13,7 @@
         <p>
             When it is desired to obtain definite numerical results in problems
             involving Elliptic functions, the calculations are most simply performed
-            with the aid of certain auxiliary functions known as <em>Theta-functions</em>. These
+            with the aid of certain auxiliary functions known as <term>Theta-functions</term>. These
             functions are of considerable intrinsic interest, apart from their connexion
             with Elliptic functions, and we shall now give an account of their fundamental
             properties.
@@ -35,9 +35,9 @@
         <!-- Small type in the original (the Note, PDF 467-468) -->
         <p>
             [Note. The first function of the Theta-function type to appear in Analysis was the
-            <em>Partition function</em><!-- Original: footnote † --><fn>The Partition function and associated functions have been studied by Gauss (<pubtitle>Werke</pubtitle>, <init>II</init>.
+            <term>Partition function</term><!-- Original: footnote † --><fn>The Partition function and associated functions have been studied by Gauss (<pubtitle>Werke</pubtitle>, <init>II</init>.
             pp. 16<ndash/>21 and <init>III</init>. pp. 433<ndash/>480) and Cauchy (<pubtitle>Comptes Rendus</pubtitle>, <init>X</init>. p. 179). For a discussion of
-            properties of various functions involving what are known as <em>Basic numbers</em> (which are closely
+            properties of various functions involving what are known as <term>Basic numbers</term> (which are closely
             connected with Partition functions) see Jackson, <pubtitle>Proc. Royal Soc.</pubtitle> <init>LXXIV</init>., <pubtitle>Proc. London Math.
             Soc.</pubtitle> (1) <init>XXVIII</init>. and (2) <init>I</init>., <init>II</init>.; and Watson, <pubtitle>Camb. Phil. Trans.</pubtitle> <init>XXI</init>. A fundamental formula in
             the theory of Basic numbers was given by Heine, <pubtitle>Kugelfunktionen</pubtitle>, <init>I</init>. p. 107.</fn> <m>\prod_{n=1}^{\infty} (1 - x^n z)^{-1}</m> of Euler, <pubtitle>Introductio in Analysin Infinitorum</pubtitle>, 1748,
@@ -115,10 +115,10 @@
         </p>
 
         <p>
-            In consequence of these results, <m>\vartheta(z, q)</m> is called a <em>quasi doubly-periodic
-            function</em> of <m>z</m>. The effect of increasing <m>z</m> by <m>\pi</m> or <m>\pi\tau</m> is the same as the effect
+            In consequence of these results, <m>\vartheta(z, q)</m> is called a <term>quasi doubly-periodic
+            function</term> of <m>z</m>. The effect of increasing <m>z</m> by <m>\pi</m> or <m>\pi\tau</m> is the same as the effect
             of multiplying <m>\vartheta(z, q)</m> by <m>1</m> or <m>-q^{-1} e^{-2iz}</m>, and accordingly <m>1</m> and <m>-q^{-1} e^{-2iz}</m> are
-            called the <em>multipliers</em> or <em>periodicity factors</em> associated with the <em>periods</em> <m>\pi</m> and
+            called the <term>multipliers</term> or <term>periodicity factors</term> associated with the <em>periods</em> <m>\pi</m> and
             <m>\pi\tau</m> respectively.
         </p>
     </section>
@@ -1426,8 +1426,8 @@
         </p>
 
         <p>
-            The constant <m>k</m> is called the <em>modulus</em>; if <m>k'^{\frac{1}{2}} = \vartheta_4/\vartheta_3</m>, so that <m>k^2 + k'^2 = 1</m>,
-            <m>k'</m> is called the <em>complementary modulus</em>. The quasi-periods <m>\pi\vartheta_3^2</m>, <m>\pi\tau\vartheta_3^2</m> are
+            The constant <m>k</m> is called the <term>modulus</term>; if <m>k'^{\frac{1}{2}} = \vartheta_4/\vartheta_3</m>, so that <m>k^2 + k'^2 = 1</m>,
+            <m>k'</m> is called the <term>complementary modulus</term>. The quasi-periods <m>\pi\vartheta_3^2</m>, <m>\pi\tau\vartheta_3^2</m> are
             usually written <m>2K</m>, <m>2iK'</m>, so that <m>\operatorname{sn}(u, k)</m> has periods <m>4K</m>, <m>2iK'</m>.
         </p>
 
@@ -1637,7 +1637,7 @@
 
         <p>
             The method just indicated has the advantage of exhibiting the potentialities of what
-            are known as <em>modular functions</em>. The general theory of these functions (which are of
+            are known as <term>modular functions</term>. The general theory of these functions (which are of
             great importance in connexion with the Theories of Transformation of Elliptic Functions)
             has been considered in a treatise by Klein and Fricke<!-- Original: footnote † --><fn>F. Klein, <pubtitle>Vorlesungen über die Theorie der elliptischen Modulfunktionen, ausgearbeitet
             und vervollständigt von</pubtitle> R. Fricke. (Leipzig, 1890.)</fn>.
@@ -1841,7 +1841,7 @@
         <p>
             It will now be shewn that, unless<!-- Original: footnote * --><fn>It is shewn in § <xref ref="ch21-section-values-on-contour" text="custom">21·712</xref> that, if <m>c \geqslant 1</m> or <m>c \leqslant 0</m>, then <m>f(\tau) - c</m> has a zero on the contour.</fn> <m>c \geqslant 1</m> or <m>c \leqslant 0</m>, the equation <m>f(\tau) - c = 0</m> has one, and
             only one, root inside the contour, provided that <m>FE</m> is sufficiently distant from the real
-            axis. This root will be called the <em>principal root</em> of the equation.
+            axis. This root will be called the <term>principal root</term> of the equation.
         </p>
 
         <p>

@@ -16,7 +16,7 @@
             numbers, so connected that, if <m>z</m> is given any one of a certain set of values,
             corresponding values of <m>\zeta</m> can be determined, e.g. if <m>\zeta</m> is the square of <m>z</m>, or if
             <m>\zeta = 1</m> when <m>z</m> is real and <m>\zeta = 0</m> for all other values of <m>z</m>, then <m>\zeta</m> is said to be a
-            function of <m>z</m>.
+            <term>function</term> of <m>z</m>.
         </p>
 
         <p>
@@ -60,7 +60,7 @@
             <md>
                 <mrow>\zeta = re^{i\theta},</mrow>
             </md>
-            then draw the surface <m>r = r(x, y)</m><mdash/>which may be called the <em>modular-surface</em> of the
+            then draw the surface <m>r = r(x, y)</m><mdash/>which may be called the <term>modular-surface</term> of the
             function<mdash/>and on it to express the values of <m>\theta</m> by surface-markings. It might be
             possible to modify this suggestion in various ways by representing <m>\theta</m> by curves drawn
             on the surface <m>r = r(x, y)</m>.
@@ -90,7 +90,7 @@
             <md>
                 <mrow>|f(x) - l| \lt \epsilon,</mrow>
             </md>
-            whenever <m>|x - x_1| \lt \eta</m>, <m>x \neq x_1</m>, and <m>a \leqslant x \leqslant b</m>, then <m>l</m> is called the limit of <m>f(x)</m>
+            whenever <m>|x - x_1| \lt \eta</m>, <m>x \neq x_1</m>, and <m>a \leqslant x \leqslant b</m>, then <m>l</m> is called the <term>limit</term> of <m>f(x)</m>
             as <m>x \to x_1</m>.
         </p>
 
@@ -103,7 +103,7 @@
 
         <p>
             If <m>f(x_1 + 0)</m>, <m>f(x_1)</m>, <m>f(x_1 - 0)</m> all exist and are equal, we say that <m>f(x)</m> is
-            <em>continuous</em> at <m>x_1</m>; so that if <m>f(x)</m> is continuous at <m>x_1</m>, then, given <m>\epsilon</m>, we can find
+            <term>continuous</term> at <m>x_1</m>; so that if <m>f(x)</m> is continuous at <m>x_1</m>, then, given <m>\epsilon</m>, we can find
             <m>\eta</m> such that
             <md>
                 <mrow>|f(x) - f(x_1)| \lt \epsilon,</mrow>
@@ -112,10 +112,10 @@
         </p>
 
         <p>
-            If <m>l_+</m> and <m>l_-</m> exist but are unequal, <m>f(x)</m> is said to have an <em>ordinary
-            discontinuity</em><!-- Original: footnote * --><fn>If a function is said to have ordinary discontinuities at certain points of an interval it
-            is implied that it is continuous at all other points of the interval.</fn> at <m>x_1</m>; and if <m>l_+ = l_- \neq f(x_1)</m>, <m>f(x)</m> is said to have a <em>removable
-            discontinuity</em> at <m>x_1</m>.
+            If <m>l_+</m> and <m>l_-</m> exist but are unequal, <m>f(x)</m> is said to have an <term>ordinary
+            discontinuity</term><!-- Original: footnote * --><fn>If a function is said to have ordinary discontinuities at certain points of an interval it
+            is implied that it is continuous at all other points of the interval.</fn> at <m>x_1</m>; and if <m>l_+ = l_- \neq f(x_1)</m>, <m>f(x)</m> is said to have a <term>removable
+            discontinuity</term> at <m>x_1</m>.
         </p>
 
         <p>
@@ -137,7 +137,7 @@
         <p>
             The popular idea of continuity, so far as it relates to a real variable <m>f(x)</m> depending
             on another real variable <m>x</m>, is somewhat different from that just considered, and may
-            perhaps best be expressed by the statement <q>The function <m>f(x)</m> is said to depend continuously
+            perhaps best be expressed by the statement <q>The function <m>f(x)</m> is said to <term>depend continuously</term>
             on <m>x</m> if, as <m>x</m> passes through the series of all values intermediate between any
             two adjacent values <m>x_1</m> and <m>x_2</m>, <m>f(x)</m> passes through the series of all values intermediate
             between the corresponding values <m>f(x_1)</m> and <m>f(x_2)</m>.</q>
@@ -197,11 +197,11 @@
 
         <p>
             Then the set of points with coordinates <m>(x, y)</m> corresponding to these values
-            of <m>t</m> is called a <em>simple curve</em>. If
+            of <m>t</m> is called a <term>simple curve</term>. If
             <md>
                 <mrow>x(a) = x(b), \quad y(a) = y(b),</mrow>
             </md>
-            the simple curve is said to be <em>closed</em>.
+            the simple curve is said to be <term>closed</term>.
         </p>
 
         <!-- Small type in the original -->
@@ -216,7 +216,7 @@
         </example>
 
         <p>
-            A <em>two-dimensional continuum</em> is a set of points in a plane possessing the
+            A <term>two-dimensional continuum</term> is a set of points in a plane possessing the
             following two properties:
         </p>
 
@@ -252,27 +252,27 @@
         <!-- page 44 (PDF 56) -->
         <p>
             (I) A simple closed curve divides the plane into two continua (the
-            <sq>interior</sq> and the <sq>exterior</sq>).
+            <sq><term>interior</term></sq> and the <sq><term>exterior</term></sq>).
         </p>
 
         <p>
             (II) If <m>P</m> be a point on the curve and <m>Q</m> be a point not on the curve,
             the angle between <m>QP</m> and <m>Ox</m> increases by <m>\pm 2\pi</m> or by zero, as <m>P</m> describes
             the curve, according as <m>Q</m> is an interior point or an exterior point. If the
-            increase is <m>+2\pi</m>, <m>P</m> is said to describe the curve <sq>counterclockwise.</sq>
+            increase is <m>+2\pi</m>, <m>P</m> is said to describe the curve <sq><term>counterclockwise</term>.</sq>
         </p>
 
         <p>
             A continuum formed by the interior of a simple curve is sometimes called
-            <em>an open two-dimensional region</em>, or briefly an <em>open region</em>, and the curve is
-            called its <em>boundary</em>; such a continuum with its boundary is then called <em>a
-            closed two-dimensional region</em>, or briefly a <em>closed region</em> or <em>domain</em>.
+            <term>an open two-dimensional region</term>, or briefly an <term>open region</term>, and the curve is
+            called its <term>boundary</term>; such a continuum with its boundary is then called <term>a
+            closed two-dimensional region</term>, or briefly a <term>closed region</term> or <term>domain</term>.
         </p>
 
         <p>
-            A simple curve is sometimes called <em>a closed one-dimensional region</em>; a
-            simple curve <em>with its end-points omitted</em> is then called an <em>open one-dimensional
-            region</em>.
+            A simple curve is sometimes called <term>a closed one-dimensional region</term>; a
+            simple curve <em>with its end-points omitted</em> is then called an <term>open one-dimensional
+            region</term>.
         </p>
     </section>
 
@@ -286,7 +286,7 @@
         </p>
 
         <p>
-            Then <m>f(z)</m> is said to be continuous at <m>z_1</m>, if given any positive number <m>\epsilon</m>,
+            Then <m>f(z)</m> is said to be <term>continuous</term> at <m>z_1</m>, if given any positive number <m>\epsilon</m>,
             we can find a corresponding positive number <m>\eta</m> such that
             <md>
                 <mrow>|f(z) - f(z_1)| \lt \epsilon,</mrow>
@@ -362,12 +362,12 @@
         </p>
 
         <p>
-            If this number <m>N</m> exists, the series is said to <alert>converge uniformly</alert>
+            If this number <m>N</m> exists, the series is said to <alert><term>converge uniformly</term></alert>
             throughout the region.
         </p>
 
         <p>
-            If no such number <m>N</m> exists, the convergence is said to be non-uniform<!-- Original: footnote * --><fn>The reader who is unacquainted with the concept of uniformity of convergence will find it
+            If no such number <m>N</m> exists, the convergence is said to be <term>non-uniform</term><!-- Original: footnote * --><fn>The reader who is unacquainted with the concept of uniformity of convergence will find it
             made much clearer by consulting Bromwich, <pubtitle>Infinite Series</pubtitle>, Chap. <init>VII</init>., where an illuminating
             account of Osgood's graphical investigation<!-- The page shows "invest gation": the i did not print. --> is given.</fn>.
         </p>
@@ -380,7 +380,7 @@
         </p>
 
         <p>
-            We define the phrase <sq>uniformity of convergence <em>near</em> a point <m>z</m></sq> to mean
+            We define the phrase <sq><term>uniformity of convergence</term> <em>near</em> a point <m>z</m></sq> to mean
             that there is a definite positive number <m>\delta</m> such that the series converges
             uniformly in the domain common to the circle <m>|z - z_1| \leqslant \delta</m> and the region in
             which the series converges.
@@ -700,7 +700,7 @@
         <p>
             <!-- The footnote mark † is printed on the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             A convergent product<!-- Original: footnote † (on the heading) --><fn>The definition is, effectively, that given by Osgood, <pubtitle>Funktionentheorie</pubtitle>, p. 462. The
-            condition here given for uniformity of convergence is also established in that work.</fn> <m>\prod\limits_{n=1}^{\infty} \{1 + u_n(z)\}</m> is said to converge uniformly in a domain of values
+            condition here given for uniformity of convergence is also established in that work.</fn> <m>\prod\limits_{n=1}^{\infty} \{1 + u_n(z)\}</m> is said to <term>converge uniformly</term> in a domain of values
             of <m>z</m> if, given <m>\epsilon</m>, we can find <m>m</m> <em>independent</em> of <m>z</m> such that
             <md>
                 <!-- The closing modulus bar did not print; it is supplied, as the opening bar requires it. -->
@@ -934,8 +934,8 @@
             function <m>f(z, \zeta)</m> is said to satisfy the inequality <em>uniformly</em> for all points <m>z</m> of
             <!-- page 53 (PDF 65) -->
             the region. And if a function <m>\phi(z)</m> possesses some property, for every positive
-            value of <m>\epsilon</m>, in virtue of the inequality <m>|f(z, \zeta)| \lt \epsilon</m>, <m>\phi(z)</m> is then said to <em>possess
-            the property uniformly</em>.
+            value of <m>\epsilon</m>, in virtue of the inequality <m>|f(z, \zeta)| \lt \epsilon</m>, <m>\phi(z)</m> is then said to <term>possess
+            the property uniformly</term>.
         </p>
 
         <!-- Small type in the original, from here to the end of § 3·5 -->
@@ -1004,7 +1004,7 @@
         </theorem>
 
         <p>
-            A closed interval of the nature just described will be called a <em>suitable</em>
+            A closed interval of the nature just described will be called a <term>suitable</term>
             interval, and will be said to satisfy condition <m>(A)</m>.
         </p>
 
@@ -1186,9 +1186,9 @@
             section in which the <m>R</m>-class consists of those numbers <m>r</m> such that <m>r \gt f(x)</m>
             <!-- page 56 (PDF 68) -->
             for all values of <m>x</m> in the range <m>(a, b)</m>, and the <m>L</m>-class of all other numbers.
-            This section defines a number <m>\alpha</m> such that <m>f(x) \leqslant \alpha</m>, but, if <m>\delta</m> be <em>any</em> positive
+            This section defines a number <m>\alpha</m> such that <m>f(x) \leqslant \alpha</m>, but, if <m>\delta</m> be <term>any</term> positive
             number, values of <m>x</m> in the range exist such that <m>f(x) \gt \alpha - \delta</m>. Then <m>\alpha</m> is
-            called the <em>upper bound</em> of <m>f(x)</m>; and the theorem states that a number <m>x'</m>
+            called the <term>upper bound</term> of <m>f(x)</m>; and the theorem states that a number <m>x'</m>
             in the range can be found such that <m>f(x') = \alpha</m>.
         </p>
 
@@ -1271,11 +1271,11 @@
 
         <p>
             Then <m>|f(a) - f(x_1)| + |f(x_1) - f(x_2)| + \ldots + |f(x_n) - f(b)|</m> is called the
-            <em>fluctuation</em> of <m>f(x)</m> in the range <m>(a, b)</m> for the set of subdivisions <m>x_1</m>, <m>x_2</m>, <m>\ldots</m> <m>x_n</m>.
+            <term>fluctuation</term> of <m>f(x)</m> in the range <m>(a, b)</m> for the set of subdivisions <m>x_1</m>, <m>x_2</m>, <m>\ldots</m> <m>x_n</m>.
             <!-- page 57 (PDF 69) -->
             If the fluctuation have an upper bound <m>F_a^b</m>, independent of <m>n</m>, for all choices of
-            <m>x_1</m>, <m>x_2</m>, <m>\ldots</m> <m>x_n</m>, then <m>f(x)</m> is said to have <em>limited</em> total <em>fluctuation</em> in the range
-            <m>(a, b)</m>. <m>F_a^b</m> is called the <em>total fluctuation</em> in the range.
+            <m>x_1</m>, <m>x_2</m>, <m>\ldots</m> <m>x_n</m>, then <m>f(x)</m> is said to have <term>limited</term> total <term>fluctuation</term> in the range
+            <m>(a, b)</m>. <m>F_a^b</m> is called the <term>total fluctuation</term> in the range.
         </p>
 
         <!-- Small type in the original (the examples of § 3·64) -->
