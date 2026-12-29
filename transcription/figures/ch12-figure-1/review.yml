@@ -1,0 +1,9 @@
+figure: ch12-figure-1
+findings:
+  - kind: label
+    severity: minor
+    where: "label C, above the upper arrowhead near (532, 232)"
+    scan_shows: "An upright C, set in the same upright type as the O label beside the origin."
+    redraw_shows: "An italic math C ($C$), while O is set upright (\\mathrm{O}). The two labels no longer match each other or the print. The text's own $C$ is italic, so this may be a deliberate choice, but it differs from the scan."
+    confidence: medium
+summary: "The redraw matches the scan closely: the loop's shape, the axis from O, where the branches end, and where both arrowheads sit and which way they point all agree within a line's width. The annotations are correct, and the contour C and the origin O can both be found in the tree. The only difference is that the C label is italic where the scan prints it upright."

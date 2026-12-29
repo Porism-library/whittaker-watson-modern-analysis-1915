@@ -1320,12 +1320,80 @@
         <!-- Original: unnumbered figure with no caption, page 141 (PDF 153) -->
         <figure xml:id="ch7-figure-borel-polygon">
             <caption/>
-            <image source="ch7-figure-1" width="55%">
+            <image width="55%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-1.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A circle with centre O. Straight lines run from O to six points, marked by dots, on or outside the circle; through each point a line is drawn perpendicular to the line joining it to O. Five of these perpendiculars bound a five-sided polygon that contains the circle and the origin; the point at the bottom lies on the circle, so the lowest side touches the circle there. The sixth point lies beyond the polygon, and the short line through it forms no side.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-1-diagram">
+                    <diagram dimensions="(938,833)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,938,833)">
+                        <definition>O=(438.3,348)</definition>
+                        <definition>A=(77.5,448.5)</definition>
+                        <definition>B=(553,695.5)</definition>
+                        <definition>C=(906.6,347)</definition>
+                        <definition>D=(490.1,154.8)</definition>
+                        <definition>E=(253.5,104)</definition>
+                        <definition>F=(606.6,75.5)</definition>
+                        <definition>V1=(180,817.6)</definition>
+                        <definition>V2=(906.6,584)</definition>
+                        <definition>V3=(906.6,268.4)</definition>
+                        <definition>V4=(266.3,93.1)</definition>
+                        <definition>V5=(27.9,275.5)</definition>
+
+                        <circle at="circle" center="O" radius="200" stroke="black" thickness="3"/>
+
+                        <group at="rays">
+                          <line at="ray-a" endpoints="(O,A)" thickness="2.5"/>
+                          <line at="ray-b" endpoints="(O,B)" thickness="2.5"/>
+                          <line at="ray-c" endpoints="(O,C)" thickness="3"/>
+                          <line at="ray-d" endpoints="(O,D)" thickness="2.5"/>
+                          <line at="ray-e" endpoints="(O,E)" thickness="2.5"/>
+                          <line at="ray-f" endpoints="(O,F)" thickness="2"/>
+                        </group>
+
+                        <polygon at="polygon" points="(V1,B,V2,C,V3,D,V4,E,V5,A)" closed="yes" stroke="black" thickness="3"/>
+                        <line at="perp-f" endpoints="((503.8,14.4),(720,144))" thickness="2.5"/>
+
+                        <point at="A" p="A" size="6" fill="black"/>
+                        <point at="B" p="B" size="6" fill="black"/>
+                        <point at="C" p="C" size="6" fill="black"/>
+                        <point at="D" p="D" size="5.5" fill="black"/>
+                        <point at="E" p="E" size="6.5" fill="black"/>
+                        <point at="F" p="F" size="6" fill="white" stroke="black" thickness="2.5"/>
+
+                        <label at="lab-O" anchor="(426,373)" alignment="c"><m>\mathrm{O}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Borel's polygon. A circle with centre O; six unlettered points, the singularities, marked by dots, with a line from O to each and, through each, a line perpendicular to that line. Five of the perpendiculars bound a polygon containing the circle. Four parts.">
+                          <annotation ref="circle" text="The circle about O, inside the polygon.">
+                            <annotation ref="O" text="O, the origin, the centre of the circle, where the six lines from O meet."><annotation ref="lab-O"/></annotation>
+                          </annotation>
+                          <annotation ref="rays" text="Six straight lines from O, one to each marked point.">
+                            <annotation ref="ray-a" text="Line from O to the point on the left side of the polygon."/>
+                            <annotation ref="ray-b" text="Line from O to the point on the upper side."/>
+                            <annotation ref="ray-c" text="Line from O, horizontal as drawn, to the point on the right side."/>
+                            <annotation ref="ray-d" text="Line from O down to the point at the bottom of the circle, a radius."/>
+                            <annotation ref="ray-e" text="Line from O to the point on the lower left side."/>
+                            <annotation ref="ray-f" text="Line from O to the sixth point, below and right, outside the polygon."/>
+                          </annotation>
+                          <annotation ref="polygon" text="The five-sided polygon, with the origin inside it. Each side passes through one marked point, perpendicular to the line from O to that point.">
+                            <annotation ref="A" text="Point on the left side of the polygon."/>
+                            <annotation ref="B" text="Point on the upper side of the polygon."/>
+                            <annotation ref="C" text="Point on the right side of the polygon."/>
+                            <annotation ref="D" text="Point on the circle at its bottom; the lower right side touches the circle here."/>
+                            <annotation ref="E" text="Point on the lower left side of the polygon, near its lowest corner."/>
+                          </annotation>
+                          <annotation ref="sixth" text="The sixth point, beyond the polygon, and the short line through it perpendicular to the line from O. It forms no side of the polygon.">
+                            <annotation ref="F" text="The sixth point, drawn as a small open circle."/>
+                            <annotation ref="perp-f" text="Short line through the sixth point, perpendicular to the line from O."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

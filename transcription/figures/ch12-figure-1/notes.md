@@ -1,0 +1,8 @@
+# ch12-figure-1 (Hankel's contour), notes
+
+- Size: 1000 x 308 units. I traced the contour from `sample 20` columns and `sample 10 --rows`. Its leftmost point is at about (64, 138), its top at about (180, 256) and its bottom at about (180, 19.5). The upper branch ends at about (838, 188) and the lower at about (836, 94). The two branches are not symmetric about the axis (the lower one is about 4 units closer to it on the right), and I kept that.
+- The axis runs from O at (198, 136.5) to (881, 140.2). It is drawn tilted slightly upward to the right, as in the scan. All strokes are about 4 units thick.
+- Arrowheads: in the scan they are open chevrons with barbs about 22 units long at about 45 degrees. The upper one points left with its vertex at (534, 197.5); the lower one points right with its vertex at (541, 83.1). The contour is drawn as three splines (upper branch, loop, lower branch) so that each arrowhead can come from `arrows="1"` at a spline's end. Settings: `arrow-width="11"` and `arrow-angles="(45,51)"`, so the head is a thin swept-back chevron rather than PreFigure's default filled head.
+- Labels: the scan prints a sans-serif "O" and "C". O is set upright (`\mathrm{O}`). C is italic `C`, as the text names the contour. Both are scaled 1.5 to match the scan's letter height, and I placed them by their centres from zooms.
+- Left out: two specks of dirt near the left edge (about (40, 300) and (35, 40)) and the faint cut-edge lines at the bottom left.
+- The text fixes no exact incidences beyond what is described: the contour goes round O, doesn't pass through it, and runs right to left above the axis and left to right below it.

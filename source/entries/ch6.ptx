@@ -592,7 +592,8 @@
         <!-- The print has no number or caption for this figure; it stands beside the text, at the right. -->
         <figure xml:id="ch6-figure-contour-x-power">
             <caption/>
-            <image source="ch6-figure-1" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-1.pdf, which stays beside it. -->
                 <description><p>
                     The contour C of section 6·24: a large circle of radius rho about the origin O, described
                     counter-clockwise, cut along the positive real axis; a small circle of radius delta about O,
@@ -601,6 +602,58 @@
                     large one, the lower one directed inwards. The point where the lines meet the large
                     circle is marked rho. Arrows show the sense of description.
                 </p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-1-diagram">
+                    <diagram dimensions="(700,708)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,700,708)">
+                        <definition>O=(324.4,364.7)</definition>
+                        <definition>C=(324,364.5)</definition>
+                        <definition>R1=(620,371)</definition>
+                        <definition>R2=(620,355.5)</definition>
+                        <definition>S1=(361.6,371)</definition>
+                        <definition>S2=(361.6,355.5)</definition>
+
+                        <group at="big-circle">
+                          <arc center="C" radius="296" range="(1.3,358.2)" degrees="yes" stroke="black" thickness="3.5"/>
+                          <arc center="C" radius="296" range="(27,30.1)" degrees="yes" stroke="black" thickness="3.5" arrows="1"/>
+                          <arc center="C" radius="296" range="(162.5,165.4)" degrees="yes" stroke="black" thickness="3.5" arrows="1"/>
+                          <arc center="C" radius="296" range="(347.5,350.6)" degrees="yes" stroke="black" thickness="3.5" arrows="1"/>
+                        </group>
+
+                        <group at="upper-line">
+                          <line endpoints="(S1,R1)" thickness="3.5"/>
+                          <line endpoints="((440,371),(458,371))" thickness="3.5" arrows="1"/>
+                        </group>
+
+                        <group at="lower-line">
+                          <line endpoints="(R2,S2)" thickness="3.5"/>
+                          <line endpoints="((585,355.5),(567.5,355.5))" thickness="3.5" arrows="1"/>
+                        </group>
+
+                        <group at="small-circle">
+                          <arc center="O" radius="37.7" range="(-14,-350.4)" degrees="yes" stroke="black" thickness="3.5"/>
+                          <arc center="O" radius="37.7" range="(-30,-57)" degrees="yes" stroke="black" thickness="3.5" arrows="1"/>
+                        </group>
+
+                        <point at="origin" p="O" size="1.5" fill="black"/>
+                        <label at="lab-O" anchor="(303.8,416.9)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-rho" anchor="(635,381)" alignment="c"><m>\rho</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="The contour C: a large circle of radius rho about the origin O, cut along the positive real axis, a small circle of radius delta about O, and two straight lines close together along the cut joining them. Arrows show the sense of description. Five parts.">
+                          <annotation ref="origin" text="The origin O, a dot at the centre of both circles.">
+                            <annotation ref="lab-O"/>
+                          </annotation>
+                          <annotation ref="big-circle" text="The large circle of radius rho about O, described counter-clockwise, with three arrows, from the upper end of the cut round to its lower end. The point where it meets the cut is marked rho.">
+                            <annotation ref="lab-rho"/>
+                          </annotation>
+                          <annotation ref="lower-line" text="The lower straight line along the positive real axis, directed inwards, from the large circle to the small circle, with one arrow."/>
+                          <annotation ref="small-circle" text="The small circle of radius delta about O, described clockwise, with one arrow, from the lower line round to the upper line."/>
+                          <annotation ref="upper-line" text="The upper straight line along the positive real axis, directed outwards, from the small circle to the large circle, with one arrow."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

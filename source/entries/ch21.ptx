@@ -1693,8 +1693,120 @@
         <!-- Original: unlabelled figure, no number or caption (PDF 487) -->
         <figure xml:id="ch21-figure-1">
             <caption/>
-            <image source="ch21-figure-1" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch21-figure-1.pdf, which stays beside it. -->
                 <description><p>A contour in the tau-plane over the real axis from -1 to 1, with 0 marked at the middle. Two vertical sides rise from D' above -1 and D above 1 to the top corners E' and E, joined by a horizontal top side E'FE with F above 0; arrows run up the right side, leftwards along the top and down the left side. At the bottom, from D' the contour runs by a small arc to C', along a large arc from C' to B', a small arc through A above 0 to B, a large arc from B to C, and a small arc from C to D. A dash-dotted vertical line runs from F down to A, a dash-dotted semicircle spans from near D' to near D, and dash-dotted lines drop from D' and D to -1 and 1.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch21-figure-1-diagram">
+                    <diagram dimensions="(721,1004)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,721,1004)">
+                        <definition>O=(351.1,50.5)</definition>
+                        <definition>M1=(48.5,50.5)</definition>
+                        <definition>P1=(653.7,50.5)</definition>
+                        <definition>A=(351.1,151.6)</definition>
+                        <definition>B=(381.5,141.5)</definition>
+                        <definition>Bp=(320.7,141.5)</definition>
+                        <definition>C=(623.3,141.5)</definition>
+                        <definition>Cp=(78.9,141.5)</definition>
+                        <definition>D=(653.7,151.6)</definition>
+                        <definition>Dp=(48.5,151.6)</definition>
+                        <definition>E=(653.7,956)</definition>
+                        <definition>Ep=(48.5,956)</definition>
+                        <definition>F=(351.1,956)</definition>
+
+                        <line at="axis" endpoints="(M1,P1)" thickness="3"/>
+
+                        <group at="contour">
+                          <arc at="arc-AB" center="(351.1,101.05)" radius="50.55" range="(53.05,90)" degrees="yes" stroke="black" thickness="3"/>
+                          <group at="arc-BC">
+                            <arc center="(502.4,50.5)" radius="151.3" range="(143,85.2)" degrees="yes" stroke="black" thickness="3" arrows="1"/>
+                            <arc center="(502.4,50.5)" radius="151.3" range="(37,85.2)" degrees="yes" stroke="black" thickness="3"/>
+                          </group>
+                          <arc at="arc-CD" center="(653.7,101.05)" radius="50.55" range="(90,126.95)" degrees="yes" stroke="black" thickness="3"/>
+                          <group at="side-DE">
+                            <line endpoints="(D,(653.7,573))" thickness="3" arrows="1"/>
+                            <line endpoints="((653.7,573),E)" thickness="3"/>
+                          </group>
+                          <group at="top-EE">
+                            <line endpoints="(E,(500,956))" thickness="3" arrows="1"/>
+                            <line endpoints="((500,956),(190.6,956))" thickness="3" arrows="1"/>
+                            <line endpoints="((190.6,956),Ep)" thickness="3"/>
+                          </group>
+                          <group at="side-ED">
+                            <line endpoints="(Ep,(48.5,557))" thickness="3" arrows="1"/>
+                            <line endpoints="((48.5,557),Dp)" thickness="3"/>
+                          </group>
+                          <arc at="arc-DC" center="(48.5,101.05)" radius="50.55" range="(53.05,90)" degrees="yes" stroke="black" thickness="3"/>
+                          <group at="arc-CB">
+                            <arc center="(199.8,50.5)" radius="151.3" range="(143,87.7)" degrees="yes" stroke="black" thickness="3" arrows="1"/>
+                            <arc center="(199.8,50.5)" radius="151.3" range="(37,87.7)" degrees="yes" stroke="black" thickness="3"/>
+                          </group>
+                          <arc at="arc-BA" center="(351.1,101.05)" radius="50.55" range="(90,126.95)" degrees="yes" stroke="black" thickness="3"/>
+                        </group>
+
+                        <line at="FA" endpoints="((351.1,948.4),A)" thickness="2.5" dash="29.5 9 5 8.2"/>
+                        <arc at="unit-circle" center="O" radius="302.6" range="(20.2,159.8)" degrees="yes" stroke="black" thickness="2.5" dash="22 7 3 7"/>
+                        <line at="drop-D" endpoints="((653.7,58),D)" thickness="2.5" dash="4 7 24 7"/>
+                        <line at="drop-Dp" endpoints="((48.5,58),Dp)" thickness="2.5" dash="4 7 24 7"/>
+
+                        <label at="lab-A" anchor="(365,166)" alignment="c"><m>\mathrm{A}</m></label>
+                        <label at="lab-B" anchor="(406,138)" alignment="c"><m>\mathrm{B}</m></label>
+                        <label at="lab-Bp" anchor="(297,137)" alignment="c"><m>\mathrm{B}'</m></label>
+                        <label at="lab-C" anchor="(602,139)" alignment="c"><m>\mathrm{C}</m></label>
+                        <label at="lab-Cp" anchor="(106,140)" alignment="c"><m>\mathrm{C}'</m></label>
+                        <label at="lab-D" anchor="(671,163)" alignment="c"><m>\mathrm{D}</m></label>
+                        <label at="lab-Dp" anchor="(30,163)" alignment="c"><m>\mathrm{D}'</m></label>
+                        <label at="lab-E" anchor="(651,977)" alignment="c"><m>\mathrm{E}</m></label>
+                        <label at="lab-Ep" anchor="(53,977)" alignment="c"><m>\mathrm{E}'</m></label>
+                        <label at="lab-F" anchor="(350,977)" alignment="c"><m>\mathrm{F}</m></label>
+                        <label at="lab-m1" anchor="(54,29)" alignment="c"><m>-1</m></label>
+                        <label at="lab-0" anchor="(353,29)" alignment="c"><m>0</m></label>
+                        <label at="lab-1" anchor="(653,29)" alignment="c"><m>1</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The contour A B C D E F E prime D prime C prime B prime A in the tau plane, standing on the real axis from minus 1 to 1, with the construction lines. Three parts: the real axis, the contour, and the construction lines.">
+                          <annotation ref="axis" text="The real axis, from minus 1 through 0 to 1.">
+                            <annotation ref="lab-m1"/>
+                            <annotation ref="lab-0"/>
+                            <annotation ref="lab-1"/>
+                          </annotation>
+                          <annotation ref="contour" text="The contour A B C D E F E prime D prime C prime B prime A, described in that order, as the arrows show: rightwards along the bottom, up the right side, leftwards along the top, down the left side. Ten pieces.">
+                            <annotation ref="arc-AB" text="Small arc A B, the inverse of F E with respect to the circle of radius 1. A is directly above 0.">
+                              <annotation ref="lab-A"/>
+                              <annotation ref="lab-B"/>
+                            </annotation>
+                            <annotation ref="arc-BC" text="Large arc B C, the inverse of E D with respect to the circle of radius 1, with an arrow pointing right at its top.">
+                              <annotation ref="lab-C"/>
+                            </annotation>
+                            <annotation ref="arc-CD" text="Small arc C D, part of the circle on D 1 as diameter; the reflexion of arc A B in the line real part of tau equals one half.">
+                              <annotation ref="lab-D"/>
+                            </annotation>
+                            <annotation ref="side-DE" text="Side D E, straight up from D, above 1, with an arrow pointing up. D is chosen so that D 1 equals A 0."/>
+                            <annotation ref="top-EE" text="Top side E F E prime, parallel to the real axis at a large distance from it, with F above 0 and two arrows pointing left.">
+                              <annotation ref="lab-E"/>
+                              <annotation ref="lab-F"/>
+                              <annotation ref="lab-Ep"/>
+                            </annotation>
+                            <annotation ref="side-ED" text="Side E prime D prime, straight down to D prime, above minus 1, with an arrow pointing down.">
+                              <annotation ref="lab-Dp"/>
+                            </annotation>
+                            <annotation ref="arc-DC" text="Small arc D prime C prime, the reflexion of arc C D in the line real part of tau equals 0.">
+                              <annotation ref="lab-Cp"/>
+                            </annotation>
+                            <annotation ref="arc-CB" text="Large arc C prime B prime, the reflexion of arc B C, with an arrow pointing right at its top.">
+                              <annotation ref="lab-Bp"/>
+                            </annotation>
+                            <annotation ref="arc-BA" text="Small arc B prime A, the reflexion of arc A B, closing the contour at A."/>
+                          </annotation>
+                          <annotation ref="construction" text="The construction lines, dash-dotted.">
+                            <annotation ref="FA" text="Dash-dotted line from F straight down to A, along the line real part of tau equals 0."/>
+                            <annotation ref="unit-circle" text="Dash-dotted arc of the circle of radius 1 about 0, from near D prime over the top to near D, as drawn."/>
+                            <annotation ref="drop-Dp" text="Dash-dotted line from D prime down to minus 1."/>
+                            <annotation ref="drop-D" text="Dash-dotted line from D down to 1."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

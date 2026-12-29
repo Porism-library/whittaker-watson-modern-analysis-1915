@@ -1,0 +1,9 @@
+figure: ch21-figure-1
+findings:
+  - kind: annotation
+    severity: minor
+    where: "the contour group's annotation ('Ten pieces')"
+    scan_shows: "The contour is listed under nine child stops: AB, BC, CD, DE, E F E', E'D', D'C', C'B', B'A. The top side is one stop, not split at F."
+    redraw_shows: "The annotation says 'Ten pieces', but a listener arrowing through finds only nine. 'Ten' only works if the top side counts as EF plus FE', and the tree does not split it there. Say 'Nine pieces', or split the top side at F."
+    confidence: medium
+summary: "The redraw is faithful. All lines, arcs, arrowheads (positions and directions), dash-dotted construction lines and labels match the scan within a line's width, and the crossings and endpoints match too. The only finding is a piece count in the contour annotation that does not match its nine child stops."

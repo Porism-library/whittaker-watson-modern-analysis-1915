@@ -1,0 +1,9 @@
+figure: ch15-figure-1
+findings:
+  - kind: style
+    severity: minor
+    where: "all four arrowheads: top (~490,370), middle (~470,280), lower (~411,109), bottom (~419,48)"
+    scan_shows: "open V-shaped barbs drawn across the line, with long arms (about 15 units each), tips at about these points"
+    redraw_shows: "small filled triangular heads at the same points, pointing the same way (left, right, left, right); you only notice the different shape when the two are side by side"
+    confidence: medium
+summary: "The redraw is faithful. The two contours, the segment, z, A and all four labels sit within a line's width of the scan's. The same strands cross at the three crossings (upper left of z, below and right of z, above the segment near 1). The upper and lower pairs of strands meet at A as in the scan. Arrow directions match, and the annotations correctly state what the text relies on: each contour encloses 1 and z but not -1. The only difference is the style of the arrowheads."

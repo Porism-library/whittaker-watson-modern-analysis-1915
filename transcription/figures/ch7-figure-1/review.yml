@@ -1,0 +1,15 @@
+figure: ch7-figure-1
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation of point D (the point on the circle, near x = 490, y = 155)"
+    scan_shows: "The side through the point on the circle is the long lowest side of the polygon, running from the bottom corner near (266, 93) to the lower right corner near (906, 268); the transcription's description calls it 'the lowest side'."
+    redraw_shows: "The annotation says 'the lower right side touches the circle here'. A listener could take that to mean the short right-hand side, or some side other than the bottom one. 'The lowest side' or 'the bottom side' would match the description."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "annotation refs 'O' and 'sixth'"
+    scan_shows: "n/a (a source-structure point)"
+    redraw_shows: "The annotation tree uses ref=\"O\" and ref=\"sixth\", but diagram.xml has no element with at=\"O\" (O is only a <definition>; the label is lab-O) and no element or group with at=\"sixth\" (F and perp-f are not grouped). ./fig annotations does list both nodes, so this may be harmless. Still, these two nodes may not highlight anything in the interactive figure. Wrapping F and perp-f in <group at=\"sixth\"> and giving O its own handle would make sure they do."
+    confidence: low
+summary: "The geometry matches the scan within a line's width: the circle, six rays, five-sided polygon, the sixth point drawn as an open ring with its short perpendicular, the tangency at the bottom point, and the label O. The only findings are two minor annotation issues: the side tangent at the bottom point is called 'lower right' when it is the lowest side, and two annotation refs ('O', 'sixth') have no matching element in the source."

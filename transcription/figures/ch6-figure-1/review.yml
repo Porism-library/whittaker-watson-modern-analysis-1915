@@ -1,0 +1,9 @@
+figure: ch6-figure-1
+findings:
+  - kind: style
+    severity: minor
+    where: "all six arrowheads (big circle near (580,517), (36,435), (617,315); upper line near x = 460; lower line near x = 567; small circle near (350,333))"
+    scan_shows: "open, barbed chevron arrowheads drawn as two thin strokes splayed back from the line"
+    redraw_shows: "filled triangular arrowheads; same places and same directions, so the sense of description reads the same"
+    confidence: medium
+summary: "The redraw matches the scan: both circles, the two lines of the cut with their square corners at the large circle and their joins to the small circle, the centre dot, the six arrows in the right places and directions, and the labels O and rho all agree, and the annotations correctly state the sense of description and how the parts join. The only difference is the arrowhead shape (filled rather than open chevrons)."
