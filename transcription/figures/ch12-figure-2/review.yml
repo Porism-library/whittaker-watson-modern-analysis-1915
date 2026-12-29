@@ -1,0 +1,9 @@
+figure: ch12-figure-2
+findings:
+  - kind: style
+    severity: minor
+    where: "all eight arrowheads (lines a, b, c, d near x = 630-680; the four circle arrows)"
+    scan_shows: "open, barbed arrowheads: two thin strokes flaring back from the tip, nothing filled in"
+    redraw_shows: "PreFigure's default filled triangular arrowheads; tips are at the same places (a ~636, b ~629, c ~675, d ~641; circle arrows within ~2 units) and point the same way"
+    confidence: low
+summary: "Faithful. All four lines, the four circle arcs, the junctions and crossings (b crosses both outer circles, c crosses the outer circle round 0, d crosses neither inner circle), the three dots, the labels 0, 1, P, a, b, c, d and every arrow's place and direction match the scan, and the annotations agree with the text (1+, 0+, 1-, 0- in order). The only difference is the arrowhead shape, open in the scan and filled in the redraw. The small blob on the inner circle round 1 near (1045, 82) is a print speck and rightly left out."

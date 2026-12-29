@@ -1,0 +1,9 @@
+figure: ch8-figure-1
+findings:
+  - kind: annotation
+    severity: minor
+    where: "h-mark annotation (label h, at about y = 190; sloped line starts at y = 295)"
+    scan_shows: "The letter h is printed beside the y-axis well below the point where the sloped line leaves the axis (about y = 190 against y = 295), while the text calls the line y = h - x tan theta, so by the text it meets the y-axis at height h."
+    redraw_shows: "The annotation says h is printed 'about halfway between O and the start of the sloped line' and, in the same sentence, calls it 'the height h at which the line meets the y-axis'. Both parts are true, but read together they seem to contradict each other. A clause saying the letter is set lower than the height it names (as in the print) would make this clear. The sloped-line annotation's 'from h on the y-axis' has the same issue, more lightly."
+    confidence: medium
+summary: "The geometry matches the scan within a line's width everywhere: the axes end where the scan's do, the six rectangles' corners and heights match, the sloped line runs from (68, 295) to the x-axis at about x = 735 under the last rectangle, and the labels O, x, y, h, P0, P1, P2 and Pk sit where the scan has them. The only finding is a minor wording issue in the annotation for h."

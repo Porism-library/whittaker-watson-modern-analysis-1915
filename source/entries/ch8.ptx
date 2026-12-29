@@ -589,7 +589,8 @@
         <!-- Original: unnumbered figure with no caption, page 157 (PDF 169) -->
         <figure xml:id="ch8-figure-hardy">
             <caption/>
-            <image source="ch8-figure-1" width="55%">
+            <image width="55%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch8-figure-1.pdf, which stays beside it. -->
                 <description><p>
                     The figure of section 8·5. Axes O x (horizontal) and O y (vertical), with h marked on
                     the y-axis. A row of six adjoining rectangles of equal width stands on the x-axis,
@@ -598,6 +599,75 @@
                     line runs down from a point on the y-axis between h and P0, across the rectangles, below
                     their tops, and meets the x-axis under the last rectangle.
                 </p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch8-figure-1-diagram">
+                    <diagram dimensions="(958,483)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,958,483)">
+                        <definition>O=(68,62)</definition>
+                        <definition>P0=(68,347)</definition>
+                        <definition>P1=(184.8,310.2)</definition>
+                        <definition>P2=(302,277.2)</definition>
+                        <definition>P3=(418.8,242)</definition>
+                        <definition>P4=(536,214.1)</definition>
+                        <definition>Pk=(652.3,187.2)</definition>
+                        <definition>H=(68,295)</definition>
+                        <definition>X=(737,62)</definition>
+
+                        <group at="axes">
+                          <line at="x-axis" endpoints="(O,(861,62))" thickness="3.5"/>
+                          <line at="y-axis" endpoints="(O,(68,438))" thickness="3.5"/>
+                        </group>
+
+                        <group at="rectangles">
+                          <polygon at="rect-0" points="((68,62),P0,(184.8,347),(184.8,62))" closed="yes" stroke="black" thickness="3.5"/>
+                          <polygon at="rect-1" points="((184.8,62),P1,(302,310.2),(302,62))" closed="yes" stroke="black" thickness="3.5"/>
+                          <polygon at="rect-2" points="((302,62),P2,(418.8,277.2),(418.8,62))" closed="yes" stroke="black" thickness="3.5"/>
+                          <polygon at="rect-3" points="((418.8,62),P3,(536,242),(536,62))" closed="yes" stroke="black" thickness="3.5"/>
+                          <polygon at="rect-4" points="((536,62),P4,(652.3,214.1),(652.3,62))" closed="yes" stroke="black" thickness="3.5"/>
+                          <polygon at="rect-k" points="((652.3,62),Pk,(767.8,187.2),(767.8,62))" closed="yes" stroke="black" thickness="3.5"/>
+                        </group>
+
+                        <line at="sloped-line" endpoints="(H,X)" thickness="3"/>
+
+                        <label at="lab-O" anchor="(53,45)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="lab-x" anchor="(845,45)" alignment="c"><m>x</m></label>
+                        <label at="lab-y" anchor="(51,430)" alignment="c"><m>y</m></label>
+                        <label at="lab-h" anchor="(51,190)" alignment="c"><m>h</m></label>
+                        <label at="lab-P0" anchor="(53,338)" alignment="c"><m>\mathrm{P}_0</m></label>
+                        <label at="lab-P1" anchor="(200,284)" alignment="c"><m>\mathrm{P}_1</m></label>
+                        <label at="lab-P2" anchor="(318,252)" alignment="c"><m>\mathrm{P}_2</m></label>
+                        <label at="lab-Pk" anchor="(670,160)" alignment="c"><m>\mathrm{P}_k</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Cartesian axes O x and O y, with h marked on the y-axis. A row of six adjoining rectangles of equal width stands on the x-axis, their top left corners at P nought, P one, P two and so on to P k. A straight line falls from the y-axis to the x-axis below their tops. Three parts.">
+                          <annotation ref="axes" text="The axes, meeting at the origin O.">
+                            <annotation ref="lab-O"/>
+                            <annotation ref="x-axis" text="The x-axis, horizontal, on which the rectangles stand."><annotation ref="lab-x"/></annotation>
+                            <annotation ref="y-axis" text="The y-axis, vertical, with P nought on it and h marked beside it."><annotation ref="lab-y"/></annotation>
+                          </annotation>
+                          <annotation ref="rectangles" text="Six rectangles of equal width, the first against the y-axis, each lower than the one before. The top left corner of each is a point P r with coordinates r and t sub n plus r.">
+                            <annotation ref="rect-0" text="The first rectangle, against the y-axis, the tallest. Its top left corner is P nought, on the y-axis.">
+                              <annotation ref="P0" text="P nought, at x equal to nought, on the y-axis above h."><annotation ref="lab-P0"/></annotation>
+                            </annotation>
+                            <annotation ref="rect-1" text="The second rectangle, with top left corner P one.">
+                              <annotation ref="P1" text="P one, at x equal to one."><annotation ref="lab-P1"/></annotation>
+                            </annotation>
+                            <annotation ref="rect-2" text="The third rectangle, with top left corner P two.">
+                              <annotation ref="P2" text="P two, at x equal to two."><annotation ref="lab-P2"/></annotation>
+                            </annotation>
+                            <annotation ref="rect-3" text="The fourth rectangle, its corner unlabelled."/>
+                            <annotation ref="rect-4" text="The fifth rectangle, its corner unlabelled."/>
+                            <annotation ref="rect-k" text="The sixth and last rectangle, with top left corner P k. The sloped line meets the x-axis under it.">
+                              <annotation ref="Pk" text="P k, the last of the points to the left of where the sloped line meets the x-axis."><annotation ref="lab-Pk"/></annotation>
+                            </annotation>
+                          </annotation>
+                          <annotation ref="sloped-line" text="The line y equals h minus x tan theta, from h on the y-axis down to the x-axis at x equals h cot theta, under the last rectangle. All the points P lie above it; with the axes it bounds a triangle, drawn below the rectangles' tops.">
+                            <annotation ref="h-mark" text="h, printed beside the y-axis about halfway between O and the start of the sloped line: the height h at which the line meets the y-axis."><annotation ref="lab-h"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

@@ -782,8 +782,41 @@
         <!-- Original: unlabelled figure (Hankel's contour), page 239 (PDF 251) -->
         <figure xml:id="ch12-figure-hankel-contour">
             <caption/>
-            <image source="ch12-figure-1" width="65%">
+            <image width="65%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch12-figure-1.pdf, which stays beside it. -->
                 <description><p>The contour C: a loop that comes in from the right above the real axis, with an arrow pointing left, passes round the origin O on the left, and goes back out to the right below the real axis, with an arrow pointing right. A straight line from O runs along the real axis between the two branches.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch12-figure-1-diagram">
+                    <diagram dimensions="(1000,308)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1000,308)">
+                        <definition>O=(198,136.5)</definition>
+                        <definition>A1=(534,197.5)</definition>
+                        <definition>A2=(541,83.1)</definition>
+                        <definition>L=(64.2,138)</definition>
+                        <line at="axis" endpoints="(O,(881,140.2))" thickness="4"/>
+                        <spline at="upper" stroke="black" thickness="4" arrows="1" arrow-width="11" arrow-angles="(45,51)"
+                          points="((838,188),(780,187.2),(700,188.8),(640,190.8),(590,192.8),(560,195.2),A1)"/>
+                        <spline at="loop" stroke="black" thickness="4" arrows="1" arrow-width="11" arrow-angles="(45,51)"
+                          points="(A1,(500,199.5),(460,204),(400,213.2),(340,225.5),(280,238.8),(220,251.2),(180,255.8),(140,247.8),(100,222.2),(80,196.5),(68.5,170),L,(65.5,118),(70.5,100),(80,77.8),(100,53),(140,26.8),(180,19.5),(220,22.2),(280,36.2),(340,51),(400,63.5),(460,73.8),A2)"/>
+                        <spline at="lower" stroke="black" thickness="4"
+                          points="(A2,(600,88.2),(680,91.8),(760,93.8),(836,94.2))"/>
+                        <label at="lab-O" anchor="(200.6,157.5)" alignment="c" scale="1.5"><m>\mathrm{O}</m></label>
+                        <label at="lab-C" anchor="(532.5,232.5)" alignment="c" scale="1.5"><m>C</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Hankel's contour C in the t-plane: a loop that comes in from the right above the real axis, goes round the origin O, and goes back out to the right below it, with the real axis from O drawn between. Two parts.">
+                          <annotation ref="axis" text="The real axis from the origin O, running to the right between the two branches of C. The contour does not pass through O.">
+                            <annotation ref="lab-O"/>
+                          </annotation>
+                          <annotation ref="C" text="The contour C, the limit of D as rho tends to infinity. It is traversed from right to left above the axis, round the origin counter-clockwise, and from left to right below the axis.">
+                            <annotation ref="lab-C"/>
+                            <annotation ref="upper" text="The upper branch, coming in from the right above the real axis, with an arrowhead pointing left."/>
+                            <annotation ref="loop" text="The loop round the origin on the left, passing from above the axis to below it."/>
+                            <annotation ref="lower" text="The lower branch, going out to the right below the real axis; the arrowhead at its start points right."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1756,8 +1789,90 @@
         <!-- Original: unlabelled figure (Pochhammer's contour), page 251 (PDF 263) -->
         <figure xml:id="ch12-figure-pochhammer-contour">
             <caption/>
-            <image source="ch12-figure-2" width="85%">
+            <image width="85%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch12-figure-2.pdf, which stays beside it. -->
                 <description><p>Pochhammer's double-loop contour. The point 0 is on the left and the point 1 on the right, each inside two concentric circles, and the point P lies on the real axis between them. Four parallel horizontal lines join the circles: from top to bottom, b with an arrow pointing left, c with an arrow pointing right, a (through P) with an arrow pointing right, and d with an arrow pointing left. Arrows on the circles show the direction of the circuits.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch12-figure-2-diagram">
+                    <diagram dimensions="(1283,308)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1283,308)">
+                        <definition>O0=(155.5,142.2)</definition>
+                        <definition>O1=(1111,148)</definition>
+                        <definition>P=(539,119.8)</definition>
+
+                        <!-- line a: from the outer circle round 0, through P, right to the inner circle round 1 -->
+                        <group at="a">
+                          <line endpoints="((285,131.1),(285.6,118.8))" thickness="3"/>
+                          <line endpoints="((285.6,118.8),(635.6,120.6))" thickness="3" arrows="1" arrow-width="7"/>
+                          <line endpoints="((635.6,120.6),(1027.5,123.1))" thickness="3"/>
+                        </group>
+                        <!-- inner circle round 1, counter-clockwise from a to b -->
+                        <group at="inner-one">
+                          <arc center="(1113.5,147.3)" radius="87.5" range="(195.7,334.3)" degrees="yes" stroke="black" thickness="3" arrows="1" arrow-width="7"/>
+                          <arc center="(1113.5,147.3)" radius="87.5" range="(334.3,485.8)" degrees="yes" stroke="black" thickness="3"/>
+                        </group>
+                        <!-- line b: right to left -->
+                        <group at="b">
+                          <line endpoints="((1062.5,218.1),(628.8,215.3))" thickness="3" arrows="1" arrow-width="7"/>
+                          <line endpoints="((628.8,215.3),(208,212.5))" thickness="3"/>
+                        </group>
+                        <!-- inner circle round 0, counter-clockwise from b to c -->
+                        <group at="inner-zero">
+                          <arc center="(155,142.3)" radius="87" range="(52.9,157.6)" degrees="yes" stroke="black" thickness="3" arrows="1" arrow-width="7"/>
+                          <arc center="(155,142.3)" radius="87" range="(157.6,368)" degrees="yes" stroke="black" thickness="3"/>
+                          <line endpoints="((241.2,154.4),(240,167.5))" thickness="3"/>
+                        </group>
+                        <!-- line c: left to right -->
+                        <group at="c">
+                          <line endpoints="((240,167.5),(675,169.3))" thickness="3" arrows="1" arrow-width="7"/>
+                          <line endpoints="((675,169.3),(982.5,170.6))" thickness="3"/>
+                        </group>
+                        <!-- outer circle round 1, clockwise from c to d -->
+                        <group at="outer-one">
+                          <arc center="(1111,147.5)" radius="130.7" range="(169.8,41.8)" degrees="yes" stroke="black" thickness="3" arrows="1" arrow-width="7"/>
+                          <arc center="(1111,147.5)" radius="130.7" range="(41.8,-146.6)" degrees="yes" stroke="black" thickness="3"/>
+                        </group>
+                        <!-- line d: right to left -->
+                        <group at="d">
+                          <line endpoints="((1002,75.6),(640.6,74))" thickness="3" arrows="1" arrow-width="7"/>
+                          <line endpoints="((640.6,74),(265,72.2))" thickness="3"/>
+                        </group>
+                        <!-- outer circle round 0, clockwise from d back to a -->
+                        <group at="outer-zero">
+                          <arc center="(155,142.5)" radius="130.5" range="(327.4,218.7)" degrees="yes" stroke="black" thickness="3" arrows="1" arrow-width="7"/>
+                          <arc center="(155,142.5)" radius="130.5" range="(218.7,-5)" degrees="yes" stroke="black" thickness="3"/>
+                        </group>
+
+                        <point at="pt-zero" p="O0" size="5" fill="black"/>
+                        <point at="pt-one" p="O1" size="5" fill="black"/>
+                        <point at="pt-P" p="P" size="4.5" fill="black"/>
+
+                        <label at="lab-zero" anchor="(135,141)" alignment="c" scale="2.2"><m>0</m></label>
+                        <label at="lab-one" anchor="(1088.5,147)" alignment="c" scale="2.2"><m>1</m></label>
+                        <label at="lab-P" anchor="(541,143.5)" alignment="c" scale="2.2"><m>\mathrm{P}</m></label>
+                        <label at="lab-a" anchor="(703,133.5)" alignment="c" scale="2.2"><m>a</m></label>
+                        <label at="lab-b" anchor="(703,234)" alignment="c" scale="2.2"><m>b</m></label>
+                        <label at="lab-c" anchor="(703,182)" alignment="c" scale="2.2"><m>c</m></label>
+                        <label at="lab-d" anchor="(703,58.7)" alignment="c" scale="2.2"><m>d</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Pochhammer's double-loop contour. The branch point 0 on the left and 1 on the right each lie inside two concentric circles; four parallel horizontal lines a, b, c, d join the circles, and P lies on a between them. Ten parts: P, the eight pieces of the path in the order followed, then the two branch points.">
+                          <annotation ref="pt-P" text="P, the starting point, a point on the real axis between 0 and 1, drawn on the line a."><annotation ref="lab-P"/></annotation>
+                          <annotation ref="a" text="The line a, third of the four from the top, running from the outer circle round 0 through P to the inner circle round 1, with an arrow pointing right."><annotation ref="lab-a"/></annotation>
+                          <annotation ref="inner-one" text="The inner circle round 1, traversed counter-clockwise as its arrow shows: the circuit 1 plus. It joins a to b."/>
+                          <annotation ref="b" text="The line b, the top one, from the inner circle round 1 to the inner circle round 0, with an arrow pointing left."><annotation ref="lab-b"/></annotation>
+                          <annotation ref="inner-zero" text="The inner circle round 0, traversed counter-clockwise as its arrow shows: the circuit 0 plus. It joins b to c."/>
+                          <annotation ref="c" text="The line c, second from the top, from the inner circle round 0 to the outer circle round 1, with an arrow pointing right."><annotation ref="lab-c"/></annotation>
+                          <annotation ref="outer-one" text="The outer circle round 1, traversed clockwise as its arrow shows: the circuit 1 minus. It joins c to d."/>
+                          <annotation ref="d" text="The line d, the bottom one, from the outer circle round 1 to the outer circle round 0, with an arrow pointing left."><annotation ref="lab-d"/></annotation>
+                          <annotation ref="outer-zero" text="The outer circle round 0, traversed clockwise as its arrow shows: the circuit 0 minus. It joins d back to a, which returns to P."/>
+                          <annotation ref="branch-points" text="The branch points 0 and 1, each a dot at the common centre of its two circles.">
+                            <annotation ref="pt-zero" text="The point 0, the origin, on the left."><annotation ref="lab-zero"/></annotation>
+                            <annotation ref="pt-one" text="The point 1, on the right."><annotation ref="lab-one"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

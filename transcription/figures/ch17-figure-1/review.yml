@@ -1,0 +1,9 @@
+figure: ch17-figure-1
+findings:
+  - kind: style
+    severity: minor
+    where: "the arrowhead on the circle at its right-hand point, near (1141, 202)"
+    scan_shows: "an open arrowhead: two short thin strokes in a V, pointing upward along the circle"
+    redraw_shows: "a filled solid triangular arrowhead, same place and same direction"
+    confidence: medium
+summary: "The redraw matches the scan: two parallel lines from the left joining a circle broken at minus 1, an upward (counter-clockwise) arrow at the right-hand point, a dot at O, and labels −∞, −1, O in place. The annotations are correct. The only difference is that the scan's open V arrowhead is drawn as a filled triangle."

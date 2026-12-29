@@ -404,8 +404,74 @@
         <!-- Original: unnumbered, uncaptioned figure, page 301 (PDF 313) -->
         <figure xml:id="ch15-figure-two-contours">
             <caption/>
-            <image source="ch15-figure-1" width="55%">
+            <image width="55%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch15-figure-1.pdf, which stays beside it. -->
                 <description><p>Two closed contours in the t plane, both starting and ending at the point A on the real axis to the right of 1. A segment of the real axis runs from -1 to 1, and the point z lies above it, to the upper left. One contour loops round both z and the point 1 and returns to A; the other also encircles z and 1 but winds differently, crossing the first, so that the two paths cannot be deformed into each other without crossing the segment from -1. Arrows mark the direction of description on each path.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch15-figure-1-diagram">
+                    <diagram dimensions="(854,475)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,854,475)">
+                        <definition>Atop=(765.5,213)</definition>
+                        <definition>Abot=(765,206.5)</definition>
+                        <definition>Z=(136,325.5)</definition>
+                        <definition>X=(555,243)</definition>
+                        <definition>Y=(189,241.5)</definition>
+                        <definition>W=(80,372)</definition>
+
+                        <!-- the segment of the real axis from -1 to 1 -->
+                        <line at="segment" endpoints="((268,211),(638,211))" thickness="3.5"/>
+                        <label at="lab-minus-one" anchor="(277,193)" alignment="c" scale="2.2"><m>-1</m></label>
+                        <label at="lab-one" anchor="(654,209)" alignment="c" scale="2.2"><m>1</m></label>
+
+                        <!-- the point z -->
+                        <point at="z" p="Z" size="3" fill="black"/>
+                        <label at="lab-z" anchor="(146,306)" alignment="c" scale="2.2"><m>z</m></label>
+
+                        <!-- the point A -->
+                        <label at="lab-A" anchor="(790,209)" alignment="c" scale="2.2"><m>A</m></label>
+
+                        <!-- first contour: over the top, round z on the left, along above the segment, under 1 back to A -->
+                        <group at="contour-one">
+                          <spline at="c1-top" points="(Atop,(750,247),(740,266),(720,288),(700,301.2),(670,316.2),(640,326.5),(600,338),(560,349.8),(520,361.2),(488,370.5))" stroke="black" thickness="3.5" arrows="1" arrow-width="5"/>
+                          <spline at="c1-left" points="((488,370.5),(450,381.5),(400,394.5),(350,406.5),(300,417),(250,424.5),(200,428.2),(170,428.4),(150,426),(130,420.8),(110,410.8),(100,402.8),(90,391.5),W,(79,345),(85.8,310),(102,280),(124.8,260),(160,245.2),Y,(220,241.2),(260,245.5),(300,253.2),(350,267),(400,277.8),(440,282),(470,280.3))" stroke="black" thickness="3.5" arrows="1" arrow-width="5"/>
+                          <spline at="c1-bottom" points="((470,280.3),(500,274.2),(520,266.8),(540,254.8),X,(570,228),(582,212),(600,199.8),(630,180.2),(670,171.2),(700,174.5),(730,185),(750,197.8),Abot)" stroke="black" thickness="3.5"/>
+                        </group>
+
+                        <!-- second contour: over 1, down across the segment, round z on the right and far left, under everything back to A -->
+                        <group at="contour-two">
+                          <spline at="c2-right" points="(Atop,(750,248),(740,259),(720,274.8),(700,284.5),(670,289.2),(640,286.2),(600,273.5),(580,263.5),X,(540,223.5),(530,207),(520,185.2),(510,169),(500,156),(480,136),(450,119.8),(430,114),(411,109.4))" stroke="black" thickness="3.5" arrows="1" arrow-width="5"/>
+                          <spline at="c2-left" points="((411,109.4),(380,105.5),(350,105.5),(300,112.5),(260,124.5),(230,141.8),(213,160),(197.8,190),Y,(191.8,280),(196.6,320),(186,360),(166,380),(130,390),(90,379.2),W,(64.5,360),(49.8,340),(40.8,320),(35.5,300),(33.3,275),(34.8,250),(38,230),(44.2,210),(52.8,190),(64.2,170),(80,150),(100,129.8),(125.5,110),(160,90.8),(200,74),(250,59.2),(300,49.8),(360,45),(400,46),(419,48))" stroke="black" thickness="3.5" arrows="1" arrow-width="5"/>
+                          <spline at="c2-bottom" points="((419,48),(450,50),(500,58.5),(550,70.5),(600,88.8),(650,112.8),(700,145),(740,178.5),Abot)" stroke="black" thickness="3.5"/>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Two closed contours in the t plane, both starting and ending at A on the real axis to the right of 1. Each encloses the points 1 and z but not minus 1, and they cross each other. Four parts: the segment, z, A and the two contours.">
+                          <annotation ref="segment" text="The segment of the real axis from minus 1 on the left to 1 on the right.">
+                            <annotation ref="lab-minus-one"/>
+                            <annotation ref="lab-one"/>
+                          </annotation>
+                          <annotation ref="z" text="The point z, a dot above the segment and to the upper left of minus 1, as drawn.">
+                            <annotation ref="lab-z"/>
+                          </annotation>
+                          <annotation ref="A" text="A, on the real axis to the right of 1, where both contours begin and end.">
+                            <annotation ref="lab-A"/>
+                          </annotation>
+                          <annotation ref="contours" text="The two contours, each enclosing 1 and z but not minus 1. Arrows mark the direction of description. They cross each other three times: above the segment near 1, just below and right of z, and at the upper left beyond z.">
+                            <annotation ref="contour-one" text="The first contour. From A it runs left over the top of the figure, down round the left of z, back right under z and above the segment, then crosses the segment between minus 1 and 1, near 1, and returns under 1 to A.">
+                              <annotation ref="c1-top" text="From A leftward along the top, arrow pointing left."/>
+                              <annotation ref="c1-left" text="Crossing the second contour at the upper left, round the left of z and under it, crossing the second contour again, then rightward above the segment, arrow pointing right."/>
+                              <annotation ref="c1-bottom" text="Down across the segment near 1, crossing the second contour just above it, and back under 1 to A."/>
+                            </annotation>
+                            <annotation ref="contour-two" text="The second contour. From A it rises over 1, crosses the first contour and the segment, runs left below the segment, up round the right side and top of z, down the far left and along the bottom back to A.">
+                              <annotation ref="c2-right" text="From A up over 1, then down across the segment and leftward below it, arrow pointing left."/>
+                              <annotation ref="c2-left" text="Up across the first contour below and right of z, round the right and top of z, crossing the first contour again at the upper left, then down the far left and along the bottom, arrow pointing right."/>
+                              <annotation ref="c2-bottom" text="Along the bottom, rising back to A."/>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

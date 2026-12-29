@@ -1,0 +1,165 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 8
+settled: 8
+figures:
+  ch12-figure-1:
+    entry: ch12
+    original: unlabelled figure (Hankel's contour), page 239 (PDF 251)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.79
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.978
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "The redraw matches the scan closely: the loop's shape, the axis from O, where the branches end, and where both arrowheads sit and which way they point all agree within a line's width. The annotations are correct, and the contour C and the origin O can both be found in the tree. The only difference is that the C label is italic where the scan prints it upright."
+  ch12-figure-2:
+    entry: ch12
+    original: unlabelled figure (Pochhammer's contour), page 251 (PDF 263)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.11
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.982
+      redraw_ink_matched: 0.987
+      renderer: rsvg-convert
+    note: Faithful. All four lines, the four circle arcs, the junctions and crossings (b crosses both outer circles, c crosses the outer circle round 0, d crosses neither inner circle), the three dots, the labels 0, 1, P, a, b, c, d and every arrow's place and direction match the scan, and the annotations agree with the text (1+, 0+, 1-, 0- in order). The only difference is the arrowhead shape, open in the scan and filled in the redraw. The small blob on the inner circle round 1 near (1045, 82) is a print
+  ch15-figure-1:
+    entry: ch15
+    original: unnumbered, uncaptioned figure, page 301 (PDF 313)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.1
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.973
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: "The redraw is faithful. The two contours, the segment, z, A and all four labels sit within a line's width of the scan's. The same strands cross at the three crossings (upper left of z, below and right of z, above the segment near 1). The upper and lower pairs of strands meet at A as in the scan. Arrow directions match, and the annotations correctly state what the text relies on: each contour encloses 1 and z but not -1. The only difference is the style of the arrowheads."
+  ch17-figure-1:
+    entry: ch17
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.53
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.883
+      redraw_ink_matched: 0.995
+      renderer: rsvg-convert
+    note: "The redraw matches the scan: two parallel lines from the left joining a circle broken at minus 1, an upward (counter-clockwise) arrow at the right-hand point, a dot at O, and labels −∞, −1, O in place. The annotations are correct. The only difference is that the scan's open V arrowhead is drawn as a filled triangle."
+  ch21-figure-1:
+    entry: ch21
+    original: unlabelled figure, no number or caption (PDF 487)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.86
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.877
+      redraw_ink_matched: 0.995
+      renderer: rsvg-convert
+    note: The redraw is faithful. All lines, arcs, arrowheads (positions and directions), dash-dotted construction lines and labels match the scan within a line's width, and the crossings and endpoints match too. The only finding is a piece count in the contour annotation that does not match its nine child stops.
+  ch6-figure-1:
+    entry: ch6
+    original: § 6·24
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.7
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.976
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: 'The redraw matches the scan: both circles, the two lines of the cut with their square corners at the large circle and their joins to the small circle, the centre dot, the six arrows in the right places and directions, and the labels O and rho all agree, and the annotations correctly state the sense of description and how the parts join. The only difference is the arrowhead shape (filled rather than open chevrons).'
+  ch7-figure-1:
+    entry: ch7
+    original: unnumbered figure with no caption, page 141 (PDF 153)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.83
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.971
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "The geometry matches the scan within a line's width: the circle, six rays, five-sided polygon, the sixth point drawn as an open ring with its short perpendicular, the tangency at the bottom point, and the label O. The only findings are two minor annotation issues: the side tangent at the bottom point is called 'lower right' when it is the lowest side, and two annotation refs ('O', 'sixth') have no matching element in the source."
+  ch8-figure-1:
+    entry: ch8
+    original: unnumbered figure with no caption, page 157 (PDF 169)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.58
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.922
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "The geometry matches the scan within a line's width everywhere: the axes end where the scan's do, the six rectangles' corners and heights match, the sloped line runs from (68, 295) to the x-axis at about x = 735 under the last rectangle, and the labels O, x, y, h, P0, P1, P2 and Pk sit where the scan has them. The only finding is a minor wording issue in the annotation for h."

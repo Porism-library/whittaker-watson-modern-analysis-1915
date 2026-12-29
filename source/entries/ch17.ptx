@@ -649,8 +649,40 @@
         <figure xml:id="ch17-figure-contour">
             <!-- Original: unlabelled figure, page 357 (PDF 369); the original prints no caption. -->
             <caption/>
-            <image source="ch17-figure-1" width="70%">
+            <image width="70%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch17-figure-1.pdf, which stays beside it. -->
                 <description><p>The contour of § 17·231 in the u-plane: the real axis from minus infinity to minus 1, drawn as two parallel lines (taken twice), joined at minus 1 to the circle of radius 1 about the origin O, with an arrow on the circle at the right pointing upward (counter-clockwise).</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch17-figure-1-diagram">
+                    <diagram dimensions="(1271,417)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1271,417)">
+                        <definition>O=(972.8,204.4)</definition>
+                        <definition>A=(804.3,214)</definition>
+                        <definition>B=(804.3,195.2)</definition>
+                        <polygon at="upper" points="((57,212.5),(460,211.8),(620,212.5),A)" stroke="black" thickness="4"/>
+                        <polygon at="lower" points="((56,194),(460,193.1),(620,193.8),B)" stroke="black" thickness="4"/>
+                        <group at="circle">
+                          <arc center="O" radius="168.8" range="(-176.9,-0.6)" degrees="yes" stroke="black" thickness="4" arrows="1" arrow-width="6"/>
+                          <arc center="O" radius="168.8" range="(-0.6,176.7)" degrees="yes" stroke="black" thickness="4"/>
+                        </group>
+                        <point at="origin" p="O" size="2.5" fill="black"/>
+                        <label at="lab-origin" anchor="O" alignment="e" offset="(14,10)"><m>\mathrm{O}</m></label>
+                        <label at="lab-minus-one" anchor="(748,238)" alignment="c"><m>-1</m></label>
+                        <label at="lab-infinity" anchor="(70,237)" alignment="c"><m>-\infty</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The contour of integration in the u plane: the real axis from minus infinity to minus 1, drawn as two parallel lines, joined at minus 1 to the circle of radius 1 about the origin O. Three parts.">
+                          <annotation ref="axis" text="The real axis from minus infinity to minus 1, taken twice, drawn as two parallel lines running in from minus infinity at the left to the circle at minus 1.">
+                            <annotation ref="lab-infinity"/>
+                            <annotation ref="upper" text="The upper line, ending at the circle."/>
+                            <annotation ref="lower" text="The lower line, ending at the circle."/>
+                            <annotation ref="lab-minus-one"/>
+                          </annotation>
+                          <annotation ref="circle" text="The circle C, absolute value of u equal to 1, about the origin, meeting the two lines at minus 1. An arrowhead at its right-hand point points upward, counter-clockwise."/>
+                          <annotation ref="origin" text="The origin O, a dot at the centre of the circle."><annotation ref="lab-origin"/></annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
