@@ -10,7 +10,7 @@
 
         <p>
             The idea of a set of numbers is derived in the first instance from the
-            consideration of the set of <em>positive</em><!-- Original: footnote * --><fn>Strictly speaking, a more appropriate epithet would be, not <em>positive</em>, but <em>signless</em>.</fn> <em>integral numbers,</em> or <em>positive integers</em>;
+            consideration of the set of <em>positive</em><!-- Original: footnote * --><fn>Strictly speaking, a more appropriate epithet would be, not <em>positive</em>, but <em>signless</em>.</fn> <term>integral numbers,</term> or <term>positive integers</term>;
             that is to say, the numbers <m>1, 2, 3, 4, \ldots</m>. Positive integers have many
             properties, which will be found in treatises on the Theory of Integral
             Numbers; but at a very early stage in the development of mathematics
@@ -22,7 +22,7 @@
 
         <p>
             To obtain a class of numbers among which the operation of subtraction
-            can be performed without restraint we construct the class of <em>integers,</em> which
+            can be performed without restraint we construct the class of <term>integers,</term> which
             consists of the class of positive<!-- Original: footnote † --><fn>In the strict sense.</fn> integers <m>(+1, +2, +3, \ldots)</m> and of the class
             of negative integers <m>(-1, -2, -3, \ldots)</m> and the number <m>0</m>.
         </p>
@@ -30,7 +30,7 @@
         <p>
             To obtain a class of numbers among which the operations both of subtraction
             and of division can be performed freely<!-- Original: footnote ‡ --><fn>With the exception of division by the rational number <m>0</m>.</fn>, we construct the class of
-            <em>rational numbers.</em> Symbols which denote members of this class are <m>\frac{1}{2}</m>, <m>3</m>,
+            <term>rational numbers.</term> Symbols which denote members of this class are <m>\frac{1}{2}</m>, <m>3</m>,
             <m>0</m>, <m>-\frac{15}{7}</m>.
         </p>
 
@@ -110,7 +110,7 @@
 
         <p>
             Following up this idea, Dedekind considered rules by which a separation
-            or <em>section</em> of <em>all</em> rational numbers into two classes can be made, these classes
+            or <term>section</term> of <em>all</em> rational numbers into two classes can be made, these classes
             (which will be called the <m>L</m>-class and the <m>R</m>-class, or the left class and the
             right class) being such that they possess the following properties:
         </p>
@@ -150,22 +150,22 @@
 
         <p>
             If a section is made in which the <m>R</m>-class has a least member <m>A_2</m>, or if the
-            <m>L</m>-class has a greatest member <m>A_1</m>, the section determines a <em>rational-real</em>
+            <m>L</m>-class has a greatest member <m>A_1</m>, the section determines a <term>rational-real</term>
             number, which it is convenient to denote by the <em>same</em><!-- Original: footnote † --><fn>This causes no confusion in practice.</fn> symbol <m>A_2</m> or <m>A_1</m>.
         </p>
 
         <p>
             If a section is made, such that the <m>R</m>-class has no least member and the
-            <m>L</m>-class has no greatest member, <em>the section determines an irrational-real
-            number</em><!-- Original: footnote ‡ --><fn>B. A. W. Russell defines the class of real numbers as <em>actually being</em> the class of all <m>L</m>-classes;
+            <m>L</m>-class has no greatest member, <em>the section determines an <term>irrational-real
+            number</term></em><!-- Original: footnote ‡ --><fn>B. A. W. Russell defines the class of real numbers as <em>actually being</em> the class of all <m>L</m>-classes;
             the class of real numbers whose <m>L</m>-classes have a greatest member corresponds to the class of
             rational numbers, and though the rational-real number <m>x</m> which corresponds to a rational number
             <m>x</m> is conceptually distinct from it, no confusion arises from denoting both by the same symbol.</fn>.
         </p>
 
         <p>
-            If <m>x</m>, <m>y</m> are real numbers (defined by sections) we say that <m>x</m> is greater
-            than <m>y</m> if the <m>L</m>-class defining <m>x</m> contains at least two<!-- Original: footnote § --><fn>If the classes had only one member in common, that member might be the greatest
+            If <m>x</m>, <m>y</m> are real numbers (defined by sections) we say that <m>x</m> is <term>greater
+            than</term> <m>y</m> if the <m>L</m>-class defining <m>x</m> contains at least two<!-- Original: footnote § --><fn>If the classes had only one member in common, that member might be the greatest
             member of the <m>L</m>-class of <m>x</m> and the least member of the <m>R</m>-class of <m>y</m>.</fn> members of the <m>R</m>-class
             defining <m>y</m>.
         </p>
@@ -178,7 +178,7 @@
         </p>
 
         <p>
-            Then the <em>sum</em> (written <m>\alpha + \beta</m>) of two real numbers <m>\alpha</m> and <m>\beta</m> is defined as
+            Then the <term>sum</term> (written <m>\alpha + \beta</m>) of two real numbers <m>\alpha</m> and <m>\beta</m> is defined as
             the real number (rational or irrational) which is determined by the <m>L</m>-class
             <m>(A_1 + B_1)</m> and the <m>R</m>-class <m>(A_2 + B_2)</m>.
         </p>
@@ -240,8 +240,8 @@
 
         <p>
             The aggregate of rational-real and irrational-real numbers is called the
-            aggregate of real numbers; for brevity, rational-real numbers and irrational-real
-            numbers are called rational and irrational numbers respectively.
+            <term>aggregate of real numbers</term>; for brevity, rational-real numbers and irrational-real
+            numbers are called <term>rational</term> and <term>irrational numbers</term> respectively.
         </p>
     </section>
 
@@ -277,7 +277,7 @@
         </p>
 
         <p>
-            We are at liberty to define the <em>product</em> of two number-pairs in any
+            We are at liberty to define the <term>product</term> of two number-pairs in any
             convenient manner; but the only definition, which does not give rise to
             results that are merely trivial, is that symbolised by the equation
             <md>
@@ -306,7 +306,7 @@
         <p>
             It is convenient to denote the number-pair <m>[x, y]</m> by the compound
             symbol <m>x + iy</m>; and a number-pair is now conveniently called (after Gauss)
-            a <em>complex number</em>; in the fundamental operations of Arithmetic, the complex
+            a <term>complex number</term>; in the fundamental operations of Arithmetic, the complex
             number <m>x + i0</m> may be replaced by the real number <m>x</m> and, defining <m>i</m> to mean
             <m>0 + i1</m>, we have <m>i^2 = [0, 1] \times [0, 1] = [-1, 0]</m>; and so <m>i^2</m> may be replaced by <m>-1</m>.
         </p>
@@ -377,7 +377,7 @@
 
         <p>
             Let <m>x + iy</m> be a complex number, <m>x</m> and <m>y</m> being real numbers. Then
-            the positive square root of <m>x^2 + y^2</m> is called the <em>modulus</em> of <m>(x + iy)</m>, and is
+            the positive square root of <m>x^2 + y^2</m> is called the <term>modulus</term> of <m>(x + iy)</m>, and is
             written
             <md>
                 <mrow>| x + iy |</mrow>
@@ -462,10 +462,10 @@
         </p>
 
         <p>
-            The complex number <m>x + iy</m> may be denoted by a single letter<!-- Original: footnote * --><fn>It is convenient to call <m>x</m> and <m>y</m> the <em>real</em> and <em>imaginary</em> parts of <m>z</m> respectively. We frequently
+            The complex number <m>x + iy</m> may be denoted by a single letter<!-- Original: footnote * --><fn>It is convenient to call <m>x</m> and <m>y</m> the <term>real</term> and <term>imaginary</term> parts of <m>z</m> respectively. We frequently
             write <m>x = R(z)</m>, <m>y = I(z)</m>.</fn> <m>z</m>. The
-            point <m>P</m> is then called the <em>representative point</em> of the number <m>z</m>; we shall
-            also speak of the number <m>z</m> as being the <em>affix</em> of the point <m>P</m>.
+            point <m>P</m> is then called the <term>representative point</term> of the number <m>z</m>; we shall
+            also speak of the number <m>z</m> as being the <term>affix</term> of the point <m>P</m>.
         </p>
 
         <p>
@@ -476,14 +476,14 @@
 
         <p>
             The representation of complex numbers thus afforded is often called the
-            <em>Argand diagram</em><!-- Original: footnote † --><fn>J. R. Argand published it in 1806; it had however previously been used by Gauss, and
+            <term>Argand diagram</term><!-- Original: footnote † --><fn>J. R. Argand published it in 1806; it had however previously been used by Gauss, and
             by Caspar Wessel, who discussed it in a memoir presented to the Danish Academy in 1797 and
             published by that Society in 1798<ndash/>9.</fn>.
         </p>
 
         <p>
             By the definition already given, it is evident that <m>r</m> is the modulus of <m>z</m>.
-            The angle <m>\theta</m> is called the <em>argument</em>, or <em>amplitude</em>, of <m>z</m>.
+            The angle <m>\theta</m> is called the <term>argument</term>, or <term>amplitude</term>, of <m>z</m>.
         </p>
 
         <p>
@@ -498,7 +498,7 @@
             From geometrical considerations, it appears that (although the modulus of a complex
             number is unique) the argument is not unique<!-- Original: footnote ‡ --><fn>See the <em><xref ref="appendix" text="custom">Appendix</xref></em>.</fn>; if <m>\theta</m> be a value of the argument, the
             other values of the argument are comprised in the expression <m>2n\pi + \theta</m> where <m>n</m> is any
-            integer, not zero. The <em>principal</em> value of <m>\arg z</m> is that which satisfies the inequality
+            integer, not zero. The <term>principal</term> value of <m>\arg z</m> is that which satisfies the inequality
             <m>-\pi \lt \arg z \leqq \pi</m>.
         </p>
 

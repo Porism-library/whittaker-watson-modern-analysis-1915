@@ -21,8 +21,8 @@
             <p>
                 The functions which occur in Mathematical Physics and which come
                 next in order of complication to functions of hypergeometric type are
-                called <em>Mathieu functions</em>; these functions are also known as <em>the functions
-                associated with the elliptic cylinder</em>. They arise from the equation of
+                called <term>Mathieu functions</term>; these functions are also known as <term>the functions
+                associated with the elliptic cylinder</term>. They arise from the equation of
                 two-dimensional wave motion, namely
                 <md>
                     <mrow>\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} = \frac{1}{c^2} \frac{\partial^2 V}{\partial t^2}.</mrow>
@@ -69,7 +69,7 @@
             </p>
             <p>
                 Let the foci of the elliptic membrane be <m>(\pm h, 0, 0)</m>, and introduce new
-                real variables<!-- Original: footnote † --><fn>The introduction of these variables is due to Lamé, who called <m>\xi</m> the <em>thermometric parameter</em>. They are more usually known as <em>confocal coordinates</em>. See Lamé, <pubtitle>Sur les fonctions inverses des transcendantes</pubtitle>, 1ère Leçon.</fn> <m>\xi, \eta</m> defined by the complex equation
+                real variables<!-- Original: footnote † --><fn>The introduction of these variables is due to Lamé, who called <m>\xi</m> the <term>thermometric parameter</term>. They are more usually known as <term>confocal coordinates</term>. See Lamé, <pubtitle>Sur les fonctions inverses des transcendantes</pubtitle>, 1ère Leçon.</fn> <m>\xi, \eta</m> defined by the complex equation
                 <md>
                     <mrow>x + iy = h \cosh(\xi + i\eta),</mrow>
                 </md>
@@ -124,8 +124,8 @@
                 excepted) is a regular point of this equation.
             </p>
             <p>
-                This is the equation which is known as <em>Mathieu's equation</em> and, in certain
-                circumstances (<xref ref="ch19-sec-19-2" text="custom">§ 19·2</xref>), particular solutions of it are called <em>Mathieu functions</em>.
+                This is the equation which is known as <term>Mathieu's equation</term> and, in certain
+                circumstances (<xref ref="ch19-sec-19-2" text="custom">§ 19·2</xref>), particular solutions of it are called <term>Mathieu functions</term>.
             </p>
         </introduction>
 
@@ -167,7 +167,7 @@
                 A differential equation, similar to Mathieu's but of a more general nature,
                 arises in G. W. Hill's<!-- Original: footnote || --><fn><pubtitle>Acta Mathematica</pubtitle>, <init>VIII</init>. (1886). Hill's memoir was originally published in 1877 at Cambridge, U.S.A.</fn> method of determining the motion of the Lunar
                 Perigee, and in Adams'<!-- Original: footnote ¶ --><fn><pubtitle>Monthly Notices R. A. S.</pubtitle> <init>XXXVIII</init>. p. 43.</fn> determination of the motion of the Lunar Node.
-                Hill's equation is
+                <term>Hill's equation</term> is
                 <md>
                     <mrow>\frac{d^2 u}{dz^2} + \left(\theta_0 + 2 \sum_{n=1}^{\infty} \theta_n \cos 2nz\right) u = 0.</mrow>
                 </md>
@@ -214,7 +214,7 @@
                 is an <em>odd</em> periodic solution of Mathieu's equation, these two solutions forming
                 a fundamental system. It is therefore sufficient to confine our attention to
                 periodic solutions of Mathieu's equation which are either even or odd. These
-                solutions, <em>and these only</em>, will be called <em>Mathieu functions</em>.
+                solutions, <em>and these only</em>, will be called <term>Mathieu functions</term>.
             </p>
             <!-- small type -->
             <p>
@@ -404,7 +404,7 @@
             <p>
                 To make the functions precise, we take the coefficients of <m>\cos nz</m> and <m>\sin nz</m>
                 in the respective Fourier series for <m>\mathit{ce}_n(z, q)</m> and <m>\mathit{se}_n(z, q)</m> to be unity. The
-                functions <m>\mathit{ce}_n(z, q)</m>, <m>\mathit{se}_n(z, q)</m> will be called <em>Mathieu functions of order <m>n</m></em>.
+                functions <m>\mathit{ce}_n(z, q)</m>, <m>\mathit{se}_n(z, q)</m> will be called <term>Mathieu functions of order <m>n</m></term>.
             </p>
             <p>
                 Let us now construct <m>\mathit{ce}_0(z, q)</m>.

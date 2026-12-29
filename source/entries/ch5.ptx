@@ -90,9 +90,9 @@
         </p>
 
         <p>
-            These exceptional points are called <em>singular points</em> or <em>singularities</em> of the
+            These exceptional points are called <term>singular points</term> or <term>singularities</term> of the
             function <m>f(z)</m> under consideration; at other points the function is said to be
-            <em>analytic</em>.
+            <term>analytic</term>.
         </p>
 
         <p>
@@ -107,7 +107,7 @@
         <p>
             <!-- The footnote mark * is printed on "Cauchy's" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             The property<!-- Original: footnote * (on the heading) --><fn>See the memoir cited in § <xref ref="ch5-section-cauchy-theorem" text="custom">5·2</xref>.</fn> considered in § <xref ref="ch5-section-failure" text="custom">5·11</xref> will be taken as the basis of our
-            definition of an <em>analytic function</em>, which may be stated as follows.
+            definition of an <term>analytic function</term>, which may be stated as follows.
         </p>
 
         <p>
@@ -116,9 +116,9 @@
             values of the variable <m>z</m> at two points, and <m>u</m>, <m>u + \delta u</m> the corresponding values
             of <m>u</m>. Then, if, at any point <m>z</m> within the area, <m>\dfrac{\delta u}{\delta z}</m> tends to a limit when <m>\delta x \to 0</m>,
             <m>\delta y \to 0</m>, independently (where <m>\delta z = \delta x + i\, \delta y</m>), <m>u</m> is said to be a function of <m>z</m>,
-            which is <em>analytic</em><!-- Original: footnote † --><fn>The words <sq>regular</sq> and <sq>monogenic</sq> are sometimes used in place of <sq>analytic.</sq></fn> at the point. If the function is analytic and <em>one-valued</em>
-            at all points of the region, we say that the function is <em>analytic throughout
-            the region</em><!-- Original: footnote ‡ --><fn>See § <xref ref="ch5-section-cauchy-theorem" text="custom">5·2</xref> cor. <xref ref="ch5-corollary-cauchy-ring" text="custom">2</xref>, footnote.</fn>.
+            which is <em>analytic</em><!-- Original: footnote † --><fn>The words <sq><term>regular</term></sq> and <sq><term>monogenic</term></sq> are sometimes used in place of <sq>analytic.</sq></fn> at the point. If the function is analytic and <em>one-valued</em>
+            at all points of the region, we say that the function is <term>analytic throughout
+            the region</term><!-- Original: footnote ‡ --><fn>See § <xref ref="ch5-section-cauchy-theorem" text="custom">5·2</xref> cor. <xref ref="ch5-corollary-cauchy-ring" text="custom">2</xref>, footnote.</fn>.
         </p>
 
         <p>
@@ -237,7 +237,7 @@
             <!-- The footnote mark * is printed on "theorem" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             A simple closed curve<!-- Original: footnote * (on the heading) --><fn><pubtitle>Mémoire sur les intégrales définies prises entre des limites imaginaires</pubtitle> (1825). The proof
             here given is that due to Goursat (<pubtitle>Cours d'Analyse</pubtitle>, t. <init>II</init>.).</fn> <m>C</m> in the plane of the variable <m>z</m> is often called
-            a <em>contour</em>; if <m>A</m>, <m>B</m>, <m>D</m> be points taken in order in the counter-clockwise sense
+            a <term>contour</term>; if <m>A</m>, <m>B</m>, <m>D</m> be points taken in order in the counter-clockwise sense
             along the arc of the contour, and if <m>f(z)</m> be a one-valued continuous<!-- Original: footnote † --><fn>It is sufficient for <m>f(z)</m> to be continuous when variations of <m>z</m> <em>along the arc only</em> are
             considered.</fn>
             function of <m>z</m> (not necessarily analytic) at all points on the arc, then the
@@ -246,7 +246,7 @@
                 <mrow>\int_{ABDA} f(z)\, dz \quad \text{or} \quad \int_{(C)} f(z)\, dz</mrow>
             </md>
             taken round the contour, starting from the point <m>A</m> and returning to <m>A</m> again,
-            is called <em>the integral of <m>f(z)</m> taken along the contour</em>. Clearly the value of the
+            is called <term>the integral of <m>f(z)</m> taken along the contour</term>. Clearly the value of the
             integral taken along the contour is unaltered if some point in the contour
             other than <m>A</m> is taken as the starting-point.
         </p>
@@ -553,7 +553,7 @@
             <md>
                 <mrow>\frac{f(z + h) - f(z)}{h}</mrow>
             </md>
-            as <m>h</m> tends to zero, is called the <em>derivate</em> of <m>f(z)</m>. We shall now shew that
+            as <m>h</m> tends to zero, is called the <term>derivate</term> of <m>f(z)</m>. We shall now shew that
             <em><m>f'(z)</m> is itself an analytic function of <m>z</m>, and consequently itself possesses a
             derivate.</em>
         </p>
@@ -607,7 +607,7 @@
         <p>
             Since <m>f'(a)</m> has a unique differential coefficient, it is an analytic function
             of <m>a</m>; its derivate, which is represented by the expression just given, is
-            denoted by <m>f''(a)</m>, and is called the <em>second derivate</em> of <m>f(a)</m>.
+            denoted by <m>f''(a)</m>, and is called the <term>second derivate</term> of <m>f(a)</m>.
         </p>
 
         <p>
@@ -616,7 +616,7 @@
             <md>
                 <mrow>\frac{2 \cdot 3}{2\pi i} \int_C \frac{f(z)\, dz}{(z - a)^4};</mrow>
             </md>
-            this is denoted by <m>f'''(a)</m>, and is called the <em>third derivate</em> of <m>f(a)</m>. And in
+            this is denoted by <m>f'''(a)</m>, and is called the <term>third derivate</term> of <m>f(a)</m>. And in
             general an <m>n</m>th derivate <m>f^{(n)}(a)</m> of <m>f(a)</m> exists, expressible by the integral
             <md>
                 <mrow>\frac{n!}{2\pi i} \int_C \frac{f(z)\, dz}{(z - a)^{n+1}},</mrow>
@@ -833,7 +833,7 @@
         </p>
 
         <p>
-            This result is known as <em>Taylor's Theorem</em>; and the proof given is due to
+            This result is known as <term>Taylor's Theorem</term>; and the proof given is due to
             Cauchy. It follows that <em>the radius of convergence of a power series is always
             <!-- page 94 (PDF 106) -->
             at least so large as only just to exclude from the interior of the circle of convergence
@@ -850,11 +850,11 @@
         </p>
 
         <p>
-            If <m>f(a) = 0</m>, the function <m>f(z)</m> is said to have a <em>zero</em> at the point <m>z = a</m>.
+            If <m>f(a) = 0</m>, the function <m>f(z)</m> is said to have a <term>zero</term> at the point <m>z = a</m>.
             If at such a point <m>f'(a)</m> is different from zero, the zero of <m>f(a)</m> is said to be
-            <em>simple</em>; if, however, <m>f'(a), f''(a), \ldots f^{(n-1)}(a)</m> are all zero, so that the Taylor's
+            <term>simple</term>; if, however, <m>f'(a), f''(a), \ldots f^{(n-1)}(a)</m> are all zero, so that the Taylor's
             expansion of <m>f(z)</m> at <m>z = a</m> begins with a term in <m>(z - a)^n</m>, then the function
-            <m>f(z)</m> is said to have a <em>zero of the <m>n</m>th order</em> at the point <m>z = a</m>.
+            <m>f(z)</m> is said to have a <term>zero of the <m>n</m>th order</term> at the point <m>z = a</m>.
         </p>
 
         <!-- Original: Example 1 (of § 5·4) -->
@@ -878,7 +878,7 @@
             </p>
             <p>
                 Therefore by Maclaurin's Theorem<!-- Original: footnote * --><fn>The result <m>f(z) = f(0) + zf'(0) + \dfrac{z^2}{2} f''(0) + \ldots</m>, obtained by putting <m>a = 0</m> in Taylor's Theorem,
-                is usually called <em>Maclaurin's Theorem</em>; it was discovered by Stirling (1717) and published by
+                is usually called <term>Maclaurin's Theorem</term>; it was discovered by Stirling (1717) and published by
                 Maclaurin (1742) in his <pubtitle>Fluxions</pubtitle>.</fn>,
                 <md>
                     <mrow>f(z) = \sum_{n=0}^{\infty} \frac{z^n}{a^{n+1}},</mrow>
@@ -1047,9 +1047,9 @@
         </p>
 
         <p>
-            Writing <m>p = n</m>, we get <m>R_n = \dfrac{h^n}{n!} f^{(n)} (a + \theta h)</m>, which is <em>Lagrange's form for
-            the remainder</em>; and writing <m>p = 1</m>, we get <m>R_n = \dfrac{h^n}{(n - 1)!} (1 - \theta)^{n-1} f^{(n)} (a + \theta h)</m>,
-            which is <em>Cauchy's form for the remainder</em>.
+            Writing <m>p = n</m>, we get <m>R_n = \dfrac{h^n}{n!} f^{(n)} (a + \theta h)</m>, which is <term>Lagrange's form for
+            the remainder</term>; and writing <m>p = 1</m>, we get <m>R_n = \dfrac{h^n}{(n - 1)!} (1 - \theta)^{n-1} f^{(n)} (a + \theta h)</m>,
+            which is <term>Cauchy's form for the remainder</term>.
         </p>
 
         <p>
@@ -1058,8 +1058,8 @@
             <md>
                 <mrow>f(a + h) - f(a) = hf' (a + \theta h)</mrow>
             </md>
-            if <m>f'(x)</m> is continuous when <m>a \leqslant x \leqslant a + h</m>; this result is usually known as the <em>First
-            Mean Value Theorem</em> (see also <xref ref="ch4-section-mean-value" text="custom">§ 4·14</xref>).
+            if <m>f'(x)</m> is continuous when <m>a \leqslant x \leqslant a + h</m>; this result is usually known as the <term>First
+            Mean Value Theorem</term> (see also <xref ref="ch4-section-mean-value" text="custom">§ 4·14</xref>).
         </p>
 
         <p>
@@ -1129,7 +1129,7 @@
         </p>
 
         <p>
-            This process is called <em>continuation</em><!-- Original: footnote ‡ --><fn>French, <foreign>prolongement</foreign>; German, <foreign>Fortsetzung</foreign>.</fn>. By means of it, starting from a
+            This process is called <term>continuation</term><!-- Original: footnote ‡ --><fn>French, <foreign>prolongement</foreign>; German, <foreign>Fortsetzung</foreign>.</fn>. By means of it, starting from a
             representation of a function by any one power series we can find any number
             of other power series, which between them define the value of the function
             at all points of a domain, any point of which can be reached from <m>P</m> without
@@ -1228,8 +1228,8 @@
 
         <p>
             In such a case the function <m>f(z)</m> <em>cannot be continued at all</em> to points <m>z</m> situated outside
-            the circle <m>| z | = 1</m>; such a function is called a <em>lacunary function</em>, and the circle is said to be
-            a <em>limiting circle</em> for the function.
+            the circle <m>| z | = 1</m>; such a function is called a <term>lacunary function</term>, and the circle is said to be
+            a <term>limiting circle</term> for the function.
         </p>
     </section>
 
@@ -1366,7 +1366,7 @@
         </p>
 
         <p>
-            This result is <em>Laurent's Theorem</em>; changing the notation, it can be
+            This result is <term>Laurent's Theorem</term>; changing the notation, it can be
             expressed in the following form:
         </p>
 
@@ -1534,15 +1534,15 @@
         </p>
 
         <p>
-            Then <m>f(z)</m> is said to have a <sq><em>pole of order <m>n</m> at <m>a</m></em></sq>; and the terms
-            <m>\dfrac{B_1}{z - a} + \dfrac{B_2}{(z - a)^2} + \ldots + \dfrac{B_n}{(z - a)^n}</m> are called the <em>principal part</em> of <m>f(z)</m> near <m>a</m>.
+            Then <m>f(z)</m> is said to have a <sq><term>pole of order <m>n</m> at <m>a</m></term></sq>; and the terms
+            <m>\dfrac{B_1}{z - a} + \dfrac{B_2}{(z - a)^2} + \ldots + \dfrac{B_n}{(z - a)^n}</m> are called the <term>principal part</term> of <m>f(z)</m> near <m>a</m>.
             By the definition of a singularity (§ <xref ref="ch5-section-cauchy-definition" text="custom">5·12</xref>) a pole is a singularity. If <m>n = 1</m>,
-            the singularity is called a <em>simple</em> pole.
+            the singularity is called a <term>simple</term> pole.
         </p>
 
         <p>
             Any singularity of a one-valued function other than a pole is called an
-            <em>essential singularity</em>.
+            <term>essential singularity</term>.
         </p>
 
         <p>
@@ -1663,7 +1663,7 @@
         </p>
 
         <p>
-            In this case, <m>f(z)</m> is said to have a <em>zero of order <m>m</m> at <sq>infinity.</sq></em>
+            In this case, <m>f(z)</m> is said to have a <term>zero of order <m>m</m> at <sq>infinity.</sq></term>
         </p>
 
         <p>
@@ -1680,11 +1680,11 @@
         </p>
 
         <p>
-            In this case, <m>f(z)</m> is said to have a <em>pole of order <m>m</m> at <sq>infinity.</sq></em>
+            In this case, <m>f(z)</m> is said to have a <term>pole of order <m>m</m> at <sq>infinity.</sq></term>
         </p>
 
         <p>
-            Similarly <m>f(z)</m> is said to have an <em>essential singularity</em> at infinity, if <m>\phi (z')</m>
+            Similarly <m>f(z)</m> is said to have an <term>essential singularity</term> at infinity, if <m>\phi (z')</m>
             has an essential singularity at the point <m>z' = 0</m>. Thus the function <m>e^z</m> has an
             essential singularity at infinity, since the function <m>e^{\frac{1}{z'}}</m> or
             <md>
@@ -1855,7 +1855,7 @@
             It is evident from Liouville's theorem (combined with <xref ref="ch3-section-uniform-continuity" text="custom">§ 3·61</xref> corollary (ii))
             that a function which is analytic everywhere (including <m>\infty</m>) is merely a
             constant. Functions which are analytic everywhere <em>except at</em> <m>\infty</m> are of
-            considerable importance; they are known as <em>integral functions</em><!-- Original: footnote * --><fn>French, <foreign>fonction entière</foreign>; German, <foreign>ganze Funktion</foreign>.</fn>. Examples
+            considerable importance; they are known as <term>integral functions</term><!-- Original: footnote * --><fn>French, <foreign>fonction entière</foreign>; German, <foreign>ganze Funktion</foreign>.</fn>. Examples
             of such functions are <m>e^z</m>, <m>\sin z</m>, <m>e^{e^z}</m>. From § <xref ref="ch5-section-taylor" text="custom">5·4</xref> it is apparent that there is no
             finite radius of convergence of a Taylor's series which represents an integral
             function; and from the result of this section it is evident that all integral
@@ -1887,10 +1887,10 @@
         <p>
             Either of the two functions which <m>z^{\frac{1}{2}}</m> represents is, however, analytic
             except at <m>z = 0</m>, and we can apply to them the theorems of this chapter; and
-            the two functions are called <sq><em>branches</em> of the many-valued function <m>z^{\frac{1}{2}}</m>.</sq>
+            the two functions are called <sq><term>branches</term> of the many-valued function <m>z^{\frac{1}{2}}</m>.</sq>
             There will be certain points in general at which two or more branches
             coincide or at which one branch has an infinite limit; these points are called
-            <sq>branch-points.</sq> Thus <m>z^{\frac{1}{2}}</m> has a branch-point at <m>O</m>; and, if we consider the
+            <sq><term>branch-points</term>.</sq> Thus <m>z^{\frac{1}{2}}</m> has a branch-point at <m>O</m>; and, if we consider the
             change in <m>z^{\frac{1}{2}}</m> as <m>z</m> describes a circle counter-clockwise round <m>O</m>, we see that <m>\theta</m>
             <!-- page 107 (PDF 119) -->
             increases by <m>2\pi</m>, <m>r</m> remains unchanged, and <em>either branch of the function passes

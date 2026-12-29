@@ -18,9 +18,9 @@
             </md>
             and hence <m>f(z + 2n\pi) = f(z)</m>, for all integer values of <m>n</m>. It is on account
             of this property that the circular functions are frequently described as
-            <em>periodic functions</em> with period <m>2\pi</m>. To distinguish them from the functions
+            <term>periodic functions</term> with period <m>2\pi</m>. To distinguish them from the functions
             which will be discussed in this and the two following chapters, they are
-            called <em>singly-periodic functions</em>.
+            called <term>singly-periodic functions</term>.
         </p>
 
         <p>
@@ -29,15 +29,15 @@
             <md>
                 <mrow>f(z + 2\omega_1) = f(z), \quad f(z + 2\omega_2) = f(z),</mrow>
             </md>
-            for all values of <m>z</m> for which <m>f(z)</m> exists, is called a <em>doubly-periodic</em> function
+            for all values of <m>z</m> for which <m>f(z)</m> exists, is called a <term>doubly-periodic</term> function
             of <m>z</m>, with periods <m>2\omega_1</m>, <m>2\omega_2</m>. A doubly-periodic function which is analytic
             (except at poles), and which has no singularities other than poles in the
-            finite part of the plane, is called an <em>elliptic function</em>.
+            finite part of the plane, is called an <term>elliptic function</term>.
         </p>
 
         <!-- Small type in the original (the Note) -->
         <p>
-            [Note. What is now known as an <em>elliptic integral</em><!-- Original: footnote * --><fn>A brief discussion of elliptic integrals will be found in <xref ref="ch22-section-elliptic-integrals" text="custom">§§ 22·7</xref><ndash/><xref ref="ch22-section-dynamical-application" text="custom">22·741</xref>.</fn> occurs in the researches of Jakob
+            [Note. What is now known as an <term>elliptic integral</term><!-- Original: footnote * --><fn>A brief discussion of elliptic integrals will be found in <xref ref="ch22-section-elliptic-integrals" text="custom">§§ 22·7</xref><ndash/><xref ref="ch22-section-dynamical-application" text="custom">22·741</xref>.</fn> occurs in the researches of Jakob
             Bernoulli on the Elastica. Maclaurin, Fagnano, Legendre, and others considered such
             integrals in connexion with the problem of rectifying an arc of an ellipse; the idea of
             <sq>inverting</sq> an elliptic integral (<xref ref="ch21-section-inversion" text="custom">§ 21·7</xref>) to obtain an elliptic function is due to Abel,
@@ -91,7 +91,7 @@
             <md>
                 <mrow>f(z + \omega) = f(z)</mrow>
             </md>
-            for all values of <m>z</m>, this parallelogram is called a <em>fundamental period-parallelogram</em>
+            for all values of <m>z</m>, this parallelogram is called a <term>fundamental period-parallelogram</term>
             for an elliptic function with periods <m>2\omega_1</m>, <m>2\omega_2</m>.
         </p>
 
@@ -102,10 +102,10 @@
         </p>
 
         <p>
-            These parallelograms are called <em>period-parallelograms</em>, or <em>meshes</em>; for all
+            These parallelograms are called <term>period-parallelograms</term>, or <term>meshes</term>; for all
             values of <m>z</m>, the points <m>z</m>, <m>z + 2\omega_1</m>, <m>\ldots</m> <m>z + 2m\omega_1 + 2n\omega_2</m>, <m>\ldots</m> manifestly occupy
             corresponding positions in the meshes; any pair of such points are said to
-            be <em>congruent</em> to one another. The congruence of two points <m>z</m>, <m>z'</m> is expressed
+            be <term>congruent</term> to one another. The congruence of two points <m>z</m>, <m>z'</m> is expressed
             by the notation <m>z' \equiv z \ (\text{mod. } 2\omega_1, 2\omega_2)</m>.
         </p>
 
@@ -123,13 +123,13 @@
             taking as a contour, not an actual mesh, but a parallelogram obtained
             by translating a mesh (without rotation) in such a way that none of the poles
             of the integrands considered are on the sides of the parallelogram. Such a
-            parallelogram is called a <em>cell</em>. Obviously the values assumed by an elliptic
+            parallelogram is called a <term>cell</term>. Obviously the values assumed by an elliptic
             function in a cell are a mere repetition of its values in any mesh.
         </p>
 
         <p>
             A set of poles (or zeros) of an elliptic function in any given cell is called
-            an <em>irreducible</em> set; all other poles (or zeros) of the function are congruent to
+            an <term>irreducible</term> set; all other poles (or zeros) of the function are congruent to
             one or other of them.
         </p>
     </section>
@@ -255,7 +255,7 @@
                 <mrow>f(z) = c</mrow>
             </md>
             <em>which lie in any cell depends only on <m>f(z)</m>, and not on <m>c</m></em>; this number is
-            called the <em>order</em> of the elliptic function, and is equal to the number of poles
+            called the <term>order</term> of the elliptic function, and is equal to the number of poles
             of <m>f(z)</m> in the cell.
         </p>
 
@@ -626,7 +626,7 @@
             <md>
                 <mrow>\wp'^2(z) = 4\wp^3(z) - g_2 \wp(z) - g_3,</mrow>
             </md>
-            where <m>g_2</m> and <m>g_3</m> (called the <em>invariants</em>) are given by the equations
+            where <m>g_2</m> and <m>g_3</m> (called the <term>invariants</term>) are given by the equations
             <md>
                 <mrow>g_2 = 60 \sum_{m,n}{}^{\prime} \Omega_{m,n}^{-4}, \quad g_3 = 140 \sum_{m,n}{}^{\prime} \Omega_{m,n}^{-6}.</mrow>
             </md>
@@ -884,7 +884,7 @@
         <title>The addition-theorem for the function <m>\wp(z)</m></title>
 
         <p>
-            The function <m>\wp(z)</m> possesses what is known as an <em>addition-theorem</em>; that
+            The function <m>\wp(z)</m> possesses what is known as an <term>addition-theorem</term>; that
             is to say, there exists a formula expressing <m>\wp(z + y)</m> as an algebraic function
             of <m>\wp(z)</m> and <m>\wp(y)</m> for general values<!-- Original: footnote * --><fn>It is, of course, unnecessary to consider the special cases when <m>y</m>, or <m>z</m>, or <m>y + z</m> is a period.</fn> of <m>z</m> and <m>y</m>.
         </p>
@@ -1014,7 +1014,7 @@
             <md>
                 <mrow>\wp(2z) = \frac{1}{4} \left\{\frac{\wp''(z)}{\wp'(z)}\right\}^2 - 2\wp(z),</mrow>
             </md>
-            unless <m>2z</m> is a period. This result is called the <em>duplication formula</em>.
+            unless <m>2z</m> is a period. This result is called the <term>duplication formula</term>.
         </p>
 
         <!-- Original: Example 1 (of § 20·311), small type -->
@@ -1108,7 +1108,7 @@
         </p>
 
         <p>
-            A number <m>z_1</m> thus chosen will be called the <em>parameter</em> of <m>(x_1, y_1)</m> on the cubic.
+            A number <m>z_1</m> thus chosen will be called the <term>parameter</term> of <m>(x_1, y_1)</m> on the cubic.
         </p>
 
         <p>
@@ -2219,7 +2219,7 @@
             <!-- page 448 (PDF 460) -->
             functions of the variable <m>z</m>, makes this variable <m>z</m> of considerable importance
             in the theory of algebraic equations of the type considered; <m>z</m> is called the
-            <em>uniformising variable</em> of the equation
+            <term>uniformising variable</term> of the equation
             <md>
                 <mrow>y^2 = a_0 x^4 + 4a_1 x^3 + 6a_2 x^2 + 4a_3 x + a_4.</mrow>
             </md>
@@ -2228,14 +2228,14 @@
         <!-- Small type in the original (the remarks closing § 20·7) -->
         <p>
             The reader who is acquainted with the theory of algebraic plane curves will be aware
-            that they are classified according to their <em>deficiency</em> or <em>genus</em><!-- Original: footnote * --><fn>French <em>genre</em>, German <em>Geschlecht</em>.</fn>, a number whose geometrical
+            that they are classified according to their <term>deficiency</term> or <term>genus</term><!-- Original: footnote * --><fn>French <em>genre</em>, German <em>Geschlecht</em>.</fn>, a number whose geometrical
             interpretation is that it is the difference between the number of double points possessed
             by the curve and the maximum number of double points which can be possessed by a
             curve of the same degree as the given curve.
         </p>
 
         <p>
-            Curves whose deficiency is zero are called <em>unicursal curves</em>. If <m>f(x, y) = 0</m> is the equation
+            Curves whose deficiency is zero are called <term>unicursal curves</term>. If <m>f(x, y) = 0</m> is the equation
             of a unicursal curve, it is well known<!-- Original: footnote † --><fn>See Salmon, <pubtitle>Higher Plane Curves</pubtitle>, Chapter <init>II</init>.</fn> that <m>x</m> and <m>y</m> can be expressed as <em>rational functions
             of a parameter</em>. Since rational functions are one-valued, this parameter is a <em>uniformising
             variable</em> for the curve in question.
@@ -2253,11 +2253,11 @@
 
         <p>
             When the genus of the algebraic curve <m>f(x, y) = 0</m> is greater than unity, the uniformisation
-            can be effected by means of what are known as <em>automorphic functions</em>. Two classes
+            can be effected by means of what are known as <term>automorphic functions</term>. Two classes
             of such functions of genus greater than unity have been constructed, the first by Weber
             (<pubtitle>Göttinger Nach.</pubtitle>, 1886), the other by Whittaker (<pubtitle>Phil. Trans.</pubtitle> <init>CXCII</init>. pp. 1<ndash/>32, 1898).
-            The analogue of the period-parallelogram is known as the <sq>fundamental polygon.</sq> In the
-            case of Weber's functions this polygon is <sq>multiply-connected,</sq> i.e. it consists of a region
+            The analogue of the period-parallelogram is known as the <sq><term>fundamental polygon</term>.</sq> In the
+            case of Weber's functions this polygon is <sq><term>multiply-connected</term>,</sq> i.e. it consists of a region
             containing islands which have to be regarded as not belonging to it; whereas in the case
             of the second class of functions, the polygon is <sq>simply-connected,</sq> i.e. it contains no
             such islands. The latter class of functions may therefore be regarded as a more

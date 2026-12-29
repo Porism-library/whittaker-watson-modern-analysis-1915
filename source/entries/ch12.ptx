@@ -27,7 +27,7 @@
         </p>
 
         <p>
-            [The constant <m>\gamma</m> is known as Euler's or Mascheroni's constant; to prove that it
+            [The constant <m>\gamma</m> is known as <term>Euler's or Mascheroni's constant</term>; to prove that it
             exists we observe that, if
             <md>
                 <mrow>u_n = \int_0^1 \frac{t}{n(n+t)}\, dt = \frac{1}{n} - \log \frac{n+1}{n},</mrow>
@@ -414,7 +414,7 @@
                     <md>
                         <mrow>2^{2z-1} \Gamma(z) \Gamma(z + \tfrac{1}{2}) = \pi^{\frac{1}{2}} \Gamma(2z).</mrow>
                     </md>
-                    This is called the <em>duplication formula</em>.
+                    This is called the <term>duplication formula</term>.
                 </p>
             </statement>
         </corollary>
@@ -470,8 +470,8 @@
         <p>
             The infinite integral <m>\int_0^{\infty} e^{-t} t^{z-1}\, dt</m> represents an analytic function of <m>z</m> when<!-- Original: footnote * --><fn>If the real part of <m>z</m> is not positive the integral does not converge on account of the singularity
             of the integrand at <m>t = 0</m>.</fn>
-            the real part of <m>z</m> is positive (<xref ref="ch5-section-infinite-integrals" text="custom">§ 5·32</xref>); it is called the <em>Eulerian Integral of the
-            Second Kind</em><!-- Original: footnote † --><fn>The name was given by Legendre; see § <xref ref="ch12-section-eulerian-first-kind" text="custom">12·4</xref> for the Eulerian Integral of the First Kind.</fn>. It will now be shewn that, when <m>R(z) \gt 0</m>, the integral is
+            the real part of <m>z</m> is positive (<xref ref="ch5-section-infinite-integrals" text="custom">§ 5·32</xref>); it is called the <term>Eulerian Integral of the
+            Second Kind</term><!-- Original: footnote † --><fn>The name was given by Legendre; see § <xref ref="ch12-section-eulerian-first-kind" text="custom">12·4</xref> for the Eulerian Integral of the First Kind.</fn>. It will now be shewn that, when <m>R(z) \gt 0</m>, the integral is
             equal to <m>\Gamma(z)</m>. Denoting the real part of <m>z</m> by <m>x</m>, we have <m>x \gt 0</m>. Now, if<!-- Original: footnote ‡ --><fn>The many-valued function <m>t^{z-1}</m> is made precise by the equation <m>t^{z-1} = e^{(z-1) \log t}</m>, <m>\log t</m> being
             purely real.</fn>
             <md>
@@ -1413,7 +1413,7 @@
 
         <!-- page 247 (PDF 259) -->
         <p>
-            This is generally known as Stirling's series. In <xref ref="ch13" text="custom">Chapter <init>XIII</init></xref>, it will be
+            This is generally known as <term>Stirling's series</term>. In <xref ref="ch13" text="custom">Chapter <init>XIII</init></xref>, it will be
             established over the extended range <m>|\arg z| \leqslant \pi - \Delta</m>.
         </p>
 

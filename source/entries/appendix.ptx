@@ -211,7 +211,7 @@
 
         <!-- page 532 (PDF 544) -->
         <p>
-            This result is known as the <em>addition-theorem</em> for the exponential function. From it,
+            This result is known as the <term>addition-theorem</term> for the exponential function. From it,
             we see by induction that
             <md>
                 <mrow>(\exp z_1)\, (\exp z_2) \ldots (\exp z_n) = \exp\, (z_1 + z_2 + \ldots + z_n),</mrow>
@@ -352,7 +352,7 @@
             </md>
             has one real root and only one. This root (which is, of course, a function of <m>a</m>) will be
             written<!-- Original: footnote † --><fn>This is in agreement with the notation of most text-books, in which Log denotes the
-            principal value (see § <xref ref="appendix-section-logarithms-complex" text="custom">A·6</xref>) of the logarithm of a complex number.</fn> <m>\operatorname{Log}_e a</m> or simply <m>\operatorname{Log} a</m>; it is called the <em>Logarithm of the positive number <m>a</m></em>.
+            principal value (see § <xref ref="appendix-section-logarithms-complex" text="custom">A·6</xref>) of the logarithm of a complex number.</fn> <m>\operatorname{Log}_e a</m> or simply <m>\operatorname{Log} a</m>; it is called the <term>Logarithm of the positive number <m>a</m></term>.
         </p>
 
         <p>
@@ -590,7 +590,7 @@
             <md>
                 <mrow>\cos\, (z_1 + z_2) = \cos z_1 \cos z_2 - \sin z_1 \sin z_2;</mrow>
             </md>
-            these results are known as <em>the addition-theorems</em> for <m>\sin z</m> and <m>\cos z</m>.
+            these results are known as <term>the addition-theorems</term> for <m>\sin z</m> and <m>\cos z</m>.
         </p>
 
         <p>
@@ -621,7 +621,7 @@
                 <md>
                     <mrow>\sin 2z = 2 \sin z \cos z, \quad \cos 2z = 2 \cos^2 z - 1;</mrow>
                 </md>
-                these results are known as the duplication-formulae.
+                these results are known as the <term>duplication-formulae</term>.
             </p>
         </example>
     </section>
@@ -897,12 +897,12 @@
 
         <p>
             The unique solution of the equations <m>\cos x = \lambda</m>, <m>\sin x = \mu</m> (where <m>\lambda^2 + \mu^2 = 1</m>) which lies
-            between <m>-\pi</m> and <m>\pi</m> is called the <em>principal solution</em><!-- Original: footnote † --><fn>If <m>\lambda = -1</m>, we take <m>+\pi</m> as the principal solution; cf. <xref ref="ch1-section-argand-diagram" text="custom">p. 9</xref>.</fn>, and any other solution differs from it
+            between <m>-\pi</m> and <m>\pi</m> is called the <term>principal solution</term><!-- Original: footnote † --><fn>If <m>\lambda = -1</m>, we take <m>+\pi</m> as the principal solution; cf. <xref ref="ch1-section-argand-diagram" text="custom">p. 9</xref>.</fn>, and any other solution differs from it
             by an integer multiple of <m>2\pi</m>.
         </p>
 
         <p>
-            The <em>principal value</em><!-- Original: footnote ‡ --><fn>The term <em>principal value</em> was introduced in 1845 by Björling; see the <pubtitle>Archiv der Math.
+            The <term>principal value</term><!-- Original: footnote ‡ --><fn>The term <em>principal value</em> was introduced in 1845 by Björling; see the <pubtitle>Archiv der Math.
             und Phys.</pubtitle> (1) <init>IX</init>. (1847), p. 408.</fn> <em>of the argument</em> of a complex number <m>z</m> (<m>\neq 0</m>) can now be defined
             analytically as the principal solution of the equations
             <md>
@@ -912,7 +912,7 @@
             <md>
                 <mrow>z = | z | \,.\, (\cos \theta + i \sin \theta),</mrow>
             </md>
-            we must have <m>\theta = \phi + 2n\pi</m>, and <m>\theta</m> is called <em>a value of the argument</em> of <m>z</m>, and is written
+            we must have <m>\theta = \phi + 2n\pi</m>, and <m>\theta</m> is called <term>a value of the argument</term> of <m>z</m>, and is written
             <m>\arg z</m> (cf. <xref ref="ch1-section-argand-diagram" text="custom">§ 1·5</xref>).
         </p>
     </section>
@@ -1001,7 +1001,7 @@
         <title>Logarithms of complex numbers</title>
 
         <p>
-            The number <m>\zeta</m> is said to be a <em>logarithm</em> of <m>z</m> if <m>z = e^{\zeta}</m>.
+            The number <m>\zeta</m> is said to be a <term>logarithm</term> of <m>z</m> if <m>z = e^{\zeta}</m>.
         </p>
 
         <p>

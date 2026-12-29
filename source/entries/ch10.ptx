@@ -34,8 +34,8 @@
 
         <p>
             Any point of <m>S</m> at which <m>p(z)</m>, <m>q(z)</m> are both analytic will be called an
-            <em>ordinary point</em> of the equation; other points of <m>S</m> will be called <em>singular
-            points</em>.
+            <term>ordinary point</term> of the equation; other points of <m>S</m> will be called <term>singular
+            points</term>.
         </p>
     </section>
 
@@ -208,7 +208,7 @@
 
         <p>
             When two particular solutions of an equation of the second order are not
-            constant multiples of each other, they are said to form a <em>fundamental system</em>.
+            constant multiples of each other, they are said to form a <term>fundamental system</term>.
         </p>
 
         <!-- Small type in the original (the examples, here and below) -->
@@ -250,10 +250,10 @@
         <p>
             Suppose that a point <m>c</m> of <m>S</m> is such that, although <m>p(z)</m> or <m>q(z)</m> or both
             have poles at <m>c</m>, the poles are of such orders that <m>(z - c) p(z)</m>, <m>(z - c)^2 q(z)</m> are
-            analytic at <m>c</m>. Such a point is called a <em>regular point</em><!-- Original: footnote * --><fn>The name <sq>regular point</sq> is due to Thomé, <pubtitle>Crelle's Journal</pubtitle>, Bd. <init>LXXV</init>. (1872), p. 266.
-            Fuchs had previously used the phrase <sq>point of determinateness.</sq></fn> for the differential
+            analytic at <m>c</m>. Such a point is called a <term>regular point</term><!-- Original: footnote * --><fn>The name <sq>regular point</sq> is due to Thomé, <pubtitle>Crelle's Journal</pubtitle>, Bd. <init>LXXV</init>. (1872), p. 266.
+            Fuchs had previously used the phrase <sq><term>point of determinateness</term>.</sq></fn> for the differential
             equation. Any poles of <m>p(z)</m> or of <m>q(z)</m> which are not of this nature are called
-            <em>irregular points</em>. The reason for making the distinction will become apparent
+            <term>irregular points</term>. The reason for making the distinction will become apparent
             in the course of this section.
         </p>
 
@@ -306,7 +306,7 @@
         </p>
 
         <p>
-            The first of these equations, called the <em>indicial equation</em><!-- Original: footnote * --><fn>The name is due to Cayley, <pubtitle>Quarterly Journal</pubtitle>, vol. <init>XXI</init>. (1886), p. 326.</fn>, determines two
+            The first of these equations, called the <term>indicial equation</term><!-- Original: footnote * --><fn>The name is due to Cayley, <pubtitle>Quarterly Journal</pubtitle>, vol. <init>XXI</init>. (1886), p. 326.</fn>, determines two
             values (which may, however, be equal) for <m>\alpha</m>. The reader will easily convince
             himself that if <m>c</m> were an <em>irregular</em> point, the indicial equation would have
             been (at most) of the first degree; and he will now appreciate the distinction
@@ -314,7 +314,7 @@
         </p>
 
         <p>
-            Let <m>\alpha = \rho_1</m>, <m>\alpha = \rho_2</m> be the roots<!-- Original: footnote † --><fn>The roots <m>\rho_1</m>, <m>\rho_2</m> of the indicial equation are called the <em>exponents</em> of the differential
+            Let <m>\alpha = \rho_1</m>, <m>\alpha = \rho_2</m> be the roots<!-- Original: footnote † --><fn>The roots <m>\rho_1</m>, <m>\rho_2</m> of the indicial equation are called the <term>exponents</term> of the differential
             equation at the point <m>c</m>.</fn> of the indicial equation
             <md>
                 <mrow>F(\alpha) \equiv \alpha^2 + (p_0 - 1)\alpha + q_0 = 0;</mrow>
@@ -508,7 +508,7 @@
 
         <p>
             The solutions obtained, which are valid in the vicinity of a regular point
-            of the equation, are called <em>regular integrals</em>.
+            of the equation, are called <term>regular integrals</term>.
         </p>
 
         <p>
@@ -661,8 +661,8 @@
         <p>
             It frequently happens that a differential equation may be derived from
             another differential equation by making two or more singularities of the
-            latter tend to coincidence. Such a limiting process is called <em>confluence</em>;
-            and the former equation is called a <em>confluent form</em> of the latter. It will be
+            latter tend to coincidence. Such a limiting process is called <term>confluence</term>;
+            and the former equation is called a <term>confluent form</term> of the latter. It will be
             seen in § <xref ref="ch10-section-mathematical-physics" text="custom">10·6</xref> that the singularities of the former equation may be of a more
             complicated nature than those of the latter.
         </p>
@@ -714,7 +714,7 @@
         </p>
 
         <p>
-            This differential equation is called the <em>generalised Lamé equation</em>.
+            This differential equation is called the <term>generalised Lamé equation</term>.
         </p>
 
         <p>
@@ -997,7 +997,7 @@
 
         <p>
             To express the fact that <m>u</m> satisfies an equation of this type (which will be
-            called Riemann's <m>P</m>-equation), Riemann<!-- Original: footnote § --><fn><pubtitle>Abhandlungen d. K. Gesell. d. Wiss. zu Göttingen</pubtitle>, <init>VII</init>. (1857). It will be seen from this
+            called <term>Riemann's <m>P</m>-equation</term>), Riemann<!-- Original: footnote § --><fn><pubtitle>Abhandlungen d. K. Gesell. d. Wiss. zu Göttingen</pubtitle>, <init>VII</init>. (1857). It will be seen from this
             memoir that, although Riemann did not apparently construct the equation, he must have inferred
             its existence from the hypergeometric equation.</fn> wrote
             <md>

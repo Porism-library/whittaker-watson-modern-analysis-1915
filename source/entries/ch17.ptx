@@ -11,8 +11,8 @@
         <title>The Bessel coefficients</title>
 
         <p>
-            In this chapter we shall consider a class of functions known as <em>Bessel
-            functions</em> which have many analogies with the Legendre functions of
+            In this chapter we shall consider a class of functions known as <term>Bessel
+            functions</term> which have many analogies with the Legendre functions of
             Chapter <xref ref="ch15" text="custom"><init>XV</init></xref>. Just as the Legendre functions proved to be particular
             forms of the hypergeometric function with three regular singularities, so
             the Bessel functions are particular forms of the confluent hypergeometric
@@ -67,14 +67,14 @@
 
         <p>
             The function <m>J_n(z)</m>, which has now been defined for all integral values
-            of <m>n</m>, positive and negative, is called the <em>Bessel coefficient</em> of order <m>n</m>; the
+            of <m>n</m>, positive and negative, is called the <term>Bessel coefficient</term> of order <m>n</m>; the
             series defining it converges for all values of <m>z</m>.
         </p>
 
         <!-- Small type in the original (the remarks and the examples of § 17·1) -->
         <p>
             We shall see later (§ <xref ref="ch17-section-general-order" text="custom">17·2</xref>) that Bessel coefficients are a particular case of a class of
-            functions known as <em>Bessel functions</em>.
+            functions known as <term>Bessel functions</term>.
         </p>
 
         <p>
@@ -186,7 +186,7 @@
             <md>
                 <mrow>\frac{d^2 y}{dz^2} + \frac{1}{z} \frac{dy}{dz} + \left(1 - \frac{n^2}{z^2}\right) y = 0,</mrow>
             </md>
-            which is called Bessel's equation for functions of order <m>n</m>.
+            which is called <term>Bessel's equation for functions of order <m>n</m></term>.
         </p>
 
         <p>
@@ -311,7 +311,7 @@
 
         <p>
             This function reduces to a Bessel coefficient when <m>n</m> is an integer; it is
-            sometimes called a Bessel function <em>of the first kind</em>.
+            sometimes called a Bessel function <term>of the first kind</term>.
         </p>
 
         <!-- a / alpha on PDF 365: "alpha J_n(z) + beta J_{-n}(z)" and "where alpha and beta" zoomed (p365a): a round open bowl with crossed tails and no stem, Greek alpha. -->
@@ -1252,7 +1252,7 @@
 
         <p>
             This function (<m>n</m> being an integer) is obviously a solution of Bessel's
-            equation; it is called a <em>Bessel function of the second kind</em>.
+            equation; it is called a <term>Bessel function of the second kind</term>.
         </p>
 
         <!-- Relation sign zoomed (p376a): plain <. -->

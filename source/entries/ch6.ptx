@@ -20,7 +20,7 @@
         </p>
 
         <p>
-            The coefficient <m>a_{-1}</m> in this expansion is called the <em>residue</em> of the function
+            The coefficient <m>a_{-1}</m> in this expansion is called the <term>residue</term> of the function
             <m>f(z)</m> relative to the pole <m>a</m>.
         </p>
 
@@ -78,7 +78,7 @@
         </p>
 
         <p>
-            Thus we have the <em>theorem of residues</em>, namely that
+            Thus we have the <term>theorem of residues</term>, namely that
         </p>
 
         <!-- Original: unnumbered theorem (the theorem of residues), set in italics inside the sentence "Thus we have the theorem of residues, namely that ...", page 112 (PDF 124) -->
@@ -342,7 +342,7 @@
         </p>
 
         <p>
-            (i) If <m>Q(x)</m> is an even function, i.e. if <m>Q(-x) = Q(x)</m>,
+            (i) If <m>Q(x)</m> is an <term>even function</term>, i.e. if <m>Q(-x) = Q(x)</m>,
             <md>
                 <mrow>\int_0^\infty Q(x) \cos (mx)\, dx = \pi i \Sigma R'.</mrow>
             </md>
@@ -368,7 +368,7 @@
         </p>
 
         <p>
-            To prove this we require a theorem known as Jordan's lemma, viz.
+            To prove this we require a theorem known as <term>Jordan's lemma</term>, viz.
         </p>
 
         <!-- Original: unnumbered lemma (Jordan's lemma), set in italics without a heading, page 115 (PDF 127); "arg z" in it is roman. -->
@@ -574,7 +574,7 @@
 
         <p>
             The process employed above of inserting arcs of small circles so as to diminish the area
-            of the contour is called <em>indenting</em> the contour.
+            of the contour is called <term>indenting</term> the contour.
         </p>
     </section>
 
@@ -1285,7 +1285,7 @@
                     according as <m>x \gt 0</m>, <m>x = 0</m> or <m>x \lt 0</m>.
                 </p>
                 <p>
-                    [This integral is known as Cauchy's <em>discontinuous factor</em>.]
+                    [This integral is known as Cauchy's <term>discontinuous factor</term>.]
                 </p>
             </statement>
         </exercise>

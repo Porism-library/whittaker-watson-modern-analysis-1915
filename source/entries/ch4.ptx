@@ -124,12 +124,12 @@
         </p>
 
         <p>
-            The bound <m>S</m> is called the <em>upper</em> integral of <m>f(x)</m>, and is written <m>\overline{\int}_a^b f(x)\, dx</m>;
-            <m>s</m> is called the <em>lower</em> integral, and written <m>\underline{\int}_a^b f(x)\, dx</m>.
+            The bound <m>S</m> is called the <term>upper</term> integral of <m>f(x)</m>, and is written <m>\overline{\int}_a^b f(x)\, dx</m>;
+            <m>s</m> is called the <term>lower</term> integral, and written <m>\underline{\int}_a^b f(x)\, dx</m>.
         </p>
 
         <p>
-            If <m>S = s</m>, their common value is called the <em>integral</em> of <m>f(x)</m> taken between
+            If <m>S = s</m>, their common value is called the <term>integral</term> of <m>f(x)</m> taken between
             the limits<!-- Original: footnote * --><fn><sq>Extreme values</sq> would be a more appropriate term but <sq>limits</sq> has the sanction of
             custom.</fn> of integration <m>a</m> and <m>b</m>.
         </p>
@@ -170,9 +170,9 @@
             A function is<!-- Original: footnote * (on the heading) --><fn>Riemann (<pubtitle>Ges. Math. Werke</pubtitle>, p. 239) bases his definition of an integral on the limit of the
             sum occurring in § <xref ref="ch4-section-general-theorem" text="custom">4·13</xref>; but it is then difficult to prove the uniqueness of the limit. A more
             general definition of integration has been given by Lebesgue, <pubtitle>Annali di Mat.</pubtitle> Ser. <init>III</init>. A, t. <init>VII</init>.
-            See also his <url href="https://porism-library.org/lebesgue-integration-1904/" visual=""><pubtitle>Leçons sur l'intégration</pubtitle></url>.</fn> said to be <sq>integrable in the sense of Riemann</sq> if (with the
-            notation of § <xref ref="ch4-section-upper-lower" text="custom">4·11</xref>) <m>S_n</m> and <m>s_n</m> have a common limit (called the <em>Riemann
-            integral</em> of the function) when the number of intervals <m>(x_{r-1}, x_r)</m> increases
+            See also his <url href="https://porism-library.org/lebesgue-integration-1904/" visual=""><pubtitle>Leçons sur l'intégration</pubtitle></url>.</fn> said to be <sq><term>integrable in the sense of Riemann</term></sq> if (with the
+            notation of § <xref ref="ch4-section-upper-lower" text="custom">4·11</xref>) <m>S_n</m> and <m>s_n</m> have a common limit (called the <term>Riemann
+            integral</term> of the function) when the number of intervals <m>(x_{r-1}, x_r)</m> increases
             indefinitely in such a way that the length of the longest of them tends to
             zero.
         </p>
@@ -453,7 +453,7 @@
         </p>
 
         <p>
-            This is known as the <em>First Mean Value Theorem.</em>
+            This is known as the <term>First Mean Value Theorem.</term>
         </p>
 
         <p>
@@ -486,8 +486,8 @@
         <!-- page 66 (PDF 78) -->
         <p>
             (II) Let <m>f(x)</m> and <m>\phi (x)</m> be integrable in the range <m>(a, b)</m> and let <m>\phi (x)</m> be a <em>positive
-            decreasing</em> function of <m>x</m>. Then <em>Bonnet's</em><!-- Original: footnote * --><fn><pubtitle>Liouville's Journal</pubtitle>, Vol. <init>XIV</init>. (1849), p. 249. The proof given is a slight modification
-            of one due to Hölder.</fn> <em>form of the Second Mean Value Theorem</em> is
+            decreasing</em> function of <m>x</m>. Then <term>Bonnet's</term><!-- Original: footnote * --><fn><pubtitle>Liouville's Journal</pubtitle>, Vol. <init>XIV</init>. (1849), p. 249. The proof given is a slight modification
+            of one due to Hölder.</fn> <term>form of the Second Mean Value Theorem</term> is
             that a number <m>\xi</m> exists such that <m>a \leqslant \xi \leqslant b</m>, and
             <md>
                 <mrow>\int_a^b f(x) \phi (x)\, dx = \phi (a) \int_a^\xi f(x)\, dx.</mrow>
@@ -649,7 +649,7 @@
             <md>
                 <mrow>\int_a^b \left\{\int_\alpha^\beta f(x, y)\, dy\right\} dx, \quad \int_\alpha^\beta \left\{\int_a^b f(x, y)\, dx\right\} dy</mrow>
             </md>
-            both exist. These are called <em>repeated integrals.</em>
+            both exist. These are called <term>repeated integrals.</term>
         </p>
 
         <p>
@@ -705,7 +705,7 @@
         </p>
 
         <p>
-            The common value of <m>S</m> and <m>s</m> is called the <em>double integral</em> of <m>f(x, y)</m> and
+            The common value of <m>S</m> and <m>s</m> is called the <term>double integral</term> of <m>f(x, y)</m> and
             is written
             <md>
                 <mrow>\int_a^b \int_\alpha^\beta f(x, y)\, (dx\, dy).</mrow>
@@ -782,7 +782,7 @@
 
         <p>
             If <m>\displaystyle\lim_{b \to \infty} \left(\int_a^b f(x)\, dx\right)</m> exists, we denote it by <m>\displaystyle\int_a^\infty f(x)\, dx</m>; and the limit in
-            question is called an <em>infinite integral</em><!-- Original: footnote † --><fn>This phrase, due to Hardy (<pubtitle>Proc. London Math. Soc.</pubtitle> Vol. <init>XXXIV</init>. p. 16), suggests the
+            question is called an <term>infinite integral</term><!-- Original: footnote † --><fn>This phrase, due to Hardy (<pubtitle>Proc. London Math. Soc.</pubtitle> Vol. <init>XXXIV</init>. p. 16), suggests the
             analogy between an infinite integral and an infinite series.</fn>.
         </p>
 
@@ -846,7 +846,7 @@
         <title>Uniformity of convergence of an infinite integral</title>
 
         <p>
-            The integral <m>\displaystyle\int_a^\infty f(x, \alpha)\, dx</m> is said to converge uniformly with regard to <m>\alpha</m>
+            The integral <m>\displaystyle\int_a^\infty f(x, \alpha)\, dx</m> is said to <term>converge uniformly</term> with regard to <m>\alpha</m>
             in a given domain of values of <m>\alpha</m> if, corresponding to an arbitrary positive
             number <m>\epsilon</m>, there exists a number <m>X</m> <em>independent</em> of <m>\alpha</m> such that
             <md>
@@ -884,13 +884,13 @@
         <p>
             (I) <em>Absolutely convergent integrals.</em> It may be shewn that <m>\displaystyle\int_a^\infty f(x)\, dx</m>
             certainly converges if <m>\displaystyle\int_a^\infty | f(x) |\, dx</m> does so; and the former integral is then
-            said to be absolutely convergent. The proof is similar to that of <xref ref="ch2-section-absolute-conditional" text="custom">§ 2·32</xref>.
+            said to be <term>absolutely convergent</term>. The proof is similar to that of <xref ref="ch2-section-absolute-conditional" text="custom">§ 2·32</xref>.
         </p>
 
         <!-- Original: unnumbered Example (of § 4·43 (I)), page 71 (PDF 83) -->
         <example xml:id="ch4-example-comparison-test">
             <p>
-                <em>The comparison test.</em> If <m>| f(x) | \leqslant g(x)</m> and <m>\displaystyle\int_a^\infty g(x)\, dx</m> converges, then
+                <term>The comparison test.</term> If <m>| f(x) | \leqslant g(x)</m> and <m>\displaystyle\int_a^\infty g(x)\, dx</m> converges, then
                 <m>\displaystyle\int_a^\infty f(x)\, dx</m> converges absolutely.
             </p>
         </example>
@@ -914,8 +914,8 @@
         </note>
 
         <p>
-            (II) <em>The Maclaurin-Cauchy</em><!-- Original: footnote † --><fn>Maclaurin (<pubtitle>Fluxions</pubtitle>, Vol. <init>I</init>. pp. 289, 290) makes a verbal statement practically equivalent
-            to this result. Cauchy's result is given in his <pubtitle>Collected Works</pubtitle>, sér. <init>II</init>. t. <init>VII</init>. p. 269.</fn> <em>test.</em> If <m>f(x) \gt 0</m> and <m>f(x) \to 0</m> steadily,
+            (II) <term>The Maclaurin-Cauchy</term><!-- Original: footnote † --><fn>Maclaurin (<pubtitle>Fluxions</pubtitle>, Vol. <init>I</init>. pp. 289, 290) makes a verbal statement practically equivalent
+            to this result. Cauchy's result is given in his <pubtitle>Collected Works</pubtitle>, sér. <init>II</init>. t. <init>VII</init>. p. 269.</fn> <term>test.</term> If <m>f(x) \gt 0</m> and <m>f(x) \to 0</m> steadily,
             <m>\displaystyle\int_1^\infty f(x)\, dx</m> and <m>\displaystyle\sum_{n=1}^{\infty} f(n)</m> converge or diverge together.
         </p>
 
@@ -941,7 +941,7 @@
         </p>
 
         <p>
-            (III) <em>Bertrand's</em><!-- Original: footnote ‡ --><fn><pubtitle>Liouville's Journal</pubtitle>, t. <init>VII</init>. pp. 38, 39.</fn> <em>test.</em> If <m>f(x) = O(x^{\lambda - 1})</m>, <m>\displaystyle\int_a^\infty f(x)\, dx</m> converges when
+            (III) <term>Bertrand's</term><!-- Original: footnote ‡ --><fn><pubtitle>Liouville's Journal</pubtitle>, t. <init>VII</init>. pp. 38, 39.</fn> <term>test.</term> If <m>f(x) = O(x^{\lambda - 1})</m>, <m>\displaystyle\int_a^\infty f(x)\, dx</m> converges when
             <m>\lambda \lt 0</m>; and if <m>f(x) = O(x^{-1} \{\log x\}^{\lambda - 1})</m>, <m>\displaystyle\int_a^\infty f(x)\, dx</m> converges when <m>\lambda \lt 0</m>.
         </p>
 
@@ -952,9 +952,9 @@
 
         <!-- page 72 (PDF 84) -->
         <p>
-            (IV) <em>Chartier's test</em><!-- Original: footnote * --><fn><pubtitle>Liouville's Journal</pubtitle>, t. <init>XVIII</init>. (1853). It is remarkable that this test for <em>conditionally</em>
+            (IV) <term>Chartier's test</term><!-- Original: footnote * --><fn><pubtitle>Liouville's Journal</pubtitle>, t. <init>XVIII</init>. (1853). It is remarkable that this test for <em>conditionally</em>
             convergent integrals should have been given some years before formal definitions of absolutely
-            convergent integrals.</fn> <em>for integrals involving periodic functions.</em>
+            convergent integrals.</fn> <term>for integrals involving periodic functions.</term>
         </p>
 
         <p>
@@ -995,7 +995,7 @@
         <p>
             <!-- The footnote mark † is printed on "integral" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             (I)<!-- Original: footnote † (on the heading) --><fn>The results of this section and of § <xref ref="ch4-section-uniform-theorems" text="custom">4·44</xref> are due to de la Vallée Poussin, <pubtitle>Ann. de la Soc.
-            Scientifique de Bruxelles</pubtitle>, t. <init>XVI</init>. pp. 150<ndash/>180.</fn> <em>De la Vallée Poussin's test</em><!-- Original: footnote ‡ --><fn>This name is due to Osgood.</fn>. The reader will easily see by using
+            Scientifique de Bruxelles</pubtitle>, t. <init>XVI</init>. pp. 150<ndash/>180.</fn> <term>De la Vallée Poussin's test</term><!-- Original: footnote ‡ --><fn>This name is due to Osgood.</fn>. The reader will easily see by using
             the reasoning of <xref ref="ch3-section-weierstrass-test" text="custom">§ 3·34</xref> that <m>\displaystyle\int_a^\infty f(x, \alpha)\, dx</m> converges uniformly with regard
             to <m>\alpha</m> in a domain of values of <m>\alpha</m> if <m>| f(x, \alpha) | \lt \mu (x)</m>, where <m>\mu (x)</m> is independent
             of <m>\alpha</m> and <m>\displaystyle\int_a^\infty \mu (x)\, dx</m> converges. [For, choosing <m>X</m> so that <m>\displaystyle\int_{x'}^{x''} \mu (x)\, dx \lt \epsilon</m>
@@ -1217,7 +1217,7 @@
         <p>
             <!-- A speck before the delta under the first "lim" is not a sign. -->
             If <m>| f(x) | \to \infty</m> as <m>x \to a + 0</m>, then <m>\displaystyle\lim_{\delta \to +0} \int_{a+\delta}^b f(x)\, dx</m> may exist, and is
-            written simply <m>\displaystyle\int_a^b f(x)\, dx</m>; this limit is called an <em>improper integral.</em>
+            written simply <m>\displaystyle\int_a^b f(x)\, dx</m>; this limit is called an <term>improper integral.</term>
         </p>
 
         <p>
@@ -1231,7 +1231,7 @@
             <md>
                 <mrow>\lim_{\delta \to +0} \left\{\int_a^{c-\delta} f(x)\, dx + \int_{c+\delta}^b f(x)\, dx\right\}</mrow>
             </md>
-            exists; this is called <sq>Cauchy's principal value of <m>\displaystyle\int_a^b f(x)\, dx</m></sq> and is written
+            exists; this is called <sq><term>Cauchy's principal value</term> of <m>\displaystyle\int_a^b f(x)\, dx</m></sq> and is written
             for brevity <m>\displaystyle P\int_a^b f(x)\, dx</m>.
         </p>
 
@@ -1385,7 +1385,7 @@
                     </md>
                 </p>
                 <p>
-                    This is called Dirichlet's formula.
+                    This is called <term>Dirichlet's formula</term>.
                 </p>
             </statement>
         </corollary>
@@ -1440,7 +1440,7 @@
         </p>
 
         <p>
-            The <sq>length</sq> of the curve <m>AB</m> will be defined as <m>\displaystyle\int_a^b \sqrt{\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2}\, dt</m>.
+            The <sq><term>length</term></sq> of the curve <m>AB</m> will be defined as <m>\displaystyle\int_a^b \sqrt{\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2}\, dt</m>.
             It obviously exists if <m>\dfrac{dx}{dt}</m>, <m>\dfrac{dy}{dt}</m> are continuous; we have thus reduced the
             discussion of a complex integral to the discussion of four real integrals, viz.
             <md>

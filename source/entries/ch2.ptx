@@ -17,7 +17,7 @@
             <md>
                 <mrow>| z_n - l | \lt \epsilon</mrow>
             </md>
-            for all values of <m>n</m> greater than <m>n_0</m>, <em>the sequence <m>(z_n)</m> is said to tend to the limit <m>l</m>
+            for all values of <m>n</m> greater than <m>n_0</m>, <em>the sequence <m>(z_n)</m> is said to <term>tend to the limit</term> <m>l</m>
             as <m>n</m> tends to infinity.</em>
         </p>
 
@@ -32,7 +32,7 @@
         <p>
             If the sequence be such that, given an arbitrary number <m>N</m> (no matter
             how large), we can find <m>n_0</m> such that <m>| z_n | \gt N</m> for all values of <m>n</m> greater than
-            <m>n_0</m>, we say that <sq><m>| z_n |</m> tends to infinity as <m>n</m> tends to infinity,</sq> and we write
+            <m>n_0</m>, we say that <sq><m>| z_n |</m> <term>tends to infinity</term> as <m>n</m> tends to infinity,</sq> and we write
             <md>
                 <mrow>| z_n | \to \infty.</mrow>
             </md>
@@ -45,7 +45,7 @@
 
         <p>
             If a sequence of real numbers does not tend to a limit or to <m>\infty</m> or to <m>-\infty</m>,
-            the sequence is said to <em>oscillate.</em>
+            the sequence is said to <term>oscillate.</term>
         </p>
     </section>
 
@@ -184,7 +184,7 @@
             <!-- The footnote mark * is printed on "Bolzano-Weierstrass" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             Let<!-- Original: footnote * (on the heading) --><fn>This theorem, frequently ascribed to Weierstrass, was proved by Bolzano, <pubtitle>Paradoxien des
             Unendlichen</pubtitle> (1851). It seems to have been known to Cauchy.</fn> <m>(x_n)</m> be a sequence of real numbers such that <m>\lambda \leqslant x_n \leqslant \rho</m>, where <m>\lambda</m>, <m>\rho</m> are
-            independent of <m>n</m>. Then the sequence has at least one <sq>limit-point</sq> <m>G</m>; that
+            independent of <m>n</m>. Then the sequence has at least one <sq><term>limit-point</term></sq> <m>G</m>; that
             is to say, there exists a number <m>G</m> such that, if <m>\epsilon</m> be an arbitrary positive
             number, there are an unlimited number of terms of the sequence which satisfy
             <md>
@@ -216,7 +216,7 @@
         <title>Definition of <sq>the greatest of the limits</sq></title>
 
         <p>
-            The number <m>G</m> obtained in <xref ref="ch2-section-bolzano-weierstrass" text="custom">§ 2·21</xref> is called <sq>the greatest of the limits of
+            The number <m>G</m> obtained in <xref ref="ch2-section-bolzano-weierstrass" text="custom">§ 2·21</xref> is called <sq><term>the greatest of the limits</term> of
             the sequence <m>(x_n)</m>.</sq> The sequence <m>(x_n)</m> cannot have a limit point greater
             than <m>G</m>; for if <m>G'</m> were such a limit point, and <m>\epsilon = \frac{1}{2}(G' - G)</m>, <m>G' - \epsilon</m> is a
             member of the <m>R</m>-class defining <m>G</m>, so that there are only a limited number of
@@ -248,8 +248,8 @@
             </md>
             <em>for all positive integral values of <m>p</m>.</em> This result is one of the most important
             <!-- page 14 (PDF 26) -->
-            and fundamental theorems of analysis. It is sometimes called the <em>Principle
-            of Convergence.</em>
+            and fundamental theorems of analysis. It is sometimes called the <term>Principle
+            of Convergence.</term>
         </p>
 
         <p>
@@ -363,13 +363,13 @@
             <md>
                 <mrow>u_1 + u_2 + u_3 + u_4 + \ldots</mrow>
             </md>
-            is said to <em>be convergent,</em> or to <em>converge to the sum <m>S</m>.</em> In other cases, the
-            infinite series is said to be <em>divergent.</em> When the series converges, the
+            is said to <term>be convergent,</term> or to <term>converge to the sum <m>S</m>.</term> In other cases, the
+            infinite series is said to be <term>divergent.</term> When the series converges, the
             expression <m>S - S_n</m>, which is the sum of the series
             <md>
                 <mrow>u_{n+1} + u_{n+2} + u_{n+3} + \ldots,</mrow>
             </md>
-            is called the <em>remainder after <m>n</m> terms,</em> and is frequently denoted by the
+            is called the <term>remainder after <m>n</m> terms,</term> and is frequently denoted by the
             symbol <m>R_n</m>.
         </p>
 
@@ -527,7 +527,7 @@
             <em>Let</em><!-- Original: footnote * (on the heading) --><fn><pubtitle>Liouville's Journal</pubtitle>, sér. 2, t. <init>VII</init>. pp. 253<ndash/>255. Before the publication of the 2nd edition
             of Jordan's <pubtitle>Cours d'Analyse</pubtitle>, Dirichlet's test and Abel's test were frequently jointly described
             as the Dirichlet-Abel test, see e.g. Pringsheim, <pubtitle>Math. Ann.</pubtitle> <init>XXV</init>. p. 423.</fn> <em><m>\left| \sum\limits_{n=1}^{p} a_n \right| \lt K</m>, where <m>K</m> is</em> independent <em>of <m>p</m>. Then, if <m>f_n \geqslant f_{n+1} \gt 0</m>
-            and <m>\lim f_n = 0</m></em><!-- Original: footnote † --><fn>In these circumstances, we say <m>f_n \to 0</m> <em>steadily.</em></fn><em>, <m>\sum\limits_{n=1}^{\infty} a_n f_n</m> converges.</em>
+            and <m>\lim f_n = 0</m></em><!-- Original: footnote † --><fn>In these circumstances, we say <m>f_n \to 0</m> <term>steadily.</term></fn><em>, <m>\sum\limits_{n=1}^{\infty} a_n f_n</m> converges.</em>
         </p>
 
         <p>
@@ -625,9 +625,9 @@
         <p>
             Series, which are such that the series formed by the moduli of their terms
             are convergent, possess special properties of great importance, and are called
-            <em>absolutely convergent</em> series. Series which though convergent are not absolutely
+            <term>absolutely convergent</term> series. Series which though convergent are not absolutely
             convergent (i.e. the series themselves converge, but the series of moduli
-            diverge) are said to be <em>conditionally convergent.</em>
+            diverge) are said to be <term>conditionally convergent.</term>
         </p>
     </section>
 
@@ -650,7 +650,7 @@
         </p>
 
         <p>
-            The geometric series is defined to be the series
+            The <term>geometric series</term> is defined to be the series
             <md>
                 <mrow>1 + z + z^2 + z^3 + z^4 + \ldots.</mrow>
             </md>
@@ -1048,7 +1048,7 @@
 
         <p>
             The theorems which have been given may be illustrated by a discussion
-            of the convergence of the <em>hypergeometric series</em>
+            of the convergence of the <term>hypergeometric series</term>
             <md>
                 <mrow>1 + \frac{a \,.\, b}{1 \,.\, c} z + \frac{a(a + 1) b(b + 1)}{1 \,.\, 2 \,.\, c(c + 1)} z^2 + \frac{a(a + 1)(a + 2) b(b + 1)(b + 2)}{1 \,.\, 2 \,.\, 3 \,.\, c(c + 1)(c + 2)} z^3 + \ldots,</mrow>
             </md>
@@ -1275,7 +1275,7 @@
                 <mrow>| S_{\mu,\nu} - S | \lt \epsilon</mrow>
             </md>
             whenever both <m>\mu \gt m</m> and <m>\nu \gt n</m>, we say<!-- Original: footnote * --><fn>This definition is practically due to Cauchy (<pubtitle>Analyse Algébrique</pubtitle>, p. 540).</fn><fn xml:id="ch2-corrected-6">The original prints <q>Algébraique</q>. The author's own list of errata corrects it.</fn> that the <em>double series of which the
-            general element is <m>u_{\mu,\nu}</m> converges to the sum <m>S</m></em>, and we write
+            general element is <m>u_{\mu,\nu}</m> <term>converges to the sum <m>S</m></term></em>, and we write
             <md>
                 <mrow>\lim_{\mu \to \infty, \nu \to \infty} S_{\mu,\nu} = S.</mrow>
             </md>
@@ -1283,7 +1283,7 @@
 
         <p>
             If the double series, of which the general element is <m>| u_{\mu,\nu} |</m>, is convergent,
-            we say that the given double series is <em>absolutely convergent.</em>
+            we say that the given double series is <term>absolutely convergent.</term>
         </p>
 
         <p>
@@ -1336,8 +1336,8 @@
         <p>
             <!-- The footnote mark ‡ is printed on "Methods" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             Let<!-- Original: footnote ‡ (on the heading) --><fn>These methods are due to Cauchy.</fn> us suppose that <m>\sum\limits_{\nu=1}^{\infty} u_{\mu,\nu}</m> converges to the sum <m>S_\mu</m>. Then <m>\sum\limits_{\mu=1}^{\infty} S_\mu</m> is
-            called the <em>sum by rows</em> of the double series; that is to say, the sum by rows
-            is <m>\sum\limits_{\mu=1}^{\infty} \left(\sum\limits_{\nu=1}^{\infty} u_{\mu,\nu}\right)</m>. Similarly, the <em>sum by columns</em> is defined as <m>\sum\limits_{\nu=1}^{\infty} \left(\sum\limits_{\mu=1}^{\infty} u_{\mu,\nu}\right)</m>.
+            called the <term>sum by rows</term> of the double series; that is to say, the sum by rows
+            is <m>\sum\limits_{\mu=1}^{\infty} \left(\sum\limits_{\nu=1}^{\infty} u_{\mu,\nu}\right)</m>. Similarly, the <term>sum by columns</term> is defined as <m>\sum\limits_{\nu=1}^{\infty} \left(\sum\limits_{\mu=1}^{\infty} u_{\mu,\nu}\right)</m>.
             That these two sums are not necessarily the same is shewn by the example
             <m>S_{\mu,\nu} = \dfrac{\mu - \nu}{\mu + \nu}</m>, in which the sum by rows is <m>-1</m>, the sum by columns is <m>+1</m>;
             and <m>S</m> does not exist.
@@ -1519,8 +1519,8 @@
             <md>
                 <mrow>a_0 + a_1 z + a_2 z^2 + a_3 z^3 + \ldots,</mrow>
             </md>
-            in which the coefficients <m>a_0, a_1, a_2, a_3, \ldots</m> are independent of <m>z</m>, is called a <em>series
-            proceeding according to ascending powers of <m>z</m></em>, or briefly a <em>power-series.</em>
+            in which the coefficients <m>a_0, a_1, a_2, a_3, \ldots</m> are independent of <m>z</m>, is called a <term>series
+            proceeding according to ascending powers of <m>z</m></term>, or briefly a <term>power-series.</term>
         </p>
 
         <!-- page 30 (PDF 42) -->
@@ -1565,8 +1565,8 @@
             <md>
                 <mrow>a_0 + a_1 z + a_2 z^2 + a_3 z^3 + \ldots</mrow>
             </md>
-            converges, is called the <em>circle of convergence</em> of the series. The radius of
-            the circle is called the <em>radius of convergence.</em>
+            converges, is called the <term>circle of convergence</term> of the series. The radius of
+            the circle is called the <term>radius of convergence.</term>
         </p>
 
         <!-- Small type in the original -->
@@ -1686,7 +1686,7 @@
 
         <p>
             We proceed now to the consideration of a class of limits, known as
-            <em>infinite products.</em>
+            <term>infinite products.</term>
         </p>
 
         <p>
@@ -1700,7 +1700,7 @@
             <md>
                 <mrow>\Pi = (1 + a_1)(1 + a_2)(1 + a_3) \ldots,</mrow>
             </md>
-            and the product is said to be <em>convergent.</em> It is almost obvious that a <em>necessary</em>
+            and the product is said to be <term>convergent.</term> It is almost obvious that a <em>necessary</em>
             condition for convergence is that <m>\lim a_n = 0</m>, since <m>\lim \Pi_{n-1} = \lim \Pi_n \neq 0</m>.
         </p>
 
@@ -1720,7 +1720,7 @@
             if the former limit exists; hence a sufficient condition that the product
             should converge is that <m>\sum\limits_{n=1}^{\infty} \log (1 + a_n)</m> should converge when the logarithms
             have their principal values. If this series of logarithms converges absolutely,
-            the convergence of the product is said to be <em>absolute.</em>
+            the convergence of the product is said to be <term>absolute.</term>
         </p>
 
         <p>
@@ -1767,8 +1767,8 @@
         <!-- Small type in the original, from here to the end of § 2·7 -->
         <p>
             If, in a product, a finite number of factors vanish, and if, when these are suppressed,
-            the resulting product converges, the original product is said to <em>converge</em> to zero. But such
-            a product as <m>\prod\limits_{n=2}^{\infty} (1 - n^{-1})</m> is said to <em>diverge</em> to zero.
+            the resulting product converges, the original product is said to <term>converge</term> to zero. But such
+            a product as <m>\prod\limits_{n=2}^{\infty} (1 - n^{-1})</m> is said to <term>diverge</term> to zero.
         </p>
 
         <!-- Original: Corollary (of § 2·7) -->
@@ -1987,7 +1987,7 @@
             Infinite series and infinite products are not by any means the only
             known cases of limiting processes which can lead to intelligible results. The
             researches of G. W. Hill in the Lunar Theory<!-- Original: footnote * --><fn>Reprinted in <pubtitle>Acta Mathematica</pubtitle>, <init>VIII</init>. pp. 1<ndash/>36 (1886).</fn> brought into notice the
-            possibilities of <em>infinite determinants.</em>
+            possibilities of <term>infinite determinants.</term>
         </p>
 
         <!-- Small type in the original -->
@@ -2009,17 +2009,17 @@
             <md>
                 <mrow>[A_{ik}]_{i,k = -\infty \ldots +\infty}</mrow>
             </md>
-            is <em>convergent</em> and has the value <m>D</m>. If the limit <m>D</m> does not exist, the determinant
-            in question will be said to be <em>divergent.</em>
+            is <term>convergent</term> and has the value <m>D</m>. If the limit <m>D</m> does not exist, the determinant
+            in question will be said to be <term>divergent.</term>
         </p>
 
         <p>
-            The elements <m>A_{ii}</m>, (where <m>i</m> takes all values), are said to form the <em>principal
-            diagonal</em> of the determinant <m>D</m>; the elements <m>A_{ik}</m>, (where <m>i</m> is fixed and <m>k</m>
-            takes all values), are said to form the <em>row <m>i</m></em>; and the elements <m>A_{ik}</m>, (where <m>k</m>
-            is fixed and <m>i</m> takes all values), are said to form the <em>column <m>k</m>.</em> Any element
-            <m>A_{ik}</m> is called a <em>diagonal</em> or a <em>non-diagonal</em> element, according as <m>i = k</m> or <m>i \lessgtr k</m>.
-            The element <m>A_{0,0}</m> is called the <em>origin</em> of the determinant.
+            The elements <m>A_{ii}</m>, (where <m>i</m> takes all values), are said to form the <term>principal
+            diagonal</term> of the determinant <m>D</m>; the elements <m>A_{ik}</m>, (where <m>i</m> is fixed and <m>k</m>
+            takes all values), are said to form the <term>row <m>i</m></term>; and the elements <m>A_{ik}</m>, (where <m>k</m>
+            is fixed and <m>i</m> takes all values), are said to form the <term>column <m>k</m>.</term> Any element
+            <m>A_{ik}</m> is called a <term>diagonal</term> or a <term>non-diagonal</term> element, according as <m>i = k</m> or <m>i \lessgtr k</m>.
+            The element <m>A_{0,0}</m> is called the <term>origin</term> of the determinant.
         </p>
     </section>
 

@@ -10,7 +10,7 @@
         <title>The hypergeometric series</title>
 
         <p>
-            We have already (<xref ref="ch2-section-hypergeometric" text="custom">§ 2·38</xref>) considered the <em>hypergeometric series</em><!-- Original: footnote * --><fn>The name was given by Wallis in 1655.</fn>
+            We have already (<xref ref="ch2-section-hypergeometric" text="custom">§ 2·38</xref>) considered the <term>hypergeometric series</term><!-- Original: footnote * --><fn>The name was given by Wallis in 1655.</fn>
             <md>
                 <mrow>1 + \frac{a \,.\, b}{1 \,.\, c} z + \frac{a(a+1) b(b+1)}{1 \,.\, 2 \,.\, c(c+1)} z^2 + \frac{a(a+1)(a+2) b(b+1)(b+2)}{1 \,.\, 2 \,.\, 3 \,.\, c(c+1)(c+2)} z^3 + \ldots</mrow>
             </md>
@@ -20,7 +20,7 @@
 
         <p>
             It will appear later (§ <xref ref="ch14-section-connexion" text="custom">14·53</xref>) that this function has a branch point at <m>z = 1</m>
-            and that if a cut<!-- Original: footnote † --><fn>The plane of the variable <m>z</m> is said to be <em>cut</em> along a curve when it is convenient to consider
+            and that if a cut<!-- Original: footnote † --><fn>The plane of the variable <m>z</m> is said to be <term>cut</term> along a curve when it is convenient to consider
             only such variations in <m>z</m> which do not involve a passage across the curve in question; so that
             the cut may be regarded as an impassable barrier.</fn> (i.e. an impassable barrier) is made from <m>+1</m> to <m>+\infty</m> along
             the real axis, the function is analytic and one-valued throughout the cut
@@ -128,8 +128,8 @@
 
         <p>
             The reader will verify without difficulty, by the methods of § <xref ref="ch10-section-regular-points" text="custom">10·3</xref>, that
-            the hypergeometric series is an integral valid near <m>z = 0</m> of the <em>hypergeometric
-            equation</em><!-- Original: footnote * --><fn>This equation was given by Gauss.</fn>
+            the hypergeometric series is an integral valid near <m>z = 0</m> of the <term>hypergeometric
+            equation</term><!-- Original: footnote * --><fn>This equation was given by Gauss.</fn>
             <md>
                 <mrow>z(1 - z) \frac{d^2u}{dz^2} + \{c - (a + b + 1) z\} \frac{du}{dz} - abu = 0;</mrow>
             </md>
@@ -919,7 +919,7 @@
             multiple of one of the six functions <m>P^{(\alpha)}</m>, <m>P^{(\alpha')}</m>, <m>P^{(\beta)}</m>, <m>P^{(\beta')}</m>, <m>P^{(\gamma)}</m>, <m>P^{(\gamma')}</m>. Let
             <m>P_{l+1, m-1}(z)</m> denote the function which is obtained by replacing two of the
             exponents, <m>l</m> and <m>m</m>, in <m>P(z)</m> by <m>l + 1</m> and <m>m - 1</m> respectively. Such functions
-            <m>P_{l+1, m-1}(z)</m> are said to be <em>contiguous</em> to <m>P(z)</m>. There are clearly <m>6 \times 5 = 30</m> contiguous
+            <m>P_{l+1, m-1}(z)</m> are said to be <term>contiguous</term> to <m>P(z)</m>. There are clearly <m>6 \times 5 = 30</m> contiguous
             functions, since <m>l</m> and <m>m</m> may be any two of the six exponents.
         </p>
 

@@ -101,7 +101,7 @@
         </p>
 
         <p>
-            This will be called <em>Kummer's first formula</em>.
+            This will be called <term>Kummer's first formula</term>.
         </p>
 
         <p>
@@ -109,8 +109,8 @@
             <md>
                 <mrow>M_{0, m}(z) = z^{\frac{1}{2} + m} \left\{1 + \sum_{p=1}^{\infty} \frac{z^{2p}}{2^{4p} \,.\, p\,!\,(m + 1)(m + 2) \ldots (m + p)}\right\},</mrow>
             </md>
-            valid when <m>2m</m> is not a negative integer, will be called <em>Kummer's second
-            formula</em>.
+            valid when <m>2m</m> is not a negative integer, will be called <term>Kummer's second
+            formula</term>.
         </p>
 
         <!-- page 333 (PDF 345) -->
@@ -247,7 +247,7 @@
 
         <!-- page 335 (PDF 347) -->
         <p>
-            (I) <em>The Error function</em><!-- Original: footnote * --><fn>This name is also applied to the function
+            (I) <term>The Error function</term><!-- Original: footnote * --><fn>This name is also applied to the function
             <m>\displaystyle\operatorname{Erf}(x) = \int_0^x e^{-t^2} \, dt = \frac{1}{2}\pi^{\frac{1}{2}} - \operatorname{Erfc}(x)</m>.</fn><fn xml:id="ch16-corrected-4">The original prints <m>\pi^{\frac{1}{2}}</m>, an apparent misprint.</fn> which occurs in connexion with the theories of
             Probability, Errors of Observation, Refraction and Conduction of Heat is
             defined by the equation
@@ -287,7 +287,7 @@
         </example>
 
         <p>
-            (II) <em>The Incomplete Gamma function</em>, studied by Legendre and others<!-- Original: footnote † --><fn>Legendre, <pubtitle>Exercices</pubtitle>, <init>I</init>. p. 239; Hočevar, <pubtitle>Zeitschrift für Math.</pubtitle> <init>XXI</init>. p. 449; Schlömilch,
+            (II) <term>The Incomplete Gamma function</term>, studied by Legendre and others<!-- Original: footnote † --><fn>Legendre, <pubtitle>Exercices</pubtitle>, <init>I</init>. p. 239; Hočevar, <pubtitle>Zeitschrift für Math.</pubtitle> <init>XXI</init>. p. 449; Schlömilch,
             <pubtitle>Zeitschrift für Math.</pubtitle> <init>XVI</init>. p. 261; Prym, <pubtitle>Crelle</pubtitle>, <init>LXXXII</init>. p. 165.</fn>
             is defined by the equation
             <md>
@@ -305,7 +305,7 @@
 
         <!-- The sign in "|arg{-log z}| < pi" zoomed at 600 dpi (p347b): a plain <. -->
         <p>
-            (III) <em>The Logarithmic-integral function</em>, which has been discussed by
+            (III) <term>The Logarithmic-integral function</term>, which has been discussed by
             Euler and others<!-- Original: footnote ‡ --><fn>Euler, <pubtitle>Inst. Calc. Int.</pubtitle> <init>I</init>.; Soldner, <pubtitle>Monatliche Correspondenz</pubtitle>, von Zach (1811), p. 182;
             <pubtitle>Briefwechsel zwischen Gauss und Bessel</pubtitle> (1880), pp. 114<ndash/>120; Bessel, <pubtitle>Königsberger Archiv</pubtitle>, 1812;
             Laguerre, <pubtitle>Bulletin de la Soc. Math. de France</pubtitle>, <init>VII</init>. (1879); Stieltjes, <pubtitle>Ann. de l'Éc. Norm. Sup.</pubtitle>
@@ -715,7 +715,7 @@
         <p>
             Accordingly <m>D_n(z)</m> is one of the functions associated with the parabolic
             cylinder in harmonic analysis<!-- Original: footnote * --><fn>Weber, <pubtitle>Math. Ann.</pubtitle> <init>I</init>.; Whittaker, <pubtitle>Proc. London Math. Soc.</pubtitle> <init>XXXV</init>.</fn>; the equation satisfied by it will be called
-            Weber's equation.
+            <term>Weber's equation</term>.
         </p>
 
         <!-- The sign in "|arg z| < 3/4 pi" zoomed at 600 dpi (p353b): a plain <. -->

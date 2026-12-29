@@ -23,7 +23,7 @@
         <p>
             An example of the first class, namely <m>\wp(z)</m>, was discussed at length in
             Chapter <xref ref="ch20" text="custom"><init>XX</init></xref>; in the present chapter we shall discuss various examples of
-            the second class, known as <em>Jacobian elliptic functions</em><!-- Original: footnote * --><fn>These functions were introduced by Jacobi, but many of their properties were obtained
+            the second class, known as <term>Jacobian elliptic functions</term><!-- Original: footnote * --><fn>These functions were introduced by Jacobi, but many of their properties were obtained
             independently by Abel, who used a different notation. See the note on <xref ref="ch22-abel-note" text="custom">p. 505</xref>.</fn>.
         </p>
 
@@ -60,7 +60,7 @@
             </md>
             <!-- page 485 (PDF 497) -->
             where <m>k^{\frac{1}{2}} = \vartheta_2(0 \mid \tau)/\vartheta_3(0 \mid \tau)</m>. Conversely, if the constant <m>k</m> (called the
-            <em>modulus</em><!-- Original: footnote * --><fn>If <m>0 \lt k \lt 1</m>, and <m>\theta</m> is the acute angle such that <m>\sin\theta = k</m>, <m>\theta</m> is called the <em>modular angle</em>.</fn>) be given, then, unless <m>k^2 \geqslant 1</m> or <m>k^2 \leqslant 0</m>, a value of <m>\tau</m> can be found
+            <term>modulus</term><!-- Original: footnote * --><fn>If <m>0 \lt k \lt 1</m>, and <m>\theta</m> is the acute angle such that <m>\sin\theta = k</m>, <m>\theta</m> is called the <term>modular angle</term>.</fn>) be given, then, unless <m>k^2 \geqslant 1</m> or <m>k^2 \leqslant 0</m>, a value of <m>\tau</m> can be found
             (<xref ref="ch21-section-inversion" text="custom">§§ 21·7</xref><ndash/><xref ref="ch21-section-values-on-contour" text="custom">21·712</xref>) for which <m>\vartheta_2^4(0 \mid \tau)/\vartheta_3^4(0 \mid \tau) = k^2</m>, so that the solution
             of the differential equation
             <md>
@@ -99,7 +99,7 @@
         </p>
 
         <p>
-            The function <m>\sn u</m> is known as a <em>Jacobian elliptic function</em> of <m>u</m>, and
+            The function <m>\sn u</m> is known as a <term>Jacobian elliptic function</term> of <m>u</m>, and
             <md>
                 <mrow xml:id="ch22-eq-A">\sn u = \frac{\vartheta_3 \, \vartheta_1 (u/\vartheta_3^2)}{\vartheta_2 \, \vartheta_4 (u/\vartheta_3^2)}. \tag{A}</mrow>
             </md>
@@ -190,8 +190,8 @@
         <title>The complementary modulus</title>
 
         <p>
-            If <m>k^2 + k'^2 = 1</m> and <m>k' \to +1</m> as <m>k \to 0</m>, <m>k'</m> is known as the <em>complementary
-            modulus</em>. On account of the cut in the <m>k^2</m>-plane from 1 to <m>+\infty</m>, <m>k'</m> is a one-valued
+            If <m>k^2 + k'^2 = 1</m> and <m>k' \to +1</m> as <m>k \to 0</m>, <m>k'</m> is known as the <term>complementary
+            modulus</term>. On account of the cut in the <m>k^2</m>-plane from 1 to <m>+\infty</m>, <m>k'</m> is a one-valued
             function of <m>k</m>.
         </p>
 
@@ -1519,8 +1519,8 @@
 
         <!-- The whole of § 22·421 is in small type in the original. -->
         <p>
-            The formula of Landen is a particular case of what is known as a transformation
-            of elliptic functions; a transformation consists in the expression of elliptic functions with
+            The formula of Landen is a particular case of what is known as a <term>transformation
+            of elliptic functions</term>; a transformation consists in the expression of elliptic functions with
             parameter <m>\tau</m> in terms of those with parameter <m>(a + b\tau)/(c + d\tau)</m> where <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> are integers.
             We have had another transformation in which <m>a = -1</m>, <m>b = 0</m>, <m>c = 0</m>, <m>d = 1</m>, namely Jacobi's
             imaginary transformation. For the general theory of transformations, which is outside
@@ -1838,7 +1838,7 @@
             <!-- "quartic" and "cubic" are in italic small capitals in the original. -->
             An integral of the form <m>\int R(w, x) \, dx</m>, where <m>R</m> denotes a rational function
             of <m>w</m> and <m>x</m>, and <m>w^2</m> <em>is a quartic, or cubic function of</em> <m>x</m> (without repeated
-            factors), is called an <em>elliptic integral</em><!-- Original: footnote * --><fn>Strictly speaking, it is only called an elliptic integral when it cannot be integrated by
+            factors), is called an <term>elliptic integral</term><!-- Original: footnote * --><fn>Strictly speaking, it is only called an elliptic integral when it cannot be integrated by
             means of the elementary functions, and consequently involves one of the three kinds of elliptic
             integrals introduced in § <xref ref="ch22-section-three-kinds" text="custom">22·72</xref>.</fn>.
         </p>
@@ -2070,8 +2070,8 @@
         </p>
 
         <p>
-            These integrals were called by Legendre<!-- Original: footnote † --><fn><pubtitle>Exercices de Calcul Intégral</pubtitle>, <init>I</init>. p. 19.</fn> <em>elliptic integrals of the first,
-            second and third kinds</em>, respectively.
+            These integrals were called by Legendre<!-- Original: footnote † --><fn><pubtitle>Exercices de Calcul Intégral</pubtitle>, <init>I</init>. p. 19.</fn> <term>elliptic integrals of the first,
+            second and third kinds</term>, respectively.
         </p>
 
         <p>
@@ -2280,7 +2280,7 @@
         </p>
 
         <p>
-            It is usual (cf. § <xref ref="ch22-section-constant-k" text="custom">22·3</xref>) to call <m>K</m> and <m>E</m> the <em>complete</em> elliptic integrals of the
+            It is usual (cf. § <xref ref="ch22-section-constant-k" text="custom">22·3</xref>) to call <m>K</m> and <m>E</m> the <term>complete</term> elliptic integrals of the
             first and second kinds. Tables of them <em>qua</em> functions of the modular angle
             are given by Legendre, <pubtitle>Fonctions Elliptiques</pubtitle>, t. <init>II</init>.
         </p>
@@ -2737,7 +2737,7 @@
             </p>
 
             <p>
-                [This is known as the formula for interchange of argument and parameter.]
+                [This is known as the <term>formula for interchange of argument and parameter</term>.]
             </p>
         </example>
 
@@ -2753,7 +2753,7 @@
             </p>
 
             <p>
-                [This is known as the formula for addition of parameters.]
+                [This is known as the <term>formula for addition of parameters</term>.]
             </p>
         </example>
 
@@ -2832,7 +2832,7 @@
         </p>
 
         <p>
-            These <em>lemniscate functions</em>, which were the first functions<!-- Original: footnote ‡ --><fn>Gauss, <pubtitle>Werke</pubtitle>, <init>III</init>. p. 404. The idea of investigating the functions occurred to Gauss on
+            These <term>lemniscate functions</term>, which were the first functions<!-- Original: footnote ‡ --><fn>Gauss, <pubtitle>Werke</pubtitle>, <init>III</init>. p. 404. The idea of investigating the functions occurred to Gauss on
             January 8, 1797.</fn> defined by the
             inversion of an integral, can easily be expressed in terms of elliptic functions
             with modulus <m>1/\sqrt{2}</m>; for, from the formula (§ <xref ref="ch22-section-glaisher-notation" text="custom">22·122</xref> <xref ref="ch22-example-glaisher-notation" text="custom">example</xref>)
@@ -3151,7 +3151,7 @@
             A geometrical representation of Jacobian elliptic functions with <m>k = 1/\sqrt{2}</m> is afforded by
             the arc of the lemniscate, as has been seen in § <xref ref="ch22-section-lemniscate" text="custom">22·8</xref>; to represent the Jacobian functions
             with any modulus <m>k \, (0 \lt k \lt 1)</m>, we may make use of a <em>curve described on a sphere</em>, known
-            as <em>Seiffert's spherical spiral</em><!-- Original: footnote † --><fn>Seiffert, <pubtitle>Ueber eine neue geometrische Einführung in die Theorie der elliptischen Funktionen</pubtitle>
+            as <term>Seiffert's spherical spiral</term><!-- Original: footnote † --><fn>Seiffert, <pubtitle>Ueber eine neue geometrische Einführung in die Theorie der elliptischen Funktionen</pubtitle>
             (Charlottenburg, 1896).</fn>.
         </p>
 

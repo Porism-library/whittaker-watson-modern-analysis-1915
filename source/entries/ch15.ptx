@@ -42,15 +42,15 @@
 
         <p>
             The expressions <m>P_0(z)</m>, <m>P_1(z)</m>, <m>\ldots</m>, which are clearly all polynomials in <m>z</m>,
-            are known as <em>Legendre polynomials</em><!-- Original: footnote * --><fn>Other names are <em>Legendre coefficients</em> and <em>Zonal Harmonics</em>. They were introduced into
-            analysis in 1784 by Legendre, <pubtitle>Mémoires par divers savans</pubtitle>, <init>X</init>. (1785).</fn>, <m>P_n(z)</m> being called the <em>Legendre
-            polynomial of degree <m>n</m></em>.
+            are known as <term>Legendre polynomials</term><!-- Original: footnote * --><fn>Other names are <term>Legendre coefficients</term> and <term>Zonal Harmonics</term>. They were introduced into
+            analysis in 1784 by Legendre, <pubtitle>Mémoires par divers savans</pubtitle>, <init>X</init>. (1785).</fn>, <m>P_n(z)</m> being called the <term>Legendre
+            polynomial of degree <m>n</m></term>.
         </p>
 
         <!-- Small type in the original -->
         <p>
             It will appear later (§ <xref ref="ch15-section-legendre-functions" text="custom">15·2</xref>) that these polynomials are particular cases of a more
-            extensive class of functions known as <em>Legendre functions</em>.
+            extensive class of functions known as <term>Legendre functions</term>.
         </p>
 
         <!-- page 297 (PDF 309) -->
@@ -117,7 +117,7 @@
             <md>
                 <mrow>P_n(z) = \frac{1}{2^n \,.\, n!} \frac{d^n}{dz^n}(z^2 - 1)^n;</mrow>
             </md>
-            this result is known as <em>Rodrigues' formula</em>.
+            this result is known as <term>Rodrigues' formula</term>.
         </p>
 
         <!-- Small type in the original (the example) -->
@@ -140,7 +140,7 @@
                 <mrow>P_n(z) = \frac{1}{2\pi i} \int_C \frac{(t^2 - 1)^n}{2^n (t - z)^{n+1}} \, dt,</mrow>
             </md>
             where <m>C</m> is a contour which encircles the point <m>z</m> once counter-clockwise: this
-            result is called <em>Schläfli's integral formula</em> for the Legendre polynomials.
+            result is called <term>Schläfli's integral formula</term> for the Legendre polynomials.
         </p>
     </section>
 
@@ -155,7 +155,7 @@
             <md>
                 <mrow>(1 - z^2) \frac{d^2u}{dz^2} - 2z \frac{du}{dz} + n(n+1) u = 0,</mrow>
             </md>
-            which is called <em>Legendre's differential equation for functions of degree <m>n</m></em>.
+            which is called <term>Legendre's differential equation for functions of degree <m>n</m></term>.
         </p>
 
         <p>
@@ -386,8 +386,8 @@
         </p>
 
         <p>
-            <em>This expression will be denoted by <m>P_n(z)</m>, and will be termed the Legendre
-            function of degree <m>n</m> of the first kind.</em>
+            <em>This expression will be denoted by <m>P_n(z)</m>, and will be termed the <term>Legendre
+            function of degree <m>n</m> of the first kind</term>.</em>
         </p>
 
         <p>
@@ -619,7 +619,7 @@
         </p>
 
         <p>
-            The formulae <xref ref="ch15-eq-I" text="custom">(I)</xref><mdash/><xref ref="ch15-eq-V" text="custom">(V)</xref> are called the <em>recurrence formulae</em>.
+            The formulae <xref ref="ch15-eq-I" text="custom">(I)</xref><mdash/><xref ref="ch15-eq-V" text="custom">(V)</xref> are called the <term>recurrence formulae</term>.
         </p>
 
         <!-- Small type in the original, to the end of the section -->
@@ -964,7 +964,7 @@
             We<!-- Original: footnote * (on the heading) --><fn><pubtitle>Mécanique Céleste</pubtitle>, Livre <init>XI</init>. Chap. 2. For the contour employed in this section, and
             for some others introduced later in the chapter, we are indebted to Mr J. Hodgkinson.</fn> shall next shew that, for all values of <m>n</m> and for certain values of <m>z</m>,
             the Legendre function <m>P_n(z)</m> can be represented by the integral (called
-            <em>Laplace's first integral</em>)
+            <term>Laplace's first integral</term>)
             <md>
                 <mrow>\frac{1}{\pi} \int_0^{\pi} \{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^n \, d\phi.</mrow>
             </md>
@@ -1083,7 +1083,7 @@
                     <md>
                         <mrow>P_n(z) = \frac{1}{\pi} \int_0^{\pi} \frac{d\phi}{\{z + (z^2 - 1)^{\frac{1}{2}} \cos\phi\}^{n+1}},</mrow>
                     </md>
-                    a result, due to Jacobi (<pubtitle>Crelle</pubtitle>, <init>XXVI</init>.), known as <em>Laplace's second integral</em> for <m>P_n(z)</m>.
+                    a result, due to Jacobi (<pubtitle>Crelle</pubtitle>, <init>XXVI</init>.), known as <term>Laplace's second integral</term> for <m>P_n(z)</m>.
                 </p>
             </statement>
         </corollary>
@@ -1219,7 +1219,7 @@
         </p>
 
         <p>
-            This is known as <em>Mehler's simplified form of Dirichlet's integral</em>. The result is valid for
+            This is known as <term>Mehler's simplified form of Dirichlet's integral</term>. The result is valid for
             all values of <m>n</m>.
         </p>
 
@@ -1318,7 +1318,7 @@
         </p>
 
         <p>
-            <em><m>Q_n(z)</m> is called the Legendre function of degree <m>n</m> of the second kind.</em>
+            <em><m>Q_n(z)</m> is called the <term>Legendre function of degree <m>n</m> of the second kind</term>.</em>
         </p>
     </section>
 
@@ -1904,7 +1904,7 @@
                 <mrow>P_n^m(z) = (1 - z^2)^{\frac{1}{2}m} \frac{d^m P_n(z)}{dz^m}, \quad Q_n^m(z) = (1 - z^2)^{\frac{1}{2}m} \frac{d^m Q_n(z)}{dz^m}</mrow>
             </md>
             <!-- page 318 (PDF 330) -->
-            will be called Ferrers' associated Legendre functions of degree <m>n</m> and order <m>m</m>
+            will be called <term>Ferrers' associated Legendre functions</term> of degree <m>n</m> and order <m>m</m>
             of the first and second kinds respectively.
         </p>
 
