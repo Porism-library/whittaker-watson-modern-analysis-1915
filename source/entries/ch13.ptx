@@ -608,12 +608,12 @@
 
         <p>
             Now, if <m>\varpi(x) = \sum\limits_{n=1}^{\infty} e^{-n^2 \pi x}</m>, since, by <xref ref="ch6-example-17" text="custom">example 17</xref> of Chapter <init>VI</init> (p. 124),
-            <m>1 + 2\varpi(x) = x^{-\frac{1}{2}} \{1 + 2\varpi(1/x)\}</m>, we have <m>\lim\limits_{x \to 0} x^{\frac{1}{2}} \varpi(x) = \frac{1}{2}</m><fn xml:id="ch13-corrected-1">The original prints <m>1</m>, an apparent misprint.</fn>; and hence
+            <m>1 + 2\varpi(x) = x^{-\frac{1}{2}} \{1 + 2\varpi(1/x)\}</m>, we have <m>\lim\limits_{x \to 0} x^{\frac{1}{2}} \varpi(x) = \frac{1}{2}</m><fn xml:id="ch13-corrected-1">The original prints <m>1</m>, an apparent misprint for <m>\frac{1}{2}</m>.</fn>; and hence
             <m>\displaystyle\int_0^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, dx</m> converges when <m>\sigma \gt 1</m>.
         </p>
 
         <p>
-            <em>Consequently, if <m>\sigma \gt 2</m>,</em><fn xml:id="ch13-corrected-2">The original prints <m>ds</m> in the first integral, an apparent misprint.</fn>
+            <em>Consequently, if <m>\sigma \gt 2</m>,</em><fn xml:id="ch13-corrected-2">The original prints <m>ds</m> in the first integral, an apparent misprint for <m>dx</m>.</fn>
             <md>
                 <mrow>\zeta(s) \Gamma\left(\frac{1}{2} s\right) \pi^{-\frac{1}{2}s} = \lim_{N \to \infty} \left[\int_0^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, dx - \int_0^{\infty} \sum_{n=N+1}^{\infty} e^{-n^2 \pi x} x^{\frac{1}{2}s - 1}\, dx\right].</mrow>
             </md>
@@ -630,7 +630,7 @@
         </p>
 
         <p>
-            Hence, when <m>\sigma \gt 2</m>,<fn xml:id="ch13-corrected-3">The original prints <m>ds</m> in the first line, an apparent misprint.</fn>
+            Hence, when <m>\sigma \gt 2</m>,<fn xml:id="ch13-corrected-3">The original prints <m>ds</m> in the first line, an apparent misprint for <m>dx</m>.</fn>
             <md>
                 <mrow>\zeta(s) \Gamma\left(\frac{1}{2} s\right) \pi^{-\frac{1}{2}s} \amp = \int_0^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, dx</mrow>
                 <mrow>\amp = \int_0^1 \left\{-\frac{1}{2} + \frac{1}{2} x^{-\frac{1}{2}} + x^{-\frac{1}{2}} \varpi(1/x)\right\} x^{\frac{1}{2}s - 1}\, dx + \int_1^{\infty} \varpi(x) x^{\frac{1}{2}s - 1}\, dx</mrow>
@@ -649,7 +649,7 @@
 
         <p>
             Now the integral on the right represents an analytic function of <m>s</m> for <em>all</em>
-            values of <m>s</m>, by <xref ref="ch5-section-infinite-integrals" text="custom">§ 5·32</xref>, since on the path of integration<fn xml:id="ch13-corrected-4">The original prints <m>m</m>, an apparent misprint.</fn>
+            values of <m>s</m>, by <xref ref="ch5-section-infinite-integrals" text="custom">§ 5·32</xref>, since on the path of integration<fn xml:id="ch13-corrected-4">The original prints <m>m</m>, an apparent misprint for <m>n</m>.</fn>
             <md>
                 <mrow>\varpi(x) \lt e^{-\pi x} \sum_{n=0}^{\infty} e^{-n\pi x} \lt e^{-\pi x} (1 - e^{-\pi})^{-1}.</mrow>
             </md>
@@ -888,7 +888,7 @@
         </p>
 
         <p>
-            If <m>|z| \lt a</m>, the double series is absolutely convergent since<fn xml:id="ch13-corrected-5">The original prints <m>+</m> in the last sign, an apparent misprint.</fn>
+            If <m>|z| \lt a</m>, the double series is absolutely convergent since<fn xml:id="ch13-corrected-5">The original prints <m>+</m> in the last sign, an apparent misprint for <m>-</m>.</fn>
             <md>
                 <mrow>\sum_{n=1}^{\infty} \left[\frac{a |z|}{n(a + n)} - \log\left(1 - \frac{|z|}{a + n}\right) - \frac{|z|}{a + n}\right]</mrow>
             </md>

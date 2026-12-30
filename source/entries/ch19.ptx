@@ -954,7 +954,7 @@
         <subsection xml:id="ch19-sec-19-52">
             <title>The determination of the integral function associated with Mathieu's general equation</title>
             <p>
-                The integral function <m>F(\zeta) \equiv Ay_{10}^2 + By_{11}^2</m><fn xml:id="ch19-corrected-1">The original prints <m>F(z)</m>, an apparent misprint.</fn>, just introduced, can be
+                The integral function <m>F(\zeta) \equiv Ay_{10}^2 + By_{11}^2</m><fn xml:id="ch19-corrected-1">The original prints <m>F(z)</m>, an apparent misprint for <m>F(\zeta)</m>.</fn>, just introduced, can be
                 determined without difficulty; for if <m>y_{10}</m> and <m>y_{11}</m> are any solutions of
                 <md>
                     <mrow>\frac{d^2 u}{d\zeta^2} + P(\zeta) \frac{du}{d\zeta} + Q(\zeta) u = 0,</mrow>
@@ -1201,7 +1201,7 @@
             </p>
             <!-- page 415 (PDF 427) -->
             <p>
-                It follows that<fn xml:id="ch19-corrected-2">The original prints <m>U_{m-1}</m>, an apparent misprint.</fn>
+                It follows that<fn xml:id="ch19-corrected-2">The original prints <m>U_{m-1}</m>, an apparent misprint for <m>U_m</m>.</fn>
                 <md>
                     <mrow>\left\{\frac{d^2}{dz^2} + N^2\right\} \sum_{m=0}^{n} U_m(z) = \sum_{m=1}^{n} W_m(z)</mrow>
                     <mrow>\qquad = \sum_{m=1}^{n} V_m(z) + \left(\sum_{m=1}^{n} \alpha_m\right) \cos Nz</mrow>
@@ -1702,7 +1702,7 @@
                     <md>
                         <mrow>\mathit{ce}_n(z, q) = \lambda_n \int_{-\pi}^{\pi} e^{k \cos z \cos\theta} \mathit{ce}_n(\theta, q) \, d\theta,</mrow>
                     </md>
-                    then <m>\lambda_n</m> is given by one or other of the series<fn xml:id="ch19-corrected-4">The original prints <m>2m</m> in the numerator of the first series, an apparent misprint.</fn>
+                    then <m>\lambda_n</m> is given by one or other of the series<fn xml:id="ch19-corrected-4">The original prints <m>2m</m> in the numerator of the first series, an apparent misprint for <m>(2m)!</m>.</fn>
                     <md>
                         <mrow>A_0 = 2\pi\lambda_n \sum_{m=0}^{\infty} \frac{(2m)!}{2^{2m} (m!)^2} A_m, \quad B_0 = 2\pi\lambda_n k \sum_{m=0}^{\infty} \frac{(2m + 1)!}{2^{2m+1} m!\, (m + 1)!} B_m,</mrow>
                     </md>

@@ -649,7 +649,7 @@
         </p>
 
         <p>
-            By partial integration we have, when <m>x \lt -1</m><fn xml:id="ch12-corrected-2">The original prints <m>z</m>, an apparent misprint.</fn>,
+            By partial integration we have, when <m>x \lt -1</m><fn xml:id="ch12-corrected-2">The original prints <m>z</m>, an apparent misprint for <m>x</m>.</fn>,
             <md>
                 <mrow>\Gamma_2(z) = \amp \left[\frac{t^z}{z} \left(e^{-t} - 1 + t - \frac{t^2}{2!} + \ldots + (-)^{k+1} \frac{t^k}{k!}\right)\right]_0^{\infty}</mrow>
                 <mrow>\amp + \frac{1}{z} \int_0^{\infty} t^z \left(e^{-t} - 1 + t - \ldots + (-)^k \frac{t^{k-1}}{(k-1)!}\right) dt.</mrow>
@@ -1340,7 +1340,7 @@
         </p>
 
         <p>
-            Now<fn xml:id="ch12-corrected-4">The original prints <m>n-1</m> in the exponent of the last denominator, an apparent misprint.</fn>
+            Now<fn xml:id="ch12-corrected-4">The original prints <m>n-1</m> in the exponent of the last denominator, an apparent misprint for <m>2n-1</m>.</fn>
             <md>
                 <mrow>\arctan(t/z) = \frac{t}{z} - \frac{1}{3} \frac{t^3}{z^3} + \frac{1}{5} \frac{t^5}{z^5} - \ldots + \frac{(-)^{n-1}}{2n-1} \frac{t^{2n-1}}{z^{2n-1}} + \frac{(-)^n}{z^{2n-1}} \int_0^t \frac{u^{2n}\, du}{u^2 + z^2}.</mrow>
             </md>
@@ -2015,7 +2015,7 @@
         <example xml:id="ch12-example-dirichlet-integral-3">
             <p>
                 Shew that the moment of inertia of a homogeneous ellipsoid of unit
-                density, taken about the axis of <m>z</m>, is<fn xml:id="ch12-corrected-6">The original prints <m>-\tfrac{4}{5}</m> in the coefficient, an apparent misprint.</fn>
+                density, taken about the axis of <m>z</m>, is<fn xml:id="ch12-corrected-6">The original prints <m>-\tfrac{4}{5}</m> in the coefficient, an apparent misprint for <m>\tfrac{4}{15}</m>.</fn>
                 <md>
                     <mrow>\tfrac{4}{15} (a^2 + b^2) \pi abc,</mrow>
                 </md>

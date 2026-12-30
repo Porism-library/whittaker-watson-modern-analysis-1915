@@ -1124,7 +1124,7 @@
             <md>
                 <mrow>|f(\xi) - f(\xi + \zeta)| \lt \epsilon</mrow>
             </md>
-            whenever <m>\xi + \zeta</m> is in the range and <m>-\delta_0 \lt \zeta \lt \delta_0</m>, where <m>\delta_0</m> is <em>independent</em> of <m>\xi</m><fn xml:id="ch3-corrected-1">The original prints <m>\zeta</m>, an apparent misprint.</fn>.
+            whenever <m>\xi + \zeta</m> is in the range and <m>-\delta_0 \lt \zeta \lt \delta_0</m>, where <m>\delta_0</m> is <em>independent</em> of <m>\xi</m><fn xml:id="ch3-corrected-1">The original prints <m>\zeta</m>, an apparent misprint for <m>\xi</m>.</fn>.
             The <em>uniformity</em> of the continuity is therefore established.
         </p>
 

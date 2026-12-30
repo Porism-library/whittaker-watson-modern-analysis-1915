@@ -1095,7 +1095,7 @@
                 </p>
 
                 <p>
-                    Obtain a similar expansion for <m>r'^n P_n(\cos\theta')</m><fn xml:id="ch18-corrected-1">The original prints <m>P_n'(\cos\theta)</m>, an apparent misprint.</fn>.
+                    Obtain a similar expansion for <m>r'^n P_n(\cos\theta')</m><fn xml:id="ch18-corrected-1">The original prints <m>P_n'(\cos\theta)</m>, an apparent misprint for <m>P_n(\cos\theta')</m>.</fn>.
                     (Trinity, 1893.)
                 </p>
             </statement>

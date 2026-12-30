@@ -234,7 +234,7 @@
         </p>
 
         <p>
-            So that the limiting form for <m>\delta^{-1} D_n(x_\mu, x_\nu)</m> to be<fn xml:id="ch11-corrected-1">The original prints <m>D</m>, an apparent misprint.</fn> considered<!-- Original: footnote † --><fn>The law of formation of successive terms is obvious from those written down.</fn> is
+            So that the limiting form for <m>\delta^{-1} D_n(x_\mu, x_\nu)</m> to be<fn xml:id="ch11-corrected-1">The original prints <m>D</m>, an apparent misprint for <m>D_n</m>.</fn> considered<!-- Original: footnote † --><fn>The law of formation of successive terms is obvious from those written down.</fn> is
             <md>
                 <mrow>D(x_\mu, x_\nu; \lambda) = \lambda K(x_\mu, x_\nu) - \lambda^2 \int_a^b \begin{vmatrix} K(x_\mu, x_\nu) \amp K(x_\mu, \xi_1) \\ K(\xi_1, x_\nu) \amp K(\xi_1, \xi_1) \end{vmatrix} d\xi_1</mrow>
                 <mrow>+ \frac{1}{2!} \lambda^3 \int_a^b \int_a^b \begin{vmatrix} K(x_\mu, x_\nu) \amp K(x_\mu, \xi_1) \amp K(x_\mu, \xi_2) \\ K(\xi_1, x_\nu) \amp K(\xi_1, \xi_1) \amp K(\xi_1, \xi_2) \\ K(\xi_2, x_\nu) \amp K(\xi_2, \xi_1) \amp K(\xi_2, \xi_2) \end{vmatrix} d\xi_1\, d\xi_2 - \ldots.</mrow>
@@ -313,7 +313,7 @@
 
         <p>
             <!-- Under the second lim the ∞ prints thin, like an x (as do several small ∞ on page 222 (PDF 234)); read as ∞. -->
-            Write <m>n^{\frac{1}{2}n} M^n (b - a)^n = n!\, b_n</m><fn xml:id="ch11-corrected-2">The original prints <m>\frac{1}{2}</m>, an apparent misprint.</fn>; then
+            Write <m>n^{\frac{1}{2}n} M^n (b - a)^n = n!\, b_n</m><fn xml:id="ch11-corrected-2">The original prints <m>\frac{1}{2}</m>, an apparent misprint for <m>\frac{1}{2}n</m>.</fn>; then
             <md>
                 <mrow>\lim_{n \to \infty} (b_{n+1}/b_n) = \lim_{n \to \infty} \frac{(b - a) M}{(n + 1)^{\frac{1}{2}}} \left\{ \left(1 + \frac{1}{n}\right)^n \right\}^{\frac{1}{2}} = 0,</mrow>
             </md>
@@ -577,12 +577,12 @@
         <p>
             Reversing the order of integration<!-- Original: footnote * --><fn>The reader will have no difficulty in extending the result of <xref ref="ch4-section-double-integrals" text="custom">§ 4·3</xref> to the integral under
             consideration.</fn> in the repeated integral and making
-            use of the relation defining reciprocal functions, we get<fn xml:id="ch11-corrected-3">The original prints <m>\xi</m>, an apparent misprint.</fn>
+            use of the relation defining reciprocal functions, we get<fn xml:id="ch11-corrected-3">The original prints <m>\xi</m>, an apparent misprint for <m>\xi_1</m>.</fn>
             <md>
                 <mrow>\amp \int_a^b k(x, \xi; \lambda) \phi(\xi)\, d\xi</mrow>
                 <mrow>\amp\quad = \int_a^b k(x, \xi; \lambda) f(\xi)\, d\xi + \int_a^b \{K(x, \xi_1) + k(x, \xi_1; \lambda)\} \phi(\xi_1)\, d\xi_1,</mrow>
             </md>
-            and so<fn xml:id="ch11-corrected-4">The original prints <m>-a</m> in the lower limit, an apparent misprint.</fn>
+            and so<fn xml:id="ch11-corrected-4">The original prints <m>-a</m> in the lower limit, an apparent misprint for <m>a</m>.</fn>
             <md>
                 <mrow>\lambda \int_a^b k(x, \xi; \lambda) f(\xi)\, d\xi \amp= -\lambda \int_{a}^b K(x, \xi_1) \phi(\xi_1)\, d\xi_1</mrow>
                 <mrow>\amp= -\phi(x) + f(x).</mrow>
@@ -866,7 +866,7 @@
             <md>
                 <mrow>-k(x, \xi; \lambda) = \sum_{m=0}^{\infty} \lambda^m K_{m+1}(x, \xi),</mrow>
             </md>
-            while<fn xml:id="ch11-corrected-5">The original prints <m>\xi, \xi'</m>, an apparent misprint.</fn>
+            while<fn xml:id="ch11-corrected-5">The original prints <m>\xi, \xi'</m>, an apparent misprint for <m>x, \xi</m>.</fn>
             <md>
                 <mrow>\int_a^b K_m(x, \xi') K_n(\xi', \xi)\, d\xi' = K_{m+n}(x, \xi),</mrow>
             </md>

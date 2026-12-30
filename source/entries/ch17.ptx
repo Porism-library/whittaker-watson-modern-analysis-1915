@@ -53,12 +53,12 @@
             <m>n + r</m> is a positive integer or zero; when <m>n + r</m> is a negative integer the
             residue is zero.
             <!-- page 350 (PDF 362) -->
-            Therefore, if <m>n</m> is a positive integer or zero,<fn xml:id="ch17-corrected-1">The original prints <m>n</m> in the exponent in the first sum, an apparent misprint.</fn>
+            Therefore, if <m>n</m> is a positive integer or zero,<fn xml:id="ch17-corrected-1">The original prints <m>n</m> in the exponent in the first sum, an apparent misprint for <m>n + 2r</m>.</fn>
             <md>
                 <mrow>J_n(z) \amp = \sum_{r=0}^{\infty} \frac{(-)^r \left(\frac{1}{2} z\right)^{n + 2r}}{r\,!\,(n + r)\,!}</mrow>
                 <mrow>\amp = \frac{z^n}{2^n n\,!} \left\{1 - \frac{z^2}{2^2 \,.\, 1\,(n + 1)} + \frac{z^4}{2^4 \,.\, 1 \,.\, 2\,(n + 1)(n + 2)} - \ldots\right\};</mrow>
             </md>
-            whereas, when <m>n</m> is a negative integer equal to <m>-m</m>,<fn xml:id="ch17-corrected-2">The original prints <m>2r - s</m> in the exponent in the first sum, an apparent misprint.</fn>
+            whereas, when <m>n</m> is a negative integer equal to <m>-m</m>,<fn xml:id="ch17-corrected-2">The original prints <m>2r - s</m> in the exponent in the first sum, an apparent misprint for <m>2r - m</m>.</fn>
             <md>
                 <mrow>J_n(z) = \sum_{r=m}^{\infty} \frac{(-)^r \left(\frac{1}{2} z\right)^{2r - m}}{r\,!\,(r - m)\,!} = \sum_{s=0}^{\infty} \frac{(-)^{m+s} \left(\frac{1}{2} z\right)^{m+2s}}{(m + s)\,!\,s\,!},</mrow>
             </md>
@@ -79,7 +79,7 @@
 
         <p>
             Bessel coefficients were introduced in 1824 by Bessel in his <pubtitle>Untersuchung des Theils der
-            planetarischen Störungen welcher aus der Bewegung der Sonne entsteht</pubtitle><fn xml:id="ch17-corrected-3">The original prints <q>welcheraus</q>, an apparent typo.</fn> (<pubtitle>Berlin. Abh.</pubtitle> 1824);
+            planetarischen Störungen welcher aus der Bewegung der Sonne entsteht</pubtitle><fn xml:id="ch17-corrected-3">The original prints <q>welcheraus</q>, an apparent typo for <q>welcher aus</q>.</fn> (<pubtitle>Berlin. Abh.</pubtitle> 1824);
             special cases of Bessel coefficients had, however, been previously considered by D. Bernoulli
             in 1732, and by Euler.
         </p>
@@ -216,7 +216,7 @@
                 <md>
                     <mrow>e^{\frac{1}{2} z \left(t - \frac{1}{t}\right)} = \sum_{n=-\infty}^{\infty} t^n J_n(z)</mrow>
                 </md>
-                with regard to <m>z</m><fn xml:id="ch17-corrected-4">The original prints <m>n</m>, an apparent misprint.</fn> and with regard to <m>t</m>, shew that the Bessel coefficients satisfy Bessel's
+                with regard to <m>z</m><fn xml:id="ch17-corrected-4">The original prints <m>n</m>, an apparent misprint for <m>z</m>.</fn> and with regard to <m>t</m>, shew that the Bessel coefficients satisfy Bessel's
                 equation. (St John's, 1899.)
             </p>
         </example>
@@ -1035,7 +1035,7 @@
             </md>
             this is a continuous function of <m>\delta</m> and the series of which this is the <m>(r + 1)</m>th term is
             easily seen to converge uniformly in a range of values of <m>\delta</m> including the point <m>\delta = 0</m>; so,
-            by <xref ref="ch3-section-discontinuity" text="custom">§ 3·32</xref>, we have<fn xml:id="ch17-corrected-5">The original prints <m>\left(\frac{1}{2}z\right)^r</m>, an apparent misprint.</fn>
+            by <xref ref="ch3-section-discontinuity" text="custom">§ 3·32</xref>, we have<fn xml:id="ch17-corrected-5">The original prints <m>\left(\frac{1}{2}z\right)^r</m>, an apparent misprint for <m>\left(\frac{1}{2}z\right)^{2r}</m>.</fn>
             <md>
                 <mrow>\lim_{n \to \infty} \left[n^{-m} P_n^m\left(1 - \frac{z^2}{2n^2}\right)\right] \amp = \frac{z^m}{2^m \,.\, m\,!} \sum_{r=0}^{\infty} \frac{(-)^r \left(\frac{1}{2}z\right)^{2r}}{(m + 1)(m + 2) \ldots (m + r)\, r\,!}</mrow>
                 <mrow>\amp = J_m(z),</mrow>
@@ -1750,7 +1750,7 @@
                 <md>
                     <mrow>\frac{\pi^2}{4} - 2\left\{J_0(x) + \frac{1}{9} J_0(3x) + \frac{1}{25} J_0(5x) + \ldots\right\}</mrow>
                 </md>
-                is equal to <m>x</m>; but that, if <m>\pi \leqslant x \leqslant 2\pi</m>, its value is<fn xml:id="ch17-corrected-6">The original prints no exponent in the last term, an apparent typo.</fn>
+                is equal to <m>x</m>; but that, if <m>\pi \leqslant x \leqslant 2\pi</m>, its value is<fn xml:id="ch17-corrected-6">The original prints no exponent in the last term, an apparent typo: <m>\frac{1}{2}</m> is missing.</fn>
                 <md>
                     <mrow>x + 2\pi \arccos(\pi x^{-1}) - 2(x^2 - \pi^2)^{\frac{1}{2}},</mrow>
                 </md>
