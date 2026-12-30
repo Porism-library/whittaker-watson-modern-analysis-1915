@@ -959,7 +959,7 @@
         </p>
 
         <p>
-            If we compare this result with the product of § <xref ref="ch21-section-products" text="custom">21·3</xref><fn xml:id="ch21-corrected-1">The original prints 21·4, an apparent typo. The products are in § 21·3.</fn> for <m>\vartheta_1(z \mid \tau)</m>, we see at once that
+            If we compare this result with the product of § <xref ref="ch21-section-products" text="custom">21·3</xref><fn xml:id="ch21-corrected-1">The original prints 21·4, an apparent typo for 21·3. The products are in § 21·3.</fn> for <m>\vartheta_1(z \mid \tau)</m>, we see at once that
             <md>
                 <mrow>\sigma(z) = \frac{2\omega_1}{\pi} \exp\left(\frac{\eta_1 z^2}{2\omega_1}\right) \,.\, \frac{1}{2} q^{-\frac{1}{4}} \prod_{n=1}^{\infty} (1 - q^{2n})^{-3} \vartheta_1\left(\frac{\pi z}{2\omega_1} \middle| \frac{\omega_2}{\omega_1}\right).</mrow>
             </md>
@@ -1061,11 +1061,11 @@
         <!-- Original: Example (of § 21·5) -->
         <example xml:id="ch21-example-elliptic-functions-1">
             <p>
-                Shew that<fn xml:id="ch21-corrected-2">The original prints <m>\vartheta_1'^3</m> in the last denominator, an apparent misprint.</fn>
+                Shew that<fn xml:id="ch21-corrected-2">The original prints <m>\vartheta_1'^3</m> in the last denominator, an apparent misprint for <m>\vartheta_1'^2</m>.</fn>
                 <md>
                     <mrow>\frac{\vartheta_3^2(z)}{\vartheta_1^2(z)} = -\frac{\vartheta_3^2}{\vartheta_1'^2} \frac{d}{dz} \frac{\vartheta_1'(z)}{\vartheta_1(z)} + \frac{\vartheta_3 \vartheta_3''}{\vartheta_1'^2},</mrow>
                 </md>
-                and deduce that<fn xml:id="ch21-corrected-3">The original prints <m>\vartheta_1'^3</m> in the last denominator, an apparent misprint.</fn>
+                and deduce that<fn xml:id="ch21-corrected-3">The original prints <m>\vartheta_1'^3</m> in the last denominator, an apparent misprint for <m>\vartheta_1'^2</m>.</fn>
                 <md>
                     <mrow>\int_z^{\frac{1}{2}\pi} \frac{\vartheta_3^2(z)}{\vartheta_1^2(z)} \, dz = \frac{\vartheta_3^2}{\vartheta_1'^2} \frac{\vartheta_1'(z)}{\vartheta_1(z)} + \left(\frac{1}{2}\pi - z\right) \frac{\vartheta_3 \vartheta_3''}{\vartheta_1'^2}.</mrow>
                 </md>

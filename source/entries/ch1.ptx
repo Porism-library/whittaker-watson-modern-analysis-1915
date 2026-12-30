@@ -209,7 +209,7 @@
         <p>
             But <m>c_2+d_2 \geqslant y</m>, <m>c_1+d_1 \leqslant x</m>, and therefore <m>c_2+d_2-c_1-d_1 \geqslant y-x</m>; we have therefore
             arrived at a contradiction by supposing that two rational numbers <m>x</m>, <m>y</m> exist belonging
-            neither to <m>(A_1+B_1)</m> nor to <m>(A_2+B_2)</m><fn xml:id="ch1-corrected-1">The original prints <m>(A+B)</m> and <m>(a+b)</m>, an apparent misprint.</fn>.
+            neither to <m>(A_1+B_1)</m> nor to <m>(A_2+B_2)</m><fn xml:id="ch1-corrected-1">The original prints <m>(A+B)</m> and <m>(a+b)</m>, an apparent misprint for <m>(A_1+B_1)</m> and <m>(A_2+B_2)</m>.</fn>.
         </p>
 
         <p>

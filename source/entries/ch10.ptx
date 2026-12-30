@@ -219,7 +219,7 @@
                 <md>
                     <mrow>(1 - z^2) u'' - 2zu' + \tfrac{3}{4} u = 0</mrow>
                 </md>
-                has the fundamental system of solutions<fn xml:id="ch10-corrected-1">The original prints <m>z - \tfrac{5}{24} z^3 + \tfrac{15}{128} z^5 - \ldots</m> in the second solution, an apparent misprint.</fn>
+                has the fundamental system of solutions<fn xml:id="ch10-corrected-1">The original prints <m>z - \tfrac{5}{24} z^3 + \tfrac{15}{128} z^5 - \ldots</m> in the second solution, an apparent misprint for <m>z + \tfrac{5}{24} z^3 + \tfrac{15}{128} z^5 + \ldots</m>.</fn>
                 <md>
                     <mrow>u_1 \amp= 1 - \tfrac{3}{8} z^2 - \tfrac{21}{128} z^4 + \ldots</mrow>
                     <mrow>u_2 \amp= z + \tfrac{5}{24} z^3 + \tfrac{15}{128} z^5 + \ldots.</mrow>
@@ -396,7 +396,7 @@
 
         <p>
             If the values of the coefficients corresponding to the exponent <m>\rho_2</m> be
-            <m>a_1'</m>, <m>a_2'</m>, <m>\ldots</m> we should obtain, by a similar induction,<fn xml:id="ch10-corrected-2">The original prints <m>-m</m> in the exponent of <m>r</m>, an apparent misprint.</fn>
+            <m>a_1'</m>, <m>a_2'</m>, <m>\ldots</m> we should obtain, by a similar induction,<fn xml:id="ch10-corrected-2">The original prints <m>-m</m> in the exponent of <m>r</m>, an apparent misprint for <m>-n</m>.</fn>
             <md>
                 <mrow>| a_n' | \lt M^n \kappa^n r^{-n},</mrow>
             </md>

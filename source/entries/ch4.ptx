@@ -1339,7 +1339,7 @@
         </p>
 
         <p>
-            Therefore, writing <m>x = (1 - \delta) x_1</m>, we have<!-- Original: footnote † --><fn><m>\displaystyle\int_0^1 x_1^{\lambda - 1} (1 - x_1)^{\nu - 1}\, dx_1 = B(\lambda, \nu)</m> exists if <m>\lambda \gt 0</m>, <m>\nu \gt 0</m> (§ <xref ref="ch4-section-improper-integrals" text="custom">4·5</xref> <xref ref="ch4-example-improper-2" text="custom">example 2</xref>).</fn><fn xml:id="ch4-corrected-2">The original prints <m>dx</m>, an apparent misprint.</fn>
+            Therefore, writing <m>x = (1 - \delta) x_1</m>, we have<!-- Original: footnote † --><fn><m>\displaystyle\int_0^1 x_1^{\lambda - 1} (1 - x_1)^{\nu - 1}\, dx_1 = B(\lambda, \nu)</m> exists if <m>\lambda \gt 0</m>, <m>\nu \gt 0</m> (§ <xref ref="ch4-section-improper-integrals" text="custom">4·5</xref> <xref ref="ch4-example-improper-2" text="custom">example 2</xref>).</fn><fn xml:id="ch4-corrected-2">The original prints <m>dx</m>, an apparent misprint for <m>dx_1</m>.</fn>
             <md>
                 <mrow>\left| \int_\delta^{1-2\delta} I_1\, dx \right| \amp\leqslant M\delta^\mu \mu^{-1} \int_0^{1-\delta} x^{\lambda - 1} (1 - x - \delta)^{\nu - 1}\, dx</mrow>
                 <mrow>\amp\leqslant M\delta^\mu \mu^{-1} (1 - \delta)^{\lambda + \nu - 1} \int_0^1 x_1^{\lambda - 1} (1 - x_1)^{\nu - 1}\, dx_1</mrow>

@@ -519,7 +519,7 @@
         </p>
 
         <p>
-            Therefore<fn xml:id="ch15-corrected-1">The original prints <m>2</m> in the numerator of the last fraction, an apparent misprint.</fn>
+            Therefore<fn xml:id="ch15-corrected-1">The original prints <m>2</m> in the numerator of the last fraction, an apparent misprint for <m>z</m>.</fn>
             <md>
                 <mrow>\frac{1}{2^{n+1} \pi i} \int_C \frac{(t^2 - 1)^n}{(t - z)^n} \, dt = \frac{1}{2^{n+2} \pi i} \int_C \frac{(t^2 - 1)^{n+1}}{(t - z)^{n+2}} \, dt - \frac{z}{2^{n+1} \pi i} \int_C \frac{(t^2 - 1)^n}{(t - z)^{n+1}} \, dt.</mrow>
             </md>
@@ -2060,7 +2060,7 @@
         <!-- page 320 (PDF 332) -->
         <!-- Small type in the original, to the end of the section -->
         <p>
-            When <m>m</m> is unrestricted, <m>P_n^m(z)</m> is defined by Hobson to be<fn xml:id="ch15-corrected-2">The original prints <m>m</m> in the exponent. The author's own list of errata corrects it.</fn>
+            When <m>m</m> is unrestricted, <m>P_n^m(z)</m> is defined by Hobson to be<fn xml:id="ch15-corrected-2">The original prints <m>m</m> in the exponent. The author's own list of errata corrects it to <m>\frac{m}{2}</m>.</fn>
             <md>
                 <mrow>\frac{1}{\Gamma(1 - m)} \left(\frac{z + 1}{z - 1}\right)^{\frac{m}{2}} F(-n, n + 1; 1 - m; \tfrac{1}{2} - \tfrac{1}{2}z);</mrow>
             </md>

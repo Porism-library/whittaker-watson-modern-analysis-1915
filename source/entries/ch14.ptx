@@ -960,7 +960,7 @@
 
         <p>
             Considerations of symmetry shew that the right-hand side of this
-            equation can be replaced by<fn xml:id="ch14-corrected-1">The original prints <m>a</m>, an apparent misprint.</fn>
+            equation can be replaced by<fn xml:id="ch14-corrected-1">The original prints <m>a</m>, an apparent misprint for <m>\alpha</m>.</fn>
             <md>
                 <mrow>\frac{(\alpha + \beta + \gamma)}{z - c} P_{\beta'-1, \gamma+1}.</mrow>
             </md>
@@ -1000,7 +1000,7 @@
         </p>
 
         <p>
-            Next, writing <m>(t - z) = (t - a) - (z - a)</m> we readily find the relation<fn xml:id="ch14-corrected-2">The original prints <m>(z - a)</m> and <m>(z - b)</m> in the integrand, an apparent misprint.</fn>
+            Next, writing <m>(t - z) = (t - a) - (z - a)</m> we readily find the relation<fn xml:id="ch14-corrected-2">The original prints <m>(z - a)</m> and <m>(z - b)</m> in the integrand, an apparent misprint for <m>(t - b)</m> and <m>(t - c)</m>.</fn>
             <md>
                 <mrow>P = \frac{1}{z - b} P_{\beta+1, \gamma'-1} - (z - a)^{\alpha+1} (z - b)^{\beta} (z - c)^{\gamma} \amp</mrow>
                 <mrow>\amp \times \int_C (t - a)^{\beta + \gamma + \alpha' - 1} (t - b)^{\gamma + \alpha + \beta' - 1} (t - c)^{\alpha + \beta + \gamma' - 1} (t - z)^{-\alpha - \beta - \gamma - 1}\, dt,</mrow>
@@ -1320,7 +1320,7 @@
         <exercise xml:id="ch14-example-17">
             <statement>
                 <p>
-                    If the function <m>F(\alpha, \beta, \beta', \gamma; x, y)</m> be defined by the equation<fn xml:id="ch14-corrected-3">The original prints <m>-\beta'</m> on the line, an apparent misprint.</fn>
+                    If the function <m>F(\alpha, \beta, \beta', \gamma; x, y)</m> be defined by the equation<fn xml:id="ch14-corrected-3">The original prints <m>-\beta'</m> on the line, an apparent misprint for an exponent.</fn>
                     <md>
                         <mrow>F(\alpha, \beta, \beta', \gamma; x, y) = \frac{\Gamma(\gamma)}{\Gamma(\alpha) \Gamma(\gamma - \alpha)} \int_0^1 u^{\alpha-1} (1 - u)^{\gamma-\alpha-1} (1 - ux)^{-\beta} (1 - uy)^{-\beta'}\, du,</mrow>
                     </md>

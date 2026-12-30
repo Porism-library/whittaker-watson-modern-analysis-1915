@@ -208,7 +208,7 @@
                 <mrow>\frac{1}{2\pi i} \int_C f(z)\, dz = \frac{1}{2\pi i} \left\{\int_t^{t+2\omega_1} + \int_{t+2\omega_1}^{t+2\omega_1+2\omega_2} + \int_{t+2\omega_1+2\omega_2}^{t+2\omega_2} + \int_{t+2\omega_2}^{t}\right\} f(z)\, dz.</mrow>
             </md>
             In the second and third integrals write <m>z + 2\omega_1</m>, <m>z + 2\omega_2</m> respectively for
-            <m>z</m>, and the right-hand side becomes<fn xml:id="ch20-corrected-1">The original prints <m>f(z)</m>, an apparent misprint.</fn>
+            <m>z</m>, and the right-hand side becomes<fn xml:id="ch20-corrected-1">The original prints <m>f(z)</m>, an apparent misprint for <m>z</m>.</fn>
             <md>
                 <mrow>\frac{1}{2\pi i} \int_t^{t+2\omega_1} \{f(z) - f(z + 2\omega_2)\}\, dz - \frac{1}{2\pi i} \int_t^{t+2\omega_2} \{f(z) - f(z + 2\omega_1)\}\, dz,</mrow>
             </md>
@@ -446,7 +446,7 @@
             But the set of points <m>-\Omega_{m,n}</m> is the same as the set <m>\Omega_{m,n}</m> and so the
             terms of <m>\wp'(-z)</m> are just the same as those of <m>-\wp'(z)</m>, but in a different
             order. But, the series for <m>\wp'(z)</m> being absolutely convergent (<xref ref="ch3-section-double-series" text="custom">§ 3·4</xref>), the
-            derangement of the terms does not affect its sum, and therefore<fn xml:id="ch20-corrected-2">The original prints <m>\wp(z)</m>, an apparent misprint.</fn>
+            derangement of the terms does not affect its sum, and therefore<fn xml:id="ch20-corrected-2">The original prints <m>\wp(z)</m>, an apparent misprint for <m>\wp'(z)</m>.</fn>
             <md>
                 <mrow>\wp'(-z) = -\wp'(z).</mrow>
             </md>
@@ -2831,7 +2831,7 @@
                     <md>
                         <mrow>z_1 + z_2 + \ldots + z_{2n} = n (a_1 + a_2),</mrow>
                     </md>
-                    shew that the determinant whose <m>i</m>th row is<fn xml:id="ch20-corrected-3">The original prints <m>n</m>, an apparent misprint.</fn>
+                    shew that the determinant whose <m>i</m>th row is<fn xml:id="ch20-corrected-3">The original prints <m>n</m>, an apparent misprint for <m>i</m>.</fn>
                     <md>
                         <mrow>1,\ \lambda(z_i),\ \lambda^2(z_i),\ \ldots\ \lambda^n(z_i),\ \lambda_1(z_i),\ \lambda(z_i)\lambda_1(z_i),\ \lambda^2(z_i)\lambda_1(z_i),\ \ldots\ \lambda^{n-2}(z_i)\lambda_1(z_i)</mrow>
                     </md>
