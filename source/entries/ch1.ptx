@@ -99,7 +99,7 @@
         <p>
             <!-- The footnote mark is printed on "Dedekind's" in the heading; PreTeXt allows no footnote in a title, so it hangs on the first words of the section. -->
             The geometrical property<!-- Original: footnote * (on the heading) --><fn>The theory, though elaborated in 1858, was not published before the appearance of Dedekind's
-            tract, <pubtitle>Stetigkeit und irrationale Zahlen</pubtitle>, Brunswick, 1872. Other theories are due to
+            tract, <url href="https://porism-library.org/dedekind-stetigkeit-1892/" visual=""><pubtitle>Stetigkeit und irrationale Zahlen</pubtitle></url>, Brunswick, 1872. Other theories are due to
             Weierstrass (see von Dantscher, <pubtitle>Die Weierstrass'sche Theorie der irrationalen Zahlen</pubtitle>) and Cantor
             (see <pubtitle>Math. Ann.</pubtitle> Bd. <init>V</init>.).</fn> of points on a line which suggested the starting
             point of the arithmetical theory of irrationals was that, if all points of a line
@@ -537,7 +537,7 @@
         <biblio type="raw" xml:id="ch1-biblio-heading-foundations"><em>The logical foundations of the theory of number.</em></biblio>
         <biblio type="raw" xml:id="ch1-biblio-principia">A. N. Whitehead and B. A. W. Russell, <pubtitle>Principia Mathematica</pubtitle>.</biblio>
         <biblio type="raw" xml:id="ch1-biblio-heading-irrational"><em>On irrational numbers.</em></biblio>
-        <biblio type="raw" xml:id="ch1-biblio-dedekind">R. Dedekind, <pubtitle>Stetigkeit und irrationale Zahlen</pubtitle>. (Brunswick, 1872.)</biblio>
+        <biblio type="raw" xml:id="ch1-biblio-dedekind">R. Dedekind, <url href="https://porism-library.org/dedekind-stetigkeit-1892/" visual=""><pubtitle>Stetigkeit und irrationale Zahlen</pubtitle></url>. (Brunswick, 1872.)</biblio>
         <biblio type="raw" xml:id="ch1-biblio-dantscher">V. von Dantscher, <pubtitle>Vorlesungen ueber die Weierstrass'sche Theorie der irrationalen Zahlen</pubtitle>.</biblio>
         <biblio type="raw" xml:id="ch1-biblio-hobson">E. W. Hobson, <pubtitle>Functions of a Real Variable</pubtitle>, Ch. I.</biblio>
         <biblio type="raw" xml:id="ch1-biblio-bromwich">T. J. I'A. Bromwich, <pubtitle>Theory of Infinite Series</pubtitle>, Appendix I.</biblio>
